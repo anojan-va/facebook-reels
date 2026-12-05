@@ -1,0 +1,592 @@
+{
+ "out": "../../output/breakups/part7.mp4",
+ "audio": "p7.wav",
+ "speed": 1.0,
+ "tail": 2.0,
+ "music_fade": 2.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  },
+  {
+   "shot": 6,
+   "music": "../../../reels/audio/music/unforgiven.mp3",
+   "start": 90.0
+  },
+  {
+   "shot": 14,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3"
+  }
+ ],
+ "music_volume": 0.32,
+ "fade_out": 2.0,
+ "style": {
+  "grade": "dusk",
+  "captions": "slab",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 5,
+  "chip": {
+   "text": "7 / 7",
+   "from": 3.0
+  }
+ },
+ "shots": [
+  {
+   "text": "Now, one more thing, because I don't want to leave you with just a list.",
+   "v": {
+    "img": "../img/b-sleepless-calm.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   }
+  },
+  {
+   "text": "You might be wondering how long this takes.",
+   "v": {
+    "video": "../stock/rain-window-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "I wish I could give you a number. I can't.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "I CAN'T GIVE YOU",
+      "white"
+     ],
+     [
+      "A NUMBER.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@number"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Anyone who gives you an exact date is guessing.",
+   "v": {
+    "img": "../img/b-dramatic.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Some people feel lighter in weeks. For others it takes months.",
+   "v": {
+    "mg": "versus",
+    "left": [
+     "SOME PEOPLE",
+     "WEEKS"
+    ],
+    "right": [
+     "OTHERS",
+     "MONTHS"
+    ],
+    "at": "@others",
+    "left_at": 0.0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It depends on how long you were together, how it ended, and what else is going on in your life.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HOW LONG",
+      "white"
+     ],
+     [
+      "HOW IT ENDED",
+      "white"
+     ],
+     [
+      "WHAT ELSE IS GOING ON",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@ended",
+     "@else"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "But here's what I know.",
+   "v": {
+    "img": "../img/b-stand-up.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "pause_before": 0.25,
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It doesn't hurt like this forever.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT DOESN'T HURT",
+      "white"
+     ],
+     [
+      "LIKE THIS FOREVER.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@forever"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": "@forever",
+     "gain": 0.6
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "The brain is built to adapt.",
+   "v": {
+    "img": "../img/b-brain-areas.jpg",
+    "focus": [
+     0.7,
+     0.4
+    ],
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The craving fades.",
+   "v": {
+    "mg": "battery",
+    "start": 100,
+    "end": 10,
+    "label": "THE CRAVING",
+    "at": 0.1,
+    "run": 1.5
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The alarm quiets.",
+   "v": {
+    "video": "../stock/rain-window-3.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The memories lose their sting.",
+   "v": {
+    "img": "../img/b-ex-photo.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Not because you forgot,",
+   "v": {
+    "img": "../img/b-afternoon-park.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "but because your brain finally learned that the emergency is over.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-afternoon-park.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "And one day,",
+   "v": {
+    "video": "../stock/sunrise-window-morning-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "pause_before": 0.25,
+   "in": "cut"
+  },
+  {
+   "text": "probably when you're not expecting it, you'll notice something.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/sunrise-window-morning-1.mp4",
+    "start": 2.27,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "You'll go a whole afternoon without thinking about them.",
+   "v": {
+    "video": "../stock/jogging-sunrise-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Then a whole day.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A WHOLE DAY.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "You'll hear their name and feel something small instead of something huge.",
+   "v": {
+    "mg": "versus",
+    "left": [
+     "THEN",
+     "HUGE"
+    ],
+    "right": [
+     "NOW",
+     "SMALL"
+    ],
+    "at": "@small",
+    "left_at": 0.0
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "That isn't a betrayal of what you had. That's healing.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "NOT A BETRAYAL.",
+     "THAT'S HEALING."
+    ],
+    "mark": [
+     "THAT'S HEALING."
+    ],
+    "times": [
+     0.0,
+     "@healing"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "reveal",
+     "at": "@healing",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "So if you're in the middle of it right now, be gentle with yourself.",
+   "v": {
+    "video": "../stock/city-rain-night-5.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "You're not overreacting. You're not weak.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "NOT OVERREACTING.",
+     "NOT WEAK."
+    ],
+    "mark": [
+     "NOT OVERREACTING.",
+     "NOT WEAK."
+    ],
+    "times": [
+     "@overreacting",
+     "@weak"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Your brain is doing what brains do, and it's doing it loudly.",
+   "v": {
+    "img": "../img/b-brain-areas.jpg",
+    "focus": [
+     0.7,
+     0.35
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Cut the supply, name the pain, move your body, see the whole story, and let people in.",
+   "v": {
+    "mg": "checklist",
+    "title": "HEAL FASTER",
+    "items": [
+     "CUT THE SUPPLY",
+     "NAME THE PAIN",
+     "MOVE YOUR BODY",
+     "SEE THE WHOLE STORY",
+     "LET PEOPLE IN"
+    ],
+    "times": [
+     "@Cut",
+     "@name",
+     "@move",
+     "@see",
+     "@let"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If this hit home, send it to someone who's hurting tonight.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SEND THIS TO",
+      "white"
+     ],
+     [
+      "SOMEONE HURTING TONIGHT",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@someone"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "They may not say it, but they'll need it.",
+   "v": {
+    "img": "../img/b-hands-reach.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And if you made it to the end of this video,",
+   "v": {
+    "img": "../img/b-sunrise-hill.jpg",
+    "focus": [
+     0.5,
+     0.65
+    ],
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "that's already one more hard day behind you.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-sunrise-hill.jpg",
+    "focus": [
+     0.5,
+     0.65
+    ],
+    "zoom": 1.5
+   }
+  },
+  {
+   "text": "I'll see you in the next one.",
+   "v": {
+    "video": "../stock/sunrise-window-morning-0.mp4",
+    "start": 3.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  }
+ ]
+}

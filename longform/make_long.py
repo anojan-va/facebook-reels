@@ -931,12 +931,125 @@ def mg_wave(fr, t, d, p, ctx):
     blit(fr, text_layer(str(num), ANTON, 200, WHITE if num < 10 else YELLOW, glow=0 if num < 10 else 14), W - 260, H * 0.2)
     blit(fr, text_layer(p.get("label", "THE URGE"), INTER_SB, 48, (170, 180, 195), track=12), W / 2, H * 0.84, alpha=min(1, t / 0.3))
 
+
+@lru_cache(maxsize=2)
+def _brain_layer():
+    """Side-view brain silhouette (RGBA, 900x640) with sulci; drawn once."""
+    w, h = 900, 640
+    m = np.zeros((h, w), np.uint8)
+    for cx, cy, rx, ry in [(430, 260, 330, 215), (300, 300, 230, 190), (600, 280, 230, 190), (460, 200, 300, 170)]:
+        cv2.ellipse(m, (cx, cy), (rx, ry), 0, 0, 360, 255, -1, cv2.LINE_AA)
+    cv2.ellipse(m, (650, 470), (125, 72), 0, 0, 360, 255, -1, cv2.LINE_AA)
+    cv2.rectangle(m, (505, 430), (585, 625), 255, -1)
+    m = cv2.GaussianBlur(m, (51, 51), 0)
+    m = ((m > 128) * 255).astype(np.uint8)
+    img = np.zeros((h, w, 4), np.uint8)
+    img[m > 0] = (34, 38, 50, 255)
+    sul = np.zeros((h, w), np.uint8)
+    for (c, ax, ang, a0, a1) in [((380, 230), (130, 70), 20, 200, 340), ((540, 190), (120, 60), -10, 190, 350),
+                                 ((300, 340), (110, 60), 0, 10, 170), ((470, 340), (130, 70), 0, 20, 160),
+                                 ((640, 330), (100, 60), 0, 10, 170), ((250, 230), (80, 50), 0, 200, 340),
+                                 ((700, 230), (80, 50), 10, 190, 350), ((560, 100), (110, 40), 0, 20, 160)]:
+        cv2.ellipse(sul, c, ax, ang, a0, a1, 255, 4, cv2.LINE_AA)
+    inner = cv2.erode(m, np.ones((25, 25), np.uint8))
+    sul = cv2.bitwise_and(sul, inner)
+    img[sul > 0] = (88, 96, 116, 255)
+    cnts, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    cv2.drawContours(img, cnts, -1, (208, 214, 228, 255), 7, cv2.LINE_AA)
+    return img
+
+
+@lru_cache(maxsize=8)
+def _glow_patch(r):
+    yy, xx = np.mgrid[-r:r + 1, -r:r + 1]
+    a = np.clip(1 - np.sqrt(xx ** 2 + yy ** 2) / r, 0, 1) ** 1.6
+    patch = np.zeros((2 * r + 1, 2 * r + 1, 4), np.uint8)
+    patch[..., 0], patch[..., 1], patch[..., 2] = 255, 214, 10
+    patch[..., 3] = (a * 255).astype(np.uint8)
+    return patch
+
+
+def mg_brain(fr, t, d, p, ctx):
+    """Side-view brain; labelled regions light up one by one at p.times:
+    p.regions = [[label, [x, y] on the 900x640 brain, [dx, dy] label offset from the brain centre], ...]; p.title."""
+    fr[:] = (10, 11, 16)
+    layer = _brain_layer()
+    cx, cy = W / 2, H * 0.47
+    S = p.get("scale", 1.3)
+    blit(fr, layer, cx, cy, scale=S * (1.0 + 0.02 * math.sin(t * 1.6)), alpha=min(1, t / 0.3))
+    if p.get("title"):
+        blit(fr, text_layer(p["title"], INTER_SB, 40, (170, 176, 190), track=10), W / 2, H * 0.08, alpha=min(1, t / 0.3))
+    times = [ctx.at(x) for x in p["times"]]
+    for (label, (bx, by), (dx, dy)), t0 in zip(p["regions"], times):
+        lt = t - t0
+        if lt < 0:
+            continue
+        px, py = cx + (bx - 450) * S, cy + (by - 320) * S
+        k = ease_back(lt / 0.35)
+        pulse = 1 + 0.12 * math.sin(lt * 6)
+        glow = _glow_patch(int(95 * S * pulse))
+        blit(fr, glow, px, py, scale=min(k, 1.2), alpha=min(1, lt / 0.25))
+        cv2.circle(fr, (int(px), int(py)), int(11 * min(k, 1)), (255, 244, 170), -1, cv2.LINE_AA)
+        lx, ly = cx + dx, cy + dy
+        a = min(1, lt / 0.3)
+        cv2.line(fr, (int(px), int(py)), (int(lx), int(ly - 28 if dy > 0 else ly + 28)), (255, 214, 10), 3, cv2.LINE_AA) if a > 0.5 else None
+        blit(fr, text_layer(label, ANTON, 54, YELLOW, glow=8, track=4), lx, ly, alpha=a)
+
+
+def mg_calendar(fr, t, d, p, ctx):
+    """Days crossed off one by one: p.n days (default 30), p.at when it starts, p.run seconds to cross all; p.label."""
+    fr[:] = (12, 12, 16)
+    n = p.get("n", 30)
+    cols, rows = 10, (n + 9) // 10
+    cw, ch, gap = 150, 120, 14
+    gx = W / 2 - (cols * cw + (cols - 1) * gap) / 2
+    gy = H * 0.34
+    t0 = ctx.at(p.get("at", 0.4))
+    run = p.get("run", max(d - t0 - 0.8, 1.0))
+    done = int(min(n, max(0, (t - t0) / run * n)))
+    blit(fr, text_layer(p.get("label", "NO CONTACT"), ANTON, 96, WHITE, track=8), W / 2, H * 0.14, alpha=min(1, t / 0.25))
+    for i in range(n):
+        x = gx + (i % cols) * (cw + gap)
+        y = gy + (i // cols) * (ch + gap)
+        rect(fr, x, y, x + cw, y + ch, (30, 31, 38), 1.0)
+        blit(fr, text_layer(str(i + 1), INTER_SB, 30, (120, 124, 136)), x + 24, y + 24, anchor="l")
+        if i < done:
+            prog = ease_out((t - t0 - i * run / n) / 0.25)
+            col = YELLOW
+            cv2.line(fr, (int(x + 22), int(y + 22)), (int(x + 22 + (cw - 44) * prog), int(y + 22 + (ch - 44) * prog)), col, 8, cv2.LINE_AA)
+            cv2.line(fr, (int(x + cw - 22), int(y + 22)), (int(x + cw - 22 - (cw - 44) * prog), int(y + 22 + (ch - 44) * prog)), col, 8, cv2.LINE_AA)
+    blit(fr, text_layer(f"DAY {done}", ANTON, 80, YELLOW, glow=8 if done == n else 0), W / 2, H * 0.9)
+
+
+def mg_ecg(fr, t, d, p, ctx):
+    """Scrolling heartbeat line with a BPM counter rising from p.bpm_from to p.bpm_to; p.label."""
+    fr[:] = (10, 8, 10)
+    run = p.get("run", max(d - 0.5, 1.0))
+    k = ease_io(t / run)
+    bpm = p.get("bpm_from", 70) + (p.get("bpm_to", 130) - p.get("bpm_from", 70)) * k
+    speed = bpm / 60 * 0.9
+    n = 600
+    xs = np.linspace(0, 1, n)
+    ph = (xs * 3.2 - t * speed) % 1
+    y = np.zeros(n)
+    y += 0.12 * np.exp(-((ph - 0.25) / 0.05) ** 2)
+    y += -0.18 * np.exp(-((ph - 0.42) / 0.012) ** 2)
+    y += 1.0 * np.exp(-((ph - 0.45) / 0.012) ** 2)
+    y += -0.32 * np.exp(-((ph - 0.48) / 0.014) ** 2)
+    y += 0.2 * np.exp(-((ph - 0.68) / 0.06) ** 2)
+    pts = np.stack([100 + xs * (W - 200), H * 0.52 - y * 230], 1).astype(np.int32)
+    col = YELLOW if bpm < 105 else RED
+    cv2.polylines(fr, [pts], False, col, 8, cv2.LINE_AA)
+    blit(fr, text_layer(f"{int(bpm)}", ANTON, 230, col, glow=12), W / 2, H * 0.2)
+    blit(fr, text_layer(p.get("label", "BEATS PER MINUTE"), INTER_SB, 44, (180, 180, 190), track=12), W / 2, H * 0.8, alpha=min(1, t / 0.3))
+
 MG = {"kinetic": mg_kinetic, "title": mg_title, "year": mg_year, "grid": mg_grid, "bars": mg_bars,
       "list": mg_list, "chapter": mg_chapter, "versus": mg_versus, "recap": mg_recap,
       "chat": mg_chat, "marker": mg_marker, "quote": mg_quote, "reason": mg_reason, "checklist": mg_checklist,
       "curve": mg_curve, "lesson": mg_lesson, "polaroid": mg_polaroid, "loop": mg_loop, "receipt": mg_receipt, "timer": mg_timer,
       "stamps": mg_stamps, "gauge": mg_gauge, "sticky": mg_sticky,
-      "tabs": mg_tabs, "countdown": mg_countdown, "battery": mg_battery, "rooms": mg_rooms, "wave": mg_wave}
+      "tabs": mg_tabs, "countdown": mg_countdown, "battery": mg_battery, "rooms": mg_rooms, "wave": mg_wave,
+      "brain": mg_brain, "calendar": mg_calendar, "ecg": mg_ecg}
 OV = {"notify": ov_notify, "lower_third": ov_lower_third, "scan": ov_scan, "tag": ov_tag, "title": ov_title, "kinetic": mg_kinetic}
 
 
@@ -979,6 +1092,7 @@ def warp(im, fx, fy, z, rot=0.0, shake=(0, 0)):
 
 
 GRADES = {   # stock-footage looks, picked per video with "style": {"grade": ...}
+    "dusk": "eq=saturation=0.5:contrast=1.08:brightness=-0.02:gamma=0.98,colorbalance=rs=0.05:gs=-0.05:bs=0.12:rm=0.04:bm=0.05:rh=0.07:gh=-0.01:bh=0.03,curves=all='0/0.05 0.5/0.47 1/0.94'",
     "teal": "eq=saturation=0.7:contrast=1.1:brightness=-0.02:gamma=0.97,colorbalance=rs=-0.1:gs=0.02:bs=0.1:rh=0.08:gh=0.02:bh=-0.08,curves=all='0/0.03 0.5/0.48 1/0.95'",
     "cool": "eq=saturation=0.62:contrast=1.12:brightness=-0.035:gamma=0.95,colorbalance=rs=-0.04:bs=0.05:rh=0.03:gh=0.01",
     "film": "eq=saturation=0.6:contrast=1.05:brightness=0.0:gamma=1.0,colorbalance=rs=0.08:gs=0.03:bs=-0.06:rh=0.05:bh=-0.04,curves=all='0/0.08 0.5/0.5 1/0.9'",
@@ -1126,6 +1240,8 @@ def caption_layer(words, active):
         return caption_karaoke(words, active)
     if STYLE["captions"] == "highlight":
         return caption_highlight(words, active)
+    if STYLE["captions"] == "slab":
+        return caption_slab(words, active)
     f = ImageFont.truetype(INTER, 66)
     sp = f.getlength(" ")
     ws = [f.getlength(w) for w in words]
@@ -1142,6 +1258,23 @@ def caption_layer(words, active):
         x += wl + sp
     sh = sh.filter(ImageFilter.GaussianBlur(6))
     return np.asarray(Image.alpha_composite(sh, im))
+
+
+def caption_slab(words, active):
+    """Caption variant: the whole phrase sits on a soft dark rounded slab, the spoken word turns yellow."""
+    f = ImageFont.truetype(INTER, 60)
+    sp = f.getlength(" ")
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    im = Image.new("RGBA", (tw + 130, asc + desc + 56), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 4, tw + 130, asc + desc + 52], 24, fill=(8, 8, 14, 190))
+    x = 65
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        d.text((x, 24), w, font=f, fill=(*YELLOW, 255) if k == active else (242, 242, 246, 255))
+        x += wl + sp
+    return np.asarray(im)
 
 
 def caption_highlight(words, active):

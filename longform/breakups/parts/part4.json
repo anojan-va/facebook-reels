@@ -1,0 +1,637 @@
+{
+ "out": "../../output/breakups/part4.mp4",
+ "audio": "p4.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  },
+  {
+   "shot": 25,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.32,
+ "style": {
+  "grade": "dusk",
+  "captions": "slab",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 5,
+  "chip": {
+   "text": "4 / 7",
+   "from": 3.0
+  }
+ },
+ "shots": [
+  {
+   "text": "Now for the second thing, the one that explains why you keep checking.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "#2",
+      "white"
+     ],
+     [
+      "THE CRAVING",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@second"
+    ]
+   },
+   "captions": false
+  },
+  {
+   "text": "A researcher called Helen Fisher,",
+   "v": {
+    "video": "../stock/brain-scan-1.mp4",
+    "start": 5.0,
+    "zoom": 1.08
+   },
+   "overlays": [
+    {
+     "mg": "lower_third",
+     "title": "HELEN FISHER",
+     "sub": "Anthropologist · studies romantic love",
+     "at": "@Helen"
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    },
+    {
+     "name": "swoosh-fast",
+     "at": "@Helen",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "an anthropologist who has spent decades studying romantic love,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/brain-scan-1.mp4",
+    "start": 7.37,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "scanned people who had just been rejected in love.",
+   "v": {
+    "video": "../stock/brain-scan-0.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And she found something many people don't expect.",
+   "v": {
+    "img": "../img/b-brain-areas.jpg",
+    "focus": [
+     0.7,
+     0.4
+    ],
+    "zoom": 1.6
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Alongside the pain, the parts of the brain involved in reward and craving were active.",
+   "v": {
+    "mg": "brain",
+    "title": "REJECTED IN LOVE",
+    "regions": [
+     [
+      "PAIN",
+      [
+       560,
+       230
+      ],
+      [
+       540,
+       -250
+      ]
+     ],
+     [
+      "REWARD + CRAVING",
+      [
+       470,
+       350
+      ],
+      [
+       0,
+       440
+      ]
+     ]
+    ],
+    "times": [
+     "@pain",
+     "@reward"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The same family of systems that's involved when a person intensely wants something,",
+   "v": {
+    "img": "../img/b-craving-phone.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.4,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "the way an addict wants a drug.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-craving-phone.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Think about what that means.",
+   "v": {
+    "img": "../img/b-feelings-bubbles.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "In a relationship,",
+   "v": {
+    "video": "../stock/holding-hands-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "your brain learned to link this person with reward.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/holding-hands-1.mp4",
+    "start": 2.22,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Their voice, their messages, their touch.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THEIR VOICE.",
+      "white"
+     ],
+     [
+      "THEIR MESSAGES.",
+      "white"
+     ],
+     [
+      "THEIR TOUCH.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@messages",
+     "@touch"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "All of it triggered dopamine.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "DOPAMINE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": "@dopamine"
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Then, suddenly, the supply is cut off.",
+   "v": {
+    "img": "../img/b-hands-reach.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    },
+    {
+     "name": "glitch-hit",
+     "at": "@cut",
+     "gain": 0.5
+    }
+   ],
+   "in": "blur"
+  },
+  {
+   "text": "But your brain doesn't understand that it's over.",
+   "v": {
+    "img": "../img/b-ex-photo.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It just knows that something it badly wants is missing.",
+   "v": {
+    "img": "../img/b-window-cafe.jpg",
+    "focus": [
+     0.4,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So it does what a craving brain does.",
+   "v": {
+    "img": "../img/b-reread-chat.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It pushes you to look.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT PUSHES YOU TO",
+      "white"
+     ],
+     [
+      "LOOK.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@look"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Check their profile. Reread the old messages.",
+   "v": {
+    "video": "../stock/texting-phone-night-5.mp4",
+    "start": 3.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Drive past the place where you used to meet.",
+   "v": {
+    "video": "../stock/city-rain-night-3.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Each time you do, you get a tiny hit.",
+   "v": {
+    "mg": "battery",
+    "start": 10,
+    "end": 68,
+    "label": "A TINY HIT OF RELIEF",
+    "at": 0.3
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "sparkle",
+     "at": "@tiny"
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "A little relief, a little hope, a little pain.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A LITTLE RELIEF.",
+      "white"
+     ],
+     [
+      "A LITTLE HOPE.",
+      "white"
+     ],
+     [
+      "A LITTLE PAIN.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@hope",
+     "@pain"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "And each time, you teach your brain that the craving works.",
+   "v": {
+    "img": "../img/b-craving-phone.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.35
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "That's why checking on them feels like relief for ten seconds,",
+   "v": {
+    "mg": "timer",
+    "seconds": 10,
+    "label": "RELIEF",
+    "end_label": "GONE",
+    "run": 2.6
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "and like starting over for the rest of the day.",
+   "v": {
+    "img": "../img/b-curled-up.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Here's the thing.",
+   "v": {
+    "img": "../img/b-sleepless-calm.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0.07
+   },
+   "pause_before": 0.25,
+   "in": "cut"
+  },
+  {
+   "text": "The craving isn't a sign that you should go back.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE CRAVING ISN'T",
+      "white"
+     ],
+     [
+      "A SIGN.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@sign"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It isn't proof that they were the one.",
+   "v": {
+    "img": "../img/b-ex-photo.jpg",
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "zoom": 1.5
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's a sign that your brain was trained,",
+   "v": {
+    "img": "../img/b-brain-areas.jpg",
+    "focus": [
+     0.7,
+     0.35
+    ],
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and the training has been interrupted.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-brain-areas.jpg",
+    "focus": [
+     0.7,
+     0.35
+    ],
+    "zoom": 1.6
+   }
+  },
+  {
+   "text": "Withdrawal feels like love, but it isn't proof of it.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "WITHDRAWAL FEELS LIKE LOVE.",
+     "IT ISN'T PROOF."
+    ],
+    "mark": [
+     "IT ISN'T PROOF."
+    ],
+    "times": [
+     0.0,
+     "@proof"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": "@proof",
+     "gain": 0.6
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  }
+ ]
+}

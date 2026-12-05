@@ -9,6 +9,7 @@ import base64
 import json
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -29,10 +30,16 @@ for key in gemini_keys.usable_keys():
                                  data=json.dumps(body).encode(), method="POST",
                                  headers={"content-type": "application/json", **({"x-goog-api-key": key} if key else {})})
     try:
-        d = json.loads(urllib.request.urlopen(req, timeout=300).read())
+        try:
+            d = json.loads(urllib.request.urlopen(req, timeout=300).read())
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                raise
+            time.sleep(25)   # maybe only the per-minute limit: wait and retry this key once before giving it up
+            d = json.loads(urllib.request.urlopen(req, timeout=300).read())
         break
     except urllib.error.HTTPError as e:
-        if e.code == 429:   # this key's daily (or per-minute) quota is used up: try the next key
+        if e.code == 429:   # this key's daily quota is used up: try the next key
             print(f"{gemini_keys.label(key)}: HTTP 429, trying the next key", file=sys.stderr)
             gemini_keys.mark_used_up(key)
             continue

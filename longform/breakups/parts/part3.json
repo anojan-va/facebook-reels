@@ -1,0 +1,639 @@
+{
+ "out": "../../output/breakups/part3.mp4",
+ "audio": "p3.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  },
+  {
+   "shot": 26,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.32,
+ "style": {
+  "grade": "dusk",
+  "captions": "slab",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 5,
+  "chip": {
+   "text": "3 / 7",
+   "from": 3.0
+  }
+ },
+ "shots": [
+  {
+   "text": "So why would your brain do this?",
+   "v": {
+    "img": "../img/b-sleepless-calm.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   }
+  },
+  {
+   "text": "Why would it use the pain",
+   "v": {
+    "img": "../img/b-doctor-nothing.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.55
+   },
+   "in": "cut"
+  },
+  {
+   "text": "system for something that isn't an injury?",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-doctor-nothing.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.19
+   }
+  },
+  {
+   "text": "One of the leading explanations goes back a very long way.",
+   "v": {
+    "img": "../img/b-cave-fire.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "For most of human history, being alone was dangerous.",
+   "v": {
+    "img": "../img/b-cave-fire.jpg",
+    "focus": [
+     0.78,
+     0.4
+    ],
+    "zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A person cast out of the group had no one to share food with, no one to keep watch at night, no one to help when they were hurt.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NO ONE TO SHARE FOOD",
+      "white"
+     ],
+     [
+      "NO ONE TO KEEP WATCH",
+      "white"
+     ],
+     [
+      "NO ONE TO HELP",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@keep",
+     "@help"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Belonging wasn't a luxury. It was survival.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "BELONGING WASN'T A LUXURY.",
+     "IT WAS SURVIVAL."
+    ],
+    "mark": [
+     "IT WAS SURVIVAL."
+    ],
+    "times": [
+     0.0,
+     "@survival"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "So the brain developed an alarm.",
+   "v": {
+    "img": "../img/b-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    },
+    {
+     "name": "zap",
+     "at": "@alarm",
+     "gain": 0.5
+    }
+   ],
+   "in": "blur"
+  },
+  {
+   "text": "And the most effective alarm it already had was pain.",
+   "v": {
+    "img": "../img/b-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.58
+    ],
+    "zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Pain is hard to ignore. It says, stop everything and fix this.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "STOP EVERYTHING.",
+      "white"
+     ],
+     [
+      "FIX THIS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@fix"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The same system that tells you to pull your hand from a fire",
+   "v": {
+    "img": "../img/b-hot-arm.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "also tells you,",
+   "v": {
+    "video": "../stock/holding-hands-2.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "something is wrong with your connection to someone who mattered.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/holding-hands-2.mp4",
+    "start": 2.3,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "That's why a breakup doesn't feel like a sad thought.",
+   "v": {
+    "img": "../img/b-feelings-bubbles.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It feels like an emergency.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "EMERGENCY.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "bass",
+     "gain": 0.7
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "Your body is flooded with stress hormones.",
+   "v": {
+    "img": "../img/b-stress-heart.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.25
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Your heart races.",
+   "v": {
+    "mg": "ecg",
+    "bpm_from": 72,
+    "bpm_to": 128,
+    "label": "HEART RATE",
+    "run": 1.5
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.2
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.7
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "Your sleep falls apart.",
+   "v": {
+    "video": "../stock/texting-phone-night-3.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Your appetite disappears. You can't focus.",
+   "v": {
+    "video": "../stock/woman-crying-7.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Your brain is in survival mode,",
+   "v": {
+    "video": "../stock/city-rain-night-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and it's treating the loss of one person as a threat to your safety.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/city-rain-night-0.mp4",
+    "start": 2.97,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Doctors even have a name for the extreme end of this.",
+   "v": {
+    "video": "../stock/doctor-patient-7.mp4",
+    "start": 3.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's called broken heart syndrome,",
+   "v": {
+    "img": "../img/b-broken-heart.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.6,
+    "drift": 0
+   },
+   "overlays": [
+    {
+     "mg": "title",
+     "text": "BROKEN HEART SYNDROME",
+     "at": "@broken",
+     "y": 0.12,
+     "size": 96
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": "@broken",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "where intense emotional stress can temporarily weaken the heart muscle.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-broken-heart.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.5
+   }
+  },
+  {
+   "text": "It's rare, and usually temporary.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "RARE.",
+      "white"
+     ],
+     [
+      "AND USUALLY TEMPORARY.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@usually"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "But the fact that it exists tells you how real this is.",
+   "v": {
+    "img": "../img/b-stress-heart.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "So the first thing to understand is this.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "#1",
+      "white"
+     ],
+     [
+      "UNDERSTAND THIS",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@understand"
+    ]
+   },
+   "pause_before": 0.25,
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "You are not weak.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOU ARE NOT WEAK.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "You are a human being with an alarm system",
+   "v": {
+    "img": "../img/b-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "that's doing exactly what it was built to do.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "The problem is that it can't tell the difference between",
+   "v": {
+    "img": "../img/b-lion-phone.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.35,
+    "drift": 0
+   },
+   "sfx": [],
+   "in": "cut"
+  },
+  {
+   "text": "a lion and a message that never got a reply.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    },
+    {
+     "name": "boom",
+     "at": "@lion",
+     "gain": 0.4
+    }
+   ],
+   "v": {
+    "img": "../img/b-lion-phone.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  }
+ ]
+}

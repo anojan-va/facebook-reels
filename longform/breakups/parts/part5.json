@@ -1,0 +1,536 @@
+{
+ "out": "../../output/breakups/part5.mp4",
+ "audio": "p5.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  },
+  {
+   "shot": 15,
+   "music": "../../../reels/audio/music/unforgiven.mp3",
+   "start": 90.0
+  }
+ ],
+ "music_volume": 0.32,
+ "style": {
+  "grade": "dusk",
+  "captions": "slab",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 5,
+  "chip": {
+   "text": "5 / 7",
+   "from": 3.0
+  }
+ },
+ "shots": [
+  {
+   "text": "So how do you actually heal faster?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HOW TO HEAL",
+      "white"
+     ],
+     [
+      "FASTER.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@faster"
+    ]
+   },
+   "captions": false
+  },
+  {
+   "text": "I can't make it painless.",
+   "v": {
+    "video": "../stock/city-rain-night-0.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But I can tell you what makes a real difference.",
+   "v": {
+    "video": "../stock/sunrise-window-morning-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The first thing is to cut the supply.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "#1",
+      "white"
+     ],
+     [
+      "CUT THE SUPPLY",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@cut"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If your brain is craving, every check is feeding it.",
+   "v": {
+    "img": "../img/b-craving-phone.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "So make it harder to check.",
+   "v": {
+    "img": "../img/b-mute-phone.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Mute them. Archive the chat. Unfollow, or at least hide, their profile.",
+   "v": {
+    "mg": "checklist",
+    "title": "HARDER TO CHECK",
+    "items": [
+     "MUTE THEM",
+     "ARCHIVE THE CHAT",
+     "UNFOLLOW OR HIDE THEIR PROFILE"
+    ],
+    "times": [
+     "@Mute",
+     "@Archive",
+     "@Unfollow"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Put their photos somewhere you don't see every day.",
+   "v": {
+    "img": "../img/b-photo-box.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It isn't about being cold.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT ABOUT",
+      "white"
+     ],
+     [
+      "BEING COLD.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@cold"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It's about letting the craving fade, and it can't fade while you keep feeding it.",
+   "v": {
+    "mg": "battery",
+    "start": 100,
+    "end": 15,
+    "label": "THE CRAVING",
+    "at": 0.4
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "I won't pretend this is easy.",
+   "v": {
+    "video": "../stock/woman-crying-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "When I did it, the first few days were awful.",
+   "v": {
+    "img": "../img/b-reread-chat.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.25
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "I reached for my phone ten times an hour.",
+   "v": {
+    "video": "../stock/texting-phone-night-4.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But the urge came in waves. It rose, it peaked, and it passed, usually within minutes, if I didn't follow it.",
+   "v": {
+    "mg": "wave",
+    "label": "THE URGE"
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "And every time I let one pass, the next one felt weaker.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "EVERY TIME",
+      "white"
+     ],
+     [
+      "IT GETS WEAKER.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@weaker"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": "@weaker"
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "The second thing is to give the pain a name.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "#2",
+      "white"
+     ],
+     [
+      "NAME THE PAIN",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@name"
+    ]
+   },
+   "pause_before": 0.25,
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "When a feeling is huge and shapeless,",
+   "v": {
+    "img": "../img/b-feelings-bubbles.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "your brain treats it like danger.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-feelings-bubbles.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.44
+   }
+  },
+  {
+   "text": "When you put words on it, it gets smaller.",
+   "v": {
+    "img": "../img/b-journal-write.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Write down what you're feeling, in plain words.",
+   "v": {
+    "img": "../img/b-journal-write.jpg",
+    "focus": [
+     0.5,
+     0.78
+    ],
+    "zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "I'm sad. I'm angry. I feel rejected. I'm scared I'll be alone.",
+   "v": {
+    "mg": "sticky",
+    "notes": [
+     "I'm sad",
+     "I'm angry",
+     "I feel rejected",
+     "I'm scared I'll be alone"
+    ],
+    "times": [
+     "@sad",
+     "@angry",
+     "@rejected",
+     "@scared"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Don't make it pretty. Don't send it to anyone.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "DON'T MAKE IT PRETTY.",
+      "white"
+     ],
+     [
+      "DON'T SEND IT.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@send"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Just get it out of your head and onto the page.",
+   "v": {
+    "img": "../img/b-journal-write.jpg",
+    "focus": [
+     0.55,
+     0.55
+    ],
+    "zoom": 1.35
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It can feel strange at first.",
+   "v": {
+    "img": "../img/b-feelings-bubbles.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But a feeling you can see is a feeling you can handle.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "A FEELING YOU CAN SEE",
+     "IS ONE YOU CAN HANDLE."
+    ],
+    "mark": [
+     "IS ONE YOU CAN HANDLE."
+    ],
+    "times": [
+     0.0,
+     "@handle"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "A feeling you can't name is",
+   "v": {
+    "img": "../img/b-curled-up.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "one that just fills the whole room.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-curled-up.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  }
+ ]
+}

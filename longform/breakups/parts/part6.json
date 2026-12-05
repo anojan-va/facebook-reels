@@ -1,0 +1,601 @@
+{
+ "out": "../../output/breakups/part6.mp4",
+ "audio": "p6.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  },
+  {
+   "shot": 8,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  },
+  {
+   "shot": 19,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3"
+  }
+ ],
+ "music_volume": 0.32,
+ "style": {
+  "grade": "dusk",
+  "captions": "slab",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 5,
+  "chip": {
+   "text": "6 / 7",
+   "from": 3.0
+  }
+ },
+ "shots": [
+  {
+   "text": "The third thing is to move your body.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "#3",
+      "white"
+     ],
+     [
+      "MOVE YOUR BODY",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@move"
+    ]
+   },
+   "captions": false
+  },
+  {
+   "text": "Not because exercise is magic, but because your body is full of stress,",
+   "v": {
+    "img": "../img/b-stress-heart.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and it needs somewhere to go.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-stress-heart.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "A walk, a run, a workout,",
+   "v": {
+    "img": "../img/b-run-dawn.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.4,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "even dancing alone in your kitchen.",
+   "v": {
+    "video": "../stock/dancing-alone-4.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Pain that lives in the body",
+   "v": {
+    "video": "../stock/yoga-stretching-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "needs a way out through the body.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/yoga-stretching-0.mp4",
+    "start": 3.17,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "For me, thirty minutes of moving was often the difference between a night of spiralling and a night of actual sleep.",
+   "v": {
+    "mg": "timer",
+    "seconds": 1800,
+    "label": "30 MINUTES OF MOVING",
+    "end_label": "SLEEP"
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The fourth thing is to stop replaying the story.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "#4",
+      "white"
+     ],
+     [
+      "STOP REPLAYING THE STORY",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@stop"
+    ]
+   },
+   "pause_before": 0.25,
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Your brain will keep editing the memory.",
+   "v": {
+    "img": "../img/b-film-cut.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.4,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It will show you the best moments and quietly hide the bad ones.",
+   "v": {
+    "video": "../stock/photo-album-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So write two lists.",
+   "v": {
+    "img": "../img/b-two-lists.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "One with what was good about the relationship.",
+   "v": {
+    "img": "../img/b-two-lists.jpg",
+    "focus": [
+     0.3,
+     0.45
+    ],
+    "zoom": 1.6
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And one, just as honest, with what wasn't.",
+   "v": {
+    "mg": "versus",
+    "left": [
+     "LIST ONE",
+     "THE GOOD"
+    ],
+    "right": [
+     "LIST TWO",
+     "THE REAL"
+    ],
+    "at": "@honest",
+    "left_at": 0.0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The times you felt alone, ignored, anxious, or small.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ALONE.",
+      "white"
+     ],
+     [
+      "IGNORED.",
+      "white"
+     ],
+     [
+      "ANXIOUS.",
+      "white"
+     ],
+     [
+      "SMALL.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@ignored",
+     "@anxious",
+     "@small"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Keep that second list on your phone.",
+   "v": {
+    "img": "../img/b-phone-memory.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "When the craving says, they were perfect, read it.",
+   "v": {
+    "mg": "quote",
+    "text": "\"They were perfect.\"",
+    "end": "@perfect",
+    "width": 26
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It's not about hating them.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT ABOUT",
+      "white"
+     ],
+     [
+      "HATING THEM.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@hating"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "It's about seeing the whole picture.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SEE THE",
+      "white"
+     ],
+     [
+      "WHOLE PICTURE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@whole"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": "@whole"
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "And the fifth thing, the one most people skip, is to let people in.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "#5",
+      "white"
+     ],
+     [
+      "LET PEOPLE IN",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@let"
+    ]
+   },
+   "pause_before": 0.25,
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Remember, the pain of rejection",
+   "v": {
+    "img": "../img/b-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "is your brain's alarm for disconnection.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5
+   }
+  },
+  {
+   "text": "In my experience,",
+   "v": {
+    "video": "../stock/friends-hugging-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "that alarm turns down when you feel connected again.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/friends-hugging-1.mp4",
+    "start": 2.42,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Call a friend.",
+   "v": {
+    "img": "../img/b-phone-friend.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Sit in a room with someone who loves you, even if you don't talk.",
+   "v": {
+    "img": "../img/b-friend-sofa.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Let someone hug you.",
+   "v": {
+    "video": "../stock/talking-to-friend-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "That isn't weakness.",
+   "v": {
+    "img": "../img/b-hands-reach.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's exactly what your brain is asking for.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-hands-reach.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Don't hide. When you're hurting,",
+   "v": {
+    "img": "../img/b-curled-up.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "the instinct is to disappear.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-curled-up.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Resist it. Hiding keeps the alarm ringing.",
+   "v": {
+    "img": "../img/b-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.6
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "@ringing",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut"
+  }
+ ]
+}

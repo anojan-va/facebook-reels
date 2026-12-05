@@ -1,0 +1,642 @@
+{
+ "out": "../../output/breakups/part1.mp4",
+ "audio": "p1.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  },
+  {
+   "shot": 24,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  },
+  {
+   "shot": 29,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.32,
+ "style": {
+  "grade": "dusk",
+  "captions": "slab",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 5,
+  "chip": {
+   "text": "1 / 7",
+   "from": 3.0
+  }
+ },
+ "shots": [
+  {
+   "text": "It's two in the morning.",
+   "v": {
+    "img": "../img/b-awake-night.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.4,
+    "drift": 0
+   },
+   "sfx": [
+    "hook"
+   ]
+  },
+  {
+   "text": "You're lying in the dark, and your chest feels heavy,",
+   "v": {
+    "img": "../img/b-chest-heavy.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.0,
+    "to": [
+     0.55,
+     0.45
+    ],
+    "to_zoom": 1.45,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "like someone is sitting on it.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-chest-heavy.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Your stomach is in knots.",
+   "v": {
+    "img": "../img/b-stomach-knot.jpg",
+    "focus": [
+     0.55,
+     0.55
+    ],
+    "zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You haven't eaten properly in days.",
+   "v": {
+    "video": "../stock/sad-man-window-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And you've picked up your phone again,",
+   "v": {
+    "video": "../stock/texting-phone-night-6.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "just to look at one photo, one old message,",
+   "v": {
+    "img": "../img/b-ex-photo.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.05,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "one profile you promised yourself you'd stop checking.",
+   "v": {
+    "video": "../stock/texting-phone-night-5.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Nothing is physically wrong with you.",
+   "v": {
+    "img": "../img/b-doctor-nothing.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "You're not injured.",
+   "v": {
+    "video": "../stock/doctor-patient-7.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A doctor would find nothing.",
+   "v": {
+    "img": "../img/b-doctor-nothing.jpg",
+    "focus": [
+     0.8,
+     0.45
+    ],
+    "zoom": 1.6
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And yet it hurts. Really hurts.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "AND YET",
+      "white"
+     ],
+     [
+      "IT HURTS.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@hurts"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "bass",
+     "at": "@hurts",
+     "gain": 0.7
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "Not in a poetic, figure-of-speech way,",
+   "v": {
+    "img": "../img/b-heavy-weight.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.35,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "but in a way you can actually feel in your body.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-heavy-weight.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "So is it all in your head?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ALL IN YOUR",
+      "white"
+     ],
+     [
+      "HEAD?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@head"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Are you being dramatic?",
+   "v": {
+    "img": "../img/b-dramatic.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.5
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Are you weak, because you can't just move on?",
+   "v": {
+    "img": "../img/b-curled-up.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.4,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "No.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NO.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "gain": 0.7
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "And here's why.",
+   "v": {
+    "video": "../stock/brain-scan-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Scientists have put people who were going through a breakup",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/brain-scan-0.mp4",
+    "start": 2.1,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "inside a brain scanner, and what they found is hard to argue with.",
+   "v": {
+    "img": "../img/b-scanner.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.35,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The pain of a breakup lights up some of the same areas of the brain as physical pain.",
+   "v": {
+    "mg": "brain",
+    "title": "WHAT THE SCAN SHOWED",
+    "regions": [
+     [
+      "BREAKUP PAIN",
+      [
+       560,
+       230
+      ],
+      [
+       540,
+       -250
+      ]
+     ],
+     [
+      "PHYSICAL PAIN",
+      [
+       420,
+       200
+      ],
+      [
+       -540,
+       -250
+      ]
+     ]
+    ],
+    "times": [
+     "@breakup",
+     "@physical"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "reveal",
+     "at": "@breakup",
+     "gain": 0.6
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "Your brain isn't exaggerating.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOUR BRAIN ISN'T",
+      "white"
+     ],
+     [
+      "EXAGGERATING.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@exaggerating"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "It's treating this like an injury.",
+   "v": {
+    "img": "../img/b-stress-heart.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But that's only half the story.",
+   "v": {
+    "img": "../img/b-fog-street.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.35,
+    "drift": 0
+   },
+   "pause_before": 0.25,
+   "in": "cut"
+  },
+  {
+   "text": "Because there's a second thing happening in your brain right now,",
+   "v": {
+    "img": "../img/b-brain-areas.jpg",
+    "focus": [
+     0.7,
+     0.35
+    ],
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and it looks a lot less like pain and a lot more like withdrawal.",
+   "v": {
+    "mg": "versus",
+    "left": [
+     "LESS LIKE",
+     "PAIN"
+    ],
+    "right": [
+     "MORE LIKE",
+     "WITHDRAWAL"
+    ],
+    "at": "@withdrawal",
+    "left_at": "@pain"
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It explains the one habit that",
+   "v": {
+    "img": "../img/b-craving-phone.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.4,
+    "drift": 0
+   },
+   "music_fx": "muffle",
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "keeps almost everyone stuck for months.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-craving-phone.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "In this video, I'll show you what's really happening in your brain after a breakup,",
+   "v": {
+    "video": "../stock/brain-scan-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "why checking on them makes it worse,",
+   "v": {
+    "video": "../stock/texting-phone-night-6.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and the five things that actually help you heal faster.",
+   "v": {
+    "mg": "list",
+    "headline": "5 WAYS TO HEAL FASTER",
+    "n": 5
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Stay with me, because the last one is the one most people skip.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE LAST ONE",
+      "white"
+     ],
+     [
+      "MOST PEOPLE SKIP.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@most"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  }
+ ]
+}

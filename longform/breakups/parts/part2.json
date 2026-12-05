@@ -1,0 +1,555 @@
+{
+ "out": "../../output/breakups/part2.mp4",
+ "audio": "p2.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  },
+  {
+   "shot": 9,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  },
+  {
+   "shot": 24,
+   "music": "../../../reels/audio/music/silent-descent.mp3"
+  }
+ ],
+ "music_volume": 0.32,
+ "style": {
+  "grade": "dusk",
+  "captions": "slab",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 5,
+  "chip": {
+   "text": "2 / 7",
+   "from": 3.0
+  }
+ },
+ "shots": [
+  {
+   "text": "I remember my first real breakup.",
+   "v": {
+    "video": "../stock/couple-argument-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "Not the argument, not the final conversation.",
+   "v": {
+    "video": "../stock/couple-argument-5.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "What I remember is the physical part.",
+   "v": {
+    "img": "../img/b-chest-heavy.jpg",
+    "focus": [
+     0.55,
+     0.35
+    ],
+    "zoom": 1.45
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "For about two weeks I felt like I had the flu.",
+   "v": {
+    "video": "../stock/woman-crying-6.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "I was exhausted, my body ached,",
+   "v": {
+    "img": "../img/b-curled-up.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.35,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and I kept pressing my hand against my",
+   "v": {
+    "img": "../img/b-chest-heavy.jpg",
+    "focus": [
+     0.6,
+     0.32
+    ],
+    "zoom": 1.9
+   },
+   "in": "cut"
+  },
+  {
+   "text": "chest as if I could push the feeling out.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-chest-heavy.jpg",
+    "focus": [
+     0.6,
+     0.32
+    ],
+    "zoom": 1.46
+   }
+  },
+  {
+   "text": "I told myself I was being ridiculous.",
+   "v": {
+    "img": "../img/b-dramatic.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Then I read the research, and I realised I wasn't.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "I WASN'T",
+      "white"
+     ],
+     [
+      "RIDICULOUS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@realised"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "In 2011, a psychologist called Ethan Kross,",
+   "v": {
+    "video": "../stock/brain-scan-7.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "pause_before": 0.25,
+   "overlays": [
+    {
+     "mg": "lower_third",
+     "title": "ETHAN KROSS (2011)",
+     "sub": "University of Michigan · PNAS",
+     "at": "@Ethan"
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    },
+    {
+     "name": "swoosh-fast",
+     "at": "@Ethan",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "at the University of Michigan, ran an experiment that sounds almost cruel.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/brain-scan-7.mp4",
+    "start": 4.23,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "He recruited forty people who had recently been left by someone they weren't ready to lose.",
+   "v": {
+    "mg": "grid",
+    "rows": 4,
+    "cols": 10,
+    "h": 110,
+    "cy": 0.45,
+    "lit": [
+     0,
+     40,
+     0.3,
+     2.4
+    ],
+    "label": "40 PEOPLE, RECENTLY LEFT"
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Each of them lay in a brain scanner.",
+   "v": {
+    "img": "../img/b-scanner.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "In one part of the experiment,",
+   "v": {
+    "img": "../img/b-ex-photo.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.4,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "they looked at a photo of their ex and thought about the breakup.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-ex-photo.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "In another, a researcher pressed something hot against their forearm.",
+   "v": {
+    "img": "../img/b-hot-arm.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Hot enough to hurt, but safe.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HOT ENOUGH TO HURT.",
+      "white"
+     ],
+     [
+      "BUT SAFE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@safe"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Then he compared the scans.",
+   "v": {
+    "video": "../stock/brain-scan-5.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And the areas that lit up while they looked at their ex overlapped with the areas that lit up during the heat.",
+   "v": {
+    "mg": "brain",
+    "title": "THE SAME BRAIN AREAS",
+    "regions": [
+     [
+      "LOOKING AT THEIR EX",
+      [
+       520,
+       215
+      ],
+      [
+       -540,
+       -250
+      ]
+     ],
+     [
+      "DURING THE HEAT",
+      [
+       480,
+       240
+      ],
+      [
+       540,
+       -250
+      ]
+     ]
+    ],
+    "times": [
+     "@ex",
+     "@heat"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": "@overlapped",
+     "gain": 0.6
+    }
+   ],
+   "in": "iris",
+   "captions": false
+  },
+  {
+   "text": "Parts of the brain that process how physical pain feels,",
+   "v": {
+    "img": "../img/b-brain-areas.jpg",
+    "focus": [
+     0.65,
+     0.4
+    ],
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "not just how much it upsets you.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/b-brain-areas.jpg",
+    "focus": [
+     0.65,
+     0.4
+    ],
+    "zoom": 1.5
+   }
+  },
+  {
+   "text": "Not exactly the same.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT EXACTLY",
+      "white"
+     ],
+     [
+      "THE SAME.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@same"
+    ]
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Heat doesn't feel like heartbreak.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HEAT",
+      "white"
+     ],
+     [
+      "ISN'T",
+      "white"
+     ],
+     [
+      "HEARTBREAK.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@feel",
+     "@heartbreak"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "But the brain was using part of its pain system for both.",
+   "v": {
+    "video": "../stock/brain-scan-1.mp4",
+    "start": 3.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "So when you say, my heart hurts, you're not being poetic.",
+   "v": {
+    "img": "../img/b-broken-heart.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.35,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Your brain is quietly agreeing with you.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOUR BRAIN",
+      "white"
+     ],
+     [
+      "AGREES WITH YOU.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@agreeing"
+    ]
+   },
+   "voice_fx": {
+    "at": "@agreeing",
+    "fx": "echo"
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

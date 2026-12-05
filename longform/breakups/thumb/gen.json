@@ -1,0 +1,37 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 2,
+ "jobs": [
+  {
+   "out": "art-chest-0.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. On the right half: a plain white round-headed cartoon stick figure with tearful eyes pressing both hands against his chest, where a big glowing red lightning-bolt pain symbol is drawn over his heart; small red pain lines radiate from it. The entire left half of the image is empty solid black.",
+   "seed": 9100
+  },
+  {
+   "out": "art-chest-1.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. On the right half: a plain white round-headed cartoon stick figure with tearful eyes pressing both hands against his chest, where a big glowing red lightning-bolt pain symbol is drawn over his heart; small red pain lines radiate from it. The entire left half of the image is empty solid black.",
+   "seed": 9101
+  },
+  {
+   "out": "art-cracked-0.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. On the right half: a plain white round-headed cartoon stick figure with a sad face holds a large red cartoon heart that is split in two by a jagged crack, with a few small red pain lines around it. The entire left half of the image is empty solid black.",
+   "seed": 9110
+  },
+  {
+   "out": "art-cracked-1.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. On the right half: a plain white round-headed cartoon stick figure with a sad face holds a large red cartoon heart that is split in two by a jagged crack, with a few small red pain lines around it. The entire left half of the image is empty solid black.",
+   "seed": 9111
+  },
+  {
+   "out": "art-brain-0.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. On the right half: a big white cartoon brain outline with one glowing red area labelled only by a small red lightning bolt, next to a plain white round-headed stick figure who is holding his chest with a pained face. The entire left half of the image is empty solid black.",
+   "seed": 9120
+  },
+  {
+   "out": "art-brain-1.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. On the right half: a big white cartoon brain outline with one glowing red area labelled only by a small red lightning bolt, next to a plain white round-headed stick figure who is holding his chest with a pained face. The entire left half of the image is empty solid black.",
+   "seed": 9121
+  }
+ ]
+}
