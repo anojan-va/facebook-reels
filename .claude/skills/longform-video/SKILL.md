@@ -25,6 +25,7 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 | 1 | "duration not exceeding 20 minutes, 10–20 is good" | Aim for ~12–14 min (≈1,900–2,200 words at this voice's ~2.8 w/s); check the total before rendering |
 | 2–5 | "human touch … my own opinion, my findings … continuous story telling … no section 1,2,3"; "only 1–2 research"; "western audience"; "first 30 s – 1 min strong hook" | Script: first person, a friend's story with a common Western name, [MY TAKE] markers where the user can add their own story, 1–2 fact-checked studies only, guru-style practical advice at the end, hook on the viewer's pain in the first 30–60 s (do not open with the story) |
 | 4–6 | "10–15 minutes" | Default target 10–15 min (≈1,700–2,400 words); re-count after edits |
+| 7 | Chirp 3 HD voices "like robotic"; "our current voice seems good, more expressions and emotions" | Keep Gemini TTS Charon with the style prompt as the channel voice. Chirp 3 HD (all 16 male voices tested, `reels/chirp_tts.py`) was rejected; to remove the free-quota wait, use paid Gemini (AI Studio billing or Cloud Gemini-TTS), not a different voice |
 | 3 | PsychToons-style thumbnails, "couldn't see any text" | Thumbnails: flat cartoon art on black (left half empty, no text in the art) + 2–4 huge words, one red keyword (`longform/thumbtext.py`); give 3 options |
 
 ## What the user expects for a new topic (the whole job, in order)
