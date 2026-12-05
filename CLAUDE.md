@@ -13,3 +13,8 @@ analysis scripts in `reels/audio/`, one folder per reel, finished videos in `ree
 When the user asks for a long video (or a sample of one), use the **`longform-video` skill**
 (`.claude/skills/longform-video/SKILL.md`): AI line-art + stock video + motion graphics, renderer `longform/make_long.py`,
 stock search `longform/stock.py`, sample project `longform/spotlight-effect/`.
+
+# Portability
+
+`AGENTS.md` points Codex (and other agents) at the same two skills; `MOVING.md` explains how to move the studio to a
+new repo, another Claude account or Codex. Keys come from environment variables or network secrets, never from files.

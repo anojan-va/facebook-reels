@@ -23,6 +23,20 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 | 2 | "do not have exactly same editing style … keep some variations" | Every video gets its own `style` (grade, captions, chip/progress) and its own mix of transitions and graphics; never copy the previous video's build.py rules unchanged |
 | 2 | "do not render everything as 1 video … split it 5-8 parts at the end of a paragraph" | Render part by part (one spec + one voice take per part, split only at paragraph ends), user reviews parts, then `merge.py` |
 | 1 | "duration not exceeding 20 minutes, 10–20 is good" | Aim for ~12–14 min (≈1,900–2,200 words at this voice's ~2.8 w/s); check the total before rendering |
+| 2–5 | "human touch … my own opinion, my findings … continuous story telling … no section 1,2,3"; "only 1–2 research"; "western audience"; "first 30 s – 1 min strong hook" | Script: first person, a friend's story with a common Western name, [MY TAKE] markers where the user can add their own story, 1–2 fact-checked studies only, guru-style practical advice at the end, hook on the viewer's pain in the first 30–60 s (do not open with the story) |
+| 4–6 | "10–15 minutes" | Default target 10–15 min (≈1,700–2,400 words); re-count after edits |
+| 3 | PsychToons-style thumbnails, "couldn't see any text" | Thumbnails: flat cartoon art on black (left half empty, no text in the art) + 2–4 huge words, one red keyword (`longform/thumbtext.py`); give 3 options |
+
+## What the user expects for a new topic (the whole job, in order)
+
+1. Script as a Claude Doc (or `script.md` where Docs are not available): notes (angle, hook, research, length) +
+   the full script with part breaks. Unless told otherwise, go straight on to make the video after writing it.
+2. Voice, images (strict anatomy check), stock, `build.py` with a NEW style, stills QA, render 5–8 parts,
+   send the parts for review. Fix only what the user names, re-render only those parts.
+3. On "merge": `merge.py`, send the final, commit the 720p copy to `deliveries/`.
+4. Thumbnails (3 options) + `metadata.md`: 3 title options, description (hook paragraph, what they'll learn,
+   research credits, chapters from the part start times minus 0.4 s per dip, CTA, hashtags), ~20 tags.
+   Past examples: `longform/nice-ignored/metadata.md`, `longform/*/thumb/`.
 
 ## Pipeline
 
@@ -31,8 +45,14 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
    study, payoff) → re-hooks every ~60–90 s ("but that's not even the strangest part") → ending that loops back
    to the hook. Fact-check every study (author, year, numbers). Never invent statistics.
 2. **Voice**: one take per chapter: `python3 ../../reels/tts.py chapters/chN.txt chapters/chN.wav`, all takes listed
-   in order in `"audio"` (joined with `take_gap` 0.5 s). Score with `reels/audio/voice_profile.py` (convert
-   `voice-ref.m4a` to wav first in the cloud); chapters land at 3–8, keep the closest of any retakes.
+   in order in `"audio"` (joined with `take_gap` 0.5 s). Score with
+   `python3 reels/audio/voice_profile.py reels/audio/voice-ref.wav take1.wav take2.wav` (the setup script makes
+   `voice-ref.wav` from `voice-ref.m4a`; the channel voice is ~89 Hz, keep takes ~83–101 Hz, distance < 10);
+   chapters land at 3–8, keep the closest of any retakes.
+   **Free route (used since video 4):** `python3 reels/gtts.py pN.txt pN.wav` (Gemini only, add `--deep` for a
+   retake), texts ≤ ~210 words, so split a part into `pNx1.txt`/`pNx2.txt` at a paragraph end and join with
+   `bash reels/join_halves.sh pNx1.wav pNx2.wav pN.wav`. ~14 halves per video = 2 days of free quota: record
+   what fits, build everything else meanwhile, finish the rest after the quota resets (~08:00 UTC).
    The free Gemini quota is 10 requests/day and **failed 502 calls count too** (~250-word calls often 502).
    When it runs out, `tts.py` falls back to the same Charon voice through Pollinations
    (`google/gemini-3.8-flash-tts`, ≈ $0.02/min; force it with `tts.py --polli ...`). If a take scores > 8, retake it
@@ -107,7 +127,14 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 
 ## Style options in make_long.py (pick a different combination per video)
 
-`"style": {"grade": "cool"|"warm", "captions": "phrase"|"pill", "caption_y": 0.86, "vignette": 0.38, "grain": 4,
-"chip": {"text": "REASON 2 / 7", "from": 3.0}}`; `"progress": true` for a progress bar instead of a chip.
-Transitions: `cut whip zoom flash glitch dip slide blur wipe spin iris push pixel rgb`. Graphics: `kinetic title year grid bars list chapter versus
-recap chat marker quote reason checklist curve` (+ overlays `lower_third scan tag title`).
+`"style": {"grade": "cool"|"warm"|"bw"|"night"|"film"|"teal", "captions": "phrase"|"pill"|"punch"|"underline"|"karaoke"|"highlight",
+"caption_y": 0.86, "vignette": 0.38, "grain": 4, "chip": {"text": "REASON 2 / 7", "from": 3.0}}`; `"progress": true`
+for a progress bar instead of a chip. Transitions: `cut whip zoom flash glitch dip slide blur wipe spin iris push pixel rgb`.
+Graphics: `kinetic title year grid bars list chapter versus recap chat marker quote reason checklist curve lesson
+polaroid loop receipt timer stamps gauge sticky tabs countdown battery rooms wave` (+ overlays `lower_third scan tag
+title notify`). Read each `mg_*` docstring in `make_long.py` for its parameters.
+
+Looks used so far (do not repeat a combination): 1 spotlight-effect cool/phrase/progress · 2 lose-interest
+warm/pill/chip, slide+blur · 3 miss-you bw/punch/letterbox, iris+push · 4 cant-let-go night/underline, spin ·
+5 nice-ignored film/karaoke, wipe, stamps/gauge/sticky · 6 focus teal/highlight/progress, pixel+rgb,
+tabs/countdown/battery/rooms/wave.

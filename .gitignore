@@ -33,3 +33,7 @@ longform/*/parts/old/
 longform/*/parts/takes/
 longform/*/parts/draft/*.wav
 longform/output/
+
+# Local secrets and generated reference
+.env
+reels/audio/voice-ref.wav
