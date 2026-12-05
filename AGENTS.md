@@ -17,7 +17,9 @@ something, add a row to the skill's feedback table and commit it.
 - `bash cloud/setup.sh` (ffmpeg, fonts, Python packages, Whisper model, `reels/audio/voice-ref.wav`).
 - API keys come from environment variables only, never from files in the repo:
   - `POLLINATIONS_KEY`: images (`reels/polli.py`) and the paid voice fallback.
-  - `GEMINI_API_KEY`: free voice (`reels/gtts.py`, `reels/tts.py`).
+  - `GEMINI_API_KEY`: free voice (`reels/gtts.py`, `reels/tts.py`). To rotate several free keys, set
+    `GEMINI_API_KEYS="key1,key2,key3,key4"` instead: when one hits its daily limit the scripts move on to the next
+    (`reels/gemini_keys.py`). Each key must come from a different Google Cloud project.
   - Optional: `PEXELS_API_KEY`, `PIXABAY_API_KEY` for `longform/stock.py` (Mixkit needs no key).
 - Network hosts used: gen.pollinations.ai, generativelanguage.googleapis.com, assets.mixkit.co, mixkit.co,
   api.pexels.com, pixabay.com, huggingface.co (Whisper model), PyPI.

@@ -29,6 +29,7 @@ the Claude Docs scripts in your claude.ai account (export any you want to keep).
 2. Create an environment for it:
    - Setup script: `bash cloud/setup.sh`
    - Environment variables / secrets: `POLLINATIONS_KEY`, `GEMINI_API_KEY` (optional `PEXELS_API_KEY`).
+     For several free Gemini keys use `GEMINI_API_KEYS=key1,key2,key3,key4` (rotates when one hits its daily limit).
      Note: in Codex cloud, values saved as *secrets* are only available to the setup script; the agent needs the
      keys while it works, so check the current Codex docs and use whichever setting makes them visible to the task.
    - Agent internet access: ON, allowing at least gen.pollinations.ai, generativelanguage.googleapis.com,

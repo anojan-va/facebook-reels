@@ -54,6 +54,10 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
    retake), texts ≤ ~210 words, so split a part into `pNx1.txt`/`pNx2.txt` at a paragraph end and join with
    `bash reels/join_halves.sh pNx1.wav pNx2.wav pN.wav`. ~14 halves per video = 2 days of free quota: record
    what fits, build everything else meanwhile, finish the rest after the quota resets (~08:00 UTC).
+   **Key rotation:** with `GEMINI_API_KEYS="k1,k2,k3,k4"` (keys from different Google Cloud projects) `tts.py` and
+   `gtts.py` move to the next key on HTTP 429 and skip used-up keys until midnight Pacific (`reels/gemini_keys.py`).
+   In a Claude cloud environment the saved network secret for generativelanguage.googleapis.com overrides any key a
+   script sends, so remove that secret and set the keys as environment variables for rotation to work there.
    The free Gemini quota is 10 requests/day and **failed 502 calls count too** (~250-word calls often 502).
    When it runs out, `tts.py` falls back to the same Charon voice through Pollinations
    (`google/gemini-3.8-flash-tts`, ≈ $0.02/min; force it with `tts.py --polli ...`). If a take scores > 8, retake it

@@ -1,8 +1,8 @@
 """Record a whole script as ONE Gemini TTS take (one call = one consistent voice).
 
 Usage: python tts.py <script.txt> <out.wav> [voice] [style]
-Key: $GEMINI_API_KEY, else ~/.flow-mcp/gemini-key; in a Claude cloud session neither exists and the network-secret
-proxy adds x-goog-api-key to requests for generativelanguage.googleapis.com. Free tier: 3 requests/minute, 10/day.
+Keys: see gemini_keys.py (one key, or GEMINI_API_KEYS="k1,k2,k3,k4" to rotate when a key hits its daily limit);
+with no key set, a Claude cloud network secret for generativelanguage.googleapis.com adds the saved key. Free tier: 3 requests/minute, 10/day.
 Channel defaults (match reel 1's opening voice): Charon, CHANNEL_STYLE below, then speed 1.15 in reel.json.
 """
 import base64
@@ -14,6 +14,9 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).parent))
+import gemini_keys  # noqa: E402
+
 MODEL = "gemini-2.5-flash-preview-tts"
 CHANNEL_VOICE = "Charon"
 POLLI_MODEL = "google/gemini-3.8-flash-tts"   # fallback when the free Gemini quota is used up
@@ -21,23 +24,30 @@ CHANNEL_STYLE = "calm, confident, conversational, slightly slow, like a friendly
 
 
 def speak(text: str, out: Path, voice=CHANNEL_VOICE, style=CHANNEL_STYLE):
-    kf = Path.home() / ".flow-mcp" / "gemini-key"
-    key = os.environ.get("GEMINI_API_KEY") or (kf.read_text().strip() if kf.exists() else "")
     body = {"contents": [{"parts": [{"text": f"Say {style}: {text}"}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
-    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
-                                 data=json.dumps(body).encode(), method="POST",
-                                 headers={"content-type": "application/json", **({"x-goog-api-key": key} if key else {})})
-    try:
-        with urllib.request.urlopen(req, timeout=300) as r:
-            data = json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        msg = f"Gemini TTS HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:200]}"
-        if e.code not in (429, 500, 502, 503, 504):
-            sys.exit(msg)
-        # Free tier used up (10/day; failed 5xx calls count too) or upstream down: same voice through Pollinations.
-        print(msg.splitlines()[0], "-> Pollinations Gemini TTS fallback", file=sys.stderr)
+    data, msg = None, ""
+    for key in gemini_keys.usable_keys():   # several keys: move on to the next when one hits its daily limit
+        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+                                     data=json.dumps(body).encode(), method="POST",
+                                     headers={"content-type": "application/json", **({"x-goog-api-key": key} if key else {})})
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                data = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            msg = f"Gemini TTS HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:200]}"
+            if e.code == 429:
+                print(f"{gemini_keys.label(key)}: {msg.splitlines()[0]} -> next key", file=sys.stderr)
+                gemini_keys.mark_used_up(key)
+                continue
+            if e.code not in (500, 502, 503, 504):
+                sys.exit(msg)
+            break
+    if data is None:
+        # All keys used up (10/day each; failed 5xx calls count too) or upstream down: same voice through Pollinations.
+        print((msg or "Gemini TTS: every key used up today").splitlines()[0], "-> Pollinations Gemini TTS fallback", file=sys.stderr)
         return speak_polli(text, out, voice, style)
     part = next(p for p in data["candidates"][0]["content"]["parts"] if "inlineData" in p)["inlineData"]
     rate = part.get("mimeType", "").split("rate=")[-1] if "rate=" in part.get("mimeType", "") else "24000"
