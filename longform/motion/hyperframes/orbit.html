@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"mode","type":"string","label":"off|back","default":"off"},{"id":"to","type":"number","label":"Counter target km","default":2600000},{"id":"label","type":"string","label":"Counter label","default":"KM OFF COURSE"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: #04060b; }
+  #km { left: 1220px; top: 120px; font-size: 120px; color: #fff; }
+  #kml { left: 1225px; top: 260px; font-size: 26px; letter-spacing: 8px; color: #ff9a4a; }
+  #note { left: 1225px; top: 820px; width: 640px; font-size: 54px; color: #ff7a1a; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1920" data-height="1080">
+  <div class="stars"></div>
+  <svg class="abs" width="1920" height="1080" style="left:0;top:0">
+    <circle id="orb" cx="640" cy="560" r="380" fill="none" stroke="#ffffff33" stroke-width="3" stroke-dasharray="12 10"/>
+    <circle id="orb2" cx="640" cy="560" r="392" fill="none" stroke="#ff7a1a" stroke-width="3" opacity="0"/>
+    <line id="path" x1="640" y1="180" x2="640" y2="180" stroke="#4ea4ff" stroke-width="4" stroke-dasharray="6 8"/>
+    <circle id="sun" cx="640" cy="560" r="90" fill="#ff7a1a" style="filter: drop-shadow(0 0 40px #ff7a1a)"/>
+    <circle id="earth" cx="640" cy="180" r="22" fill="#4ea4ff" style="filter: drop-shadow(0 0 16px #4ea4ff)"/>
+  </svg>
+  <div id="km" class="abs anton">0</div>
+  <div id="kml" class="abs mont">KM OFF COURSE</div>
+  <div id="note" class="abs anton"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("kml").textContent = V.label;
+  const tl = gsap.timeline({ paused: true });
+  const c = { k: 0 }, km = document.getElementById("km"), note = document.getElementById("note");
+  if (V.mode === "back") {
+    gsap.set("#sun", { opacity: 0 }); gsap.set("#earth", { attr: { cx: 1060 } }); gsap.set("#path", { attr: { x2: 1060 } });
+    c.k = V.to; km.textContent = Math.round(V.to).toLocaleString("en-US");
+    tl.to("#sun", { opacity: 1, duration: 0.4 }, 0.4)
+      .call(() => note.textContent = "GRAVITY IS BACK", null, 0.4)
+      .to("#orb2", { opacity: 1, duration: 0.4 }, 1.4)
+      .to("#earth", { attr: { cx: 1032 }, duration: 0.5, ease: "power2.out" }, 1.0)
+      .call(() => note.textContent = "A NEW, SLIGHTLY DIFFERENT ORBIT", null, 1.6);
+  } else {
+    tl.to("#sun", { opacity: 0, duration: 0.25 }, 0.5)
+      .call(() => note.textContent = "NO MORE PULL", null, 0.5)
+      .to("#earth", { attr: { cx: 1180 }, duration: 6, ease: "none" }, 0.8)
+      .to("#path", { attr: { x2: 1180 }, duration: 6, ease: "none" }, 0.8)
+      .to(c, { k: V.to, duration: 6, ease: "none", onUpdate: () => km.textContent = Math.round(c.k).toLocaleString("en-US") }, 0.8)
+      .call(() => note.textContent = "30 KM EVERY SECOND", null, 2.2);
+  }
+  tl.fromTo("#root", { scale: 1 }, { scale: 1.04, duration: 7, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

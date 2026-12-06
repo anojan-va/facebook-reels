@@ -1,0 +1,27 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/city-noon.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: a busy modern city street at noon in bright sunshine, blue sky, people walking, crisp shadows.",
+   "seed": 7300
+  },
+  {
+   "out": "img/crowd-up.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a large crowd in a city square at night all looking up at the sky in shock, faces lit by phone screens.",
+   "seed": 7301
+  },
+  {
+   "out": "img/dog-window.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a dog and a cat sitting at a dark window at what should be daytime, looking out at a black sky, cosy room.",
+   "seed": 7302
+  },
+  {
+   "out": "img/cheer.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: a crowd in a city street cheering and hugging in bright golden sunlight, arms raised, joy.",
+   "seed": 7303
+  }
+ ]
+}

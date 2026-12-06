@@ -11,13 +11,18 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "fade_out": 1.2, "progress": true,
+  "look": {"captions": "box", "bars": 0.085, "hud": "SUN: OFF"},   # optional alternate look (default: classic)
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
     "v": {"img": "img/a.jpg", "focus": [x, y], "zoom": 1.1, "drift": 0.06,           # AI image / photo
           "to": [x, y], "to_zoom": 1.6, "spin": 2}                                   # optional camera move over the shot
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
-    "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip",                       # transition into this shot
+    "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
+          | "iris" | "slide" | "leak" | "blur",                                        # (alternate look: circle wipe,
+                                                                                       #  vertical push, light leak, defocus)
+    "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
+    "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
     "punch": {"at": "@word", "zoom": 1.8, "focus": [x, y]},                           # fast push-in at a word
     "shake": ["@word", 0.0],                                                          # camera shake hits
     "fx": ["vhs"] | [{"name": "light_off", "at": "@off"}],
@@ -195,7 +200,7 @@ def mg_kinetic(fr, t, d, p, ctx):
         lt = t - t0
         if lt < 0:
             continue
-        col = YELLOW if col == "yellow" else RED if col == "red" else WHITE
+        col = tuple(col) if isinstance(col, (list, tuple)) else YELLOW if col == "yellow" else RED if col == "red" else WHITE
         lay = text_layer(txt, ANTON, size, col, glow=12 if col != WHITE else 0, track=4)
         s = 1.0 + 0.5 * (1 - ease_out(lt / 0.18)) + 0.03 * t / max(d, 1)
         blit(fr, lay, W / 2, y0 + gap * k, scale=s, alpha=min(1, lt / 0.08))
@@ -651,6 +656,54 @@ def caption_layer(words, active):
     return np.asarray(Image.alpha_composite(sh, im))
 
 
+@lru_cache(maxsize=48)
+def caption_box_layer(words, active, accent=(255, 122, 26)):
+    """Alternate caption look: uppercase words, the active word on a solid accent box (black text)."""
+    f = ImageFont.truetype(INTER, 58)
+    words = tuple(w.upper() for w in words)
+    sp = f.getlength(" ") * 1.1
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    padx, pady = 16, 8
+    tw = int(sum(ws) + sp * (len(words) - 1)) + 2 * padx + 40
+    im = Image.new("RGBA", (tw, asc + desc + 2 * pady + 30), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d, ds = ImageDraw.Draw(im), ImageDraw.Draw(sh)
+    x = 20 + padx
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        if k == active:
+            d.rounded_rectangle([x - padx, 10, x + wl + padx, 10 + asc + desc + pady], 10, fill=(*accent, 255))
+            d.text((x, 10 + pady // 2), w, font=f, fill=(15, 15, 15, 255))
+        else:
+            ds.text((x + 3, 14 + pady // 2), w, font=f, fill=(0, 0, 0, 220), stroke_width=6, stroke_fill=(0, 0, 0, 220))
+            d.text((x, 10 + pady // 2), w, font=f, fill=(250, 250, 250, 255), stroke_width=3, stroke_fill=(0, 0, 0, 255))
+        x += wl + sp
+    sh = sh.filter(ImageFilter.GaussianBlur(5))
+    return np.asarray(Image.alpha_composite(sh, im))
+
+
+@lru_cache(maxsize=16)
+def hud_layer(text):
+    f = ImageFont.truetype(INTER_SB, 30)
+    tw = int(f.getlength(text))
+    im = Image.new("RGBA", (tw + 92, 58), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, im.width - 1, 57], 12, fill=(8, 10, 14, 170), outline=(255, 255, 255, 60), width=2)
+    d.text((62, 11), text, font=f, fill=(240, 240, 240, 255))
+    return np.asarray(im)
+
+
+GRADES = {"warm": (1.06, 1.0, 0.9, 0), "cold": (0.86, 0.97, 1.12, -4), "night": (0.72, 0.82, 1.05, -14), "none": (1, 1, 1, 0)}
+
+
+def iris_mask(p, cx=0.5, cy=0.5):
+    """0..1 float mask of a circle that grows from nothing (p=0) to beyond the frame corners (p=1)."""
+    r = ease_io(p) * math.hypot(W, H) * 0.62
+    yy, xx = np.ogrid[:H, :W]
+    dist = np.sqrt((xx - cx * W) ** 2 + (yy - cy * H) ** 2)
+    return np.clip((r - dist) / 30 + 0.5, 0, 1)[..., None].astype(np.float32)
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
@@ -856,6 +909,17 @@ def main():
     vig = np.clip(vig, 0.45, 1)[..., None].astype(np.float32)
     rng = np.random.default_rng(3)
     grain = [cv2.resize(rng.normal(0, 4, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None] for _ in range(6)]
+    look = spec.get("look", {})
+    yy2, xx2 = np.mgrid[0:H, 0:W]
+    leak_ramp = np.clip(1.2 - np.hypot(xx2 / W - 0.85, yy2 / H - 0.15) * 1.6, 0, 1)[..., None].astype(np.float32)
+    del yy2, xx2
+    hud_of, grade_of, cur_h, cur_g = [], [], look.get("hud"), look.get("grade", "none")
+    for sh_ in shots:
+        cur_h = sh_.get("hud", cur_h)
+        cur_g = sh_.get("grade", cur_g)
+        hud_of.append(cur_h)
+        grade_of.append(cur_g)
+    bar_h = int(H * look.get("bars", 0))
 
     words_abs = [(script[i], times[i][0], times[i][1]) for i in range(len(script))]
     phr = phrases_for(words_abs, owner, shots)
@@ -962,10 +1026,30 @@ def main():
                 elif kind == "dip":
                     base_fr = A if p < 0.5 else B
                     fr = (base_fr.astype(np.float32) * abs(p - 0.5) * 2).astype(np.uint8)
+                elif kind == "iris":
+                    m = iris_mask(p)
+                    fr = (A.astype(np.float32) * (1 - m) + B.astype(np.float32) * m).astype(np.uint8)
+                elif kind == "slide":
+                    off = int(H * ease_io(p))
+                    fr = np.vstack([A[off:], B[:off]]) if off > 0 else A
+                    fr = motion_blur(fr, 90 * math.sin(math.pi * p), axis=0)
+                elif kind == "leak":
+                    w = math.sin(math.pi * p)
+                    base_fr = (A if p < 0.5 else B).astype(np.float32)
+                    leak = np.array([255, 150, 60], np.float32) * leak_ramp
+                    fr = np.clip(base_fr * (1 - 0.35 * w) + leak * w, 0, 255).astype(np.uint8)
+                elif kind == "blur":
+                    w = math.sin(math.pi * p)
+                    mix = A.astype(np.float32) * (1 - p) + B.astype(np.float32) * p
+                    k = int(2 * round(18 * w) + 1)
+                    fr = cv2.GaussianBlur(mix.astype(np.uint8), (k, k), 0) if k > 2 else mix.astype(np.uint8)
             if fr is None:
                 fr = shot_frame(si, T)
-            # look: vignette + grain
+            # look: vignette + grain (+ optional colour grade)
             f32 = fr.astype(np.float32) * vig + grain[n % 6]
+            g = GRADES.get(grade_of[si] or "none", GRADES["none"])
+            if g != GRADES["none"]:
+                f32 = f32 * np.array(g[:3], np.float32) + g[3]
             # fade out
             if spec.get("fade_out") and T > total - spec["fade_out"]:
                 f32 *= max(0, (total - T) / spec["fade_out"])
@@ -975,12 +1059,26 @@ def main():
                 if s - 0.05 <= T < e:
                     ph = phr[k]
                     act = max([j for j, wi in enumerate(ph) if words_abs[wi][1] <= T + 0.03] or [0])
-                    lay = caption_layer(tuple(re.sub(r"[{}]", "", words_abs[wi][0]) for wi in ph), act)
-                    pop = 1 + 0.12 * (1 - ease_out((T - s) / 0.12))
-                    blit(fr, lay, W / 2, H * 0.86, scale=pop)
+                    wds = tuple(re.sub(r"[{}]", "", words_abs[wi][0]) for wi in ph)
+                    if look.get("captions") == "box":
+                        k_in = ease_out((T - s) / 0.14)
+                        blit(fr, caption_box_layer(wds, act), W / 2, H * 0.80 - bar_h * 0.3 + 18 * (1 - k_in), alpha=k_in)
+                    else:
+                        lay = caption_layer(wds, act)
+                        pop = 1 + 0.12 * (1 - ease_out((T - s) / 0.12))
+                        blit(fr, lay, W / 2, H * 0.86, scale=pop)
                     break
+            if bar_h:
+                fr[:bar_h] = 0
+                fr[H - bar_h:] = 0
+            if hud_of[si]:
+                lay = hud_layer(hud_of[si])
+                blit(fr, lay, 48, bar_h + 26 + lay.shape[0] / 2, anchor="l", alpha=0.95)
+                if int(T * 2) % 2 == 0:
+                    cv2.circle(fr, (48 + 31, bar_h + 26 + 29), 9, (235, 50, 50), -1, cv2.LINE_AA)
             if spec.get("progress"):
-                rect(fr, 0, H - 7, W * T / total, H, YELLOW, 0.9)
+                y1 = H - bar_h if bar_h else H
+                rect(fr, 0, y1 - (4 if bar_h else 7), W * T / total, y1, look.get("accent", YELLOW), 0.9)
             if args.stills:
                 tile = cv2.resize(fr, (384, 216), interpolation=cv2.INTER_AREA)
                 cv2.putText(tile, str(len(tiles) + 1), (6, 30), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (255, 40, 40), 2)

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"mode","type":"string","label":"gone|back","default":"gone"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: #05070c; }
+  #sun { left: 120px; top: 390px; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, #ffe3a0, #ff7a1a 60%, #b8400c);
+         box-shadow: 0 0 140px #ff7a1a; }
+  #earth { left: 1640px; top: 500px; width: 80px; height: 80px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #8fd0ff, #1e5fa8); box-shadow: 0 0 30px #4ea4ff; }
+  #beam { left: 420px; top: 536px; width: 1220px; height: 8px; background: linear-gradient(90deg, #ffd27a, #ff7a1a); transform-origin: left; box-shadow: 0 0 20px #ff9a4a; }
+  #gap { left: 420px; top: 530px; width: 0; height: 20px; background: #05070c; }
+  #lab1 { left: 120px; top: 730px; width: 300px; text-align: center; font-size: 28px; letter-spacing: 8px; color: #ff9a4a; }
+  #lab2 { left: 1580px; top: 610px; width: 200px; text-align: center; font-size: 28px; letter-spacing: 8px; color: #8fd0ff; }
+  #dist { left: 0; width: 1920px; top: 420px; text-align: center; font-size: 30px; letter-spacing: 10px; color: #aab; }
+  #clock { left: 0; width: 1920px; top: 140px; text-align: center; font-size: 170px; color: #fff; }
+  #note { left: 0; width: 1920px; top: 820px; text-align: center; font-size: 64px; color: #ff7a1a; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+  <div class="stars"></div>
+  <div id="beam" class="abs"></div><div id="gap" class="abs"></div>
+  <div id="sun" class="abs"></div><div id="earth" class="abs"></div>
+  <div id="lab1" class="abs mont">SUN</div><div id="lab2" class="abs mont">EARTH</div>
+  <div id="dist" class="abs mont">150 MILLION KM · AT THE SPEED OF LIGHT</div>
+  <div id="clock" class="abs anton">0:00</div>
+  <div id="note" class="abs anton"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  const tl = gsap.timeline({ paused: true });
+  const c = { t: 0 }, clk = document.getElementById("clock"), note = document.getElementById("note");
+  const fmt = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+  tl.fromTo("#dist", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.1);
+  if (V.mode === "back") {
+    gsap.set("#sun", { opacity: 0 }); gsap.set("#beam", { scaleX: 0 });
+    tl.to("#sun", { opacity: 1, duration: 0.3 }, 0.3)
+      .fromTo("#beam", { scaleX: 0 }, { scaleX: 1, duration: 5, ease: "none" }, 0.6)
+      .to(c, { t: 500, duration: 5, ease: "none", onUpdate: () => clk.textContent = fmt(c.t) }, 0.6)
+      .call(() => note.textContent = "THE LIGHT IS ON ITS WAY", null, 0.6)
+      .to("#earth", { boxShadow: "0 0 90px #ffd27a", duration: 0.3 }, 5.6)
+      .call(() => note.textContent = "SUNRISE. EVERYWHERE AT ONCE.", null, 5.6);
+  } else {
+    tl.to("#sun", { opacity: 0, scale: 0.7, duration: 0.25 }, 1.0)
+      .call(() => note.textContent = "THE SUN IS GONE...", null, 1.0)
+      .to("#gap", { width: 1220, duration: 5, ease: "none" }, 1.0)
+      .to(c, { t: 500, duration: 5, ease: "none", onUpdate: () => clk.textContent = fmt(c.t) }, 1.0)
+      .call(() => note.textContent = "...BUT ITS LIGHT IS STILL COMING", null, 2.4)
+      .to("#earth", { boxShadow: "0 0 0px #4ea4ff", background: "radial-gradient(circle at 35% 35%, #2a3a4a, #0c1420)", duration: 0.2 }, 6.0)
+      .call(() => note.textContent = "8 MIN 20 S: DARKNESS", null, 6.0);
+  }
+  tl.fromTo("#root", { scale: 1 }, { scale: 1.04, duration: 8, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

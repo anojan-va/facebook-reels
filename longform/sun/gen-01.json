@@ -1,0 +1,337 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/sun-noon.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: the bright midday sun high in a deep blue sky above a city park, lens flare, people below in summer clothes.",
+   "seed": 7000
+  },
+  {
+   "out": "img/sun-gone.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a bright blue midday sky over a city where the sun has suddenly vanished, an empty dark circle where the sun should be, people pointing upward.",
+   "seed": 7001
+  },
+  {
+   "out": "img/eclipse.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a total solar eclipse, black moon disk with a glowing white corona and pink prominences, dark blue sky.",
+   "seed": 7002
+  },
+  {
+   "out": "img/sun-space.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: the Sun seen from space, a gigantic glowing orange ball of plasma with flares and swirling surface, black space.",
+   "seed": 7003
+  },
+  {
+   "out": "img/sun-earth-scale.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: the enormous Sun filling most of the frame next to a tiny blue Earth for scale, space, dramatic.",
+   "seed": 7004
+  },
+  {
+   "out": "img/ghost-sun.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a city street at noon in bright sunshine, people walking with shadows, but the sun in the sky looks like a fading ghostly afterimage.",
+   "seed": 7005
+  },
+  {
+   "out": "img/switch.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a giant old industrial lever switch on a dark wall being pulled down by a gloved hand, sparks, dramatic rim light.",
+   "seed": 7006
+  },
+  {
+   "out": "img/earth-day.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: planet Earth from space, the sunlit side glowing blue and white, beautiful and alive.",
+   "seed": 7007
+  },
+  {
+   "out": "img/no-sunrise.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a dark mountain horizon at dawn with no light at all, only stars, a lone hiker waiting with a thermos.",
+   "seed": 7008
+  },
+  {
+   "out": "img/long-night.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a quiet suburban street at night with every house light on, people standing on front lawns looking up at a starry sky.",
+   "seed": 7009
+  },
+  {
+   "out": "img/collage.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a split cinematic composition of a dark starry sky, a frosty field, a flock of birds and power lines at night.",
+   "seed": 7010
+  },
+  {
+   "out": "img/earth-drift.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: planet Earth alone in black space, dark night side visible, tiny city lights, drifting, faint motion streaks.",
+   "seed": 7011
+  },
+  {
+   "out": "img/sunrise-return.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: a brilliant sunrise bursting over the horizon, golden light flooding a city skyline, dramatic rays.",
+   "seed": 7012
+  },
+  {
+   "out": "img/last-light.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: the last beam of golden sunlight hitting a skyscraper top while the rest of the city is already dark, dramatic.",
+   "seed": 7013
+  },
+  {
+   "out": "img/earth-split.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: Earth from space, half of the planet suddenly plunged into darkness with a sharp line, city lights appearing on the dark side.",
+   "seed": 7014
+  },
+  {
+   "out": "img/city-black.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a busy city square at midday under a pitch black sky full of stars, streetlights on, crowds frozen looking up.",
+   "seed": 7015
+  },
+  {
+   "out": "img/noon-stars.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a starry sky above a city at what should be midday, a big clock tower in the foreground, people looking up.",
+   "seed": 7016
+  },
+  {
+   "out": "img/alarm-dark.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a dark bedroom with an alarm clock glowing on the nightstand, a person waking up and looking at a black window.",
+   "seed": 7017
+  },
+  {
+   "out": "img/moon-lit.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: the full Moon glowing bright white against a dark sky, crisp craters.",
+   "seed": 7018
+  },
+  {
+   "out": "img/moon-dark.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: the Moon as a barely visible dark grey disk against stars, its light gone, eerie.",
+   "seed": 7019
+  },
+  {
+   "out": "img/earth-moon-drift.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: Earth and the Moon together drifting through dark space, both shadowed, faint starlight.",
+   "seed": 7020
+  },
+  {
+   "out": "img/london-ny.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: an aerial night view of the Atlantic ocean between two glowing coastlines with a bright streak of light crossing it.",
+   "seed": 7021
+  },
+  {
+   "out": "img/scientist-tv.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a scientist in a lab coat being interviewed live on a TV studio set with camera lights, worried expression.",
+   "seed": 7022
+  },
+  {
+   "out": "img/flash.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a blinding white explosion of light in space, lens flare, overexposed.",
+   "seed": 7023
+  },
+  {
+   "out": "img/shops-close.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a shopkeeper pulling down a metal shutter on a shop front in the dark afternoon, streetlights on.",
+   "seed": 7024
+  },
+  {
+   "out": "img/cockpit-night.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: two pilots in an airliner cockpit at night, instrument lights glowing, black sky with stars outside.",
+   "seed": 7025
+  },
+  {
+   "out": "img/milky-city.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: the Milky Way arching brilliantly over a big city skyline, rooftops with people watching.",
+   "seed": 7026
+  },
+  {
+   "out": "img/jupiter.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: planet Jupiter glowing in a dark starry sky seen through a telescope eyepiece view.",
+   "seed": 7027
+  },
+  {
+   "out": "img/saturn.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: planet Saturn with its rings glowing faintly in a dark starry sky, beautiful.",
+   "seed": 7028
+  },
+  {
+   "out": "img/iss-dark.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: the International Space Station orbiting above the dark night side of Earth, only small lights on board.",
+   "seed": 7029
+  },
+  {
+   "out": "img/sat-panels.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a satellite with large solar panels orbiting Earth in darkness, panels no longer glinting.",
+   "seed": 7030
+  },
+  {
+   "out": "img/battery-low.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: close-up of a spacecraft control panel with a battery gauge glowing red, dark cabin.",
+   "seed": 7031
+  },
+  {
+   "out": "img/solar-dark.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a huge solar farm in total darkness under a starry sky, rows of dark panels, a worker with a flashlight.",
+   "seed": 7032
+  },
+  {
+   "out": "img/blackout.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a city district going dark block by block in a blackout, seen from a high window at night.",
+   "seed": 7033
+  },
+  {
+   "out": "img/eclipse-crowd.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: crowds of people with eclipse glasses looking up at a total solar eclipse in a field, twilight colours.",
+   "seed": 7034
+  },
+  {
+   "out": "img/cricket.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: macro close-up of a cricket on a leaf chirping at night, dew drops.",
+   "seed": 7035
+  },
+  {
+   "out": "img/owl-noon.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: an owl perched on a fence post wide awake looking confused at a starry sky, farm in the background.",
+   "seed": 7036
+  },
+  {
+   "out": "img/body-clock.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a glowing transparent human head silhouette with a clock inside the brain, dark background, scientific illustration look.",
+   "seed": 7037
+  },
+  {
+   "out": "img/melatonin.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a tired woman yawning at her desk in a dark office lit by a desk lamp, window black with stars.",
+   "seed": 7038
+  },
+  {
+   "out": "img/tired-office.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: office workers slumped sleepily at their desks in a dark office in the afternoon, black windows.",
+   "seed": 7039
+  },
+  {
+   "out": "img/leaf-macro.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: macro close-up of a green leaf with veins in cold blue moonlight, droplets.",
+   "seed": 7040
+  },
+  {
+   "out": "img/forest-night.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a dense green forest at night in silver starlight, still and silent.",
+   "seed": 7041
+  },
+  {
+   "out": "img/migration.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: underwater scene of millions of tiny glowing plankton and small fish rising from the deep toward the surface, blue darkness.",
+   "seed": 7042
+  },
+  {
+   "out": "img/vents.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a deep sea hydrothermal vent pouring black smoke, glowing faintly, rocks covered in white crabs.",
+   "seed": 7043
+  },
+  {
+   "out": "img/vent-worms.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: giant red-tipped tube worms clustered around a deep sea hydrothermal vent, dark water.",
+   "seed": 7044
+  },
+  {
+   "out": "img/midnight-city.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a city at midnight in heavy darkness, few lights, empty streets, cold mist.",
+   "seed": 7045
+  },
+  {
+   "out": "img/ground-cool.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a field with frost forming on the grass at night, thermometer on a fence post, breath visible.",
+   "seed": 7046
+  },
+  {
+   "out": "img/grid-strain.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: high voltage power lines and a substation at night with sparks and glowing transformers.",
+   "seed": 7047
+  },
+  {
+   "out": "img/frozen-road.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a frozen road with black ice glistening under streetlights at night, cars crawling.",
+   "seed": 7048
+  },
+  {
+   "out": "img/pipe-crack.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a frozen water pipe cracking with ice bursting out, close-up, cold blue light.",
+   "seed": 7049
+  },
+  {
+   "out": "img/farmer-night.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a farmer with a lantern covering crops with blankets in a frosty field at night.",
+   "seed": 7050
+  },
+  {
+   "out": "img/ocean-night.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a calm dark ocean at night with steam rising gently from the water surface, starry sky.",
+   "seed": 7051
+  },
+  {
+   "out": "img/coast-town.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a small coastal town at night with warm lights, mist over the sea, people in coats on the promenade.",
+   "seed": 7052
+  },
+  {
+   "out": "img/earth-core.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a cutaway illustration of planet Earth showing the glowing hot molten core and layers, realistic.",
+   "seed": 7053
+  },
+  {
+   "out": "img/frozen-earth.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: planet Earth from space covered with spreading white ice and frost, dark space, dramatic.",
+   "seed": 7054
+  },
+  {
+   "out": "img/ticking.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: close-up of an old clock face with the second hand ticking in a dark room, dramatic light.",
+   "seed": 7055
+  },
+  {
+   "out": "img/earth-alone.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a tiny blue Earth alone in a vast empty black universe, extremely lonely composition.",
+   "seed": 7056
+  },
+  {
+   "out": "img/sun-return.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: the Sun suddenly reappearing in black space as a burst of light, rays radiating outward.",
+   "seed": 7057
+  },
+  {
+   "out": "img/horizon-wait.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: crowds of people standing on a beach at night looking toward the horizon as the first faint glow appears.",
+   "seed": 7058
+  },
+  {
+   "out": "img/calendar.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: a desk calendar and an astronomy book with orbit diagrams on a sunny desk, coffee cup.",
+   "seed": 7059
+  },
+  {
+   "out": "img/faces-light.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: people in a city street raising their faces to bright returning sunlight, eyes closed, smiling and crying with joy.",
+   "seed": 7060
+  },
+  {
+   "out": "img/scientist-board.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a group of scientists in front of a large blackboard full of equations and a drawing of the sun, late at night.",
+   "seed": 7061
+  },
+  {
+   "out": "img/city-noon.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: a busy modern city street at noon in bright sunshine, blue sky, people walking, crisp shadows.",
+   "seed": 7300
+  },
+  {
+   "out": "img/crowd-up.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a large crowd in a city square at night all looking up at the sky in shock, faces lit by phone screens.",
+   "seed": 7301
+  },
+  {
+   "out": "img/dog-window.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a dog and a cat sitting at a dark window at what should be daytime, looking out at a black sky, cosy room.",
+   "seed": 7302
+  },
+  {
+   "out": "img/cheer.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, golden warm sunlight, vivid natural colours, high detail, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere. Scene: a crowd in a city street cheering and hugging in bright golden sunlight, arms raised, joy.",
+   "seed": 7303
+  }
+ ]
+}

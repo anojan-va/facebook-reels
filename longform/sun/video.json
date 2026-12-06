@@ -1,0 +1,4212 @@
+{
+ "out": "../output/sun-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2a.wav",
+  "chapters/take2b.wav",
+  "chapters/take3a.wav",
+  "chapters/take3b.wav",
+  "chapters/take4a.wav",
+  "chapters/take4b.wav",
+  "chapters/take5a.wav",
+  "chapters/take5b.wav",
+  "chapters/take6a.wav",
+  "chapters/take6b.wav",
+  "chapters/take7a.wav",
+  "chapters/take7b.wav",
+  "chapters/take8a.wav",
+  "chapters/take8b.wav",
+  "chapters/take9a.wav",
+  "chapters/take9b.wav",
+  "chapters/take10a.wav",
+  "chapters/take10b.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "start": 13.63,
+   "volume": 1.0
+  },
+  {
+   "shot": 19,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 27,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 29,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 54,
+   "music": "../../reels/audio/music/trapanomics.mp3",
+   "volume": 0.56,
+   "start": 0.0
+  },
+  {
+   "shot": 68,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 78,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 90,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 103,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  },
+  {
+   "shot": 111,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 122,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 137,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 148,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 154,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 162,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15
+  },
+  {
+   "shot": 177,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62,
+   "start": 0.0
+  }
+ ],
+ "music_volume": 0.36,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "box",
+  "bars": 0.075,
+  "accent": [
+   255,
+   122,
+   26
+  ]
+ },
+ "shots": [
+  {
+   "text": "It's twelve o'clock, midday.",
+   "v": {
+    "video": "stock/sunny-sky.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.1
+   },
+   "punch": true,
+   "hud": "12:00 · SUN: ON",
+   "grade": "warm",
+   "sfx": [
+    "hook",
+    {
+     "name": "tick",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "text": "The sky is blue.",
+   "v": {
+    "img": "img/city-noon.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The sun is shining.",
+   "v": {
+    "img": "img/sun-noon.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.25
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": "@shining"
+    }
+   ],
+   "in": "blur"
+  },
+  {
+   "text": "And then, without a sound, it's gone.",
+   "v": {
+    "img": "img/sun-gone.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.35
+   },
+   "music_fx": "muffle",
+   "hud": "12:00 · SUN: GONE",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "at": "@gone",
+     "gain": 0.6
+    },
+    {
+     "name": "bass",
+     "at": "@gone"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Not behind a cloud.",
+   "v": {
+    "video": "stock/sunny-sky.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Not eclipsed.",
+   "v": {
+    "img": "img/eclipse.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The Sun simply stops existing.",
+   "v": {
+    "img": "img/sun-gone.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "voice_fx": {
+    "at": "@existing",
+    "fx": "echo"
+   }
+  },
+  {
+   "text": "The biggest object in our solar system,",
+   "v": {
+    "img": "img/sun-space.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "a ball of fire more than a hundred times wider than Earth,",
+   "v": {
+    "img": "img/sun-earth-scale.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.7,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "100×",
+       [
+        255,
+        122,
+        26
+       ]
+      ],
+      [
+       "WIDER THAN EARTH",
+       "white"
+      ]
+     ],
+     "times": [
+      "@hundred",
+      "@wider"
+     ],
+     "size": 120,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "just blinks out.",
+   "v": {
+    "img": "img/sun-space.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "fx": [
+    {
+     "name": "light_off",
+     "at": "@blinks"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "switch",
+     "at": "@blinks"
+    }
+   ]
+  },
+  {
+   "text": "But here's the strangest part.",
+   "v": {
+    "img": "img/city-noon.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.15,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "For the next eight minutes, nobody on Earth will notice.",
+   "v": {
+    "video": "stock/lunch.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Not a single person.",
+   "v": {
+    "video": "stock/kids.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Because the light hitting your face right now left the Sun about eight minutes ago.",
+   "v": {
+    "video": "motion/lightgone.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And that light is still on its way.",
+   "v": {
+    "video": "motion/lightgone.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So for eight minutes and twenty seconds, the world carries on.",
+   "v": {
+    "img": "img/city-noon.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.15,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "People eat lunch.",
+   "v": {
+    "video": "stock/lunch.mp4",
+    "start": 5.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Kids play outside.",
+   "v": {
+    "video": "stock/kids.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Planes land.",
+   "v": {
+    "video": "stock/plane-land.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And the Sun keeps shining in the sky, even though it isn't there anymore.",
+   "v": {
+    "img": "img/ghost-sun.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Today, we're going to switch off the Sun for exactly twenty four hours.",
+   "v": {
+    "img": "img/switch.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "switch",
+     "at": "@switch"
+    },
+    {
+     "name": "boom",
+     "at": "@hours",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "One full day without the star that keeps every living thing on this planet alive.",
+   "v": {
+    "img": "img/earth-day.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "No sunrise. No sunset.",
+   "v": {
+    "img": "img/no-sunrise.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "NO SUNRISE.",
+       "white"
+      ],
+      [
+       "NO SUNSET.",
+       [
+        255,
+        122,
+        26
+       ]
+      ]
+     ],
+     "times": [
+      "@sunrise",
+      "@sunset"
+     ],
+     "size": 120,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "Just one long night that nobody planned for.",
+   "v": {
+    "img": "img/long-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "We'll watch what happens minute by minute, then hour by hour.",
+   "v": {
+    "video": "motion/clock-intro.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The sky. The cold. The animals. The power grid.",
+   "v": {
+    "img": "img/collage.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "THE SKY.",
+       "white"
+      ],
+      [
+       "THE COLD.",
+       "white"
+      ],
+      [
+       "THE ANIMALS.",
+       "white"
+      ],
+      [
+       "THE GRID.",
+       [
+        255,
+        122,
+        26
+       ]
+      ]
+     ],
+     "times": [
+      "@sky",
+      "@cold",
+      "@animals",
+      "@power"
+     ],
+     "size": 95,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tick",
+     "at": "@sky"
+    },
+    {
+     "name": "tick",
+     "at": "@cold"
+    },
+    {
+     "name": "tick",
+     "at": "@animals"
+    },
+    {
+     "name": "tick",
+     "at": "@power"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "And the planet itself, which is about to do something very dangerous.",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 0.3,
+     "gain": 0.6
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "And at the end, when the Sun comes back,",
+   "v": {
+    "img": "img/sunrise-return.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "we'll find out if twenty four hours was enough to change our world forever.",
+   "v": {
+    "img": "img/earth-day.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Plus eight minutes and twenty seconds.",
+   "v": {
+    "video": "motion/c1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "T+ 00:08:20",
+   "grade": "cold",
+   "in": "iris",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "trailer",
+     "at": 0.0,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 0.45
+    },
+    {
+     "name": "bass",
+     "at": 1.15,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "The last sunlight reaches Earth.",
+   "v": {
+    "img": "img/last-light.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And on the daytime side of the planet, the sky goes black.",
+   "v": {
+    "img": "img/earth-split.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Instantly.",
+   "v": {
+    "img": "img/city-black.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "fx": [
+    {
+     "name": "light_off",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bass",
+     "at": 0.0
+    }
+   ],
+   "grade": "night"
+  },
+  {
+   "text": "Not a sunset. There's no orange glow, no slow fade.",
+   "v": {
+    "video": "stock/sunny-sky.mp4",
+    "start": 12.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It's like someone flicked a switch on half the world.",
+   "v": {
+    "img": "img/switch.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "switch",
+     "at": "@flicked"
+    }
+   ],
+   "shake": [
+    "@switch"
+   ],
+   "in": "slide"
+  },
+  {
+   "text": "Billions of people look up at the same moment.",
+   "v": {
+    "img": "img/crowd-up.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The blue sky is gone.",
+   "v": {
+    "img": "img/city-black.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "In its place, there are stars.",
+   "v": {
+    "video": "stock/stars.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": "@stars"
+    }
+   ]
+  },
+  {
+   "text": "At midday.",
+   "v": {
+    "img": "img/noon-stars.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "12:08 PM",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.08
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "On the other side of the planet, where it was already night, people are asleep.",
+   "v": {
+    "video": "stock/sleeping.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "They won't find out until they wake up, and the morning never comes.",
+   "v": {
+    "img": "img/alarm-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And something else is missing. The Moon.",
+   "v": {
+    "video": "stock/moon.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "iris",
+   "music_fx": "muffle",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The Moon doesn't make its own light. It only reflects the Sun.",
+   "v": {
+    "img": "img/moon-lit.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So about a second after the sunlight stops arriving, the Moon goes dark too.",
+   "v": {
+    "img": "img/moon-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "fx": [
+    {
+     "name": "light_off",
+     "at": "@dark"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "switch",
+     "at": "@dark"
+    }
+   ],
+   "in": "leak"
+  },
+  {
+   "text": "It's still there, but you can't see it anymore.",
+   "v": {
+    "img": "img/moon-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut"
+  },
+  {
+   "text": "At the very same moment, Earth feels something it has never felt before.",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "riser",
+     "at": 0.5,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Gravity also travels at the speed of light.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "GRAVITY TRAVELS AT",
+      "white"
+     ],
+     [
+      "THE SPEED OF LIGHT",
+      [
+       255,
+       122,
+       26
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@speed"
+    ],
+    "size": 120
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@speed"
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "So the Sun's pull disappears at exactly the same time as its light.",
+   "v": {
+    "video": "motion/orbit1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And without that pull, Earth stops curving around in its orbit.",
+   "v": {
+    "video": "motion/orbit1.mp4",
+    "start": 1.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It flies off in a straight line, at around thirty kilometres every second.",
+   "v": {
+    "video": "motion/orbit1.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "30 KM / SECOND",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.08
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "That's fast enough to go from London to New York in about three minutes.",
+   "v": {
+    "img": "img/london-ny.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.7,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "LONDON → NEW YORK",
+       "white"
+      ],
+      [
+       "~3 MINUTES",
+       [
+        255,
+        122,
+        26
+       ]
+      ]
+     ],
+     "times": [
+      "@London",
+      "@three"
+     ],
+     "size": 110,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "at": "@London"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Nobody on the ground can feel it.",
+   "v": {
+    "img": "img/crowd-up.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But right now, our whole planet is drifting out into the dark.",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.45
+    ],
+    "to_zoom": 1.8
+   },
+   "voice_fx": {
+    "at": "@dark",
+    "fx": "echo"
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And the Moon? It keeps orbiting the Earth, held by our gravity, and comes along for the ride.",
+   "v": {
+    "img": "img/earth-moon-drift.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Plus one hour.",
+   "v": {
+    "video": "motion/c2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "T+ 01:00:00",
+   "in": "iris",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "trailer",
+     "at": 0.0,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 0.45
+    },
+    {
+     "name": "bass",
+     "at": 1.15,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Panic spreads faster than the darkness.",
+   "v": {
+    "video": "stock/traffic-night.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Phones explode with messages.",
+   "v": {
+    "video": "stock/phone.mp4",
+    "start": 1.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.2
+    },
+    {
+     "name": "pop",
+     "at": 0.45
+    },
+    {
+     "name": "pop",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "text": "News channels go live.",
+   "v": {
+    "video": "stock/news.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "● LIVE",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.08
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Scientists are pulled out of meetings and rushed in front of cameras.",
+   "v": {
+    "img": "img/scientist-tv.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And for once, the scientists have a simple answer.",
+   "v": {
+    "img": "img/scientist-tv.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The Sun didn't explode.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE SUN",
+      "white"
+     ],
+     [
+      "DIDN'T EXPLODE",
+      [
+       255,
+       122,
+       26
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@explode"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@explode",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "If it had, there would have been a blinding flash.",
+   "v": {
+    "img": "img/flash.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Instead, it just vanished. And nobody knows why.",
+   "v": {
+    "img": "img/sun-gone.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@nobody"
+    }
+   ]
+  },
+  {
+   "text": "Roads are jammed with people trying to get home.",
+   "v": {
+    "video": "stock/traffic-night.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Streetlights flicker on in the middle of the afternoon.",
+   "v": {
+    "video": "stock/streetlights.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "1:08 PM",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.08
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "zap",
+     "at": "@flicker"
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ],
+   "in": "zoom"
+  },
+  {
+   "text": "Shops and offices close.",
+   "v": {
+    "img": "img/shops-close.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Airports keep working, because planes don't need the Sun to fly.",
+   "v": {
+    "video": "stock/airport-night.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But every pilot in the sky is now flying through a night that was never on the schedule.",
+   "v": {
+    "img": "img/cockpit-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But the strangest sight is in the sky.",
+   "v": {
+    "video": "stock/stars.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Look up and you'll see the Milky Way, at lunchtime,",
+   "v": {
+    "video": "stock/milkyway.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.12
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "reveal",
+     "at": "@Milky"
+    }
+   ],
+   "in": "blur"
+  },
+  {
+   "text": "more clearly than most people have ever seen it.",
+   "v": {
+    "img": "img/milky-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And the planets are disappearing one by one.",
+   "v": {
+    "video": "motion/planets.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Venus, our closest neighbour, fades out just a few minutes after the Sun. Mars follows.",
+   "v": {
+    "video": "motion/planets.mp4",
+    "start": 1.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "But Jupiter keeps shining for more than half an hour,",
+   "v": {
+    "video": "motion/planets.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "because the last sunlight it reflected is still travelling back to us.",
+   "v": {
+    "img": "img/jupiter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Saturn hangs on for more than an hour.",
+   "v": {
+    "img": "img/saturn.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "For a little while, the sky is a slow motion goodbye.",
+   "v": {
+    "video": "stock/milkyway.mp4",
+    "start": 8.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Then those lights go out too.",
+   "v": {
+    "img": "img/saturn.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "fx": [
+    {
+     "name": "light_off",
+     "at": "@out"
+    }
+   ]
+  },
+  {
+   "text": "Up in orbit, the International Space Station keeps flying around the Earth.",
+   "v": {
+    "video": "stock/iss.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "For now, it runs on its batteries, like it does every time it passes through Earth's shadow.",
+   "v": {
+    "img": "img/iss-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/iss",
+     "at": "@batteries-0.2"
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But this time, the sunrise never comes.",
+   "v": {
+    "img": "img/iss-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Thousands of other satellites face the same problem.",
+   "v": {
+    "video": "stock/satellite.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Most of them charge their batteries with solar panels.",
+   "v": {
+    "img": "img/sat-panels.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "GPS, weather satellites, the ones that carry your TV signal.",
+   "v": {
+    "img": "img/sat-panels.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "GPS.",
+       "white"
+      ],
+      [
+       "WEATHER.",
+       "white"
+      ],
+      [
+       "TV.",
+       [
+        255,
+        122,
+        26
+       ]
+      ]
+     ],
+     "times": [
+      "@GPS",
+      "@weather",
+      "@TV"
+     ],
+     "size": 120,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Their batteries are now the only thing keeping them alive.",
+   "v": {
+    "img": "img/battery-low.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "@alive",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "On the ground, solar farms are dead.",
+   "v": {
+    "video": "stock/solar.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Every solar panel that was making electricity has just dropped to zero.",
+   "v": {
+    "img": "img/solar-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/zero",
+     "at": "@zero-0.2"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "In countries that rely heavily on solar power, the grid has to replace that electricity fast, with gas, hydro and nuclear.",
+   "v": {
+    "video": "stock/powerplant.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Engineers are scrambling.",
+   "v": {
+    "video": "stock/control.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A few places get blackouts.",
+   "v": {
+    "img": "img/blackout.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "fx": [
+    {
+     "name": "light_off",
+     "at": "@blackouts"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "switch",
+     "at": "@blackouts"
+    }
+   ]
+  },
+  {
+   "text": "Plus three hours.",
+   "v": {
+    "video": "motion/c3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "T+ 03:00:00",
+   "in": "iris",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "trailer",
+     "at": 0.0,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 0.45
+    },
+    {
+     "name": "bass",
+     "at": 1.15,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Now nature starts reacting.",
+   "v": {
+    "video": "stock/birds.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "We actually know what animals do when the Sun disappears,",
+   "v": {
+    "img": "img/eclipse-crowd.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut"
+  },
+  {
+   "text": "because it happens for a few minutes during every total solar eclipse.",
+   "v": {
+    "img": "img/eclipse.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Birds go quiet and fly back to their nests.",
+   "v": {
+    "video": "stock/birds.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Bees return to their hives.",
+   "v": {
+    "video": "stock/bees.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Cows walk back to the barn.",
+   "v": {
+    "video": "stock/cows.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Crickets start chirping, as if it's evening.",
+   "v": {
+    "img": "img/cricket.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Today, they get the longest night they have ever seen. And they're confused.",
+   "v": {
+    "img": "img/owl-noon.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Humans are confused too.",
+   "v": {
+    "img": "img/crowd-up.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Our bodies run on an internal clock, and sunlight is what keeps that clock on time.",
+   "v": {
+    "img": "img/body-clock.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In the dark, our brains start releasing more of the sleep hormone, melatonin.",
+   "v": {
+    "img": "img/melatonin.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "MELATONIN ↑",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.08
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Millions of people feel strangely tired in the middle of the afternoon, even though they're terrified.",
+   "v": {
+    "img": "img/tired-office.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Dogs and cats look out of the window, waiting for the light to come back.",
+   "v": {
+    "img": "img/dog-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.15,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Flowers that open in the sunlight close up.",
+   "v": {
+    "video": "stock/flowers.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And all around the world, plants stop doing the one thing that powers almost all life on Earth.",
+   "v": {
+    "video": "stock/leaves.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Photosynthesis.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "PHOTOSYNTHESIS",
+      [
+       255,
+       122,
+       26
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "reveal",
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Without sunlight, plants can't turn carbon dioxide and water into sugar.",
+   "v": {
+    "img": "img/leaf-macro.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "CO₂ + WATER",
+       "white"
+      ],
+      [
+       "× NO LIGHT",
+       [
+        255,
+        122,
+        26
+       ]
+      ]
+     ],
+     "times": [
+      "@carbon",
+      "@sugar"
+     ],
+     "size": 100,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "They stop growing, and start living on their reserves.",
+   "v": {
+    "img": "img/leaf-macro.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "For a single day, most of them will be fine.",
+   "v": {
+    "img": "img/forest-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But for the first time in history, every leaf on Earth is waiting.",
+   "v": {
+    "img": "img/forest-night.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.8
+   },
+   "voice_fx": {
+    "at": "@waiting",
+    "fx": "echo"
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Out in the ocean, it gets even stranger.",
+   "v": {
+    "video": "stock/ocean-under.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Every night, the biggest migration on our planet happens.",
+   "v": {
+    "img": "img/migration.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "THE BIGGEST MIGRATION ON EARTH",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.08
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Billions of tiny animals swim up from the deep to feed at the surface in the dark.",
+   "v": {
+    "video": "stock/plankton.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Today, the signal comes hours early.",
+   "v": {
+    "video": "stock/jellyfish.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And they start their journey in the middle of the day.",
+   "v": {
+    "img": "img/migration.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.25
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But some life on Earth doesn't care at all.",
+   "v": {
+    "video": "stock/ocean-under.mp4",
+    "start": 8.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Deep at the bottom of the ocean, around hot volcanic vents,",
+   "v": {
+    "img": "img/vents.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "there are worms, crabs and bacteria that have never seen sunlight.",
+   "v": {
+    "img": "img/vent-worms.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "They live on chemical energy from inside the Earth.",
+   "v": {
+    "img": "img/vents.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "For them, today is just another day.",
+   "v": {
+    "img": "img/vent-worms.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@another"
+    }
+   ]
+  },
+  {
+   "text": "Meanwhile, the temperature has started to fall.",
+   "v": {
+    "video": "motion/thermo1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "riser",
+     "at": 0.4,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Plus twelve hours.",
+   "v": {
+    "video": "motion/c4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "T+ 12:00:00",
+   "in": "iris",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "trailer",
+     "at": 0.0,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 0.45
+    },
+    {
+     "name": "bass",
+     "at": 1.15,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "It's midnight again.",
+   "v": {
+    "img": "img/midnight-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Except it never stopped being night.",
+   "v": {
+    "img": "img/midnight-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut"
+  },
+  {
+   "text": "On land, the cold is getting serious.",
+   "v": {
+    "video": "stock/frost.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Normally, the ground cools down after sunset and warms up again the next morning.",
+   "v": {
+    "img": "img/ground-cool.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Today, there is no next morning.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "TODAY, THERE IS",
+      "white"
+     ],
+     [
+      "NO NEXT MORNING",
+      [
+       255,
+       122,
+       26
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@no"
+    ],
+    "size": 140
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@no"
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Deserts lose their heat the fastest.",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Dry air can't hold warmth, so places that were baking hot at lunchtime are now close to freezing.",
+   "v": {
+    "video": "motion/thermo2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In cities, people pull out winter coats in the middle of summer.",
+   "v": {
+    "video": "stock/coat.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Heating systems switch on all at once, and the power grid groans under the demand.",
+   "v": {
+    "img": "img/grid-strain.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "zap",
+     "at": "@groans"
+    }
+   ],
+   "shake": [
+    "@groans"
+   ],
+   "in": "leak"
+  },
+  {
+   "text": "In many places, thick fog rolls in, as warm, damp air cools down fast.",
+   "v": {
+    "video": "stock/fog.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Roads freeze.",
+   "v": {
+    "img": "img/frozen-road.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Pipes start to crack in the coldest towns.",
+   "v": {
+    "img": "img/pipe-crack.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "glass",
+     "at": "@crack",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Farmers rush to protect their crops and animals.",
+   "v": {
+    "img": "img/farmer-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Greenhouses switch on every heater they have.",
+   "v": {
+    "video": "stock/greenhouse.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But the planet has a giant hot water bottle. The oceans.",
+   "v": {
+    "video": "stock/waves.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "reveal",
+     "at": "@oceans"
+    }
+   ]
+  },
+  {
+   "text": "Water stores huge amounts of heat.",
+   "v": {
+    "video": "stock/waves.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So even with no Sun at all, the seas cool down very slowly.",
+   "v": {
+    "img": "img/ocean-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Coastal towns stay much warmer than places far inland.",
+   "v": {
+    "img": "img/coast-town.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The ground under your feet helps too.",
+   "v": {
+    "video": "stock/lava.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Earth's interior is still hot from when the planet formed, and a little of that heat leaks up to the surface.",
+   "v": {
+    "img": "img/earth-core.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's nowhere near enough to replace the Sun, but it means the planet cools down slower than you might think.",
+   "v": {
+    "img": "img/earth-core.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "That's why, in one day, Earth is not going to freeze solid.",
+   "v": {
+    "img": "img/frozen-earth.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The real deep freeze would take weeks.",
+   "v": {
+    "img": "img/frozen-earth.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Within about a week, the average surface temperature could fall below zero degrees Celsius.",
+   "v": {
+    "video": "motion/thermo3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Within a year, it could reach around minus seventy.",
+   "v": {
+    "video": "motion/thermo4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "But we only have twenty four hours. And there's another thing ticking.",
+   "v": {
+    "img": "img/ticking.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.3
+    },
+    {
+     "name": "tick",
+     "at": 0.8
+    },
+    {
+     "name": "tick",
+     "at": "@ticking"
+    }
+   ],
+   "in": "blur"
+  },
+  {
+   "text": "Remember that Earth is flying through space in a straight line.",
+   "v": {
+    "video": "motion/orbit2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "By now, it has travelled more than a million kilometres away from its old path.",
+   "v": {
+    "video": "motion/orbit2.mp4",
+    "start": 2.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "The question everyone is asking is simple.",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "If the Sun comes back, will we still be in the right place?",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.45
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Or have we drifted too far to ever get home?",
+   "v": {
+    "img": "img/earth-alone.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "music_fx": "muffle",
+   "voice_fx": {
+    "at": "@home",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Plus twenty four hours.",
+   "v": {
+    "video": "motion/c5.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "T+ 24:00:00",
+   "in": "iris",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "trailer",
+     "at": 0.0,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 0.45
+    },
+    {
+     "name": "bass",
+     "at": 1.15,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Exactly one day after it vanished, the Sun reappears.",
+   "v": {
+    "img": "img/sun-return.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "reveal",
+     "at": "@reappears"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Out of nowhere. Just as quietly as it left.",
+   "v": {
+    "img": "img/sun-space.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But on Earth, nobody can see it yet.",
+   "v": {
+    "img": "img/midnight-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Once again, the light needs about eight minutes to reach us. And the gravity arrives with it.",
+   "v": {
+    "video": "motion/lightback.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "So humanity waits, in the dark, for eight of the longest minutes in history.",
+   "v": {
+    "img": "img/crowd-up.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "hud": "T+ 24:04:00",
+   "in": "cut"
+  },
+  {
+   "text": "Telescopes all over the world are pointed at the same empty spot in the sky.",
+   "v": {
+    "video": "stock/telescope.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Every clock is counting down.",
+   "v": {
+    "img": "img/ticking.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.1
+    },
+    {
+     "name": "tick",
+     "at": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Then, on the side of the planet facing the Sun, the sky turns blue.",
+   "v": {
+    "video": "stock/sunrise.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "flash",
+   "hud": "T+ 24:08:20 · SUN: ON",
+   "grade": "warm",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@blue",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Not with a slow sunrise. All at once.",
+   "v": {
+    "video": "stock/sunny-sky.mp4",
+    "start": 18.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "People cry. They cheer.",
+   "v": {
+    "img": "img/cheer.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.15,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "They stand in the streets with their faces turned up to the light.",
+   "v": {
+    "img": "img/faces-light.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And the Earth? Here's the good news.",
+   "v": {
+    "img": "img/earth-day.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In twenty four hours, Earth drifted around two and a half million kilometres along a straight line.",
+   "v": {
+    "video": "motion/orbit3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "iris",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "That sounds huge. But our orbit is about nine hundred and forty million kilometres long.",
+   "v": {
+    "video": "motion/orbit3.mp4",
+    "start": 1.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "940,000,000 KM",
+       [
+        255,
+        122,
+        26
+       ]
+      ],
+      [
+       "ONE ORBIT",
+       "white"
+      ]
+     ],
+     "times": [
+      "@nine",
+      "@long"
+     ],
+     "size": 100,
+     "dy": 330,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "text": "So when the Sun's gravity grabs us again, Earth simply settles into a slightly different orbit.",
+   "v": {
+    "video": "motion/orbit3.mp4",
+    "start": 2.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Our year might change by a tiny amount. Most people would never notice.",
+   "v": {
+    "img": "img/calendar.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Plants switch photosynthesis back on.",
+   "v": {
+    "video": "stock/leaves.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Birds start singing as if it's a brand new morning.",
+   "v": {
+    "video": "stock/birds.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Satellites wake up as their panels see the light again.",
+   "v": {
+    "img": "img/sat-panels.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And the temperature starts to climb.",
+   "v": {
+    "video": "motion/thermo5.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "And on the night side of the planet, people stare at the horizon,",
+   "v": {
+    "img": "img/horizon-wait.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "waiting for a sunrise that's coming for real this time.",
+   "v": {
+    "video": "stock/sunrise.mp4",
+    "start": 8.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In one day, the Sun's disappearance would have caused chaos, fear and a lot of cold.",
+   "v": {
+    "img": "img/collage.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But we would survive it.",
+   "v": {
+    "img": "img/faces-light.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Some crops would be damaged by frost.",
+   "v": {
+    "video": "stock/frost.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Some power grids would need days to recover.",
+   "v": {
+    "video": "stock/control.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And scientists would spend the rest of their lives trying to explain where the Sun went for twenty four hours.",
+   "v": {
+    "img": "img/scientist-board.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Because the scariest thing about a day without the Sun isn't the dark.",
+   "v": {
+    "img": "img/long-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It's realising how completely we depend on a star that's one hundred and fifty million kilometres away.",
+   "v": {
+    "img": "img/sun-earth-scale.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "150,000,000 KM",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.08
+     ]
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Eight minutes and twenty seconds.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "8 MIN 20 S",
+      [
+       255,
+       122,
+       26
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 220
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "That's how far we are from losing everything, at every moment of every day.",
+   "v": {
+    "img": "img/earth-day.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So next time you step outside into the sunshine, look up for just a second.",
+   "v": {
+    "video": "stock/sunny-sky.mp4",
+    "start": 24.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And say thank you.",
+   "v": {
+    "img": "img/sun-noon.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": 0.1
+    }
+   ],
+   "in": "zoom"
+  }
+ ]
+}
