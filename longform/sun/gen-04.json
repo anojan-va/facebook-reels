@@ -1,0 +1,22 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/melatonin.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: a sleepy calm woman yawning with her eyes half closed at her office desk, resting her head on her hand, dark window with stars behind her, soft desk lamp light.",
+   "seed": 7538
+  },
+  {
+   "out": "img/earth-moon-drift.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: planet Earth in the foreground on the left and a smaller grey Moon further away on the right, both in shadow, drifting together through black space with faint stars.",
+   "seed": 7520
+  },
+  {
+   "out": "img/switch.jpg",
+   "prompt": "Cinematic photorealistic film still, IMAX documentary look, deep blacks, cold silver-blue night palette with warm orange accents, high detail, shallow depth of field, anamorphic lens. Horizontal 16:9 widescreen composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank or abstract. Scene: close-up of a giant vintage wall light switch being flipped from on to off by a finger, the room behind going dark, dramatic warm light turning to cold blue.",
+   "seed": 7506
+  }
+ ]
+}
