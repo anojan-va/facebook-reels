@@ -1,0 +1,42 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "thumb2/nozzle.jpg",
+   "prompt": "Photorealistic, ultra sharp, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: professional studio product photo of a single black petrol pump nozzle hanging in the air with one last glossy black drop of oil falling from its tip, isolated on a plain warm cream background, soft shadow, minimal, lots of empty space on the left.",
+   "seed": 9100
+  },
+  {
+   "out": "thumb2/g-plane.jpg",
+   "prompt": "Photorealistic, ultra sharp, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: a big white passenger airliner parked alone at an empty airport gate on a bright sunny day, clean photo.",
+   "seed": 9101
+  },
+  {
+   "out": "thumb2/g-food.jpg",
+   "prompt": "Photorealistic, ultra sharp, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: a supermarket shelf full of colourful packaged food and plastic bottles, bright clean store lighting, close shot.",
+   "seed": 9102
+  },
+  {
+   "out": "thumb2/g-med.jpg",
+   "prompt": "Photorealistic, ultra sharp, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: a hospital tray with plastic syringes, an IV drip bag and blue medical gloves, bright clinical light, clean photo.",
+   "seed": 9103
+  },
+  {
+   "out": "thumb2/g-car.jpg",
+   "prompt": "Photorealistic, ultra sharp, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: a single shiny red car parked at a petrol pump on a sunny day, clean bright photo.",
+   "seed": 9104
+  },
+  {
+   "out": "thumb2/wide.jpg",
+   "prompt": "Photorealistic, ultra sharp, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: aerial drone photo of a long motorway at golden hour completely filled with stopped, abandoned cars in every lane, doors open, no people, warm light.",
+   "seed": 9105
+  },
+  {
+   "out": "thumb2/gauge.jpg",
+   "prompt": "Photorealistic, ultra sharp, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: extreme close-up macro photo of a car dashboard fuel gauge with the red needle resting below E, orange warning light glowing, sharp focus.",
+   "seed": 9106
+  }
+ ]
+}
