@@ -360,7 +360,7 @@ def main():
                     used.add(m)
                 cues.append(cue)
             shots.append(sh)
-    spec = {"out": "../output/sun-full.mp4", "audio": takes(), "take_gap": 0.4, "speed": 1.0,
+    spec = {"out": "../output/sun-full.mp4", "audio": takes(), "take_gap": 0.4, "speed": 1.06,
             "music_cues": cues, "music_volume": 0.36, "fade_out": 2.5, "progress": True,
             "look": {"captions": "box", "bars": 0.075, "accent": ORANGE}, "shots": shots}
     (HERE / "video.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False))
