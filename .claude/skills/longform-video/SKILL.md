@@ -28,6 +28,29 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 | 7 | Chirp 3 HD voices "like robotic"; "our current voice seems good, more expressions and emotions" | Keep Gemini TTS Charon with the style prompt as the channel voice. Chirp 3 HD (all 16 male voices tested, `reels/chirp_tts.py`) was rejected; to remove the free-quota wait, use paid Gemini (AI Studio billing or Cloud Gemini-TTS), not a different voice |
 | 3 | PsychToons-style thumbnails, "couldn't see any text" | Thumbnails: flat cartoon art on black (left half empty, no text in the art) + 2–4 huge words, one red keyword (`longform/thumbtext.py`); give 3 options |
 
+## Template check (YouTube "repetitive content" risk; added after the user shared a video on the Nov 2026 demonetisation wave)
+
+YouTube's policy targets content that "looks like it's made with a template" or feels repetitive across several videos in a
+row (same title formula, thumbnail layout, length, script structure, visuals). Our own scripts so far: all 10.3-10.9 min,
+all open on the viewer's pain, all use 2 studies + a first-person friend story + a numbered tips list, and all end with
+"send it to someone … I'll see you in the next one". Before writing a new script, vary at least THREE of these against the
+last three videos, and record the choice in the notes of the script doc:
+
+1. Length: 7-8, 11-12 or 15-16 min (not 10-11 again).
+2. Script shape: myth-bust, case study, letter to the viewer, "what I'd tell a friend", a debate between two viewpoints, a
+   timeline; not always "hook, story, studies, 5 tips".
+3. Hook type: a question, a surprising claim, a scene, a number, a confession.
+4. Ending: a different closing line and call to action every time.
+5. Title formula (not always "Why …" or "How to …") and thumbnail layout (text left/art right only 1 video in 3; try a close-up
+   face, a split, a single huge word, a symbol).
+6. Banned stock phrases after one use in the last three videos: "Stay with me", "Here's the thing", "You're not lazy/weak",
+   "send it to someone who …", "I'll see you in the next one".
+7. Visual mix and graphics: new graphic types per video (already done), plus real footage with commentary where it fits.
+
+First-person stories ("my friend Daniel", "when I did it") drafted by Claude are PLACEHOLDERS. Never present them as real:
+the user replaces them with true experiences (or the line is rewritten as "imagine…" / "one person told me"). Never invent
+statistics or study details; the user fact-checks every cited figure before publishing.
+
 ## What the user expects for a new topic (the whole job, in order)
 
 1. Script as a Claude Doc (or `script.md` where Docs are not available): notes (angle, hook, research, length) +
