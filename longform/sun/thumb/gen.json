@@ -1,0 +1,22 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 3,
+ "jobs": [
+  {
+   "out": "thumb/art-a.jpg",
+   "prompt": "Cinematic photorealistic film still, dramatic and eye-catching YouTube thumbnail art, vivid saturated colours, strong contrast, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: a city skyline at midday under a black starry sky, an empty black circle with a thin glowing orange ring where the sun used to be, eerie.",
+   "seed": 8100
+  },
+  {
+   "out": "thumb/art-b.jpg",
+   "prompt": "Cinematic photorealistic film still, dramatic and eye-catching YouTube thumbnail art, vivid saturated colours, strong contrast, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: the Sun in space being switched off, half of it bright orange fire and half turning into cold black ash, planet Earth small in the corner, epic.",
+   "seed": 8101
+  },
+  {
+   "out": "thumb/art-c.jpg",
+   "prompt": "Cinematic photorealistic film still, dramatic and eye-catching YouTube thumbnail art, vivid saturated colours, strong contrast, high detail. Horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: planet Earth frozen in ice drifting alone in pitch black space, a faint dying orange glow far behind it, cold blue light.",
+   "seed": 8102
+  }
+ ]
+}
