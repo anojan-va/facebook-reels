@@ -329,6 +329,53 @@ def auto(shots):
     return out
 
 
+def _ref_word(x):
+    return x[1:].split("+")[0].split("-")[0] if isinstance(x, str) and x.startswith("@") else None
+
+
+def split_long(shots, min_words=11):
+    """Break long image/stock shots into two cuts at a natural pause so the edit keeps moving: the second half
+    reuses the source with a new crop (images) or a later moment (stock). Word-anchored extras follow their word."""
+    out, flip = [], 0
+    for text, v, ex in shots:
+        ws = text.split()
+        if len(ws) < min_words or kind(v) == "mg" or ex.get("chapter"):
+            out.append((text, v, ex))
+            continue
+        mid = len(ws) / 2
+        cands = [i for i in range(3, len(ws) - 3) if re.search(r"[,.;?!]$", ws[i - 1])]
+        cut = min(cands, key=lambda i: abs(i - mid)) if cands else int(mid)
+        a, b = " ".join(ws[:cut]), " ".join(ws[cut:])
+        bwords = [re.sub(r"[^a-z0-9']", "", w.lower()) for w in ws[cut:]]
+        ea, eb = {}, {}
+        for k, val in ex.items():
+            if k in ("sfx", "overlays", "shake", "fx"):
+                for it in val:
+                    at = it.get("at") if isinstance(it, dict) else it
+                    w = _ref_word(at)
+                    (eb if w and any(x.startswith(w.lower()) for x in bwords) else ea).setdefault(k, []).append(it)
+            elif k in ("punch", "voice_fx"):
+                w = _ref_word(val.get("at")) if isinstance(val, dict) else None
+                (eb if w and any(x.startswith(w.lower()) for x in bwords) else ea)[k] = val
+            elif k in ("captions", "grade"):
+                ea[k] = eb[k] = val
+            else:
+                ea[k] = val
+        if "overlays" in ea and "overlays" not in eb and any(o.get("mg") == "kinetic" for o in ea["overlays"]):
+            eb["overlays"] = ea["overlays"]   # kinetic word stacks span the whole line: keep them on both halves
+        flip += 1
+        if kind(v) == "img":
+            f = v.get("to") or v.get("focus", [.5, .5])
+            z = max(v.get("to_zoom", v.get("zoom", 1.0)), 1.15)
+            fx_ = [min(.8, max(.2, f[0] + (.12 if flip % 2 else -.12))), f[1]]
+            v2 = {**v, "focus": fx_, "zoom": round(z + 0.2, 2), "to": fx_, "to_zoom": round(z + 0.45, 2), "drift": 0}
+        else:
+            v2 = {**v, "start": v.get("start", 1.0) + 3.0, "zoom": round(v.get("zoom", 1.08) + 0.15, 2)}
+        eb.setdefault("in", "cut")
+        out += [(a, v, ea), (b, v2, eb)]
+    return out
+
+
 def words(s):
     return [re.sub(r"[^a-z0-9']", "", w.lower()) for w in s.split()]
 
@@ -349,7 +396,7 @@ def main():
         if want != got:
             i = next(i for i, (a, b) in enumerate(zip(want + ["<end>"], got + ["<end>"])) if a != b)
             raise SystemExit(f"ch{n}: shot text differs from the script at word {i}: script {want[i:i + 6]} vs shots {got[i:i + 6]}")
-        for sh in auto([{"text": text, "v": v, **ex} for text, v, ex in ch]):
+        for sh in auto([{"text": text, "v": v, **ex} for text, v, ex in split_long(ch)]):
             if not shots:
                 sh.pop("in", None)
             m = sh.pop("music", None)

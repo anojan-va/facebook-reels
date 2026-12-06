@@ -23,81 +23,81 @@
    "volume": 1.0
   },
   {
-   "shot": 19,
+   "shot": 21,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0,
    "start": 117.26
   },
   {
-   "shot": 27,
+   "shot": 33,
    "music": "../../reels/audio/music/echoes.mp3",
    "volume": 1.0,
    "start": 162.865
   },
   {
-   "shot": 29,
+   "shot": 36,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0
   },
   {
-   "shot": 54,
+   "shot": 70,
    "music": "../../reels/audio/music/trapanomics.mp3",
    "volume": 0.56,
    "start": 0.0
   },
   {
-   "shot": 68,
+   "shot": 87,
    "music": "../../reels/audio/music/echoes.mp3",
    "volume": 1.0
   },
   {
-   "shot": 78,
+   "shot": 99,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0
   },
   {
-   "shot": 90,
+   "shot": 115,
    "music": "../../reels/audio/music/echoes.mp3",
    "volume": 1.0
   },
   {
-   "shot": 103,
+   "shot": 133,
    "music": "../../reels/audio/music/fifth-of-february.mp3",
    "volume": 1.15,
    "start": 1.6
   },
   {
-   "shot": 111,
+   "shot": 145,
    "music": "../../reels/audio/music/echoes.mp3",
    "volume": 1.0
   },
   {
-   "shot": 122,
+   "shot": 160,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0
   },
   {
-   "shot": 137,
+   "shot": 179,
    "music": "../../reels/audio/music/echoes.mp3",
    "volume": 1.0
   },
   {
-   "shot": 148,
+   "shot": 195,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0
   },
   {
-   "shot": 154,
+   "shot": 203,
    "music": "../../reels/audio/music/echoes.mp3",
    "volume": 1.0
   },
   {
-   "shot": 162,
+   "shot": 213,
    "music": "../../reels/audio/music/fifth-of-february.mp3",
    "volume": 1.15
   },
   {
-   "shot": 177,
+   "shot": 232,
    "music": "../../reels/audio/music/silent-descent.mp3",
    "volume": 0.62,
    "start": 0.0
@@ -293,7 +293,7 @@
    ]
   },
   {
-   "text": "a ball of fire more than a hundred times wider than Earth,",
+   "text": "a ball of fire more than",
    "v": {
     "img": "img/sun-earth-scale.jpg",
     "focus": [
@@ -335,6 +335,51 @@
     }
    ],
    "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "a hundred times wider than Earth,",
+   "v": {
+    "img": "img/sun-earth-scale.jpg",
+    "focus": [
+     0.8,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.8,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "100×",
+       [
+        255,
+        122,
+        26
+       ]
+      ],
+      [
+       "WIDER THAN EARTH",
+       "white"
+      ]
+     ],
+     "times": [
+      "@hundred",
+      "@wider"
+     ],
+     "size": 120,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
    "in": "cut"
   },
   {
@@ -447,7 +492,7 @@
    "in": "cut"
   },
   {
-   "text": "So for eight minutes and twenty seconds, the world carries on.",
+   "text": "So for eight minutes and twenty seconds,",
    "v": {
     "img": "img/city-noon.jpg",
     "focus": [
@@ -469,6 +514,24 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "the world carries on.",
+   "v": {
+    "img": "img/city-noon.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.65,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut"
   },
   {
    "text": "People eat lunch.",
@@ -501,7 +564,7 @@
    "in": "cut"
   },
   {
-   "text": "And the Sun keeps shining in the sky, even though it isn't there anymore.",
+   "text": "And the Sun keeps shining in the sky,",
    "v": {
     "img": "img/ghost-sun.jpg",
     "focus": [
@@ -525,7 +588,25 @@
    ]
   },
   {
-   "text": "Today, we're going to switch off the Sun for exactly twenty four hours.",
+   "text": "even though it isn't there anymore.",
+   "v": {
+    "img": "img/ghost-sun.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Today, we're going to switch off",
    "v": {
     "img": "img/switch.jpg",
     "focus": [
@@ -552,7 +633,28 @@
     {
      "name": "switch",
      "at": "@switch"
-    },
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "the Sun for exactly twenty four hours.",
+   "v": {
+    "img": "img/switch.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "captions": false,
+   "sfx": [
     {
      "name": "boom",
      "at": "@hours",
@@ -562,7 +664,7 @@
    "in": "cut"
   },
   {
-   "text": "One full day without the star that keeps every living thing on this planet alive.",
+   "text": "One full day without the star that",
    "v": {
     "img": "img/earth-day.jpg",
     "focus": [
@@ -584,6 +686,24 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "keeps every living thing on this planet alive.",
+   "v": {
+    "img": "img/earth-day.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
   },
   {
    "text": "No sunrise. No sunset.",
@@ -746,7 +866,7 @@
    "in": "cut"
   },
   {
-   "text": "And the planet itself, which is about to do something very dangerous.",
+   "text": "And the planet itself,",
    "v": {
     "img": "img/earth-drift.jpg",
     "focus": [
@@ -768,6 +888,24 @@
      "gain": 0.6
     }
    ],
+   "in": "cut"
+  },
+  {
+   "text": "which is about to do something very dangerous.",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
    "in": "cut"
   },
   {
@@ -795,7 +933,7 @@
    ]
   },
   {
-   "text": "we'll find out if twenty four hours was enough to change our world forever.",
+   "text": "we'll find out if twenty four hours",
    "v": {
     "img": "img/earth-day.jpg",
     "focus": [
@@ -817,6 +955,24 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "was enough to change our world forever.",
+   "v": {
+    "img": "img/earth-day.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut"
   },
   {
    "text": "Plus eight minutes and twenty seconds.",
@@ -872,7 +1028,7 @@
    "in": "cut"
   },
   {
-   "text": "And on the daytime side of the planet, the sky goes black.",
+   "text": "And on the daytime side of the planet,",
    "v": {
     "img": "img/earth-split.jpg",
     "focus": [
@@ -886,6 +1042,24 @@
      0.5
     ],
     "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "the sky goes black.",
+   "v": {
+    "img": "img/earth-split.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
    },
    "in": "cut"
   },
@@ -1060,7 +1234,7 @@
    ]
   },
   {
-   "text": "On the other side of the planet, where it was already night, people are asleep.",
+   "text": "On the other side of the planet,",
    "v": {
     "video": "stock/sleeping.mp4",
     "start": 1.0,
@@ -1076,7 +1250,17 @@
    ]
   },
   {
-   "text": "They won't find out until they wake up, and the morning never comes.",
+   "text": "where it was already night, people are asleep.",
+   "v": {
+    "video": "stock/sleeping.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "They won't find out until they wake up,",
    "v": {
     "img": "img/alarm-dark.jpg",
     "focus": [
@@ -1100,6 +1284,24 @@
    ]
   },
   {
+   "text": "and the morning never comes.",
+   "v": {
+    "img": "img/alarm-dark.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
    "text": "And something else is missing. The Moon.",
    "v": {
     "video": "stock/moon.mp4",
@@ -1117,7 +1319,7 @@
    ]
   },
   {
-   "text": "The Moon doesn't make its own light. It only reflects the Sun.",
+   "text": "The Moon doesn't make its own light.",
    "v": {
     "img": "img/moon-lit.jpg",
     "focus": [
@@ -1135,7 +1337,25 @@
    "in": "cut"
   },
   {
-   "text": "So about a second after the sunlight stops arriving, the Moon goes dark too.",
+   "text": "It only reflects the Sun.",
+   "v": {
+    "img": "img/moon-lit.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So about a second after the sunlight stops arriving,",
    "v": {
     "img": "img/moon-dark.jpg",
     "focus": [
@@ -1150,6 +1370,30 @@
     ],
     "to_zoom": 1.35
    },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the Moon goes dark too.",
+   "v": {
+    "img": "img/moon-dark.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
    "fx": [
     {
      "name": "light_off",
@@ -1158,15 +1402,11 @@
    ],
    "sfx": [
     {
-     "name": "whoosh2",
-     "gain": 0.55
-    },
-    {
      "name": "switch",
      "at": "@dark"
     }
    ],
-   "in": "leak"
+   "in": "cut"
   },
   {
    "text": "It's still there, but you can't see it anymore.",
@@ -1187,7 +1427,7 @@
    "in": "cut"
   },
   {
-   "text": "At the very same moment, Earth feels something it has never felt before.",
+   "text": "At the very same moment,",
    "v": {
     "img": "img/earth-drift.jpg",
     "focus": [
@@ -1214,6 +1454,24 @@
      "gain": 0.5
     }
    ]
+  },
+  {
+   "text": "Earth feels something it has never felt before.",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
   },
   {
    "text": "Gravity also travels at the speed of light.",
@@ -1307,7 +1565,7 @@
    ]
   },
   {
-   "text": "That's fast enough to go from London to New York in about three minutes.",
+   "text": "That's fast enough to go from London",
    "v": {
     "img": "img/london-ny.jpg",
     "focus": [
@@ -1358,6 +1616,51 @@
    "in": "cut"
   },
   {
+   "text": "to New York in about three minutes.",
+   "v": {
+    "img": "img/london-ny.jpg",
+    "focus": [
+     0.8,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.8,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "LONDON → NEW YORK",
+       "white"
+      ],
+      [
+       "~3 MINUTES",
+       [
+        255,
+        122,
+        26
+       ]
+      ]
+     ],
+     "times": [
+      "@London",
+      "@three"
+     ],
+     "size": 110,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
    "text": "Nobody on the ground can feel it.",
    "v": {
     "img": "img/crowd-up.jpg",
@@ -1376,7 +1679,7 @@
    "in": "cut"
   },
   {
-   "text": "But right now, our whole planet is drifting out into the dark.",
+   "text": "But right now,",
    "v": {
     "img": "img/earth-drift.jpg",
     "focus": [
@@ -1391,10 +1694,6 @@
     ],
     "to_zoom": 1.8
    },
-   "voice_fx": {
-    "at": "@dark",
-    "fx": "echo"
-   },
    "in": "slide",
    "sfx": [
     {
@@ -1404,7 +1703,29 @@
    ]
   },
   {
-   "text": "And the Moon? It keeps orbiting the Earth, held by our gravity, and comes along for the ride.",
+   "text": "our whole planet is drifting out into the dark.",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.48,
+     0.45
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.48,
+     0.45
+    ],
+    "to_zoom": 2.25
+   },
+   "voice_fx": {
+    "at": "@dark",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And the Moon? It keeps orbiting the Earth,",
    "v": {
     "img": "img/earth-moon-drift.jpg",
     "focus": [
@@ -1418,6 +1739,24 @@
      0.5
     ],
     "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "held by our gravity, and comes along for the ride.",
+   "v": {
+    "img": "img/earth-moon-drift.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
    },
    "in": "cut"
   },
@@ -1518,7 +1857,7 @@
    ]
   },
   {
-   "text": "Scientists are pulled out of meetings and rushed in front of cameras.",
+   "text": "Scientists are pulled out of meetings",
    "v": {
     "img": "img/scientist-tv.jpg",
     "focus": [
@@ -1532,6 +1871,24 @@
      0.5
     ],
     "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and rushed in front of cameras.",
+   "v": {
+    "img": "img/scientist-tv.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
    },
    "in": "cut"
   },
@@ -1704,7 +2061,7 @@
    "in": "cut"
   },
   {
-   "text": "Airports keep working, because planes don't need the Sun to fly.",
+   "text": "Airports keep working,",
    "v": {
     "video": "stock/airport-night.mp4",
     "start": 1.0,
@@ -1720,7 +2077,17 @@
    ]
   },
   {
-   "text": "But every pilot in the sky is now flying through a night that was never on the schedule.",
+   "text": "because planes don't need the Sun to fly.",
+   "v": {
+    "video": "stock/airport-night.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But every pilot in the sky is now flying",
    "v": {
     "img": "img/cockpit-night.jpg",
     "focus": [
@@ -1734,6 +2101,24 @@
      0.5
     ],
     "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "through a night that was never on the schedule.",
+   "v": {
+    "img": "img/cockpit-night.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
    },
    "in": "cut"
   },
@@ -1834,7 +2219,7 @@
    "captions": false
   },
   {
-   "text": "because the last sunlight it reflected is still travelling back to us.",
+   "text": "because the last sunlight it reflected",
    "v": {
     "img": "img/jupiter.jpg",
     "focus": [
@@ -1848,6 +2233,24 @@
      0.5
     ],
     "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "is still travelling back to us.",
+   "v": {
+    "img": "img/jupiter.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
    },
    "in": "cut"
   },
@@ -1870,7 +2273,7 @@
    "in": "cut"
   },
   {
-   "text": "For a little while, the sky is a slow motion goodbye.",
+   "text": "For a little while,",
    "v": {
     "video": "stock/milkyway.mp4",
     "start": 8.0,
@@ -1884,6 +2287,16 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "the sky is a slow motion goodbye.",
+   "v": {
+    "video": "stock/milkyway.mp4",
+    "start": 11.0,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "in": "cut"
   },
   {
    "text": "Then those lights go out too.",
@@ -1910,7 +2323,7 @@
    ]
   },
   {
-   "text": "Up in orbit, the International Space Station keeps flying around the Earth.",
+   "text": "Up in orbit,",
    "v": {
     "video": "stock/iss.mp4",
     "start": 1.0,
@@ -1926,7 +2339,17 @@
    ]
   },
   {
-   "text": "For now, it runs on its batteries, like it does every time it passes through Earth's shadow.",
+   "text": "the International Space Station keeps flying around the Earth.",
+   "v": {
+    "video": "stock/iss.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "For now, it runs on its batteries,",
    "v": {
     "img": "img/iss-dark.jpg",
     "focus": [
@@ -1956,6 +2379,25 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "like it does every time it passes through Earth's shadow.",
+   "v": {
+    "img": "img/iss-dark.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "captions": false,
+   "in": "cut"
   },
   {
    "text": "But this time, the sunrise never comes.",
@@ -2101,7 +2543,7 @@
    ]
   },
   {
-   "text": "Every solar panel that was making electricity has just dropped to zero.",
+   "text": "Every solar panel that was making",
    "v": {
     "img": "img/solar-dark.jpg",
     "focus": [
@@ -2116,6 +2558,25 @@
     ],
     "to_zoom": 1.3
    },
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "electricity has just dropped to zero.",
+   "v": {
+    "img": "img/solar-dark.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
    "overlays": [
     {
      "mg": "clip",
@@ -2127,7 +2588,7 @@
    "in": "cut"
   },
   {
-   "text": "In countries that rely heavily on solar power, the grid has to replace that electricity fast, with gas, hydro and nuclear.",
+   "text": "In countries that rely heavily on solar power,",
    "v": {
     "video": "stock/powerplant.mp4",
     "start": 1.0,
@@ -2141,6 +2602,16 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "the grid has to replace that electricity fast, with gas, hydro and nuclear.",
+   "v": {
+    "video": "stock/powerplant.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut"
   },
   {
    "text": "Engineers are scrambling.",
@@ -2245,7 +2716,7 @@
    "in": "cut"
   },
   {
-   "text": "because it happens for a few minutes during every total solar eclipse.",
+   "text": "because it happens for a few",
    "v": {
     "img": "img/eclipse.jpg",
     "focus": [
@@ -2267,6 +2738,24 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "minutes during every total solar eclipse.",
+   "v": {
+    "img": "img/eclipse.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
   },
   {
    "text": "Birds go quiet and fly back to their nests.",
@@ -2323,7 +2812,7 @@
    "in": "cut"
   },
   {
-   "text": "Today, they get the longest night they have ever seen. And they're confused.",
+   "text": "Today, they get the longest night",
    "v": {
     "img": "img/owl-noon.jpg",
     "focus": [
@@ -2337,6 +2826,24 @@
      0.5
     ],
     "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "they have ever seen. And they're confused.",
+   "v": {
+    "img": "img/owl-noon.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
    },
    "in": "cut"
   },
@@ -2365,7 +2872,7 @@
    ]
   },
   {
-   "text": "Our bodies run on an internal clock, and sunlight is what keeps that clock on time.",
+   "text": "Our bodies run on an internal clock,",
    "v": {
     "img": "img/body-clock.jpg",
     "focus": [
@@ -2389,7 +2896,25 @@
    ]
   },
   {
-   "text": "In the dark, our brains start releasing more of the sleep hormone, melatonin.",
+   "text": "and sunlight is what keeps that clock on time.",
+   "v": {
+    "img": "img/body-clock.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "In the dark,",
    "v": {
     "img": "img/melatonin.jpg",
     "focus": [
@@ -2425,7 +2950,25 @@
    ]
   },
   {
-   "text": "Millions of people feel strangely tired in the middle of the afternoon, even though they're terrified.",
+   "text": "our brains start releasing more of the sleep hormone, melatonin.",
+   "v": {
+    "img": "img/melatonin.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Millions of people feel strangely tired in the middle of the afternoon,",
    "v": {
     "img": "img/tired-office.jpg",
     "focus": [
@@ -2449,7 +2992,25 @@
    ]
   },
   {
-   "text": "Dogs and cats look out of the window, waiting for the light to come back.",
+   "text": "even though they're terrified.",
+   "v": {
+    "img": "img/tired-office.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Dogs and cats look out of the window,",
    "v": {
     "img": "img/dog-window.jpg",
     "focus": [
@@ -2463,6 +3024,24 @@
      0.5
     ],
     "to_zoom": 1.45
+   },
+   "in": "cut"
+  },
+  {
+   "text": "waiting for the light to come back.",
+   "v": {
+    "img": "img/dog-window.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.65,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.9
    },
    "in": "cut"
   },
@@ -2483,7 +3062,7 @@
    ]
   },
   {
-   "text": "And all around the world, plants stop doing the one thing that powers almost all life on Earth.",
+   "text": "And all around the world,",
    "v": {
     "video": "stock/leaves.mp4",
     "start": 1.0,
@@ -2497,6 +3076,16 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "plants stop doing the one thing that powers almost all life on Earth.",
+   "v": {
+    "video": "stock/leaves.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
   },
   {
    "text": "Photosynthesis.",
@@ -2527,7 +3116,7 @@
    "captions": false
   },
   {
-   "text": "Without sunlight, plants can't turn carbon dioxide and water into sugar.",
+   "text": "Without sunlight, plants can't turn",
    "v": {
     "img": "img/leaf-macro.jpg",
     "focus": [
@@ -2572,6 +3161,51 @@
    "in": "cut"
   },
   {
+   "text": "carbon dioxide and water into sugar.",
+   "v": {
+    "img": "img/leaf-macro.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "CO₂ + WATER",
+       "white"
+      ],
+      [
+       "× NO LIGHT",
+       [
+        255,
+        122,
+        26
+       ]
+      ]
+     ],
+     "times": [
+      "@carbon",
+      "@sugar"
+     ],
+     "size": 100,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
    "text": "They stop growing, and start living on their reserves.",
    "v": {
     "img": "img/leaf-macro.jpg",
@@ -2608,7 +3242,7 @@
    "in": "cut"
   },
   {
-   "text": "But for the first time in history, every leaf on Earth is waiting.",
+   "text": "But for the first time in history,",
    "v": {
     "img": "img/forest-night.jpg",
     "focus": [
@@ -2623,10 +3257,6 @@
     ],
     "to_zoom": 1.8
    },
-   "voice_fx": {
-    "at": "@waiting",
-    "fx": "echo"
-   },
    "in": "zoom",
    "sfx": [
     {
@@ -2634,6 +3264,28 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "every leaf on Earth is waiting.",
+   "v": {
+    "img": "img/forest-night.jpg",
+    "focus": [
+     0.62,
+     0.3
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.3
+    ],
+    "to_zoom": 2.25
+   },
+   "voice_fx": {
+    "at": "@waiting",
+    "fx": "echo"
+   },
+   "in": "cut"
   },
   {
    "text": "Out in the ocean, it gets even stranger.",
@@ -2688,7 +3340,7 @@
    ]
   },
   {
-   "text": "Billions of tiny animals swim up from the deep to feed at the surface in the dark.",
+   "text": "Billions of tiny animals swim up from the",
    "v": {
     "video": "stock/plankton.mp4",
     "start": 1.0,
@@ -2704,6 +3356,16 @@
    ]
   },
   {
+   "text": "deep to feed at the surface in the dark.",
+   "v": {
+    "video": "stock/plankton.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
    "text": "Today, the signal comes hours early.",
    "v": {
     "video": "stock/jellyfish.mp4",
@@ -2714,7 +3376,7 @@
    "in": "cut"
   },
   {
-   "text": "And they start their journey in the middle of the day.",
+   "text": "And they start their journey",
    "v": {
     "img": "img/migration.jpg",
     "focus": [
@@ -2728,6 +3390,24 @@
      0.25
     ],
     "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "in the middle of the day.",
+   "v": {
+    "img": "img/migration.jpg",
+    "focus": [
+     0.62,
+     0.25
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.25
+    ],
+    "to_zoom": 2.15
    },
    "in": "cut"
   },
@@ -2748,7 +3428,7 @@
    ]
   },
   {
-   "text": "Deep at the bottom of the ocean, around hot volcanic vents,",
+   "text": "Deep at the bottom of the ocean,",
    "v": {
     "img": "img/vents.jpg",
     "focus": [
@@ -2772,7 +3452,25 @@
    ]
   },
   {
-   "text": "there are worms, crabs and bacteria that have never seen sunlight.",
+   "text": "around hot volcanic vents,",
+   "v": {
+    "img": "img/vents.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "there are worms,",
    "v": {
     "img": "img/vent-worms.jpg",
     "focus": [
@@ -2786,6 +3484,24 @@
      0.5
     ],
     "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "crabs and bacteria that have never seen sunlight.",
+   "v": {
+    "img": "img/vent-worms.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
    },
    "in": "cut"
   },
@@ -2935,7 +3651,7 @@
    "in": "cut"
   },
   {
-   "text": "Normally, the ground cools down after sunset and warms up again the next morning.",
+   "text": "Normally, the ground cools down after sunset",
    "v": {
     "img": "img/ground-cool.jpg",
     "focus": [
@@ -2957,6 +3673,24 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "and warms up again the next morning.",
+   "v": {
+    "img": "img/ground-cool.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
   },
   {
    "text": "Today, there is no next morning.",
@@ -3020,7 +3754,7 @@
    ]
   },
   {
-   "text": "In cities, people pull out winter coats in the middle of summer.",
+   "text": "In cities, people pull out winter",
    "v": {
     "video": "stock/coat.mp4",
     "start": 1.0,
@@ -3036,7 +3770,17 @@
    ]
   },
   {
-   "text": "Heating systems switch on all at once, and the power grid groans under the demand.",
+   "text": "coats in the middle of summer.",
+   "v": {
+    "video": "stock/coat.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Heating systems switch on all at once,",
    "v": {
     "img": "img/grid-strain.jpg",
     "focus": [
@@ -3051,11 +3795,31 @@
     ],
     "to_zoom": 1.3
    },
+   "in": "leak",
    "sfx": [
     {
      "name": "whoosh2",
      "gain": 0.55
-    },
+    }
+   ]
+  },
+  {
+   "text": "and the power grid groans under the demand.",
+   "v": {
+    "img": "img/grid-strain.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "sfx": [
     {
      "name": "zap",
      "at": "@groans"
@@ -3064,10 +3828,10 @@
    "shake": [
     "@groans"
    ],
-   "in": "leak"
+   "in": "cut"
   },
   {
-   "text": "In many places, thick fog rolls in, as warm, damp air cools down fast.",
+   "text": "In many places, thick fog rolls in,",
    "v": {
     "video": "stock/fog.mp4",
     "start": 1.0,
@@ -3081,6 +3845,16 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "as warm, damp air cools down fast.",
+   "v": {
+    "video": "stock/fog.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut"
   },
   {
    "text": "Roads freeze.",
@@ -3160,7 +3934,7 @@
    ]
   },
   {
-   "text": "But the planet has a giant hot water bottle. The oceans.",
+   "text": "But the planet has a",
    "v": {
     "video": "stock/waves.mp4",
     "start": 1.0,
@@ -3172,12 +3946,24 @@
     {
      "name": "whoosh2",
      "gain": 0.55
-    },
+    }
+   ]
+  },
+  {
+   "text": "giant hot water bottle. The oceans.",
+   "v": {
+    "video": "stock/waves.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "sfx": [
     {
      "name": "reveal",
      "at": "@oceans"
     }
-   ]
+   ],
+   "in": "cut"
   },
   {
    "text": "Water stores huge amounts of heat.",
@@ -3190,7 +3976,7 @@
    "in": "cut"
   },
   {
-   "text": "So even with no Sun at all, the seas cool down very slowly.",
+   "text": "So even with no Sun at all,",
    "v": {
     "img": "img/ocean-night.jpg",
     "focus": [
@@ -3204,6 +3990,24 @@
      0.5
     ],
     "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "the seas cool down very slowly.",
+   "v": {
+    "img": "img/ocean-night.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
    },
    "in": "cut"
   },
@@ -3248,7 +4052,7 @@
    ]
   },
   {
-   "text": "Earth's interior is still hot from when the planet formed, and a little of that heat leaks up to the surface.",
+   "text": "Earth's interior is still hot from when the planet formed,",
    "v": {
     "img": "img/earth-core.jpg",
     "focus": [
@@ -3266,7 +4070,25 @@
    "in": "cut"
   },
   {
-   "text": "It's nowhere near enough to replace the Sun, but it means the planet cools down slower than you might think.",
+   "text": "and a little of that heat leaks up to the surface.",
+   "v": {
+    "img": "img/earth-core.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's nowhere near enough to replace the Sun,",
    "v": {
     "img": "img/earth-core.jpg",
     "focus": [
@@ -3284,7 +4106,25 @@
    "in": "cut"
   },
   {
-   "text": "That's why, in one day, Earth is not going to freeze solid.",
+   "text": "but it means the planet cools down slower than you might think.",
+   "v": {
+    "img": "img/earth-core.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut"
+  },
+  {
+   "text": "That's why, in one day,",
    "v": {
     "img": "img/frozen-earth.jpg",
     "focus": [
@@ -3306,6 +4146,24 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "Earth is not going to freeze solid.",
+   "v": {
+    "img": "img/frozen-earth.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.65
+   },
+   "in": "cut"
   },
   {
    "text": "The real deep freeze would take weeks.",
@@ -3356,7 +4214,7 @@
    "captions": false
   },
   {
-   "text": "But we only have twenty four hours. And there's another thing ticking.",
+   "text": "But we only have twenty four hours.",
    "v": {
     "img": "img/ticking.jpg",
     "focus": [
@@ -3383,13 +4241,33 @@
     {
      "name": "tick",
      "at": 0.8
-    },
+    }
+   ],
+   "in": "blur"
+  },
+  {
+   "text": "And there's another thing ticking.",
+   "v": {
+    "img": "img/ticking.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "sfx": [
     {
      "name": "tick",
      "at": "@ticking"
     }
    ],
-   "in": "blur"
+   "in": "cut"
   },
   {
    "text": "Remember that Earth is flying through space in a straight line.",
@@ -3440,7 +4318,7 @@
    "in": "cut"
   },
   {
-   "text": "If the Sun comes back, will we still be in the right place?",
+   "text": "If the Sun comes back,",
    "v": {
     "img": "img/earth-drift.jpg",
     "focus": [
@@ -3454,6 +4332,24 @@
      0.45
     ],
     "to_zoom": 1.9
+   },
+   "in": "cut"
+  },
+  {
+   "text": "will we still be in the right place?",
+   "v": {
+    "img": "img/earth-drift.jpg",
+    "focus": [
+     0.72,
+     0.45
+    ],
+    "zoom": 2.1,
+    "drift": 0,
+    "to": [
+     0.72,
+     0.45
+    ],
+    "to_zoom": 2.35
    },
    "in": "cut"
   },
@@ -3599,7 +4495,7 @@
    ]
   },
   {
-   "text": "So humanity waits, in the dark, for eight of the longest minutes in history.",
+   "text": "So humanity waits, in the dark,",
    "v": {
     "img": "img/crowd-up.jpg",
     "focus": [
@@ -3618,11 +4514,39 @@
    "in": "cut"
   },
   {
-   "text": "Telescopes all over the world are pointed at the same empty spot in the sky.",
+   "text": "for eight of the longest minutes in history.",
+   "v": {
+    "img": "img/crowd-up.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Telescopes all over the world are pointed",
    "v": {
     "video": "stock/telescope.mp4",
     "start": 1.0,
     "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "at the same empty spot in the sky.",
+   "v": {
+    "video": "stock/telescope.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
     "drift": 0.06
    },
    "in": "cut"
@@ -3660,7 +4584,7 @@
    ]
   },
   {
-   "text": "Then, on the side of the planet facing the Sun, the sky turns blue.",
+   "text": "Then, on the side of the planet facing the Sun,",
    "v": {
     "video": "stock/sunrise.mp4",
     "start": 1.0,
@@ -3674,13 +4598,26 @@
     {
      "name": "whoosh",
      "gain": 0.55
-    },
+    }
+   ]
+  },
+  {
+   "text": "the sky turns blue.",
+   "v": {
+    "video": "stock/sunrise.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "warm",
+   "sfx": [
     {
      "name": "boom",
      "at": "@blue",
      "gain": 0.5
     }
-   ]
+   ],
+   "in": "cut"
   },
   {
    "text": "Not with a slow sunrise. All at once.",
@@ -3723,7 +4660,7 @@
    ]
   },
   {
-   "text": "They stand in the streets with their faces turned up to the light.",
+   "text": "They stand in the streets with",
    "v": {
     "img": "img/faces-light.jpg",
     "focus": [
@@ -3737,6 +4674,24 @@
      0.5
     ],
     "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "their faces turned up to the light.",
+   "v": {
+    "img": "img/faces-light.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
    },
    "in": "cut"
   },
@@ -3833,7 +4788,7 @@
    "captions": false
   },
   {
-   "text": "Our year might change by a tiny amount. Most people would never notice.",
+   "text": "Our year might change by a tiny amount.",
    "v": {
     "img": "img/calendar.jpg",
     "focus": [
@@ -3855,6 +4810,24 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "Most people would never notice.",
+   "v": {
+    "img": "img/calendar.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
   },
   {
    "text": "Plants switch photosynthesis back on.",
@@ -3919,7 +4892,7 @@
    "captions": false
   },
   {
-   "text": "And on the night side of the planet, people stare at the horizon,",
+   "text": "And on the night side of the planet,",
    "v": {
     "img": "img/horizon-wait.jpg",
     "focus": [
@@ -3943,6 +4916,24 @@
    ]
   },
   {
+   "text": "people stare at the horizon,",
+   "v": {
+    "img": "img/horizon-wait.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
    "text": "waiting for a sunrise that's coming for real this time.",
    "v": {
     "video": "stock/sunrise.mp4",
@@ -3959,7 +4950,7 @@
    ]
   },
   {
-   "text": "In one day, the Sun's disappearance would have caused chaos, fear and a lot of cold.",
+   "text": "In one day, the Sun's disappearance would have caused chaos,",
    "v": {
     "img": "img/collage.jpg",
     "focus": [
@@ -3981,6 +4972,24 @@
      "gain": 0.55
     }
    ]
+  },
+  {
+   "text": "fear and a lot of cold.",
+   "v": {
+    "img": "img/collage.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
   },
   {
    "text": "But we would survive it.",
@@ -4027,7 +5036,7 @@
    ]
   },
   {
-   "text": "And scientists would spend the rest of their lives trying to explain where the Sun went for twenty four hours.",
+   "text": "And scientists would spend the rest of their lives trying",
    "v": {
     "img": "img/scientist-board.jpg",
     "focus": [
@@ -4045,7 +5054,25 @@
    "in": "cut"
   },
   {
-   "text": "Because the scariest thing about a day without the Sun isn't the dark.",
+   "text": "to explain where the Sun went for twenty four hours.",
+   "v": {
+    "img": "img/scientist-board.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Because the scariest thing about a",
    "v": {
     "img": "img/long-night.jpg",
     "focus": [
@@ -4069,7 +5096,25 @@
    ]
   },
   {
-   "text": "It's realising how completely we depend on a star that's one hundred and fifty million kilometres away.",
+   "text": "day without the Sun isn't the dark.",
+   "v": {
+    "img": "img/long-night.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's realising how completely we depend on a",
    "v": {
     "img": "img/sun-earth-scale.jpg",
     "focus": [
@@ -4109,6 +5154,24 @@
    ]
   },
   {
+   "text": "star that's one hundred and fifty million kilometres away.",
+   "v": {
+    "img": "img/sun-earth-scale.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
    "text": "Eight minutes and twenty seconds.",
    "v": {
     "mg": "kinetic",
@@ -4137,7 +5200,7 @@
    "captions": false
   },
   {
-   "text": "That's how far we are from losing everything, at every moment of every day.",
+   "text": "That's how far we are from losing everything,",
    "v": {
     "img": "img/earth-day.jpg",
     "focus": [
@@ -4155,11 +5218,39 @@
    "in": "cut"
   },
   {
-   "text": "So next time you step outside into the sunshine, look up for just a second.",
+   "text": "at every moment of every day.",
+   "v": {
+    "img": "img/earth-day.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So next time you step outside into the sunshine,",
    "v": {
     "video": "stock/sunny-sky.mp4",
     "start": 24.0,
     "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "look up for just a second.",
+   "v": {
+    "video": "stock/sunny-sky.mp4",
+    "start": 27.0,
+    "zoom": 1.3,
     "drift": 0.06
    },
    "in": "cut"
