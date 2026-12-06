@@ -308,33 +308,6 @@
     ],
     "to_zoom": 1.4
    },
-   "overlays": [
-    {
-     "mg": "kinetic",
-     "lines": [
-      [
-       "100×",
-       [
-        255,
-        122,
-        26
-       ]
-      ],
-      [
-       "WIDER THAN EARTH",
-       "white"
-      ]
-     ],
-     "times": [
-      "@hundred",
-      "@wider"
-     ],
-     "size": 120,
-     "dy": -60,
-     "at": 0.0
-    }
-   ],
-   "captions": false,
    "in": "cut"
   },
   {
@@ -1080,11 +1053,8 @@
     "to_zoom": 1.5
    },
    "in": "cut",
-   "fx": [
-    {
-     "name": "light_off",
-     "at": 0.0
-    }
+   "shake": [
+    0.0
    ],
    "sfx": [
     {
@@ -1220,8 +1190,8 @@
      "text": "12:08 PM",
      "at": 0.0,
      "pos": [
-      0.04,
-      0.08
+      0.7,
+      0.13
      ]
     }
    ],
@@ -1394,12 +1364,6 @@
     ],
     "to_zoom": 1.8
    },
-   "fx": [
-    {
-     "name": "light_off",
-     "at": "@dark"
-    }
-   ],
    "sfx": [
     {
      "name": "switch",
@@ -1533,7 +1497,8 @@
     "drift": 0.0,
     "grade": false
    },
-   "in": "cut"
+   "in": "cut",
+   "captions": false
   },
   {
    "text": "It flies off in a straight line, at around thirty kilometres every second.",
@@ -1545,14 +1510,15 @@
     "grade": false
    },
    "in": "cut",
+   "captions": false,
    "overlays": [
     {
      "mg": "tag",
      "text": "30 KM / SECOND",
      "at": 0.0,
      "pos": [
-      0.04,
-      0.08
+      0.7,
+      0.13
      ]
     }
    ],
@@ -1587,19 +1553,10 @@
       [
        "LONDON → NEW YORK",
        "white"
-      ],
-      [
-       "~3 MINUTES",
-       [
-        255,
-        122,
-        26
-       ]
       ]
      ],
      "times": [
-      "@London",
-      "@three"
+      "@London"
      ],
      "size": 110,
      "dy": -60,
@@ -1637,10 +1594,6 @@
      "mg": "kinetic",
      "lines": [
       [
-       "LONDON → NEW YORK",
-       "white"
-      ],
-      [
        "~3 MINUTES",
        [
         255,
@@ -1650,7 +1603,6 @@
       ]
      ],
      "times": [
-      "@London",
       "@three"
      ],
      "size": 110,
@@ -1843,8 +1795,8 @@
      "text": "● LIVE",
      "at": 0.0,
      "pos": [
-      0.04,
-      0.08
+      0.7,
+      0.13
      ]
     }
    ],
@@ -2020,8 +1972,8 @@
      "text": "1:08 PM",
      "at": 0.0,
      "pos": [
-      0.04,
-      0.08
+      0.7,
+      0.13
      ]
     }
    ],
@@ -2315,12 +2267,7 @@
     "to_zoom": 1.7
    },
    "in": "cut",
-   "fx": [
-    {
-     "name": "light_off",
-     "at": "@out"
-    }
-   ]
+   "music_fx": "muffle"
   },
   {
    "text": "Up in orbit,",
@@ -2935,8 +2882,8 @@
      "text": "MELATONIN ↑",
      "at": 0.0,
      "pos": [
-      0.04,
-      0.08
+      0.7,
+      0.13
      ]
     }
    ],
@@ -3131,33 +3078,6 @@
     ],
     "to_zoom": 1.35
    },
-   "overlays": [
-    {
-     "mg": "kinetic",
-     "lines": [
-      [
-       "CO₂ + WATER",
-       "white"
-      ],
-      [
-       "× NO LIGHT",
-       [
-        255,
-        122,
-        26
-       ]
-      ]
-     ],
-     "times": [
-      "@carbon",
-      "@sugar"
-     ],
-     "size": 100,
-     "dy": -60,
-     "at": 0.0
-    }
-   ],
-   "captions": false,
    "in": "cut"
   },
   {
@@ -3325,8 +3245,8 @@
      "text": "THE BIGGEST MIGRATION ON EARTH",
      "at": 0.0,
      "pos": [
-      0.04,
-      0.08
+      0.7,
+      0.13
      ]
     }
    ],
@@ -4604,20 +4524,19 @@
   {
    "text": "the sky turns blue.",
    "v": {
-    "video": "stock/sunrise.mp4",
-    "start": 4.0,
-    "zoom": 1.25,
+    "video": "stock/sunny-sky.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
     "drift": 0.06
    },
-   "grade": "warm",
+   "in": "cut",
    "sfx": [
     {
      "name": "boom",
      "at": "@blue",
      "gain": 0.5
     }
-   ],
-   "in": "cut"
+   ]
   },
   {
    "text": "Not with a slow sunrise. All at once.",
@@ -4682,13 +4601,13 @@
    "v": {
     "img": "img/faces-light.jpg",
     "focus": [
-     0.38,
+     0.62,
      0.5
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.38,
+     0.62,
      0.5
     ],
     "to_zoom": 1.75
@@ -4769,8 +4688,8 @@
       "@nine",
       "@long"
      ],
-     "size": 100,
-     "dy": 330,
+     "size": 64,
+     "dy": 395,
      "at": 0.0
     }
    ]
@@ -4816,13 +4735,13 @@
    "v": {
     "img": "img/calendar.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.5
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.5
     ],
     "to_zoom": 1.75
@@ -4920,13 +4839,13 @@
    "v": {
     "img": "img/horizon-wait.jpg",
     "focus": [
-     0.38,
+     0.62,
      0.5
     ],
     "zoom": 1.45,
     "drift": 0,
     "to": [
-     0.38,
+     0.62,
      0.5
     ],
     "to_zoom": 1.7
@@ -4978,13 +4897,13 @@
    "v": {
     "img": "img/collage.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.5
     ],
     "zoom": 1.7,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.5
     ],
     "to_zoom": 1.95
@@ -5058,13 +4977,13 @@
    "v": {
     "img": "img/scientist-board.jpg",
     "focus": [
-     0.38,
+     0.62,
      0.5
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.38,
+     0.62,
      0.5
     ],
     "to_zoom": 1.75
@@ -5100,13 +5019,13 @@
    "v": {
     "img": "img/long-night.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.5
     ],
     "zoom": 1.7,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.5
     ],
     "to_zoom": 1.95
@@ -5135,8 +5054,8 @@
      "text": "150,000,000 KM",
      "at": 0.0,
      "pos": [
-      0.04,
-      0.08
+      0.7,
+      0.13
      ]
     }
    ],
@@ -5158,13 +5077,13 @@
    "v": {
     "img": "img/sun-earth-scale.jpg",
     "focus": [
-     0.38,
+     0.62,
      0.5
     ],
     "zoom": 1.7,
     "drift": 0,
     "to": [
-     0.38,
+     0.62,
      0.5
     ],
     "to_zoom": 1.95
@@ -5222,13 +5141,13 @@
    "v": {
     "img": "img/earth-day.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.5
     ],
     "zoom": 1.9,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.5
     ],
     "to_zoom": 2.15

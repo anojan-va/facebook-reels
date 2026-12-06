@@ -693,7 +693,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"warm": (1.06, 1.0, 0.9, 0), "cold": (0.86, 0.97, 1.12, -4), "night": (0.72, 0.82, 1.05, -14), "none": (1, 1, 1, 0)}
+GRADES = {"warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1048,7 +1048,8 @@ def main():
             # look: vignette + grain (+ optional colour grade)
             f32 = fr.astype(np.float32) * vig + grain[n % 6]
             g = GRADES.get(grade_of[si] or "none", GRADES["none"])
-            if g != GRADES["none"]:
+            is_mg = "mg" in shots[si]["v"] or str(shots[si]["v"].get("video", "")).startswith("motion/")
+            if g != GRADES["none"] and not is_mg:   # grade footage only, never cards / text
                 f32 = f32 * np.array(g[:3], np.float32) + g[3]
             # fade out
             if spec.get("fade_out") and T > total - spec["fade_out"]:

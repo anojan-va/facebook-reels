@@ -52,7 +52,7 @@ ORANGE = [255, 122, 26]
 
 
 def TAG(text, at=0.0):
-    return {"mg": "tag", "text": text, "at": at, "pos": [0.04, 0.08]}
+    return {"mg": "tag", "text": text, "at": at, "pos": [0.70, 0.13]}
 
 
 # name: (file, first start, volume that levels it to ~ -15 LUFS)
@@ -109,7 +109,7 @@ CH2 = [
     ("Plus eight minutes and twenty seconds.", HF("c1"), {"chapter": True, "music": "tense", "hud": "T+ 00:08:20", "grade": "cold"}),
     ("The last sunlight reaches Earth.", I("last-light", (.5, .5), 1.0, tz=1.25), {}),
     ("And on the daytime side of the planet, the sky goes black.", I("earth-split", (.5, .5), 1.0, tz=1.3), {}),
-    ("Instantly.", I("city-black", (.5, .5), 1.3, tz=1.5), {"in": "cut", "fx": [{"name": "light_off", "at": 0.0}], "sfx": [{"name": "bass", "at": 0.0}], "grade": "night"}),
+    ("Instantly.", I("city-black", (.5, .5), 1.3, tz=1.5), {"in": "cut", "shake": [0.0], "sfx": [{"name": "bass", "at": 0.0}], "grade": "night"}),
     ("Not a sunset. There's no orange glow, no slow fade.", V("sunny-sky", 12.0, 1.2), {"in": "glitch"}),
     ("It's like someone flicked a switch on half the world.", I("switch", (.5, .5), 1.4, tz=1.8), {"sfx": [{"name": "switch", "at": "@flicked"}], "shake": ["@switch"]}),
     ("Billions of people look up at the same moment.", I("crowd-up", (.5, .5), 1.1, tz=1.4), {}),
@@ -121,13 +121,13 @@ CH2 = [
     ("And something else is missing. The Moon.", V("moon", 1.0, 1.15), {"in": "iris", "music_fx": "muffle"}),
     ("The Moon doesn't make its own light. It only reflects the Sun.", I("moon-lit", (.5, .5), 1.0, tz=1.3), {}),
     ("So about a second after the sunlight stops arriving, the Moon goes dark too.", I("moon-dark", (.5, .5), 1.0, tz=1.35),
-     {"fx": [{"name": "light_off", "at": "@dark"}], "sfx": [{"name": "switch", "at": "@dark"}]}),
+     {"sfx": [{"name": "switch", "at": "@dark"}]}),
     ("It's still there, but you can't see it anymore.", I("moon-dark", (.5, .5), 1.6, tz=1.9), {"in": "cut"}),
     ("At the very same moment, Earth feels something it has never felt before.", I("earth-drift", (.5, .5), 1.0, tz=1.3), {"in": "leak", "sfx": [{"name": "riser", "at": 0.5, "gain": 0.5}]}),
     ("Gravity also travels at the speed of light.", K("GRAVITY TRAVELS AT", ("THE SPEED OF LIGHT", "orange"), times=[0.0, "@speed"], size=120), {"sfx": [{"name": "bass", "at": "@speed"}]}),
     ("So the Sun's pull disappears at exactly the same time as its light.", HF("orbit1"), {"in": "iris", "captions": False}),
-    ("And without that pull, Earth stops curving around in its orbit.", HF("orbit1", 1.2), {"in": "cut"}),
-    ("It flies off in a straight line, at around thirty kilometres every second.", HF("orbit1", 3.0), {"in": "cut",
+    ("And without that pull, Earth stops curving around in its orbit.", HF("orbit1", 1.2), {"in": "cut", "captions": False}),
+    ("It flies off in a straight line, at around thirty kilometres every second.", HF("orbit1", 3.0), {"in": "cut", "captions": False,
      "overlays": [TAG("30 KM / SECOND")]}),
     ("That's fast enough to go from London to New York in about three minutes.", I("london-ny", (.5, .5), 1.0, to=(.7, .5), tz=1.3),
      {"overlays": [KO("LONDON → NEW YORK", ("~3 MINUTES", "orange"), times=["@London", "@three"], size=110)], "captions": False, "sfx": [{"name": "whoosh2", "at": "@London"}]}),
@@ -160,7 +160,7 @@ CH3 = [
     ("because the last sunlight it reflected is still travelling back to us.", I("jupiter", (.5, .5), 1.0, tz=1.3), {}),
     ("Saturn hangs on for more than an hour.", I("saturn", (.5, .5), 1.0, tz=1.3), {}),
     ("For a little while, the sky is a slow motion goodbye.", V("milkyway", 8.0, 1.2), {"in": "blur"}),
-    ("Then those lights go out too.", I("saturn", (.5, .5), 1.5, tz=1.7), {"in": "cut", "fx": [{"name": "light_off", "at": "@out"}]}),
+    ("Then those lights go out too.", I("saturn", (.5, .5), 1.5, tz=1.7), {"in": "cut", "music_fx": "muffle"}),
     ("Up in orbit, the International Space Station keeps flying around the Earth.", V("iss", 1.0, 1.1), {"in": "slide", "music": "tense"}),
     ("For now, it runs on its batteries, like it does every time it passes through Earth's shadow.", I("iss-dark", (.5, .5), 1.0, tz=1.3),
      {"overlays": [RM("iss", "@batteries-0.2")], "captions": False}),
@@ -259,15 +259,15 @@ CH6 = [
     ("So humanity waits, in the dark, for eight of the longest minutes in history.", I("crowd-up", (.5, .5), 1.2, tz=1.5), {"hud": "T+ 24:04:00"}),
     ("Telescopes all over the world are pointed at the same empty spot in the sky.", V("telescope", 1.0, 1.15), {}),
     ("Every clock is counting down.", I("ticking", (.5, .5), 1.5, tz=1.8), {"in": "cut", "sfx": [{"name": "tick", "at": 0.1}, {"name": "tick", "at": 0.5}, {"name": "tick", "at": 0.9}]}),
-    ("Then, on the side of the planet facing the Sun, the sky turns blue.", V("sunrise", 1.0, 1.1), {"in": "flash", "music": "warm", "hud": "T+ 24:08:20 · SUN: ON", "grade": "warm",
-     "sfx": [{"name": "boom", "at": "@blue", "gain": 0.5}]}),
+    ("Then, on the side of the planet facing the Sun,", V("sunrise", 1.0, 1.1), {"in": "flash", "music": "warm", "hud": "T+ 24:08:20 · SUN: ON", "grade": "warm"}),
+    ("the sky turns blue.", V("sunny-sky", 3.0, 1.1), {"in": "cut", "sfx": [{"name": "boom", "at": "@blue", "gain": 0.5}]}),
     ("Not with a slow sunrise. All at once.", V("sunny-sky", 18.0, 1.15), {"in": "leak"}),
     ("People cry. They cheer.", I("cheer", (.5, .5), 1.15, tz=1.45), {}),
     ("They stand in the streets with their faces turned up to the light.", I("faces-light", (.5, .5), 1.0, tz=1.3), {}),
     ("And the Earth? Here's the good news.", I("earth-day", (.5, .5), 1.0, tz=1.2), {}),
     ("In twenty four hours, Earth drifted around two and a half million kilometres along a straight line.", HF("orbit3"), {"in": "iris", "captions": False}),
     ("That sounds huge. But our orbit is about nine hundred and forty million kilometres long.", HF("orbit3", 1.5), {"in": "cut", "captions": False,
-     "overlays": [KO(("940,000,000 KM", "orange"), "ONE ORBIT", times=["@nine", "@long"], size=100, dy=330)]}),
+     "overlays": [KO(("940,000,000 KM", "orange"), "ONE ORBIT", times=["@nine", "@long"], size=64, dy=395)]}),
     ("So when the Sun's gravity grabs us again, Earth simply settles into a slightly different orbit.", HF("orbit3", 2.5), {"in": "cut", "captions": False}),
     ("Our year might change by a tiny amount. Most people would never notice.", I("calendar", (.5, .5), 1.0, tz=1.3), {}),
     ("Plants switch photosynthesis back on.", V("leaves", 8.0, 1.15), {}),
@@ -361,8 +361,21 @@ def split_long(shots, min_words=11):
                 ea[k] = eb[k] = val
             else:
                 ea[k] = val
-        if "overlays" in ea and "overlays" not in eb and any(o.get("mg") == "kinetic" for o in ea["overlays"]):
-            eb["overlays"] = ea["overlays"]   # kinetic word stacks span the whole line: keep them on both halves
+        # kinetic word stacks: each half keeps only the lines whose cue word is spoken in it
+        kin = [o for o in ea.get("overlays", []) if o.get("mg") == "kinetic"]
+        if kin:
+            ea["overlays"] = [o for o in ea["overlays"] if o.get("mg") != "kinetic"]
+            awords = [re.sub(r"[^a-z0-9']", "", w.lower()) for w in ws[:cut]]
+            for o in kin:
+                for tgt, wl in ((ea, awords), (eb, bwords)):
+                    keep = [(ln, t) for ln, t in zip(o["lines"], o["times"])
+                            if _ref_word(t) and any(x.startswith(_ref_word(t).lower()) for x in wl)]
+                    if keep:
+                        tgt.setdefault("overlays", []).append({**o, "lines": [k[0] for k in keep], "times": [k[1] for k in keep]})
+            for tgt in (ea, eb):
+                if not tgt.get("overlays"):
+                    tgt.pop("overlays", None)
+                    tgt.pop("captions", None)
         flip += 1
         if kind(v) == "img":
             f = v.get("to") or v.get("focus", [.5, .5])
