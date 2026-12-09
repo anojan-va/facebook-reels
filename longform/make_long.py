@@ -1043,13 +1043,57 @@ def mg_ecg(fr, t, d, p, ctx):
     blit(fr, text_layer(f"{int(bpm)}", ANTON, 230, col, glow=12), W / 2, H * 0.2)
     blit(fr, text_layer(p.get("label", "BEATS PER MINUTE"), INTER_SB, 44, (180, 180, 190), track=12), W / 2, H * 0.8, alpha=min(1, t / 0.3))
 
+
+def mg_qcard(fr, t, d, p, ctx):
+    """Question card for self-test videos: a big yellow number on the left, the test name and the question on the right;
+    p.num, p.title, p.question (short, wraps)."""
+    fr[:] = (12, 11, 15)
+    k = ease_back(t / 0.45)
+    cx = W * 0.27
+    rect(fr, W * 0.5 - 3, H * 0.22, W * 0.5 + 3, H * 0.78, (60, 56, 70), min(1, t / 0.3))
+    blit(fr, text_layer("QUESTION", INTER_SB, 38, (170, 168, 185), track=14), cx, H * 0.30, alpha=min(1, t / 0.25))
+    blit(fr, text_layer(str(p["num"]), ANTON, 420, YELLOW, glow=18), cx, H * 0.52, scale=min(k, 1.0) * (1 + 0.04 * math.sin(t * 2)), alpha=min(1, t / 0.2))
+    tx = W * 0.56
+    blit(fr, text_layer(p["title"].upper(), ANTON, 96, WHITE, track=4), tx, H * 0.36, anchor="l", alpha=min(1, max(0, (t - 0.2) / 0.3)))
+    words, lines, cur = p.get("question", "").split(), [], ""
+    for w in words:
+        if len(cur) + len(w) > 26:
+            lines.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    if cur:
+        lines.append(cur)
+    for i, ln in enumerate(lines):
+        blit(fr, text_layer(ln, INTER_SB, 44, (205, 203, 215)), tx, H * 0.50 + i * 62, anchor="l", alpha=min(1, max(0, (t - 0.5 - i * 0.15) / 0.3)))
+
+
+def mg_lean(fr, t, d, p, ctx):
+    """A slider between two ends; the marker slides to p.pos (-1 = left end, +1 = right end) at p.at; p.left, p.right, p.label."""
+    fr[:] = (12, 11, 15)
+    bx0, bx1, by = W * 0.16, W * 0.84, H * 0.5
+    t0 = ctx.at(p.get("at", 0.5))
+    k = ease_out((t - t0) / 0.9)
+    pos = p.get("pos", 0.0) * k
+    rect(fr, bx0, by - 8, bx1, by + 8, (50, 48, 60), 1.0)
+    cxm = (bx0 + bx1) / 2
+    rect(fr, cxm - 3, by - 40, cxm + 3, by + 40, (90, 88, 105), 1.0)
+    mx = cxm + pos * (bx1 - bx0) / 2
+    cv2.circle(fr, (int(mx), int(by)), 34, YELLOW, -1, cv2.LINE_AA)
+    cv2.circle(fr, (int(mx), int(by)), 48, YELLOW, 4, cv2.LINE_AA)
+    lt = text_layer(p["left"].upper(), ANTON, 84, WHITE if pos < -0.15 else (110, 108, 125), track=4)
+    rt = text_layer(p["right"].upper(), ANTON, 84, WHITE if pos > 0.15 else (110, 108, 125), track=4)
+    blit(fr, lt, bx0 + lt.shape[1] / 2, by - 150)
+    blit(fr, rt, bx1 - rt.shape[1] / 2, by - 150)
+    if p.get("label"):
+        blit(fr, text_layer(p["label"], INTER_SB, 46, (190, 188, 205), track=8), W / 2, H * 0.74, alpha=min(1, max(0, (t - t0) / 0.4)))
+
 MG = {"kinetic": mg_kinetic, "title": mg_title, "year": mg_year, "grid": mg_grid, "bars": mg_bars,
       "list": mg_list, "chapter": mg_chapter, "versus": mg_versus, "recap": mg_recap,
       "chat": mg_chat, "marker": mg_marker, "quote": mg_quote, "reason": mg_reason, "checklist": mg_checklist,
       "curve": mg_curve, "lesson": mg_lesson, "polaroid": mg_polaroid, "loop": mg_loop, "receipt": mg_receipt, "timer": mg_timer,
       "stamps": mg_stamps, "gauge": mg_gauge, "sticky": mg_sticky,
       "tabs": mg_tabs, "countdown": mg_countdown, "battery": mg_battery, "rooms": mg_rooms, "wave": mg_wave,
-      "brain": mg_brain, "calendar": mg_calendar, "ecg": mg_ecg}
+      "brain": mg_brain, "calendar": mg_calendar, "ecg": mg_ecg, "qcard": mg_qcard, "lean": mg_lean}
 OV = {"notify": ov_notify, "lower_third": ov_lower_third, "scan": ov_scan, "tag": ov_tag, "title": ov_title, "kinetic": mg_kinetic}
 
 
@@ -1092,6 +1136,7 @@ def warp(im, fx, fy, z, rot=0.0, shake=(0, 0)):
 
 
 GRADES = {   # stock-footage looks, picked per video with "style": {"grade": ...}
+    "amber": "eq=saturation=0.62:contrast=1.07:brightness=-0.01:gamma=0.98,colorbalance=rs=0.09:gs=0.04:bs=-0.09:rm=0.05:gm=0.01:bm=-0.05:rh=0.07:gh=0.03:bh=-0.05,curves=all='0/0.05 0.5/0.5 1/0.93'",
     "dusk": "eq=saturation=0.5:contrast=1.08:brightness=-0.02:gamma=0.98,colorbalance=rs=0.05:gs=-0.05:bs=0.12:rm=0.04:bm=0.05:rh=0.07:gh=-0.01:bh=0.03,curves=all='0/0.05 0.5/0.47 1/0.94'",
     "teal": "eq=saturation=0.7:contrast=1.1:brightness=-0.02:gamma=0.97,colorbalance=rs=-0.1:gs=0.02:bs=0.1:rh=0.08:gh=0.02:bh=-0.08,curves=all='0/0.03 0.5/0.48 1/0.95'",
     "cool": "eq=saturation=0.62:contrast=1.12:brightness=-0.035:gamma=0.95,colorbalance=rs=-0.04:bs=0.05:rh=0.03:gh=0.01",

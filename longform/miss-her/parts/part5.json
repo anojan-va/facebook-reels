@@ -1,0 +1,331 @@
+{
+ "out": "../../output/miss-her/part5.mp4",
+ "audio": "p5.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  },
+  {
+   "shot": 12,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "amber",
+  "captions": "pill",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "So let's read the results.",
+   "v": {
+    "img": "../img/m-tally.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   }
+  },
+  {
+   "text": "Count how many answers leaned toward her, and how many toward the relationship.",
+   "v": {
+    "mg": "lean",
+    "left": "Her",
+    "right": "The relationship",
+    "pos": 0.0,
+    "label": "COUNT THE LEANS",
+    "at": 0.3
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If most leaned toward her, you're probably missing the actual person.",
+   "v": {
+    "mg": "lean",
+    "left": "Her",
+    "right": "The relationship",
+    "pos": -0.85,
+    "label": "MOSTLY HER",
+    "at": 0.3
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "That's a real loss, and it deserves time.",
+   "v": {
+    "img": "../img/m-grief-space.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Missing her doesn't mean the relationship should resume.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "MISSING HER",
+      "white"
+     ],
+     [
+      "ISN'T A REASON TO GO BACK.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@resume"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It means you're grieving someone who mattered, and that grief needs space, and probably a few people to share it with.",
+   "v": {
+    "video": "../stock/friends-dinner-table-6.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "If most leaned toward the relationship, you're mostly missing what a relationship gives you: company, routine, being known, a place in the world.",
+   "v": {
+    "mg": "lean",
+    "left": "Her",
+    "right": "The relationship",
+    "pos": 0.85,
+    "label": "MOSTLY THE RELATIONSHIP",
+    "at": 0.3
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "That's also real, but it points to a different kind of work.",
+   "v": {
+    "img": "../img/m-empty-sofa.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "You can build more of those things into your life without her, and they will help.",
+   "v": {
+    "video": "../stock/men-laughing-friends-3.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And if it's mixed, which is the most common result, you're missing both.",
+   "v": {
+    "mg": "lean",
+    "left": "Her",
+    "right": "The relationship",
+    "pos": 0.0,
+    "label": "MIXED: THE MOST COMMON RESULT",
+    "at": 0.3
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "That's normal. It also means you can't solve it with one move.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NORMAL.",
+      "white"
+     ],
+     [
+      "NO SINGLE MOVE FIXES IT.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@move"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Getting her back wouldn't fix the loneliness, and a new relationship wouldn't fix the missing person.",
+   "v": {
+    "mg": "versus",
+    "left": [
+     "HER BACK",
+     "NOT THE LONELINESS"
+    ],
+    "right": [
+     "NEW PARTNER",
+     "NOT THE MISSING"
+    ],
+    "at": "@new",
+    "left_at": 0.0
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Now go back to the message from the start.",
+   "v": {
+    "img": "../img/m-phone-message.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "pause_before": 0.25,
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The first two seconds, when you imagined she was gone for good.",
+   "v": {
+    "img": "../img/m-two-seconds.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "If it was a drop, grief for her is probably real.",
+   "v": {
+    "img": "../img/m-chest-drop.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "If it was a strange relief, or numbness, that's worth noticing too.",
+   "v": {
+    "img": "../img/m-sunrise-calm.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Neither is a verdict. It's information.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NEITHER IS A VERDICT.",
+      "white"
+     ],
+     [
+      "IT'S INFORMATION.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@information"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

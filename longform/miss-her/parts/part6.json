@@ -1,0 +1,267 @@
+{
+ "out": "../../output/miss-her/part6.mp4",
+ "audio": "p6.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "amber",
+  "captions": "pill",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "Here's what to do with the information.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT TO DO",
+      "white"
+     ],
+     [
+      "WITH IT.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@information"
+    ]
+   },
+   "captions": false
+  },
+  {
+   "text": "If you're mostly missing her. Give the grief a place.",
+   "v": {
+    "img": "../img/m-grief-space.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Write her a letter you won't send, with what you miss, and what you wish had been different.",
+   "v": {
+    "img": "../img/m-write-letter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Keep a short list of the hard moments too, so memory stays honest.",
+   "v": {
+    "img": "../img/m-tally.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And be careful with contact. Every message reopens the wound before it has a chance to close.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "EVERY MESSAGE",
+      "white"
+     ],
+     [
+      "REOPENS THE WOUND.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@reopens"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If you're mostly missing the relationship. Rebuild the pieces one by one.",
+   "v": {
+    "img": "../img/m-rebuild-routine.jpg",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Company: set a standing weekly plan with a friend. Routine: fill the evening slot where she used to be. Someone to tell things to: pick one person and make it a habit, a call on the same evening each week. Identity: do one thing this month that belongs only to you.",
+   "v": {
+    "mg": "checklist",
+    "title": "REBUILD THE PIECES",
+    "items": [
+     "COMPANY: A WEEKLY PLAN",
+     "ROUTINE: FILL THE EVENING SLOT",
+     "SOMEONE TO TELL: A WEEKLY CALL",
+     "IDENTITY: ONE THING FOR YOU"
+    ],
+    "times": [
+     "@Company",
+     "@Routine",
+     "@tell",
+     "@Identity"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If it's mixed, do both, but start with the practical side,",
+   "v": {
+    "img": "../img/m-friend-call.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "because the routine and the company help the mind be steadier while the grief runs its course.",
+   "v": {
+    "video": "../stock/friends-dinner-table-1.mp4",
+    "start": 3.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "If you were unhappy before it ended, write down why. Be specific.",
+   "v": {
+    "img": "../img/m-write-letter.jpg",
+    "focus": [
+     0.55,
+     0.55
+    ],
+    "zoom": 1.5
+   },
+   "in": "spin",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Keep the note somewhere you can read it on the bad nights.",
+   "v": {
+    "img": "../img/m-goodnight-text.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And whichever way it falls, don't make big decisions on the loudest day.",
+   "v": {
+    "img": "../img/m-pause-decision.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Wait for a quieter one.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WAIT FOR A",
+      "white"
+     ],
+     [
+      "QUIETER ONE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@quieter"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

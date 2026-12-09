@@ -1,0 +1,512 @@
+{
+ "out": "../../output/miss-her/part2.mp4",
+ "audio": "p2.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/unforgiven.mp3",
+   "start": 90.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "amber",
+  "captions": "pill",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "A quick word before the questions.",
+   "v": {
+    "img": "../img/m-pause-decision.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   }
+  },
+  {
+   "text": "This isn't a diagnosis, and there are no wrong answers.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT A DIAGNOSIS.",
+      "white"
+     ],
+     [
+      "NO WRONG ANSWERS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@wrong"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It's a way of looking at your own feelings a bit more sharply.",
+   "v": {
+    "img": "../img/m-mirror.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Keep a rough tally as we go: does each answer lean toward her, or toward being in a relationship?",
+   "v": {
+    "mg": "lean",
+    "left": "Her",
+    "right": "The relationship",
+    "pos": 0.0,
+    "label": "KEEP A ROUGH TALLY",
+    "at": 0.2
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Question one. The ordinary Tuesday test.",
+   "v": {
+    "mg": "qcard",
+    "num": 1,
+    "title": "The ordinary Tuesday test",
+    "question": "What do you miss on an ordinary Tuesday evening?"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Think of a completely ordinary Tuesday evening.",
+   "v": {
+    "img": "../img/m-tuesday-dinner.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "What exactly do you miss?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT EXACTLY",
+      "white"
+     ],
+     [
+      "DO YOU MISS?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@miss"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Is it things only she did, her particular laugh, the way she'd react to a story, a private joke only you two understood?",
+   "v": {
+    "img": "../img/m-laugh-memory.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Or is it things almost anyone could do: someone to eat dinner with, someone to message when you get home, someone to ask how your day was?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SOMEONE TO EAT WITH",
+      "white"
+     ],
+     [
+      "SOMEONE TO MESSAGE",
+      "white"
+     ],
+     [
+      "SOMEONE TO ASK",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@message",
+     "@ask"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If it's mostly the first, lean toward her.",
+   "v": {
+    "mg": "lean",
+    "left": "Her",
+    "right": "The relationship",
+    "pos": -0.85,
+    "label": "LEAN TOWARD HER",
+    "at": 0.4
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "If it's mostly the second, lean toward the relationship.",
+   "v": {
+    "mg": "lean",
+    "left": "Her",
+    "right": "The relationship",
+    "pos": 0.85,
+    "label": "LEAN TOWARD THE RELATIONSHIP",
+    "at": 0.4
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Question two. The stranger test.",
+   "v": {
+    "mg": "qcard",
+    "num": 2,
+    "title": "The stranger test",
+    "question": "If a kind, funny stranger took over her role, would the ache shrink?"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Suppose a kind, funny person walked into your life tomorrow and took over her role.",
+   "v": {
+    "img": "../img/m-stranger.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Same routines, same evenings, same goodnight messages.",
+   "v": {
+    "video": "../stock/friends-dinner-table-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "How much would the ache shrink?",
+   "v": {
+    "img": "../img/m-swap-ache.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "spin",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "If you'd feel a lot better almost immediately, a good part of what you're missing is the role, not the person.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "A GOOD PART IS THE ROLE,",
+     "NOT THE PERSON."
+    ],
+    "mark": [
+     "NOT THE PERSON."
+    ],
+    "times": [
+     0.0,
+     "@person"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If you'd feel that it still wouldn't be her, that's a point for her.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A POINT",
+      "white"
+     ],
+     [
+      "FOR HER.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@her"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Question three. The worst-day test.",
+   "v": {
+    "mg": "qcard",
+    "num": 3,
+    "title": "The worst-day test",
+    "question": "Do you still miss her on her bad days, or only the highlights?"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Remember her on a bad day.",
+   "v": {
+    "img": "../img/m-bad-day.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Maybe a day she was cold, or critical, or distant.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "COLD.",
+      "white"
+     ],
+     [
+      "CRITICAL.",
+      "white"
+     ],
+     [
+      "DISTANT.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@critical",
+     "@distant"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Now ask honestly: do you still miss that version of her?",
+   "v": {
+    "video": "../stock/man-looking-out-window-3.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Or are you really missing the best months, the good days, the highlights?",
+   "v": {
+    "img": "../img/m-highlight-reel.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "spin",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Missing the whole person means you also miss the difficult parts.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE WHOLE PERSON",
+      "white"
+     ],
+     [
+      "MEANS THE HARD PARTS TOO",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@difficult"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Missing only the highlights is often missing a memory.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "MISSING ONLY THE HIGHLIGHTS",
+     "IS OFTEN MISSING A MEMORY."
+    ],
+    "mark": [
+     "IS OFTEN MISSING A MEMORY."
+    ],
+    "times": [
+     0.0,
+     "@memory"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  }
+ ]
+}

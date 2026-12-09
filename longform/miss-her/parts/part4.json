@@ -1,0 +1,447 @@
+{
+ "out": "../../output/miss-her/part4.mp4",
+ "audio": "p4.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "amber",
+  "captions": "pill",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "Question six. The weekday test.",
+   "v": {
+    "mg": "qcard",
+    "num": 6,
+    "title": "The weekday test",
+    "question": "When is the ache loudest? Notice the pattern."
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.6
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "When is the ache loudest?",
+   "v": {
+    "img": "../img/m-sunday-night.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Pay attention to the pattern.",
+   "v": {
+    "video": "../stock/city-night-street-lights-0.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "If it peaks on Sunday evenings, late at night, or on empty weekends, it's likely loneliness and routine.",
+   "v": {
+    "img": "../img/m-sunday-night.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.4
+   },
+   "in": "spin",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "If it spikes when something reminds you of her specifically, a song, a street, a joke, it's probably her.",
+   "v": {
+    "img": "../img/m-reminder-song.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Loneliness is loud at certain hours.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "LONELINESS IS LOUD",
+      "white"
+     ],
+     [
+      "AT CERTAIN HOURS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@certain"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Missing a specific person tends to follow reminders.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "MISSING HER",
+      "white"
+     ],
+     [
+      "FOLLOWS REMINDERS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@follow"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Question seven. The honesty test.",
+   "v": {
+    "mg": "qcard",
+    "num": 7,
+    "title": "The honesty test",
+    "question": "Were you happy in the last three months, or was staying easier?"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Think about the last three months of the relationship.",
+   "v": {
+    "img": "../img/m-three-months.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Not the first year. The last three months.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT THE FIRST YEAR.",
+      "white"
+     ],
+     [
+      "THE LAST THREE MONTHS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@last"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Were you happy? Were you excited to see her?",
+   "v": {
+    "video": "../stock/man-looking-out-window-3.mp4",
+    "start": 2.0,
+    "zoom": 1.08
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Or was staying simply easier than leaving?",
+   "v": {
+    "img": "../img/m-scared-single.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "spin",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "In 2013, Stephanie Spielmann and colleagues published a series of studies showing that people who fear being single are more likely to stay with, and to want back, partners who aren't a good fit for them.",
+   "v": {
+    "video": "../stock/couple-holding-hands-4.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "overlays": [
+    {
+     "mg": "lower_third",
+     "title": "SPIELMANN ET AL. (2013)",
+     "sub": "Fear of being single and staying with a poor fit",
+     "at": "@Stephanie"
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "at": "@Stephanie",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "It isn't weakness. It's the mind trying to avoid something it finds frightening.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT WEAKNESS.",
+      "white"
+     ],
+     [
+      "THE MIND AVOIDING FEAR.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@trying"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If you were unhappy for a while, and the fear of being alone is doing a lot of the talking now, lean toward the relationship.",
+   "v": {
+    "mg": "lean",
+    "left": "Her",
+    "right": "The relationship",
+    "pos": 0.85,
+    "label": "THE FEAR IS DOING THE TALKING",
+    "at": 0.4
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "And question eight. The reunion test.",
+   "v": {
+    "mg": "qcard",
+    "num": 8,
+    "title": "The reunion test",
+    "question": "If everything went back exactly as it was, would you feel relief or dread?"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Picture it. She calls, she says she wants to try again, and everything goes back exactly as it was.",
+   "v": {
+    "img": "../img/m-reunion.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Same arguments, same distance, same patterns.",
+   "v": {
+    "img": "../img/m-bad-day.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Not an improved version. Exactly as it was.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT AN IMPROVED VERSION.",
+      "white"
+     ],
+     [
+      "EXACTLY AS IT WAS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@exactly"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "What do you feel? Relief, or dread? Warmth, or a sinking feeling?",
+   "v": {
+    "img": "../img/m-relief-dread.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Your answer to that one tells you a great deal.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THIS ONE",
+      "white"
+     ],
+     [
+      "TELLS YOU A GREAT DEAL.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@great"
+    ]
+   },
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": "@great",
+     "gain": 0.5
+    }
+   ],
+   "in": "slide",
+   "captions": false
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "out": "../../output/miss-her/part7.mp4",
+ "audio": "p7.wav",
+ "speed": 1.0,
+ "tail": 2.0,
+ "music_fade": 2.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  },
+  {
+   "shot": 5,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.32,
+ "fade_out": 2.0,
+ "progress": true,
+ "style": {
+  "grade": "amber",
+  "captions": "pill",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "One more thing. Do this again.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ONE MORE THING.",
+      "white"
+     ],
+     [
+      "DO THIS AGAIN.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@again"
+    ]
+   },
+   "captions": false
+  },
+  {
+   "text": "Write down your eight answers today.",
+   "v": {
+    "img": "../img/m-write-letter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Then, in a week, answer them again, without looking at the first set. Do it once more in a month.",
+   "v": {
+    "mg": "calendar",
+    "n": 30,
+    "label": "ANSWER AGAIN: DAY 7 AND DAY 30",
+    "run": 4.5,
+    "at": 0.3
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If the answers shift, if the Tuesday ache gets smaller, if the reunion question starts to feel different, that's what healing looks like.",
+   "v": {
+    "img": "../img/m-answers-again.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Not a sudden moment, but a slow change in what you reach for.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT A SUDDEN MOMENT.",
+      "white"
+     ],
+     [
+      "A SLOW CHANGE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@slow"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "And a last word of care.",
+   "v": {
+    "img": "../img/m-friend-call.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.4
+   },
+   "pause_before": 0.25,
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "If the loneliness stays heavy for weeks, if you're not sleeping or eating, or if you ever feel you might hurt yourself,",
+   "v": {
+    "img": "../img/m-scared-single.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "reach out to a doctor, a therapist, or a crisis line in your country, and tell someone close to you today.",
+   "v": {
+    "img": "../img/m-friend-call.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0.07
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Asking for help is not a failure. It's the most practical step there is.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ASKING FOR HELP",
+      "white"
+     ],
+     [
+      "IS NOT A FAILURE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@failure"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "So which question hit hardest for you?",
+   "v": {
+    "img": "../img/m-comment-bubbles.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The Tuesday test, the stranger, the reunion?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE TUESDAY TEST?",
+      "white"
+     ],
+     [
+      "THE STRANGER?",
+      "white"
+     ],
+     [
+      "THE REUNION?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@stranger",
+     "@reunion"
+    ]
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Tell us in the comments, and read a few of the others.",
+   "v": {
+    "img": "../img/m-comment-bubbles.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.4
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Somebody else's answer might be the one that makes yours clearer.",
+   "v": {
+    "video": "../stock/man-jogging-morning-7.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  }
+ ]
+}
