@@ -1,0 +1,27 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/cross-section.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a clean geology textbook style side-view diagram of the ground under a forested volcanic landscape, horizontal rock layers in brown and grey, a wide flat orange-red magma body several kilometres down, labels removed, flat dark background.",
+   "seed": 10706
+  },
+  {
+   "out": "img/plume.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a geology textbook style cutaway diagram of the Earth showing the crust as a thin brown layer on top and a narrow column of glowing orange hot rock rising from deep below toward the crust, dark background, no text.",
+   "seed": 10729
+  },
+  {
+   "out": "img/quake-depth.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a scientific 3D visualization: a transparent block of earth under a mountain landscape with hundreds of small glowing dots inside, dots coloured from yellow near the surface to red deeper down, dark background.",
+   "seed": 10719
+  },
+  {
+   "out": "img/gas-cap.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a geology textbook style cutaway of a magma chamber deep underground: orange molten rock in the lower part and a layer of many small white gas bubbles near its top, brown rock all around, dark background.",
+   "seed": 10728
+  }
+ ]
+}
