@@ -24,7 +24,7 @@ def rec(stem):
     print(stem, "OK" if r.returncode == 0 else "FAIL " + (r.stdout + r.stderr).strip().splitlines()[0][:80], flush=True)
     global strikes
     if "429" in r.stdout + r.stderr:
-        budget = 0          # every 429 also counts against the 10/day quota: stop at the first one
+        pass                # tts.py already rotated through every key in GEMINI_API_KEYS; keep going
     else:
         strikes = 0
     time.sleep(65)
