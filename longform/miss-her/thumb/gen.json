@@ -1,0 +1,37 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 2,
+ "jobs": [
+  {
+   "out": "art-scales-0.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. The top 30 percent of the image is empty solid black. In the lower 70 percent, centred: a large white cartoon balance scale; its left pan holds a big red cartoon heart and its right pan holds a grey cartoon sofa; the scale is almost level; a small plain white round-headed stick figure stands below it looking up with a puzzled face.",
+   "seed": 9900
+  },
+  {
+   "out": "art-scales-1.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. The top 30 percent of the image is empty solid black. In the lower 70 percent, centred: a large white cartoon balance scale; its left pan holds a big red cartoon heart and its right pan holds a grey cartoon sofa; the scale is almost level; a small plain white round-headed stick figure stands below it looking up with a puzzled face.",
+   "seed": 9901
+  },
+  {
+   "out": "art-split-0.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. The top 30 percent of the image is empty solid black. In the lower 70 percent, split down the middle by a thin white vertical line: on the left a plain white round-headed stick figure with a ponytail holding a small red heart; on the right an empty grey cartoon sofa with a white phone lying on it and a small lamp.",
+   "seed": 9910
+  },
+  {
+   "out": "art-split-1.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. The top 30 percent of the image is empty solid black. In the lower 70 percent, split down the middle by a thin white vertical line: on the left a plain white round-headed stick figure with a ponytail holding a small red heart; on the right an empty grey cartoon sofa with a white phone lying on it and a small lamp.",
+   "seed": 9911
+  },
+  {
+   "out": "art-bubble-0.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. The top 30 percent of the image is empty solid black. In the lower 70 percent, centred: a plain white round-headed stick figure with a thoughtful face and a big white thought bubble above his head split into two halves, the left half showing a red heart and the right half showing a grey sofa.",
+   "seed": 9920
+  },
+  {
+   "out": "art-bubble-1.jpg",
+   "prompt": "YouTube thumbnail, simple flat cartoon illustration, thick clean black outlines, flat colours, very minimal, high contrast, readable at small size. No text, no letters, no numbers, no words anywhere. Correct anatomy: every person has exactly one head, two arms, two hands and two legs. Plain solid pure black background. The top 30 percent of the image is empty solid black. In the lower 70 percent, centred: a plain white round-headed stick figure with a thoughtful face and a big white thought bubble above his head split into two halves, the left half showing a red heart and the right half showing a grey sofa.",
+   "seed": 9921
+  }
+ ]
+}
