@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  @font-face { font-family: Mono; src: url(/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf); }
+  #root { background: #12161b; }
+  .z { position: absolute; border-radius: 50%; }
+  .c { position: absolute; font: 800 24px Mono, monospace; color: #e9e2d0; }
+  .c::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #fff; margin-right: 10px; }
+  .k { position: absolute; left: 1430px; font: 800 26px Mono, monospace; color: #e9e2d0; }
+  .k span { display: inline-block; width: 34px; height: 22px; margin-right: 14px; vertical-align: middle; }
+  #cap { left: 120px; top: 60px; font: 800 30px Mono, monospace; color: #e9e2d0; letter-spacing: 6px; }
+  #src { left: 120px; top: 1000px; font: 800 20px Mono, monospace; color: #6b737c; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1920" data-height="1080">
+  <div id="cap" class="abs">IF A SUPER-ERUPTION HAPPENED · ASH THICKNESS (SIMPLIFIED)</div>
+  <div class="z" id="z3" style="left:-560px;top:-280px;width:2100px;height:1500px;background:#8a7a6a33"></div>
+  <div class="z" id="z2" style="left:-100px;top:0px;width:1360px;height:900px;background:#a8937a66"></div>
+  <div class="z" id="z1" style="left:250px;top:250px;width:480px;height:360px;background:#cdb497cc"></div>
+  <div class="c" style="left:400px;top:410px;color:#7a1a0c">YELLOWSTONE</div>
+  <div class="c" style="left:520px;top:640px">SALT LAKE CITY</div>
+  <div class="c" style="left:760px;top:600px">DENVER</div>
+  <div class="c" style="left:1060px;top:330px">MINNEAPOLIS</div>
+  <div class="c" style="left:1160px;top:520px">CHICAGO</div>
+  <div class="c" style="left:120px;top:720px">LOS ANGELES</div>
+  <div class="c" style="left:1290px;top:440px">NEW YORK</div>
+  <div class="k" style="top:740px"><span style="background:#cdb497"></span>MORE THAN 1 METRE</div>
+  <div class="k" style="top:790px"><span style="background:#a8937a"></span>A FEW CENTIMETRES</div>
+  <div class="k" style="top:840px"><span style="background:#8a7a6a"></span>A LIGHT DUSTING</div>
+  <div id="src" class="abs">BASED ON USGS ASH-FALL MODELLING (2014) · ILLUSTRATIVE, NOT TO SCALE</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#z1", { scale: 0 }, { scale: 1, duration: 0.8, ease: "power2.out" }, 0.3)
+    .fromTo("#z2", { scale: 0 }, { scale: 1, duration: 1.2, ease: "power2.out" }, 0.9)
+    .fromTo("#z3", { scale: 0 }, { scale: 1, duration: 1.6, ease: "power2.out" }, 1.6)
+    .fromTo(".c", { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.2 }, 0.2)
+    .fromTo(".k", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.3, stagger: 0.3 }, 2.6)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 7, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

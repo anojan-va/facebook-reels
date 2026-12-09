@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  @font-face { font-family: Mono; src: url(/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf); }
+  #root { background: linear-gradient(#1b2a1f 0 210px, #3a2d22 210px 420px, #2a1d16 420px 100%); }
+  #surf { left: 0; top: 190px; width: 1920px; height: 24px; background: #5d7f4a; }
+  #res { left: 560px; top: 380px; width: 800px; height: 300px; border-radius: 50%;
+         background: radial-gradient(ellipse, #ff7a3a 0%, #b2401a 55%, #5a2410 100%); filter: blur(2px); }
+  .dot { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #3b2a20; }
+  #bar { left: 1500px; top: 380px; width: 70px; height: 420px; border: 5px solid #ddd; }
+  #fill { left: 1505px; top: 385px; width: 60px; height: 410px; background: #ff7a3a; transform-origin: bottom; }
+  #thr { left: 1470px; top: 590px; width: 130px; height: 6px; background: #2ec4b6; }
+  #pct { left: 1610px; top: 640px; font-size: 90px; color: #fff; }
+  #thrl { left: 1610px; top: 560px; font: 800 22px Mono, monospace; color: #2ec4b6; }
+  #cap { left: 120px; top: 70px; font: 800 30px Mono, monospace; color: #e9e2d0; letter-spacing: 6px; }
+  #lab1 { left: 760px; top: 720px; font: 800 30px Mono, monospace; color: #ffd2b3; letter-spacing: 4px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1920" data-height="1080">
+  <div id="cap" class="abs">CROSS-SECTION · UNDER THE CALDERA</div>
+  <div id="surf" class="abs"></div>
+  <div id="res" class="abs"></div>
+  <div id="lab1" class="abs">CRYSTAL MUSH</div>
+  <div id="bar" class="abs"></div><div id="fill" class="abs"></div><div id="thr" class="abs"></div>
+  <div id="thrl" class="abs">SUPER-ERUPTION?</div>
+  <div id="pct" class="abs anton">0%</div>
+</div>
+<script>
+  const root = document.getElementById("root"); let seed = 3; const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 160; i++) { const d = document.createElement("div"); d.className = "dot";
+    const a = r() * Math.PI * 2, q = Math.sqrt(r()); d.style.left = (960 + Math.cos(a) * 380 * q - 7) + "px"; d.style.top = (530 + Math.sin(a) * 135 * q - 7) + "px"; root.appendChild(d); }
+  const tl = gsap.timeline({ paused: true }); const c = { v: 0 }, pct = document.getElementById("pct");
+  tl.fromTo("#res", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: "power2.out" }, 0.2)
+    .fromTo(".dot", { opacity: 0 }, { opacity: 1, duration: 0.6, stagger: 0.004 }, 0.8)
+    .fromTo("#fill", { scaleY: 0 }, { scaleY: 0.15, duration: 1.6, ease: "power2.out" }, 1.6)
+    .to(c, { v: 15, duration: 1.6, ease: "power2.out", onUpdate: () => pct.textContent = "~" + Math.round(c.v) + "% MELT" }, 1.6)
+    .fromTo(["#thr", "#thrl"], { opacity: 0 }, { opacity: 1, duration: 0.3 }, 3.4)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 7, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

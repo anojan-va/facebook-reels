@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  @font-face { font-family: Mono; src: url(/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf); }
+  #root { background: #0b0f14; }
+  #plate { left: -200px; top: 380px; width: 2600px; height: 120px; background: linear-gradient(#6b5b45, #4a3f30); }
+  #plume { left: 1180px; top: 500px; width: 160px; height: 600px; background: linear-gradient(#ff7a1a, #ff7a1a00); border-radius: 80px 80px 0 0; filter: blur(6px); }
+  .cal { position: absolute; top: 400px; width: 110px; height: 40px; border-radius: 50%; border: 5px solid #ffb27a; background: #ff7a1a33; }
+  .yr { position: absolute; top: 330px; font: 800 24px Mono, monospace; color: #ffb27a; width: 200px; margin-left: -45px; text-align: center; }
+  #now { left: 1150px; top: 250px; font-size: 64px; color: #fff; }
+  #arrow { left: 380px; top: 600px; font-size: 54px; color: #2ec4b6; }
+  #cap { left: 120px; top: 70px; font: 800 30px Mono, monospace; color: #e9e2d0; letter-spacing: 6px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1920" data-height="1080">
+  <div id="cap" class="abs">THE HOTSPOT TRAIL · SNAKE RIVER PLAIN → YELLOWSTONE</div>
+  <div id="plume" class="abs"></div>
+  <div id="plate" class="abs"></div>
+  <div id="track" class="abs" style="left:0;top:0">
+    <div class="cal" style="left:240px"></div><div class="yr" style="left:240px">~12 MILLION YRS</div>
+    <div class="cal" style="left:540px"></div><div class="yr" style="left:540px">~10 MILLION</div>
+    <div class="cal" style="left:840px"></div><div class="yr" style="left:840px">~6 MILLION</div>
+    <div class="cal" style="left:1205px"></div><div class="yr" style="left:1205px">TODAY</div>
+  </div>
+  <div id="now" class="abs anton">YELLOWSTONE</div>
+  <div id="arrow" class="abs anton">← CONTINENT MOVES ~2.5 CM / YEAR</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#plume", { scaleY: 0, transformOrigin: "bottom" }, { scaleY: 1, duration: 0.8, ease: "power2.out" }, 0.1)
+    .fromTo(["#plate", "#track"], { x: 500 }, { x: 0, duration: 5.5, ease: "power1.inOut" }, 0.4)
+    .fromTo(".cal", { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 1.0 }, 0.8)
+    .fromTo(".yr", { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 1.0 }, 0.9)
+    .fromTo("#now", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4 }, 4.4)
+    .fromTo("#arrow", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.2)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 7, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

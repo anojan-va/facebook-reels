@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"count","type":"number","label":"Quakes counted","default":2400},{"id":"label","type":"string","label":"Label","default":"2017 SWARM · ~3 MONTHS"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  @font-face { font-family: Mono; src: url(/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf); }
+  #root { background: repeating-linear-gradient(0deg, #f1ece0 0 38px, #e2dccd 38px 40px); }
+  #cnt { left: 120px; top: 70px; font-size: 170px; color: #1b1b1b; }
+  #lab { left: 128px; top: 260px; font: 800 30px Mono, monospace; color: #8a2b22; letter-spacing: 6px; }
+  #pen { width: 18px; height: 18px; border-radius: 50%; background: #c0262b; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1920" data-height="1080">
+  <svg class="abs" width="1920" height="1080" style="left:0;top:0"><path id="tr" fill="none" stroke="#1b1b1b" stroke-width="3"/></svg>
+  <div id="pen" class="abs"></div>
+  <div id="cnt" class="abs anton">0</div>
+  <div id="lab" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("lab").textContent = V.label;
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const pts = []; for (let x = 0; x <= 1920; x += 4) { const burst = (x > 500 && x < 760) || (x > 1100 && x < 1500) ? 1 : 0.12;
+    pts.push([x, 660 + (rnd() - 0.5) * 2 * (burst ? 220 * rnd() : 18)]); }
+  const tr = document.getElementById("tr"), pen = document.getElementById("pen"), cnt = document.getElementById("cnt");
+  const st = { p: 0 };
+  const tl = gsap.timeline({ paused: true });
+  tl.to(st, { p: 1, duration: 6, ease: "none", onUpdate: () => {
+      const n = Math.max(2, Math.floor(pts.length * st.p)); const shift = Math.max(0, pts[n - 1][0] - 1500);
+      tr.setAttribute("d", "M" + pts.slice(0, n).map(q => (q[0] - shift) + "," + q[1]).join(" L"));
+      pen.style.left = (pts[n - 1][0] - shift - 9) + "px"; pen.style.top = (pts[n - 1][1] - 9) + "px";
+      cnt.textContent = Math.round(V.count * Math.min(1, st.p * 1.15)).toLocaleString("en-US") + " QUAKES"; } }, 0)
+    .fromTo("#lab", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.3)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 7, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

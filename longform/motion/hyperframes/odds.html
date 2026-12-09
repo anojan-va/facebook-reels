@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  @font-face { font-family: Mono; src: url(/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf); }
+  #root { background: #0b0d10; }
+  #grid { left: 120px; top: 160px; width: 900px; height: 760px;
+          background-image: radial-gradient(circle, #3a434c 3px, transparent 4px); background-size: 18px 18px; }
+  #one { left: 560px; top: 520px; width: 22px; height: 22px; border-radius: 50%; background: #ff5a3a; box-shadow: 0 0 30px #ff5a3a; }
+  #big { left: 1100px; top: 330px; font-size: 170px; color: #fff; line-height: 1; }
+  #sub { left: 1105px; top: 720px; font: 800 30px Mono, monospace; color: #2ec4b6; letter-spacing: 4px; }
+  #cap { left: 120px; top: 70px; font: 800 30px Mono, monospace; color: #e9e2d0; letter-spacing: 6px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1920" data-height="1080">
+  <div id="cap" class="abs">THE ODDS · ANY GIVEN YEAR</div>
+  <div id="grid" class="abs"></div><div id="one" class="abs"></div>
+  <div id="big" class="abs anton">1 IN<br>700,000</div>
+  <div id="sub" class="abs">CHANCE OF A SUPER-ERUPTION</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#grid", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 0)
+    .fromTo("#one", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(4)" }, 0.9)
+    .fromTo("#big", { x: 60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 1.2)
+    .fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.6)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 7, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

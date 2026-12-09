@@ -1,0 +1,227 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/boardwalk.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a wooden boardwalk winding between steaming turquoise hot springs in Yellowstone on a calm summer morning, a few distant tourists.",
+   "seed": 10000
+  },
+  {
+   "out": "img/explosion.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a sudden hydrothermal explosion in a Yellowstone geyser basin, a huge column of dark grey water, steam and rocks blasting into the sky next to a wooden boardwalk, dramatic.",
+   "seed": 10001
+  },
+  {
+   "out": "img/run.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: tourists running away along a wooden boardwalk from a huge steam blast behind them, motion blur, seen from behind, no faces visible.",
+   "seed": 10002
+  },
+  {
+   "out": "img/broken-boardwalk.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a section of wooden boardwalk smashed and covered in grey mud and rocks after a hydrothermal explosion, steam rising.",
+   "seed": 10003
+  },
+  {
+   "out": "img/caldera-aerial.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: high aerial view of Yellowstone caldera landscape with forests, a large lake and steaming geyser basins, morning light.",
+   "seed": 10004
+  },
+  {
+   "out": "img/observatory.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a volcano monitoring room with scientists at desks looking at seismograph lines and maps on large screens, calm professional.",
+   "seed": 10005
+  },
+  {
+   "out": "img/cross-section.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a realistic illustrated cutaway of the earth under Yellowstone showing forest at the surface, rock layers, and a glowing orange partly molten magma body deep below.",
+   "seed": 10006
+  },
+  {
+   "out": "img/evidence-board.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a detective style evidence board on a wall with photos of geysers, maps of Yellowstone, seismograph printouts and red string connecting pins, warm desk lamp light.",
+   "seed": 10007
+  },
+  {
+   "out": "img/headlines.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a messy desk covered with printed newspapers and tablets showing dramatic volcano headlines in blurred unreadable text, a coffee cup.",
+   "seed": 10008
+  },
+  {
+   "out": "img/gavel.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a wooden judge's gavel resting on a pile of geology maps and rock samples, dramatic side light.",
+   "seed": 10009
+  },
+  {
+   "out": "img/gps-station.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a scientific GPS monitoring station with a white dome antenna on a metal tripod and solar panel in a Yellowstone meadow, steam in the background.",
+   "seed": 10010
+  },
+  {
+   "out": "img/ruler.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a wooden school ruler standing upright on cracked volcanic ground next to a steaming vent, close up.",
+   "seed": 10011
+  },
+  {
+   "out": "img/norris.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: Norris Geyser Basin in Yellowstone, a white and orange barren landscape full of steaming vents and milky blue pools.",
+   "seed": 10012
+  },
+  {
+   "out": "img/bulge.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a wide forested valley with a subtle dome shaped rise in the land, gentle morning fog, aerial view.",
+   "seed": 10013
+  },
+  {
+   "out": "img/lake-calm.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: Yellowstone Lake at dawn, perfectly calm water reflecting mountains, light mist.",
+   "seed": 10014
+  },
+  {
+   "out": "img/sleeping-giant.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a mountain range at dusk shaped like a giant sleeping figure lying on its back, soft clouds, peaceful and mysterious.",
+   "seed": 10015
+  },
+  {
+   "out": "img/logbook.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: an old scientific field notebook with handwritten graphs and measurements next to a modern laptop with a line chart, desk lamp.",
+   "seed": 10016
+  },
+  {
+   "out": "img/seismometer.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a seismometer instrument in a small concrete vault with cables, a scientist's hand adjusting it, headlamp light.",
+   "seed": 10017
+  },
+  {
+   "out": "img/fault-cracks.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: close up of a fresh crack in the ground with steam rising through it in a geyser basin.",
+   "seed": 10018
+  },
+  {
+   "out": "img/quake-depth.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a 3D scientific visualization of earthquake dots inside a block of earth under a mountain landscape, dots coloured by depth.",
+   "seed": 10019
+  },
+  {
+   "out": "img/hebgen-1959.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: black and white 1959 photograph of a damaged road broken by an earthquake near a mountain lake, an old car stopped at the crack.",
+   "seed": 10020
+  },
+  {
+   "out": "img/landslide.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a huge mountainside collapsed into a river valley after an earthquake, a scar of rocks and fallen trees, dramatic.",
+   "seed": 10021
+  },
+  {
+   "out": "img/quake-lake.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a lake in a mountain canyon with dead tree trunks sticking out of the water, formed by a landslide that blocked the river.",
+   "seed": 10022
+  },
+  {
+   "out": "img/warning-sign.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a blank yellow warning sign next to a boardwalk in a steaming geyser basin, thin crust and boiling water nearby.",
+   "seed": 10023
+  },
+  {
+   "out": "img/lava-lake-myth.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a dramatic imagined giant underground lake of glowing liquid lava inside a vast cave, orange light.",
+   "seed": 10024
+  },
+  {
+   "out": "img/tomography.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a scientific 3D model of the underground beneath Yellowstone made of coloured layers and seismic wave lines, on a dark background.",
+   "seed": 10025
+  },
+  {
+   "out": "img/slushy.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: close up of a frozen red slushy drink in a clear cup with ice crystals, condensation drops.",
+   "seed": 10026
+  },
+  {
+   "out": "img/lab-paper.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a scientist's desk with a printed research paper showing a geology cross-section figure, highlighter and coffee, blurred unreadable text.",
+   "seed": 10027
+  },
+  {
+   "out": "img/gas-cap.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a scientific illustration of a magma chamber deep underground with a layer of rising gas bubbles near its top, cutaway.",
+   "seed": 10028
+  },
+  {
+   "out": "img/plume.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a realistic cutaway of the Earth's mantle showing a column of hot glowing rock rising from deep inside toward the crust.",
+   "seed": 10029
+  },
+  {
+   "out": "img/candle-paper.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a sheet of paper being slowly moved over a candle flame, leaving a line of brown scorch marks, dark background, close up.",
+   "seed": 10030
+  },
+  {
+   "out": "img/snake-river-space.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: satellite view of the Snake River Plain in Idaho, a long curving flat dark volcanic valley across mountains.",
+   "seed": 10031
+  },
+  {
+   "out": "img/st-helens.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: the 1980 Mount St Helens eruption, a huge grey ash column rising from the volcano, historical documentary photograph.",
+   "seed": 10032
+  },
+  {
+   "out": "img/super-eruption.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: an enormous volcanic ash cloud spreading across the sky over a mountain range and forests, apocalyptic, seen from far away.",
+   "seed": 10033
+  },
+  {
+   "out": "img/ash-macro.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: macro close up of volcanic ash on a fingertip showing sharp tiny glassy rock fragments.",
+   "seed": 10034
+  },
+  {
+   "out": "img/ash-town.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a small town buried under thick grey volcanic ash, roofs sagging, cars covered, grey sky, eerie silence.",
+   "seed": 10035
+  },
+  {
+   "out": "img/grey-sky.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a farm field under a dim grey hazy sky with a weak pale sun, cold and gloomy.",
+   "seed": 10036
+  },
+  {
+   "out": "img/earth-ash.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: planet Earth from space with a large grey haze spreading over the northern hemisphere.",
+   "seed": 10037
+  },
+  {
+   "out": "img/clock-steam.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: an old pocket watch lying on wet volcanic rock with geyser steam behind it, shallow depth of field.",
+   "seed": 10038
+  },
+  {
+   "out": "img/lava-flow.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a slow thick lava flow advancing through a pine forest at night, glowing orange, trees burning at the edge.",
+   "seed": 10039
+  },
+  {
+   "out": "img/notebook.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: an open notebook with a pen on a wooden table on a porch facing a forested valley with geyser steam in the distance, warm light.",
+   "seed": 10040
+  },
+  {
+   "out": "img/thin-crust.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: close up of a thin white mineral crust over boiling bubbling water in a hot spring, steam.",
+   "seed": 10041
+  },
+  {
+   "out": "img/old-faithful.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: Old Faithful geyser erupting a tall white column of water and steam on a clear blue day, crowds as tiny silhouettes far away.",
+   "seed": 10042
+  },
+  {
+   "out": "img/sunset-park.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, slightly muted, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. Scene: a golden sunset over Yellowstone valley with a river, bison grazing and steam rising from geysers, peaceful.",
+   "seed": 10043
+  }
+ ]
+}

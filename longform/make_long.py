@@ -11,7 +11,8 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box", "bars": 0.085, "hud": "SUN: OFF"},   # optional alternate look (default: classic)
+  "look": {"captions": "box" | "mono", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+          # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
     "v": {"img": "img/a.jpg", "focus": [x, y], "zoom": 1.1, "drift": 0.06,           # AI image / photo
@@ -19,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -682,6 +683,32 @@ def caption_box_layer(words, active, accent=(255, 122, 26)):
     return np.asarray(Image.alpha_composite(sh, im))
 
 
+MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
+
+
+@lru_cache(maxsize=48)
+def caption_mono_layer(words, active, accent=(46, 196, 182)):
+    """Alternate caption look 'mono': typewriter words on a dark strip, left-aligned; the active word in the accent
+    colour with an underline."""
+    f = ImageFont.truetype(MONO if Path(MONO).exists() else INTER, 50)
+    sp = f.getlength(" ")
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    im = Image.new("RGBA", (tw + 56, asc + desc + 34), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, im.width - 1, im.height - 1], fill=(6, 10, 12, 175))
+    d.rectangle([0, 0, 7, im.height - 1], fill=(*accent, 255))
+    x = 30
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        col = (*accent, 255) if k == active else (240, 240, 235, 255)
+        d.text((x, 12), w, font=f, fill=col)
+        if k == active:
+            d.rectangle([x, asc + desc + 16, x + wl, asc + desc + 21], fill=(*accent, 255))
+        x += wl + sp
+    return np.asarray(im)
+
+
 @lru_cache(maxsize=16)
 def hud_layer(text):
     f = ImageFont.truetype(INTER_SB, 30)
@@ -693,7 +720,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1026,6 +1053,9 @@ def main():
                 elif kind == "dip":
                     base_fr = A if p < 0.5 else B
                     fr = (base_fr.astype(np.float32) * abs(p - 0.5) * 2).astype(np.uint8)
+                elif kind == "push":
+                    off = int(W * ease_io(p))
+                    fr = np.hstack([A[:, off:], B[:, :off]]) if off > 0 else A
                 elif kind == "iris":
                     m = iris_mask(p)
                     fr = (A.astype(np.float32) * (1 - m) + B.astype(np.float32) * m).astype(np.uint8)
@@ -1050,6 +1080,9 @@ def main():
             g = GRADES.get(grade_of[si] or "none", GRADES["none"])
             is_mg = "mg" in shots[si]["v"] or str(shots[si]["v"].get("video", "")).startswith("motion/")
             if g != GRADES["none"] and not is_mg:   # grade footage only, never cards / text
+                if len(g) > 4:                        # optional saturation (5th value)
+                    lum = f32 @ np.array([0.299, 0.587, 0.114], np.float32)
+                    f32 = lum[..., None] + (f32 - lum[..., None]) * g[4]
                 f32 = f32 * np.array(g[:3], np.float32) + g[3]
             # fade out
             if spec.get("fade_out") and T > total - spec["fade_out"]:
@@ -1061,7 +1094,11 @@ def main():
                     ph = phr[k]
                     act = max([j for j, wi in enumerate(ph) if words_abs[wi][1] <= T + 0.03] or [0])
                     wds = tuple(re.sub(r"[{}]", "", words_abs[wi][0]) for wi in ph)
-                    if look.get("captions") == "box":
+                    if look.get("captions") == "mono":
+                        k_in = ease_out((T - s) / 0.10)
+                        lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
+                        blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "box":
                         k_in = ease_out((T - s) / 0.14)
                         blit(fr, caption_box_layer(wds, act), W / 2, H * 0.80 - bar_h * 0.3 + 18 * (1 - k_in), alpha=k_in)
                     else:
@@ -1074,9 +1111,10 @@ def main():
                 fr[H - bar_h:] = 0
             if hud_of[si]:
                 lay = hud_layer(hud_of[si])
-                blit(fr, lay, 48, bar_h + 26 + lay.shape[0] / 2, anchor="l", alpha=0.95)
+                hx = W - 48 - lay.shape[1] if look.get("hud_pos") == "right" else 48
+                blit(fr, lay, hx, bar_h + 26 + lay.shape[0] / 2, anchor="l", alpha=0.95)
                 if int(T * 2) % 2 == 0:
-                    cv2.circle(fr, (48 + 31, bar_h + 26 + 29), 9, (235, 50, 50), -1, cv2.LINE_AA)
+                    cv2.circle(fr, (hx + 31, bar_h + 26 + 29), 9, tuple(look.get("hud_dot", (235, 50, 50))), -1, cv2.LINE_AA)
             if spec.get("progress"):
                 y1 = H - bar_h if bar_h else H
                 rect(fr, 0, y1 - (4 if bar_h else 7), W * T / total, y1, look.get("accent", YELLOW), 0.9)

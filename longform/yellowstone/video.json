@@ -1,0 +1,4180 @@
+{
+ "out": "../output/yellowstone-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3a.wav",
+  "chapters/take3b.wav",
+  "chapters/take4a.wav",
+  "chapters/take4b.wav",
+  "chapters/take5a.wav",
+  "chapters/take5b.wav",
+  "chapters/take6a.wav",
+  "chapters/take6b.wav",
+  "chapters/take7a.wav",
+  "chapters/take7b.wav",
+  "chapters/take8a.wav",
+  "chapters/take8b.wav",
+  "chapters/take9a.wav",
+  "chapters/take9b.wav",
+  "chapters/take10a.wav",
+  "chapters/take10b.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "start": 117.26,
+   "volume": 1.0
+  },
+  {
+   "shot": 11,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 23,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 31,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 59,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 66,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 86,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 96,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 100,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 116,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 130,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 149,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 159,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 167,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  }
+ ],
+ "music_volume": 0.36,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "mono",
+  "accent": [
+   46,
+   196,
+   182
+  ],
+  "hud_pos": "right",
+  "hud_dot": [
+   46,
+   196,
+   182
+  ],
+  "grade": "doc"
+ },
+ "shots": [
+  {
+   "text": "July the twenty third, twenty twenty four.",
+   "v": {
+    "video": "stock/steam.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "punch": true,
+   "hud": "CASE FILE · YELLOWSTONE",
+   "grade": "doc",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "23 JUL 2024 · 09:58",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    "hook",
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A quiet morning in Yellowstone National Park.",
+   "v": {
+    "video": "stock/park.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.1
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Tourists are walking along a wooden",
+   "v": {
+    "img": "img/boardwalk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "BISCUIT BASIN",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "boardwalk in a place called Biscuit Basin,",
+   "v": {
+    "img": "img/boardwalk.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "looking at steaming pools of blue water.",
+   "v": {
+    "video": "stock/hotspring.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And then, without any warning, the ground explodes.",
+   "v": {
+    "img": "img/explosion.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "music_fx": "muffle",
+   "shake": [
+    "@explodes"
+   ],
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@explodes"
+    },
+    {
+     "name": "bass",
+     "at": "@explodes"
+    }
+   ],
+   "in": "push"
+  },
+  {
+   "text": "A column of black water,",
+   "v": {
+    "img": "img/explosion.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.2
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "grade": "lava"
+  },
+  {
+   "text": "steam and rock shoots high into the sky.",
+   "v": {
+    "img": "img/explosion.jpg",
+    "focus": [
+     0.38,
+     0.2
+    ],
+    "zoom": 2.1,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.2
+    ],
+    "to_zoom": 2.35
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "People run.",
+   "v": {
+    "img": "img/run.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "whoosh2"
+    }
+   ]
+  },
+  {
+   "text": "Pieces of the boardwalk are smashed apart.",
+   "v": {
+    "img": "img/broken-boardwalk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "doc",
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@smashed",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Nobody was badly hurt.",
+   "v": {
+    "img": "img/broken-boardwalk.jpg",
+    "focus": [
+     0.4,
+     0.55
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.55
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But it was a reminder of something most visitors forget.",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Yellowstone is not just a park.",
+   "v": {
+    "video": "stock/lake.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It sits on top of one",
+   "v": {
+    "img": "img/caldera-aerial.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.2
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "of the biggest volcanic systems on Earth.",
+   "v": {
+    "img": "img/caldera-aerial.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "captions": false,
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@volcanic",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "And when scientists look closely at their instruments,",
+   "v": {
+    "img": "img/observatory.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "they see something even stranger.",
+   "v": {
+    "img": "img/observatory.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The ground here is moving.",
+   "v": {
+    "video": "motion/uplift.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "glitch",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It rises. It falls.",
+   "v": {
+    "video": "motion/uplift.mp4",
+    "start": 2.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "It shakes thousands of times every year.",
+   "v": {
+    "video": "motion/seismo.mp4",
+    "start": 1.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "So what is going on under Yellowstone?",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Is it waking up? Is it about to erupt?",
+   "v": {
+    "video": "stock/volcano.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "glitch",
+   "grade": "lava",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Or is something else happening down there?",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "doc"
+  },
+  {
+   "text": "Let's open the case file,",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "shutter",
+     "at": "@case"
+    }
+   ],
+   "in": "zoom"
+  },
+  {
+   "text": "and follow the clues one by one.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Because the evidence tells a",
+   "v": {
+    "img": "img/headlines.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "very different story from the headlines.",
+   "v": {
+    "img": "img/headlines.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Exhibit A, the ground.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.25,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "push",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "EXHIBIT A",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Exhibit B, the earthquakes.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "push",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "EXHIBIT B",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Exhibit C, the magma.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.75,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "push",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "EXHIBIT C",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "And at the end, the verdict.",
+   "v": {
+    "img": "img/gavel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@verdict"
+    }
+   ]
+  },
+  {
+   "text": "Exhibit A. The ground is breathing.",
+   "v": {
+    "video": "motion/exA.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "CASE FILE · EXHIBIT A",
+   "in": "push",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "shutter",
+     "at": 0.5,
+     "gain": 0.8
+    },
+    {
+     "name": "typing",
+     "at": 0.75,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 1.6,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Across Yellowstone, scientists have placed dozens of GPS stations.",
+   "v": {
+    "img": "img/gps-station.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "They are so precise that they can detect",
+   "v": {
+    "img": "img/gps-station.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.4
+    ],
+    "to_zoom": 1.9
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "PRECISION: MILLIMETRES",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "the ground moving by just a few millimetres.",
+   "v": {
+    "img": "img/gps-station.jpg",
+    "focus": [
+     0.67,
+     0.4
+    ],
+    "zoom": 2.1,
+    "drift": 0,
+    "to": [
+     0.67,
+     0.4
+    ],
+    "to_zoom": 2.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And in two thousand and four,",
+   "v": {
+    "video": "stock/datascreen.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "those stations picked up something alarming.",
+   "v": {
+    "video": "stock/datascreen.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "at": "@alarming",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "The floor of the Yellowstone caldera,",
+   "v": {
+    "img": "img/caldera-aerial.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "CALDERA · ~70 KM",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "a huge volcanic depression around seventy kilometres long,",
+   "v": {
+    "img": "img/caldera-aerial.jpg",
+    "focus": [
+     0.72,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.72,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "started to rise. Fast.",
+   "v": {
+    "video": "motion/uplift.mp4",
+    "start": 1.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "At its peak, parts of it were lifting by about seven centimetres every year.",
+   "v": {
+    "video": "motion/uplift.mp4",
+    "start": 2.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "~7 CM / YEAR",
+       [
+        46,
+        196,
+        182
+       ]
+      ]
+     ],
+     "times": [
+      "@seven"
+     ],
+     "size": 90,
+     "dy": 380,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "text": "In a few years, the ground rose about twenty five centimetres.",
+   "v": {
+    "video": "motion/uplift.mp4",
+    "start": 3.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "That's the height of a school ruler.",
+   "v": {
+    "img": "img/ruler.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@ruler"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "And it's not the only spot.",
+   "v": {
+    "video": "stock/steam.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Near Norris Geyser Basin, the hottest part of the park,",
+   "v": {
+    "img": "img/norris.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "NORRIS GEYSER BASIN",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "the ground has bulged up and sunk back several times in just the last few decades.",
+   "v": {
+    "img": "img/norris.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Imagine a whole region, bigger than many cities,",
+   "v": {
+    "img": "img/bulge.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "slowly being pushed upwards from below.",
+   "v": {
+    "img": "img/bulge.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Then, around two thousand and ten, it slowed down.",
+   "v": {
+    "video": "motion/uplift.mp4",
+    "start": 3.8,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "And later, it started to sink again.",
+   "v": {
+    "video": "motion/uplift.mp4",
+    "start": 5.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Up, then down. Up, then down.",
+   "v": {
+    "img": "img/lake-calm.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Like the chest of a giant, sleeping animal.",
+   "v": {
+    "img": "img/sleeping-giant.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "voice_fx": {
+    "at": "@animal",
+    "fx": "echo"
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "So what is pushing it?",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "glitch",
+   "music_fx": "muffle",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Scientists think the answer is a",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.5,
+     0.85
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.85
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "lava"
+  },
+  {
+   "text": "mix of fresh magma moving deep underground,",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.38,
+     0.85
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.85
+    ],
+    "to_zoom": 2.25
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "and hot water and gas",
+   "v": {
+    "video": "stock/hotspring.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "grade": "doc",
+   "in": "cut"
+  },
+  {
+   "text": "moving through the rocks above it.",
+   "v": {
+    "video": "stock/hotspring.mp4",
+    "start": 9.0,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "grade": "doc",
+   "in": "cut"
+  },
+  {
+   "text": "When fluids collect, the ground swells.",
+   "v": {
+    "img": "img/bulge.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "When they escape, it sinks back.",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It sounds terrifying.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.25,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But here's the first twist in the case.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.2,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.2,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "sfx": [
+    {
+     "name": "reveal",
+     "at": "@twist"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "This breathing has been happening for",
+   "v": {
+    "img": "img/logbook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "as long as we've been measuring it.",
+   "v": {
+    "img": "img/logbook.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Yellowstone has gone up and down many times,",
+   "v": {
+    "video": "stock/lake.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and it hasn't erupted.",
+   "v": {
+    "video": "stock/lake.mp4",
+    "start": 11.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So the ground moving is a clue. But it isn't a confession.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A CLUE.",
+      "white"
+     ],
+     [
+      "NOT A CONFESSION.",
+      [
+       46,
+       196,
+       182
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@isn't"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": "@isn't",
+     "gain": 0.5
+    }
+   ],
+   "in": "glitch",
+   "captions": false
+  },
+  {
+   "text": "Exhibit B. The earthquakes.",
+   "v": {
+    "video": "motion/exB.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "CASE FILE · EXHIBIT B",
+   "in": "push",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "shutter",
+     "at": 0.5,
+     "gain": 0.8
+    },
+    {
+     "name": "typing",
+     "at": 0.75,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 1.6,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Yellowstone is one of the",
+   "v": {
+    "video": "stock/canyon.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "most seismically active places in America.",
+   "v": {
+    "video": "stock/canyon.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Every year, instruments record somewhere between one and a half thousand and two and a half thousand earthquakes here.",
+   "v": {
+    "video": "motion/seismo1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "glitch",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Most of them are tiny. You would never feel them.",
+   "v": {
+    "video": "stock/bison.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Each one is recorded by a",
+   "v": {
+    "img": "img/seismometer.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "network of seismometers spread across the park.",
+   "v": {
+    "img": "img/seismometer.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "By looking at how deep a quake starts and how its waves move,",
+   "v": {
+    "video": "motion/seismo1.mp4",
+    "start": 2.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "scientists can tell whether it's rock snapping along a fault,",
+   "v": {
+    "img": "img/fault-cracks.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "or fluids squeezing through cracks.",
+   "v": {
+    "img": "img/fault-cracks.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And if magma were really forcing its way up,",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.5,
+     0.75
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "they'd expect a very different pattern.",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 2.05
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "Shallower and shallower quakes,",
+   "v": {
+    "img": "img/quake-depth.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "doc",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "rising toward the surface, week after week.",
+   "v": {
+    "img": "img/quake-depth.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "doc",
+   "in": "cut"
+  },
+  {
+   "text": "But sometimes they come in swarms. Hundreds of small quakes, packed into a few days or weeks.",
+   "v": {
+    "video": "motion/seismo2.mp4",
+    "start": 0.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "glitch",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In two thousand and seventeen, one swarm near the western edge of the park produced around two thousand four hundred earthquakes over about three months.",
+   "v": {
+    "video": "motion/seismo2.mp4",
+    "start": 2.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Headlines went wild. Was this the beginning of the end?",
+   "v": {
+    "img": "img/headlines.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "sfx": [
+    {
+     "name": "typing",
+     "at": 0.1
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "It wasn't.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT WASN'T.",
+      [
+       46,
+       196,
+       182
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 200
+   },
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": 0.0
+    }
+   ],
+   "in": "glitch",
+   "captions": false
+  },
+  {
+   "text": "Swarms like this are normal at Yellowstone.",
+   "v": {
+    "img": "img/fault-cracks.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "They happen when hot fluids move through cracks, or when old faults slip.",
+   "v": {
+    "img": "img/fault-cracks.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Still, the earthquakes here are not always small.",
+   "v": {
+    "video": "stock/rocks.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In nineteen fifty nine, just outside the park,",
+   "v": {
+    "img": "img/hebgen-1959.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/hebgen",
+     "at": "@nineteen-0.1"
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "a magnitude seven point three earthquake hit near Hebgen Lake.",
+   "v": {
+    "img": "img/hebgen-1959.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "captions": false,
+   "shake": [
+    "@seven"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@seven",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "It triggered a giant landslide that killed twenty eight people,",
+   "v": {
+    "img": "img/landslide.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "shake": [
+    0.2
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "and blocked a river so",
+   "v": {
+    "img": "img/quake-lake.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "QUAKE LAKE · MONTANA",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "suddenly that a new lake formed.",
+   "v": {
+    "img": "img/quake-lake.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "That earthquake didn't cause an eruption.",
+   "v": {
+    "video": "stock/lake.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But it shows the real, everyday danger of this region.",
+   "v": {
+    "img": "img/warning-sign.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Not a super volcano going off tomorrow.",
+   "v": {
+    "video": "stock/volcano.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "But earthquakes, landslides and sudden explosions of hot water.",
+   "v": {
+    "img": "img/explosion.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "grade": "doc",
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "EARTHQUAKES.",
+       "white"
+      ],
+      [
+       "LANDSLIDES.",
+       "white"
+      ],
+      [
+       "STEAM BLASTS.",
+       [
+        46,
+        196,
+        182
+       ]
+      ]
+     ],
+     "times": [
+      "@earthquakes",
+      "@landslides",
+      "@explosions"
+     ],
+     "size": 100,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "So far, the evidence is pointing away from doomsday.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.75,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But we still haven't looked at",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.5,
+     0.8
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.8
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the biggest piece of the puzzle.",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.62,
+     0.8
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.8
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut"
+  },
+  {
+   "text": "What is actually down there?",
+   "v": {
+    "img": "img/cross-section.jpg",
+    "focus": [
+     0.5,
+     0.9
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.9
+    ],
+    "to_zoom": 2.3
+   },
+   "in": "cut",
+   "music_fx": "muffle",
+   "voice_fx": {
+    "at": "@there",
+    "fx": "echo"
+   }
+  },
+  {
+   "text": "Exhibit C. The magma.",
+   "v": {
+    "video": "motion/exC.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "CASE FILE · EXHIBIT C",
+   "in": "push",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "shutter",
+     "at": 0.5,
+     "gain": 0.8
+    },
+    {
+     "name": "typing",
+     "at": 0.75,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 1.6,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Most people imagine a giant lake of",
+   "v": {
+    "img": "img/lava-lake-myth.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "lava",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "THE MYTH",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "lava sitting under the park, ready to burst.",
+   "v": {
+    "img": "img/lava-lake-myth.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "The truth is very different.",
+   "v": {
+    "img": "img/lava-lake-myth.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "glitch",
+   "grade": "doc",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Using earthquake waves like a medical scan,",
+   "v": {
+    "img": "img/tomography.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "scientists have mapped what lies beneath Yellowstone.",
+   "v": {
+    "img": "img/tomography.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "There is a big reservoir of magma, starting just a few kilometres below the surface.",
+   "v": {
+    "video": "motion/mush.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "push",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But it isn't a liquid lake. It's mostly solid, hot rock.",
+   "v": {
+    "video": "motion/mush.mp4",
+    "start": 1.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "A crystal mush, like a frozen slushy.",
+   "v": {
+    "img": "img/slushy.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@slushy"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Estimates suggest only around a tenth to a fifth of it is actually melted.",
+   "v": {
+    "video": "motion/mush.mp4",
+    "start": 1.8,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Many scientists think a super eruption would need a much bigger share of liquid than that.",
+   "v": {
+    "video": "motion/mush.mp4",
+    "start": 3.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "And a study published in twenty twenty five",
+   "v": {
+    "img": "img/lab-paper.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "STUDY · 2025",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "found something interesting near the top of that reservoir.",
+   "v": {
+    "img": "img/lab-paper.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A layer full of gas bubbles,",
+   "v": {
+    "img": "img/gas-cap.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "which seems to release pressure slowly, a bit like a valve,",
+   "v": {
+    "img": "img/gas-cap.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "instead of letting it build up to an explosion.",
+   "v": {
+    "video": "stock/steam.mp4",
+    "start": 12.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "There's one more clue hidden",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.75,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "in the title of this case.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.8,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.8,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "sfx": [
+    {
+     "name": "reveal",
+     "at": "@title"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Yellowstone really is moving. Just not in the way you think.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YELLOWSTONE",
+      "white"
+     ],
+     [
+      "IS MOVING",
+      [
+       46,
+       196,
+       182
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@moving"
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@moving"
+    }
+   ],
+   "in": "glitch",
+   "captions": false
+  },
+  {
+   "text": "Deep below, a plume of hot",
+   "v": {
+    "img": "img/plume.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.35
+    ],
+    "to_zoom": 1.35
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "rock rises from inside the Earth.",
+   "v": {
+    "img": "img/plume.jpg",
+    "focus": [
+     0.38,
+     0.35
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.35
+    ],
+    "to_zoom": 1.8
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "It stays roughly in the same place.",
+   "v": {
+    "video": "motion/hotspot.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "push",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But the North American continent slides over it by a couple of centimetres every year.",
+   "v": {
+    "video": "motion/hotspot.mp4",
+    "start": 1.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Over millions of years, that hot spot has burned a trail of old volcanoes across Idaho,",
+   "v": {
+    "video": "motion/hotspot.mp4",
+    "start": 2.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "like a candle moving under a sheet of paper.",
+   "v": {
+    "img": "img/candle-paper.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "grade": "doc",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "You can still see that trail from space.",
+   "v": {
+    "img": "img/snake-river-space.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A long, flat, curving valley called the Snake River Plain,",
+   "v": {
+    "img": "img/snake-river-space.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "SNAKE RIVER PLAIN · IDAHO",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "lined with the ghosts of calderas that erupted millions of years ago,",
+   "v": {
+    "video": "stock/canyon.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "when the continent sat in a different place.",
+   "v": {
+    "video": "stock/canyon.mp4",
+    "start": 11.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Yellowstone is simply where the flame is right now.",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 8.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "voice_fx": {
+    "at": "@now",
+    "fx": "echo"
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "So, the verdict. What would an eruption really mean?",
+   "v": {
+    "video": "motion/verdict.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "CASE FILE · THE VERDICT",
+   "in": "push",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "shutter",
+     "at": 0.5,
+     "gain": 0.8
+    },
+    {
+     "name": "typing",
+     "at": 0.75,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 1.6,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "First, Yellowstone has had three giant eruptions.",
+   "v": {
+    "video": "motion/eruptions.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "push",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "About two point one million years ago, about one point three million years ago, and about six hundred and thirty thousand years ago.",
+   "v": {
+    "video": "motion/eruptions.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "The biggest one threw out roughly two and a half thousand times",
+   "v": {
+    "img": "img/st-helens.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "lava",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/x2500",
+     "at": "@two-0.2"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "more material than the famous Mount St Helens eruption in nineteen eighty.",
+   "v": {
+    "img": "img/st-helens.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "lava",
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "If something like that happened today,",
+   "v": {
+    "img": "img/super-eruption.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "it would be one of the worst natural disasters in human history.",
+   "v": {
+    "img": "img/super-eruption.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "shake": [
+    "@worst"
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@worst",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Areas close to the park could be buried under more than a metre of ash.",
+   "v": {
+    "video": "motion/ashmap.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "push",
+   "captions": false,
+   "grade": "doc",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Cities across the middle of America could get a few centimetres.",
+   "v": {
+    "video": "motion/ashmap.mp4",
+    "start": 1.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Even the coasts might see a light dusting.",
+   "v": {
+    "video": "motion/ashmap.mp4",
+    "start": 3.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Ash is not soft like snow.",
+   "v": {
+    "img": "img/ash-macro.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's tiny pieces of rock and glass.",
+   "v": {
+    "img": "img/ash-macro.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It can collapse roofs, ruin crops,",
+   "v": {
+    "img": "img/ash-town.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "ROOFS.",
+       "white"
+      ],
+      [
+       "CROPS.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@roofs",
+      "@crops"
+     ],
+     "size": 100,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "pop",
+     "at": "@roofs"
+    },
+    {
+     "name": "pop",
+     "at": "@crops"
+    }
+   ],
+   "in": "push"
+  },
+  {
+   "text": "stop planes and cars, and contaminate water.",
+   "v": {
+    "img": "img/ash-town.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@planes"
+    },
+    {
+     "name": "pop",
+     "at": "@water"
+    }
+   ],
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "PLANES.",
+       "white"
+      ],
+      [
+       "WATER.",
+       [
+        46,
+        196,
+        182
+       ]
+      ]
+     ],
+     "times": [
+      "@planes",
+      "@water"
+     ],
+     "size": 100,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "And the gases thrown into the sky",
+   "v": {
+    "img": "img/grey-sky.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "could cool the whole planet for several years.",
+   "v": {
+    "img": "img/grey-sky.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Crops would struggle. Food prices would rise around the world.",
+   "v": {
+    "video": "stock/crops.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It would be a disaster on a global scale,",
+   "v": {
+    "img": "img/earth-ash.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "not just an American one.",
+   "v": {
+    "img": "img/earth-ash.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But here's the most important finding in this whole investigation.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "music_fx": "muffle",
+   "in": "cut"
+  },
+  {
+   "text": "That kind of super eruption is incredibly unlikely.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "INCREDIBLY",
+      "white"
+     ],
+     [
+      "UNLIKELY",
+      [
+       46,
+       196,
+       182
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@unlikely"
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@unlikely"
+    }
+   ],
+   "in": "glitch",
+   "captions": false
+  },
+  {
+   "text": "Scientists estimate the chance in any given year at around one in seven hundred thousand.",
+   "v": {
+    "video": "motion/odds.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "push",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And despite what you may have heard,",
+   "v": {
+    "img": "img/headlines.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Yellowstone is not overdue.",
+   "v": {
+    "img": "img/headlines.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/notoverdue",
+     "at": "@not-0.1"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "Volcanoes don't run on timetables.",
+   "v": {
+    "img": "img/clock-steam.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The gaps between the three big eruptions were about eight hundred thousand years and about six hundred and seventy thousand years.",
+   "v": {
+    "video": "motion/eruptions.mp4",
+    "start": 3.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "That's not a pattern you can use to predict anything.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.25,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And today's measurements show no sign of the",
+   "v": {
+    "video": "stock/datascreen.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "huge changes scientists would expect before a giant eruption.",
+   "v": {
+    "video": "stock/datascreen.mp4",
+    "start": 9.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "If Yellowstone does erupt in our lifetime,",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the most likely event is much smaller.",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 15.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A lava flow,",
+   "v": {
+    "img": "img/lava-flow.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "lava",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "LAST LAVA FLOW · ~70,000 YRS AGO",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "like the last one around seventy thousand years ago.",
+   "v": {
+    "img": "img/lava-flow.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "Or another hydrothermal explosion, like the one at Biscuit Basin.",
+   "v": {
+    "img": "img/explosion.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "grade": "doc",
+   "in": "cut"
+  },
+  {
+   "text": "Case closed? Not quite.",
+   "v": {
+    "img": "img/evidence-board.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.15
+   },
+   "sfx": [
+    {
+     "name": "shutter",
+     "at": 0.2
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "There's one question left.",
+   "v": {
+    "img": "img/notebook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And I want to answer it myself.",
+   "v": {
+    "img": "img/notebook.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Would I live near Yellowstone?",
+   "v": {
+    "video": "motion/host.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "HOST TAKE",
+   "grade": "warm",
+   "in": "push",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    },
+    {
+     "name": "shutter",
+     "at": 0.5,
+     "gain": 0.8
+    },
+    {
+     "name": "typing",
+     "at": 0.75,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 1.6,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Honestly? Yes, I would.",
+   "v": {
+    "video": "stock/park.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "After going through all of this evidence,",
+   "v": {
+    "img": "img/observatory.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "what surprised me most is how closely this place is watched.",
+   "v": {
+    "img": "img/observatory.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Seismometers, GPS stations,",
+   "v": {
+    "img": "img/gps-station.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "satellites and scientists check it every single day.",
+   "v": {
+    "img": "img/gps-station.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "If magma really started rushing upwards,",
+   "v": {
+    "video": "stock/datascreen.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "there would very likely be months or even years of warning signs.",
+   "v": {
+    "video": "stock/datascreen.mp4",
+    "start": 13.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "What would actually worry me is not the super volcano.",
+   "v": {
+    "video": "stock/hotspring.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's the everyday stuff.",
+   "v": {
+    "video": "stock/hotspring.mp4",
+    "start": 13.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Earthquakes, sudden steam explosions,",
+   "v": {
+    "img": "img/thin-crust.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "and boiling water hidden under thin crust.",
+   "v": {
+    "img": "img/thin-crust.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Every year, people get badly hurt",
+   "v": {
+    "img": "img/warning-sign.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut"
+  },
+  {
+   "text": "because they step off the boardwalk.",
+   "v": {
+    "img": "img/warning-sign.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So if I lived there, I'd have an earthquake plan,",
+   "v": {
+    "img": "img/boardwalk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "EARTHQUAKE PLAN.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@earthquake"
+     ],
+     "size": 90,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "I'd respect the warning signs, and I'd stay on the path.",
+   "v": {
+    "img": "img/boardwalk.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "RESPECT THE SIGNS.",
+       "white"
+      ],
+      [
+       "STAY ON THE PATH.",
+       [
+        46,
+        196,
+        182
+       ]
+      ]
+     ],
+     "times": [
+      "@respect",
+      "@stay"
+     ],
+     "size": 90,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "And I'd spend my weekends watching Old Faithful,",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "which still goes off roughly every hour and a half,",
+   "v": {
+    "img": "img/old-faithful.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "OLD FAITHFUL · ~90 MIN",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.1
+     ]
+    }
+   ],
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "as reliably as it has since the first explorers wrote about it.",
+   "v": {
+    "img": "img/old-faithful.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Yellowstone isn't a ticking time bomb.",
+   "v": {
+    "img": "img/clock-steam.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's a living volcano that breathes, shakes and steams.",
+   "v": {
+    "video": "stock/steam.mp4",
+    "start": 18.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And it's one of the",
+   "v": {
+    "video": "stock/bison.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "best studied places on our planet.",
+   "v": {
+    "video": "stock/bison.mp4",
+    "start": 11.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But now I want to hear from you.",
+   "v": {
+    "img": "img/sunset-park.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": 0.2
+    }
+   ],
+   "in": "dip"
+  },
+  {
+   "text": "Would you live near Yellowstone? Tell me in the comments.",
+   "v": {
+    "img": "img/sunset-park.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "captions": false,
+   "in": "cut"
+  }
+ ]
+}

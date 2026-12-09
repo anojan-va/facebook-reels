@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  @font-face { font-family: Mono; src: url(/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf); }
+  #root { background: #0a0f12; }
+  .m { font: 800 26px Mono, monospace; fill: #7f9aa0; }
+  #head { left: 120px; top: 70px; font: 800 34px Mono, monospace; color: #2ec4b6; letter-spacing: 6px; }
+  #val { left: 1380px; top: 150px; font-size: 150px; color: #fff; }
+  #lab { left: 1385px; top: 320px; font: 800 26px Mono, monospace; color: #7f9aa0; letter-spacing: 4px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1920" data-height="1080">
+  <div id="head" class="abs">GPS STATION · CALDERA FLOOR · VERTICAL MOVEMENT</div>
+  <svg class="abs" width="1920" height="1080" style="left:0;top:0">
+    <g stroke="#ffffff14" stroke-width="2">
+      <line x1="160" y1="300" x2="1800" y2="300"/><line x1="160" y1="500" x2="1800" y2="500"/><line x1="160" y1="700" x2="1800" y2="700"/><line x1="160" y1="900" x2="1800" y2="900"/>
+    </g>
+    <text class="m" x="60" y="310">+30</text><text class="m" x="60" y="510">+20</text><text class="m" x="60" y="710">+10</text><text class="m" x="85" y="910">0</text>
+    <text class="m" x="150" y="960">2000</text><text class="m" x="560" y="960">2004</text><text class="m" x="960" y="960">2010</text><text class="m" x="1360" y="960">2016</text><text class="m" x="1700" y="960">2024</text>
+    <path id="line" d="M160,900 L580,890 L700,760 L820,650 L960,410 L1060,420 L1200,470 L1360,560 L1500,620 L1640,600 L1800,650"
+          fill="none" stroke="#2ec4b6" stroke-width="7" stroke-linejoin="round" style="filter: drop-shadow(0 0 10px #2ec4b6)"/>
+    <circle id="dot" cx="160" cy="900" r="13" fill="#fff"/>
+  </svg>
+  <div id="val" class="abs anton">0 cm</div>
+  <div id="lab" class="abs">GROUND HEIGHT</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const path = document.getElementById("line"), L = path.getTotalLength(), dot = document.getElementById("dot"), val = document.getElementById("val");
+  path.style.strokeDasharray = L; path.style.strokeDashoffset = L;
+  const st = { p: 0 };
+  tl.fromTo("#head", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0)
+    .to(st, { p: 1, duration: 5.2, ease: "none", onUpdate: () => {
+      path.style.strokeDashoffset = L * (1 - st.p);
+      const pt = path.getPointAtLength(L * st.p); dot.setAttribute("cx", pt.x); dot.setAttribute("cy", pt.y);
+      val.textContent = "+" + Math.max(0, Math.round((900 - pt.y) / 20)) + " cm"; } }, 0.4)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 7, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>
