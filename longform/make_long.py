@@ -1054,7 +1054,10 @@ def mg_qcard(fr, t, d, p, ctx):
     blit(fr, text_layer("QUESTION", INTER_SB, 38, (170, 168, 185), track=14), cx, H * 0.30, alpha=min(1, t / 0.25))
     blit(fr, text_layer(str(p["num"]), ANTON, 420, YELLOW, glow=18), cx, H * 0.52, scale=min(k, 1.0) * (1 + 0.04 * math.sin(t * 2)), alpha=min(1, t / 0.2))
     tx = W * 0.56
-    blit(fr, text_layer(p["title"].upper(), ANTON, 96, WHITE, track=4), tx, H * 0.36, anchor="l", alpha=min(1, max(0, (t - 0.2) / 0.3)))
+    size = 96
+    while size > 56 and text_layer(p["title"].upper(), ANTON, size, WHITE, track=4).shape[1] > W * 0.40:
+        size -= 6
+    blit(fr, text_layer(p["title"].upper(), ANTON, size, WHITE, track=4), tx, H * 0.36, anchor="l", alpha=min(1, max(0, (t - 0.2) / 0.3)))
     words, lines, cur = p.get("question", "").split(), [], ""
     for w in words:
         if len(cur) + len(w) > 26:
