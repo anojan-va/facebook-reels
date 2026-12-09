@@ -20,9 +20,48 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 | — | "not fully AI images" | Mix: roughly 35% AI images, 35% stock video, 30% motion graphics |
 | — | "high user retention edit in audio and visuals" | Every cut has a transition SFX; every reveal has a graphic + hit |
 | 1 | "duration not exceeding 20 minutes, 10–20 is good" | Aim for ~12–14 min (≈1,900–2,200 words at this voice's ~2.8 w/s); check the total before rendering |
-| What-if thumbnail | "do not add human or realistic person in thumbnail" | Thumbnails: no people or realistic faces. Use the subject itself (e.g. fireball over a city) + 2–3 huge words + red arrow (`asteroid-full/thumb/make_thumb.py`) |
+| What-if thumbnail | "do not add human or realistic person in thumbnail" | Thumbnails: no people or realistic faces. Use the subject itself (e.g. fireball over a city) (e.g. fireball over a city). Rotate thumbnail styles (see Anti-template rules); the dark-art + huge words + red arrow formula (`asteroid-full/thumb/make_thumb.py`) is only one of them |
+| Oil thumbnails | "do not follow the same pattern, give me a totally different which we never used" | Thumbnail style must differ from the previous video's. Styles so far: dark art + huge condensed words + arrow/tag (asteroid…oil v1, sun); clean studio minimal, crossed-out 2×2 grid, magnifier zoom bubble (`oil/thumb2/make_thumb.py`) |
+| Sun video | "do not follow the same templated editing … so it will not show as templated video" | Every video gets a different look (captions, accent colour, chapter cards, transitions, grade). See Anti-template rules |
+| Channel review | asked whether we are "doing in template way" after a video on YouTube's inauthentic-content demonetisation | Follow the Anti-template rules below on every video, and log each video in `longform/variety-log.md` |
 | What-if timeline graphics | "when the narrator says +1 month or +1000 years the motion graphics not show it correctly" | Every on-screen time stop must match the spoken jump exactly: the timeline card (`motion/hyperframes/timeline.html`, vars stop/from/label/dur) needs a stop for every narrated jump, full labels with units, a big "+ N UNIT" readout, and the highlight landing while the line is spoken. Never reuse a card for a different time. QA: grab a frame at each time-jump shot. |
 | What-if sample | rejected a 3D/JavaScript-scene-animation version | No 3D/JS scene animation: stock + AI stills with Ken Burns/punch-ins + bold kinetic text, a cut every 2–3 s, full sound design |
+
+## Anti-template rules (YouTube "inauthentic content" policy — read before planning any video)
+
+Since **July 15, 2025** YouTube's monetisation policy (support.google.com/youtube/answer/1311392) calls it
+**inauthentic content** and refuses to monetise content that "looks like it's made with a template, or that may feel
+repetitive to viewers after watching several videos in a row from the same channel", and "AI-generated content made
+with generic or unoriginal templates giving the impression of mass production without adding the creator's original,
+authentic insights or perspective". Allowed: the same intro/outro when "the bulk of your content is different", and a
+series where "each video has a distinct storyline, focus, or concept". Reviewers judge the **whole channel** (newest and
+most-viewed videos, titles, thumbnails, descriptions), so a run of look-alike videos puts every video at risk.
+
+Before writing a script, read `longform/variety-log.md` (one row per video) and make the new video differ from the
+**last two** on every line below. Add its row when you deliver.
+
+1. **Story format.** Rotate; never the same format twice in a row: time-jump timeline (+1 hour … +10 years),
+   minute-by-minute mission clock, funny second-person diary ("day one, you…"), mystery / investigation
+   ("scientists found something strange…"), myth vs fact, three scenarios (best / likely / worst), countdown to an
+   event, real-history case study told as a story, explainer built around one real experiment or event.
+2. **Host perspective (the channel's own voice).** Every script has a 30–60 s "host take" written in the first person
+   for the user: an honest opinion, what they would do, a surprising thing they learned, or an answer to a viewer
+   comment. Mark it in the script (`[HOST TAKE]`) and tell the user it is there; offer that they record it themselves
+   (their own voice is the strongest authenticity signal). Never present an AI persona as a real expert.
+3. **Look.** Rotate visual looks; never reuse the previous video's combination of caption style, accent colour,
+   chapter-card design, transition mix and colour grade. Building blocks in `make_long.py` "look" (box captions,
+   letterbox bars, sticky HUD, per-shot grade, iris/slide/leak/blur transitions) and the classic look; new cards are
+   welcome (each video should add at least one topic-specific graphic nobody has seen on the channel).
+4. **Voice delivery.** Same narrator is fine (series identity), but change the delivery brief per video
+   (urgent / awe-struck / playful / calm investigative) and the pace; consider the user's own voice for the host take.
+5. **Music.** Don't open two videos in a row with the same track; vary the cue order.
+6. **Titles.** Not every title starts "What if…". Rotate patterns: question, statement ("The Sun vanished for 24 hours.
+   This is what happened"), number ("3 things…"), challenge ("You have 8 minutes"). Keep the topic searchable.
+7. **Thumbnails.** Different style from the previous video (see the feedback table for the styles used so far).
+8. **Sources and value.** Fact-check every number; show the source on screen when a study/agency is quoted and list
+   sources in the description. Prefer real footage/events over generic AI stills where they exist.
+9. **Pace of publishing.** Fewer, more distinct videos beat many similar ones; say so if asked to batch-produce
+   look-alike topics.
 
 ## "What if" videos (non-psychology, e.g. `asteroid-sample/`)
 
