@@ -67,7 +67,7 @@
    "in": "cut"
   },
   {
-   "text": "If it peaks on Sunday evenings, late at night, or on empty weekends, it's likely loneliness and routine.",
+   "text": "If it peaks on Sunday evenings, late at night,",
    "v": {
     "img": "../img/m-sunday-night.jpg",
     "focus": [
@@ -85,7 +85,25 @@
    ]
   },
   {
-   "text": "If it spikes when something reminds you of her specifically, a song, a street, a joke, it's probably her.",
+   "text": "or on empty weekends, it's likely loneliness and routine.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-sunday-night.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.6
+   }
+  },
+  {
+   "text": "If it spikes when something reminds you of her specifically,",
    "v": {
     "img": "../img/m-reminder-song.jpg",
     "focus": [
@@ -97,6 +115,24 @@
     "drift": 0
    },
    "in": "cut"
+  },
+  {
+   "text": "a song, a street, a joke, it's probably her.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-reminder-song.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
   },
   {
    "text": "Loneliness is loud at certain hours.",
@@ -249,12 +285,30 @@
    ]
   },
   {
-   "text": "In 2013, Stephanie Spielmann and colleagues published a series of studies showing that people who fear being single are more likely to stay with, and to want back, partners who aren't a good fit for them.",
+   "text": "In 2013,",
    "v": {
     "video": "../stock/couple-holding-hands-4.mp4",
     "start": 1.0,
     "zoom": 1.08
    },
+   "overlays": [],
+   "in": "cut",
+   "sfx": []
+  },
+  {
+   "text": "Stephanie Spielmann and colleagues published a series of studies showing",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    },
+    {
+     "name": "swoosh-fast",
+     "at": "@Stephanie",
+     "gain": 0.5
+    }
+   ],
    "overlays": [
     {
      "mg": "lower_third",
@@ -263,14 +317,47 @@
      "at": "@Stephanie"
     }
    ],
+   "v": {
+    "video": "../stock/couple-holding-hands-4.mp4",
+    "start": 1.96,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "that people who fear being single are more likely to stay with,",
+   "v": {
+    "img": "../img/m-scared-single.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.5
+   },
+   "in": "spin",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and to want back, partners who aren't a good fit for them.",
    "in": "cut",
    "sfx": [
     {
      "name": "swoosh-fast",
-     "at": "@Stephanie",
-     "gain": 0.5
+     "gain": 0.3
     }
-   ]
+   ],
+   "v": {
+    "img": "../img/m-scared-single.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.15
+   }
   },
   {
    "text": "It isn't weakness. It's the mind trying to avoid something it finds frightening.",
@@ -331,7 +418,7 @@
    "captions": false
   },
   {
-   "text": "Picture it. She calls, she says she wants to try again, and everything goes back exactly as it was.",
+   "text": "Picture it. She calls, she says she wants to try again,",
    "v": {
     "img": "../img/m-reunion.jpg",
     "focus": [
@@ -349,6 +436,24 @@
      "gain": 0.45
     }
    ]
+  },
+  {
+   "text": "and everything goes back exactly as it was.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-reunion.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
   },
   {
    "text": "Same arguments, same distance, same patterns.",
@@ -391,7 +496,7 @@
    "captions": false
   },
   {
-   "text": "What do you feel? Relief, or dread? Warmth, or a sinking feeling?",
+   "text": "What do you feel? Relief,",
    "v": {
     "img": "../img/m-relief-dread.jpg",
     "focus": [
@@ -409,6 +514,24 @@
      "gain": 0.45
     }
    ]
+  },
+  {
+   "text": "or dread? Warmth, or a sinking feeling?",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-relief-dread.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
   },
   {
    "text": "Your answer to that one tells you a great deal.",

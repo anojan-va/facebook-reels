@@ -166,7 +166,7 @@
    "captions": false
   },
   {
-   "text": "Is it things only she did, her particular laugh, the way she'd react to a story, a private joke only you two understood?",
+   "text": "Is it things only she did, her particular laugh,",
    "v": {
     "img": "../img/m-laugh-memory.jpg",
     "focus": [
@@ -186,14 +186,37 @@
    ]
   },
   {
-   "text": "Or is it things almost anyone could do: someone to eat dinner with, someone to message when you get home, someone to ask how your day was?",
+   "text": "the way she'd react to a story, a private joke only you two understood?",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-laugh-memory.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Or is it things almost anyone could do: someone to eat dinner with,",
+   "v": {
+    "video": "../stock/friends-dinner-table-6.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "someone to message when you get home, someone to ask how your day was?",
    "v": {
     "mg": "kinetic",
     "lines": [
-     [
-      "SOMEONE TO EAT WITH",
-      "white"
-     ],
      [
       "SOMEONE TO MESSAGE",
       "white"
@@ -205,7 +228,6 @@
     ],
     "times": [
      0.0,
-     "@message",
      "@ask"
     ]
    },
@@ -262,7 +284,7 @@
    "captions": false
   },
   {
-   "text": "Suppose a kind, funny person walked into your life tomorrow and took over her role.",
+   "text": "Suppose a kind,",
    "v": {
     "img": "../img/m-stranger.jpg",
     "focus": [
@@ -279,6 +301,24 @@
      "gain": 0.45
     }
    ]
+  },
+  {
+   "text": "funny person walked into your life tomorrow and took over her role.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-stranger.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.25
+   }
   },
   {
    "text": "Same routines, same evenings, same goodnight messages.",

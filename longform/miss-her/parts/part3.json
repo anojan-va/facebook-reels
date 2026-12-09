@@ -109,7 +109,7 @@
    "captions": false
   },
   {
-   "text": "Psychologists have a name for how a relationship can become part of our sense of self.",
+   "text": "Psychologists have a name for how a relationship",
    "v": {
     "img": "../img/m-mirror.jpg",
     "focus": [
@@ -127,7 +127,25 @@
    ]
   },
   {
-   "text": "In a well-known set of studies from 2010, Erica Slotter, Wendi Gardner and Eli Finkel found that after a breakup, many people feel less clear about who they are,",
+   "text": "can become part of our sense of self.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-mirror.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.6
+   }
+  },
+  {
+   "text": "In a well-known set of studies from 2010, Erica Slotter,",
    "v": {
     "video": "../stock/man-looking-out-window-2.mp4",
     "start": 5.0,
@@ -149,6 +167,21 @@
      "gain": 0.5
     }
    ]
+  },
+  {
+   "text": "Wendi Gardner and Eli Finkel found that after a breakup, many people feel less clear about who they are,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/man-looking-out-window-2.mp4",
+    "start": 8.52,
+    "zoom": 1.24
+   }
   },
   {
    "text": "and the more that clarity drops, the more distress they report.",
@@ -200,7 +233,43 @@
    "captions": false
   },
   {
-   "text": "If you mostly miss the version of yourself that existed in that relationship, lean toward the relationship, and toward identity.",
+   "text": "If you mostly miss the version",
+   "v": {
+    "img": "../img/m-mirror.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "of yourself that existed in that relationship,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-mirror.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.15
+   }
+  },
+  {
+   "text": "lean toward the relationship, and toward identity.",
    "v": {
     "mg": "lean",
     "left": "Her",
@@ -209,7 +278,13 @@
     "label": "THE VERSION OF YOU THAT EXISTED THERE",
     "at": 0.5
    },
-   "in": "cut",
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ],
    "captions": false
   },
   {
@@ -258,13 +333,28 @@
    "in": "cut"
   },
   {
-   "text": "Even small things, like which friends you'd introduce her to next summer.",
+   "text": "Even small things,",
    "v": {
     "video": "../stock/friends-dinner-table-6.mp4",
     "start": 1.0,
     "zoom": 1.08
    },
    "in": "cut"
+  },
+  {
+   "text": "like which friends you'd introduce her to next summer.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/friends-dinner-table-6.mp4",
+    "start": 2.23,
+    "zoom": 1.24
+   }
   },
   {
    "text": "Now picture that future disappearing.",
@@ -311,7 +401,7 @@
    "captions": false
   },
   {
-   "text": "Grieving a plan is real, and it feels like grieving a person.",
+   "text": "Grieving a plan is real,",
    "v": {
     "img": "../img/m-heart-person.jpg",
     "focus": [
@@ -327,6 +417,24 @@
      "gain": 0.45
     }
    ]
+  },
+  {
+   "text": "and it feels like grieving a person.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-heart-person.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.6
+   }
   },
   {
    "text": "But it's a different loss.",

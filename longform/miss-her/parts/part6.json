@@ -43,7 +43,7 @@
    "captions": false
   },
   {
-   "text": "If you're mostly missing her. Give the grief a place.",
+   "text": "If you're mostly missing her.",
    "v": {
     "img": "../img/m-grief-space.jpg",
     "focus": [
@@ -63,7 +63,25 @@
    ]
   },
   {
-   "text": "Write her a letter you won't send, with what you miss, and what you wish had been different.",
+   "text": "Give the grief a place.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-grief-space.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Write her a letter you won't send,",
    "v": {
     "img": "../img/m-write-letter.jpg",
     "focus": [
@@ -75,6 +93,24 @@
     "drift": 0
    },
    "in": "cut"
+  },
+  {
+   "text": "with what you miss, and what you wish had been different.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-write-letter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
   },
   {
    "text": "Keep a short list of the hard moments too, so memory stays honest.",
@@ -117,7 +153,7 @@
    "captions": false
   },
   {
-   "text": "If you're mostly missing the relationship. Rebuild the pieces one by one.",
+   "text": "If you're mostly missing the relationship.",
    "v": {
     "img": "../img/m-rebuild-routine.jpg",
     "focus": [
@@ -137,31 +173,111 @@
    ]
   },
   {
-   "text": "Company: set a standing weekly plan with a friend. Routine: fill the evening slot where she used to be. Someone to tell things to: pick one person and make it a habit, a call on the same evening each week. Identity: do one thing this month that belongs only to you.",
-   "v": {
-    "mg": "checklist",
-    "title": "REBUILD THE PIECES",
-    "items": [
-     "COMPANY: A WEEKLY PLAN",
-     "ROUTINE: FILL THE EVENING SLOT",
-     "SOMEONE TO TELL: A WEEKLY CALL",
-     "IDENTITY: ONE THING FOR YOU"
-    ],
-    "times": [
-     "@Company",
-     "@Routine",
-     "@tell",
-     "@Identity"
-    ]
-   },
-   "in": "slide",
+   "text": "Rebuild the pieces one by one.",
+   "in": "cut",
    "sfx": [
     {
      "name": "swoosh-fast",
-     "gain": 0.45
+     "gain": 0.3
     }
    ],
-   "captions": false
+   "v": {
+    "img": "../img/m-rebuild-routine.jpg",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Company: set a standing",
+   "v": {
+    "img": "../img/m-friend-call.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "weekly plan with a friend.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-friend-call.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Routine: fill the evening slot where she used to be.",
+   "v": {
+    "img": "../img/m-empty-sofa.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Someone to tell things to: pick one person and make it a habit,",
+   "v": {
+    "video": "../stock/men-laughing-friends-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "a call on the same evening each week.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/men-laughing-friends-1.mp4",
+    "start": 6.14,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Identity: do one thing this month that belongs only to you.",
+   "v": {
+    "img": "../img/m-own-thing.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "spin",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.45
+    }
+   ]
   },
   {
    "text": "If it's mixed, do both, but start with the practical side,",
@@ -175,22 +291,31 @@
     "to_zoom": 1.3,
     "drift": 0
    },
-   "in": "push",
-   "sfx": [
-    {
-     "name": "swoosh",
-     "gain": 0.45
-    }
-   ]
+   "in": "cut"
   },
   {
-   "text": "because the routine and the company help the mind be steadier while the grief runs its course.",
+   "text": "because the routine and the company help the",
    "v": {
     "video": "../stock/friends-dinner-table-1.mp4",
     "start": 3.0,
     "zoom": 1.08
    },
    "in": "cut"
+  },
+  {
+   "text": "mind be steadier while the grief runs its course.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/friends-dinner-table-1.mp4",
+    "start": 5.42,
+    "zoom": 1.24
+   }
   },
   {
    "text": "If you were unhappy before it ended, write down why. Be specific.",

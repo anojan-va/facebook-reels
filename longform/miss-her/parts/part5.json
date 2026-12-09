@@ -11,7 +11,7 @@
    "start": 140.0
   },
   {
-   "shot": 12,
+   "shot": 15,
    "music": "../../../reels/audio/music/fifth-of-february.mp3",
    "start": 20.0
   }
@@ -120,7 +120,7 @@
    "captions": false
   },
   {
-   "text": "It means you're grieving someone who mattered, and that grief needs space, and probably a few people to share it with.",
+   "text": "It means you're grieving someone who mattered, and that grief needs space,",
    "v": {
     "video": "../stock/friends-dinner-table-6.mp4",
     "start": 4.0,
@@ -135,7 +135,22 @@
    ]
   },
   {
-   "text": "If most leaned toward the relationship, you're mostly missing what a relationship gives you: company, routine, being known, a place in the world.",
+   "text": "and probably a few people to share it with.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/friends-dinner-table-6.mp4",
+    "start": 7.61,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "If most leaned toward the relationship,",
    "v": {
     "mg": "lean",
     "left": "Her",
@@ -154,6 +169,44 @@
    "captions": false
   },
   {
+   "text": "you're mostly missing what a relationship gives you:",
+   "v": {
+    "img": "../img/m-who-am-i.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "company, routine, being known, a place in the world.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-who-am-i.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
    "text": "That's also real, but it points to a different kind of work.",
    "v": {
     "img": "../img/m-empty-sofa.jpg",
@@ -165,13 +218,7 @@
     "to_zoom": 1.3,
     "drift": 0
    },
-   "in": "push",
-   "sfx": [
-    {
-     "name": "swoosh",
-     "gain": 0.45
-    }
-   ]
+   "in": "cut"
   },
   {
    "text": "You can build more of those things into your life without her, and they will help.",
@@ -229,11 +276,11 @@
     "mg": "versus",
     "left": [
      "HER BACK",
-     "NOT THE LONELINESS"
+     "STILL LONELY"
     ],
     "right": [
      "NEW PARTNER",
-     "NOT THE MISSING"
+     "STILL MISSING"
     ],
     "at": "@new",
     "left_at": 0.0
@@ -287,7 +334,7 @@
    "in": "cut"
   },
   {
-   "text": "If it was a strange relief, or numbness, that's worth noticing too.",
+   "text": "If it was a strange relief,",
    "v": {
     "img": "../img/m-sunrise-calm.jpg",
     "focus": [
@@ -298,6 +345,24 @@
     "drift": 0.06
    },
    "in": "cut"
+  },
+  {
+   "text": "or numbness, that's worth noticing too.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-sunrise-calm.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
   },
   {
    "text": "Neither is a verdict. It's information.",

@@ -11,7 +11,7 @@
    "start": 140.0
   },
   {
-   "shot": 8,
+   "shot": 11,
    "music": "../../../reels/audio/music/fifth-of-february.mp3",
    "start": 20.0
   }
@@ -51,7 +51,7 @@
    "captions": false
   },
   {
-   "text": "Imagine you pick up your phone tomorrow morning and there's a message from her.",
+   "text": "Imagine you pick up your phone tomorrow",
    "v": {
     "img": "../img/m-phone-message.jpg",
     "focus": [
@@ -75,12 +75,30 @@
    ]
   },
   {
+   "text": "morning and there's a message from her.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-phone-message.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
    "text": "It says: \"I'm moving to another country. You won't hear from me again.\"",
    "v": {
     "mg": "quote",
     "text": "\"I'm moving to another country. You won't hear from me again.\"",
     "end": "@again",
-    "width": 28
+    "width": 36
    },
    "in": "slide",
    "sfx": [
@@ -111,7 +129,7 @@
    ]
   },
   {
-   "text": "Notice what you actually feel, in your chest, in your stomach, in the first two seconds.",
+   "text": "Notice what you actually feel, in your chest,",
    "v": {
     "img": "../img/m-chest-drop.jpg",
     "focus": [
@@ -123,6 +141,24 @@
     "drift": 0
    },
    "in": "cut"
+  },
+  {
+   "text": "in your stomach, in the first two seconds.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-chest-drop.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.25
+   }
   },
   {
    "text": "Is it a drop? A panic? A sort of emptiness?",
@@ -158,7 +194,7 @@
    "captions": false
   },
   {
-   "text": "Or is it something quieter, closer to \"oh, that's the end of the story\"?",
+   "text": "Or is it something quieter, closer to \"oh,",
    "v": {
     "video": "../stock/man-looking-out-window-3.mp4",
     "start": 1.0,
@@ -171,6 +207,21 @@
      "gain": 0.45
     }
    ]
+  },
+  {
+   "text": "that's the end of the story\"?",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/man-looking-out-window-3.mp4",
+    "start": 4.33,
+    "zoom": 1.24
+   }
   },
   {
    "text": "Hold on to that reaction. We'll come back to it.",
@@ -201,7 +252,7 @@
    "captions": false
   },
   {
-   "text": "Because when a relationship ends, most of us assume we're grieving one thing: her.",
+   "text": "Because when a relationship ends,",
    "v": {
     "img": "../img/m-heart-person.jpg",
     "focus": [
@@ -221,7 +272,25 @@
    ]
   },
   {
-   "text": "But the ache that follows can have several different sources, and they feel exactly the same from the inside.",
+   "text": "most of us assume we're grieving one thing: her.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-heart-person.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "But the ache that follows can have several different sources,",
    "v": {
     "img": "../img/m-four-doors.jpg",
     "focus": [
@@ -235,7 +304,25 @@
    "in": "cut"
   },
   {
-   "text": "You might be missing her, the actual person, her humour, the way she saw the world.",
+   "text": "and they feel exactly the same from the inside.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-four-doors.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "You might be missing her, the actual person,",
    "v": {
     "img": "../img/m-laugh-memory.jpg",
     "focus": [
@@ -248,7 +335,25 @@
    "in": "cut"
   },
   {
-   "text": "You might be missing being in a relationship: the routine, the goodnight text,",
+   "text": "her humour, the way she saw the world.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-laugh-memory.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "You might be missing being in a relationship:",
    "v": {
     "img": "../img/m-goodnight-text.jpg",
     "focus": [
@@ -262,7 +367,25 @@
    "in": "cut"
   },
   {
-   "text": "the person to tell things to, the identity of being someone's partner.",
+   "text": "the routine, the goodnight text,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-goodnight-text.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "the person to tell things to,",
    "v": {
     "img": "../img/m-empty-sofa.jpg",
     "focus": [
@@ -275,7 +398,25 @@
    "in": "cut"
   },
   {
-   "text": "You might be missing the future you'd pictured, the trip, the flat, the plans.",
+   "text": "the identity of being someone's partner.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-empty-sofa.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "You might be missing the future you'd pictured,",
    "v": {
     "img": "../img/m-calendar-plans.jpg",
     "focus": [
@@ -289,7 +430,25 @@
    "in": "cut"
   },
   {
-   "text": "Or you might be afraid of being alone, which can look a lot like missing her.",
+   "text": "the trip, the flat, the plans.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-calendar-plans.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Or you might be afraid of being alone,",
    "v": {
     "img": "../img/m-alone-fear.jpg",
     "focus": [
@@ -301,6 +460,24 @@
     "drift": 0
    },
    "in": "cut"
+  },
+  {
+   "text": "which can look a lot like missing her.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/m-alone-fear.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.25
+   }
   },
   {
    "text": "Those lead to very different next steps.",
@@ -341,7 +518,7 @@
    "captions": false
   },
   {
-   "text": "Answer them for yourself, quietly, and by the end you'll have a much clearer idea of what you're really grieving.",
+   "text": "Answer them for yourself, quietly,",
    "v": {
     "video": "../stock/man-looking-out-window-2.mp4",
     "start": 1.0,
@@ -354,6 +531,21 @@
      "gain": 0.45
     }
    ]
+  },
+  {
+   "text": "and by the end you'll have a much clearer idea of what you're really grieving.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/man-looking-out-window-2.mp4",
+    "start": 2.93,
+    "zoom": 1.24
+   }
   }
  ]
 }
