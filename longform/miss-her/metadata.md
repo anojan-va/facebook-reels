@@ -1,6 +1,6 @@
 # Do You Miss Her or Miss Being in a Relationship? — upload metadata
 
-(Chapter times are estimates from the part lengths; re-check them against the final merged video before publishing.)
+(Chapter times computed from the final merged video, 9:46.)
 
 ## Title options
 1. Do You Miss Her or Miss Being in a Relationship? (8 Honest Questions)
@@ -26,11 +26,11 @@ Research mentioned:
 • Slotter, Gardner & Finkel (2010), Personality and Social Psychology Bulletin: after a breakup, many people feel less clear about who they are, and the more clarity drops, the more distress they report.
 • Spielmann et al. (2013), Journal of Personality and Social Psychology: people who fear being single are more likely to stay with, and to want back, partners who are a poor fit.
 
-Chapters (check against the final video)
+Chapters
 0:00 The 10-second test
 1:32 Questions 1 to 3
 3:03 Questions 4 and 5
-4:37 Questions 6 to 8
+4:36 Questions 6 to 8
 6:15 Reading your results
 7:28 What to do with the answer
 8:40 Do this again
