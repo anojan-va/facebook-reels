@@ -360,6 +360,7 @@ def takes():
     for i in range(1, 11):
         w = HERE / "chapters" / f"take{i}.wav"
         out += [f"chapters/take{i}.wav"] if w.exists() else [f"chapters/take{i}{h}.wav" for h in "ab"]
+    assert all((HERE / a).exists() for a in out), [a for a in out if not (HERE / a).exists()]
     return out
 
 
