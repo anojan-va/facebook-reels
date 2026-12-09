@@ -12,11 +12,11 @@ In this video we open the case file and follow the evidence: the ground that ris
 
 🗂️ Chapters
 0:00 The Biscuit Basin explosion
-1:20 Exhibit A · The ground is breathing
-3:20 Exhibit B · The earthquakes
-5:35 Exhibit C · What is down there
-7:35 The verdict
-10:05 Host take · Would I live near Yellowstone?
+1:26 Exhibit A · The ground is breathing
+3:32 Exhibit B · The earthquakes
+5:42 Exhibit C · What is down there
+7:56 The verdict
+10:43 Host take · Would I live near Yellowstone?
 
 📚 Sources
 - USGS Yellowstone Volcano Observatory: ground deformation (2004–2010 caldera uplift, Norris), earthquake swarms (2017 Maple Creek swarm), hydrothermal explosions (Biscuit Basin, July 23, 2024), eruption history and the ~1 in 730,000 annual chance of a large eruption
