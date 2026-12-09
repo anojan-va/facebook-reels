@@ -1,0 +1,22 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 3,
+ "jobs": [
+  {
+   "out": "thumb/geyser.jpg",
+   "prompt": "Photorealistic, high detail, horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: a dramatic Yellowstone geyser basin with a huge steam explosion, turquoise hot spring in the foreground, cracked white ground, moody overcast light.",
+   "seed": 11100
+  },
+  {
+   "out": "thumb/ground.jpg",
+   "prompt": "Photorealistic, high detail, horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: close up of cracked ground splitting open with orange glow and steam rising from below, in a forest clearing, dramatic.",
+   "seed": 11101
+  },
+  {
+   "out": "thumb/caldera.jpg",
+   "prompt": "Photorealistic, high detail, horizontal 16:9. No people, no hands, no faces. No text, letters, numbers, logos or watermarks anywhere. Scene: dramatic aerial view of a huge volcanic caldera with a lake, steam vents and forest, golden hour, epic scale.",
+   "seed": 11102
+  }
+ ]
+}
