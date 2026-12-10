@@ -27,6 +27,7 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 | 4–6 | "10–15 minutes" | Default target 10–15 min (≈1,700–2,400 words); re-count after edits |
 | 7 | Chirp 3 HD voices "like robotic"; "our current voice seems good, more expressions and emotions" | Keep Gemini TTS Charon with the style prompt as the channel voice. Chirp 3 HD (all 16 male voices tested, `reels/chirp_tts.py`) was rejected; to remove the free-quota wait, use paid Gemini (AI Studio billing or Cloud Gemini-TTS), not a different voice |
 | 3 | PsychToons-style thumbnails, "couldn't see any text" | Thumbnails: flat cartoon art on black (left half empty, no text in the art) + 2–4 huge words, one red keyword (`longform/thumbtext.py`); give 3 options |
+| 3b | "completely different thumbnail from the last ones, no white avatar" | Vary thumbnail style per video: full-bleed colour art (no characters, a symbol/scene: empty chair, one toothbrush, phone heart) + big text over a gradient with `longform/thumbtext_over.py`; never reuse the white stick figure on black |
 
 ## Template check (YouTube "repetitive content" risk; added after the user shared a video on the Nov 2026 demonetisation wave)
 

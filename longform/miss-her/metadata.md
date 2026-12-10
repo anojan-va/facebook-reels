@@ -53,3 +53,8 @@ do you miss her, miss her or miss the relationship, breakup test, what do you mi
 - Slotter, Gardner & Finkel (2010) "Who am I without you? The influence of romantic breakup on the self-concept," Personality and Social Psychology Bulletin: breakup reduced self-concept clarity, which predicted distress. The gauge in the video is illustrative (no real numbers).
 - Spielmann et al. (2013) "Settling for less out of fear of being single," Journal of Personality and Social Psychology: fear of being single was linked to settling and to wanting a poor-fit ex back. Check the exact wording of the claim.
 - The video presents no invented statistics. The "eight questions" are original, not a validated psychological test; the video says it isn't a diagnosis.
+
+## Thumbnails, round 2 (no avatar, full-colour; recommended over the first set)
+- thumb2/thumbnail-empty-chair.jpg: "MISS HER? OR THE RELATIONSHIP?" (rainy cafe, one steaming cup, empty chair)
+- thumb2/thumbnail-one-brush.jpg: "MISS HER OR THE HABIT?" (one toothbrush, one empty cup)
+- thumb2/thumbnail-3am-heart.jpg: "STILL MISS HER? THE HONEST TEST" (phone heart at night)
