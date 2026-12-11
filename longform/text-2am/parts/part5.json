@@ -1,0 +1,478 @@
+{
+ "out": "../../output/text-2am/part5.mp4",
+ "audio": "p5.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "night",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "So here's what I'd ask you to do instead.",
+   "v": {
+    "video": "../stock/letter-daisy.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "It's simple. Write it, don't send it.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WRITE IT.",
+      "white"
+     ],
+     [
+      "DON'T SEND IT.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@send"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "I know, you've heard of the unsent letter before.",
+   "v": {
+    "img": "../img/t-write-paper.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But the details matter, so here are the steps.",
+   "v": {
+    "mg": "list",
+    "headline": "5 STEPS",
+    "n": 5
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "One. Write the whole thing.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ONE.",
+      "white"
+     ],
+     [
+      "WRITE THE WHOLE THING.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@write"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Not the polite version. All of it.",
+   "v": {
+    "video": "../stock/notes.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "What you miss, what you're angry about, what you wish you'd said.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT YOU MISS.",
+      "white"
+     ],
+     [
+      "WHAT YOU'RE ANGRY ABOUT.",
+      "white"
+     ],
+     [
+      "WHAT YOU WISH YOU'D SAID.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@angry",
+     "@wish"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Write it somewhere that isn't the chat with her:",
+   "v": {
+    "img": "../img/t-write-paper.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.5
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "a notes app, or better, paper.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-write-paper.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.15
+   }
+  },
+  {
+   "text": "Don't stop to edit. Don't be fair. Nobody will read it.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "DON'T EDIT.",
+      "white"
+     ],
+     [
+      "DON'T BE FAIR.",
+      "white"
+     ],
+     [
+      "NOBODY WILL READ IT.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@fair",
+     "@nobody"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Two. Take her name out of the \"To\" box.",
+   "v": {
+    "img": "../img/t-empty-to-box.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Start with \"Dear\", and then your own name, or nobody's.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "DEAR",
+      "white"
+     ],
+     [
+      "YOUR OWN NAME.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@own"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "This sounds small, but it changes what the writing is for.",
+   "v": {
+    "img": "../img/t-envelope.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's no longer a message. It's a release.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT A MESSAGE.",
+      "white"
+     ],
+     [
+      "A RELEASE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@release"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Three. Put the date and the time at the top.",
+   "v": {
+    "img": "../img/t-date-corner.jpg",
+    "focus": [
+     0.71,
+     0.08
+    ],
+    "zoom": 3.4,
+    "drift": 0.02
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "You'll want that later.",
+   "v": {
+    "video": "../stock/letter-daisy.mp4",
+    "start": 7.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Four. Close it.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "FOUR.",
+      "white"
+     ],
+     [
+      "CLOSE IT.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@close"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Put the phone down, across the room if you can, face down, charging.",
+   "v": {
+    "img": "../img/t-phone-far.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Then do something dull for ten minutes.",
+   "v": {
+    "mg": "timer",
+    "seconds": 600,
+    "label": "TEN DULL MINUTES",
+    "end_label": "DONE",
+    "run": 2.2
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "A glass of water.",
+   "v": {
+    "video": "../stock/drink-water.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "A shower.",
+   "v": {
+    "video": "../stock/shower-tired.mp4",
+    "start": 2.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A few slow breaths with a long exhale.",
+   "v": {
+    "video": "../stock/breathing.mp4",
+    "start": 1.0,
+    "zoom": 1.15
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Then try to sleep.",
+   "v": {
+    "img": "../img/t-lamp-off.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ]
+  }
+ ]
+}

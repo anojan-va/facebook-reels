@@ -1,0 +1,452 @@
+{
+ "out": "../../output/text-2am/part7.mp4",
+ "audio": "p7.wav",
+ "speed": 1.0,
+ "tail": 2.0,
+ "music_fade": 2.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  },
+  {
+   "shot": 12,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.32,
+ "fade_out": 2.0,
+ "progress": true,
+ "style": {
+  "grade": "night",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "I'd like to say something to the part of you that's thinking:",
+   "v": {
+    "video": "../stock/bed-phone.mp4",
+    "start": 9.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "but what if this is the one text that would fix it?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT IF THIS IS",
+      "white"
+     ],
+     [
+      "THE ONE TEXT?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@one"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Maybe it would.",
+   "v": {
+    "video": "../stock/phone-aside.mp4",
+    "start": 5.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But notice that you can send it tomorrow.",
+   "v": {
+    "img": "../img/t-tomorrow.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "You can't unsend it tonight.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOU CAN'T UNSEND IT",
+      "white"
+     ],
+     [
+      "TONIGHT.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@tonight"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "All the night adds is speed,",
+   "v": {
+    "img": "../img/t-reflex-decision.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.5
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and speed is the one thing this decision doesn't need.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-reflex-decision.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.15
+   }
+  },
+  {
+   "text": "And if tonight is heavier than a text, if you're not sleeping,",
+   "v": {
+    "img": "../img/t-lit-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "if it feels like too much to carry alone,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-lit-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "call someone you trust, even now.",
+   "v": {
+    "img": "../img/t-call-friend.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Or reach out to a crisis line in your country.",
+   "v": {
+    "img": "../img/t-call-friend.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "That's not an overreaction. That's the right use of a phone at this hour.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT AN OVERREACTION.",
+      "white"
+     ],
+     [
+      "THE RIGHT USE OF A PHONE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@right"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Here's the last thing.",
+   "v": {
+    "video": "../stock/rain-traffic.mp4",
+    "start": 10.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Tomorrow's version of you is going to be glad about tonight.",
+   "v": {
+    "video": "../stock/wake-morning.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Not because the pain is gone, but because you didn't add a new regret to it.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT BECAUSE THE PAIN IS GONE.",
+      "white"
+     ],
+     [
+      "NO NEW REGRET.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@add"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If you wrote the letter instead of sending it,",
+   "v": {
+    "img": "../img/t-comment-bubbles.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "overlays": [],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "leave the words \"written, not sent\" in the comments.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    },
+    {
+     "name": "impact",
+     "at": "@written",
+     "gain": 0.5
+    }
+   ],
+   "overlays": [
+    {
+     "mg": "title",
+     "text": "WRITTEN, NOT SENT",
+     "at": "@written",
+     "y": 0.62,
+     "size": 96
+    }
+   ],
+   "v": {
+    "img": "../img/t-comment-bubbles.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Somebody reading this at 2 AM will see them,",
+   "v": {
+    "img": "../img/t-lit-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and they'll know they're not the only one awake.",
+   "v": {
+    "video": "../stock/city-night.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Now close the app.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "CLOSE",
+      "white"
+     ],
+     [
+      "THE APP.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@app"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Put the phone face down, and plug it in across the room.",
+   "v": {
+    "img": "../img/t-phone-far.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.35,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's late, and you've done enough for one night.",
+   "v": {
+    "img": "../img/t-lamp-off.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Goodnight.",
+   "v": {
+    "img": "../img/t-goodnight.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  }
+ ]
+}

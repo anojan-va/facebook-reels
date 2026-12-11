@@ -1,0 +1,329 @@
+{
+ "out": "../../output/text-2am/part1.mp4",
+ "audio": "p1.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "night",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "It's 2:07 in the morning.",
+   "v": {
+    "video": "../stock/bed-phone.mp4",
+    "start": 1.0,
+    "zoom": 1.1
+   },
+   "sfx": [
+    "hook",
+    {
+     "name": "impact",
+     "at": 0.25,
+     "gain": 0.5
+    }
+   ],
+   "punch": true,
+   "overlays": [
+    {
+     "mg": "title",
+     "text": "2:07 AM",
+     "at": 0.25,
+     "y": 0.7,
+     "size": 96
+    }
+   ]
+  },
+  {
+   "text": "The room is dark except for the phone in your hand.",
+   "v": {
+    "img": "../img/t-phone-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Her name is at the top of the screen,",
+   "v": {
+    "img": "../img/t-cursor.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.35,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and the cursor is blinking in an empty message box.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-cursor.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "You've already typed something.",
+   "v": {
+    "video": "../stock/texting.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Maybe you've typed it three times and deleted it twice.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "TYPED IT THREE TIMES.",
+      "white"
+     ],
+     [
+      "DELETED IT TWICE.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@deleted"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "You know you probably shouldn't send it.",
+   "v": {
+    "video": "../stock/phone-aside.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And yet your thumb is hovering.",
+   "v": {
+    "img": "../img/t-thumb-hover.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.4,
+    "drift": 0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "This video is a letter,",
+   "v": {
+    "img": "../img/t-envelope.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and it's written to you, to this exact moment.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-envelope.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Not to the you who will wake up tomorrow,",
+   "v": {
+    "video": "../stock/alarm-off.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "but to the you who is awake right now,",
+   "v": {
+    "img": "../img/t-night-island.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "at the lowest hour of the night.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-night-island.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "So, dear you.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "DEAR",
+      "white"
+     ],
+     [
+      "YOU.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@you"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Before you press anything, give me eight minutes.",
+   "v": {
+    "mg": "timer",
+    "seconds": 480,
+    "label": "EIGHT MINUTES",
+    "end_label": "THEN DECIDE",
+    "run": 3.0
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "If you still want to send it when we're done, that's your call.",
+   "v": {
+    "video": "../stock/rain-traffic.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But I'd like you to make it with a clearer head than the one you have right now.",
+   "v": {
+    "img": "../img/t-one-subject.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ]
+  }
+ ]
+}

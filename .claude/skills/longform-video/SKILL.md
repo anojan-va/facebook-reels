@@ -167,3 +167,4 @@ Looks used so far (do not repeat a combination): 1 spotlight-effect cool/phrase/
 warm/pill/chip, slide+blur · 3 miss-you bw/punch/letterbox, iris+push · 4 cant-let-go night/underline, spin ·
 5 nice-ignored film/karaoke, wipe, stamps/gauge/sticky · 6 focus teal/highlight/progress, pixel+rgb,
 tabs/countdown/battery/rooms/wave.
+8 miss-her amber/pill/progress, slide+push+spin, qcard+lean · 9 text-2am night/highlight/progress, zoom into graphics + blur out + iris stock→image, chat/brain/timer/checklist graphics (7 parts, ~6:50, letter-to-the-viewer script, thumbnails bottom-banner/left via `thumbtext_over.py` modes).

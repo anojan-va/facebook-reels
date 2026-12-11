@@ -1,0 +1,378 @@
+{
+ "out": "../../output/text-2am/part3.mp4",
+ "audio": "p3.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  },
+  {
+   "shot": 12,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "night",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "Now here's a question I'd like you to sit with.",
+   "v": {
+    "video": "../stock/texting.mp4",
+    "start": 6.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "What do you actually want this text to do?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT DO YOU ACTUALLY",
+      "white"
+     ],
+     [
+      "WANT THIS TEXT TO DO?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@want"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Because I don't think you want to send words.",
+   "v": {
+    "img": "../img/t-envelope.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "I think you want a feeling.",
+   "v": {
+    "img": "../img/t-want-feeling.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You want the ache to ease.",
+   "v": {
+    "video": "../stock/breathing.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You want to know she's thinking of you too.",
+   "v": {
+    "video": "../stock/rain-bokeh.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You want to be heard, or forgiven, or missed.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HEARD.",
+      "white"
+     ],
+     [
+      "FORGIVEN.",
+      "white"
+     ],
+     [
+      "MISSED.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@forgiven",
+     "@missed"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "You want the silence to end.",
+   "v": {
+    "img": "../img/t-clock-wall.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And the text feels like a way to get that.",
+   "v": {
+    "video": "../stock/bed-phone.mp4",
+    "start": 11.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You press send, and for a minute there's relief,",
+   "v": {
+    "img": "../img/t-relief-send.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "because you've finally done something.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-relief-send.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "The pressure leaves your chest.",
+   "v": {
+    "img": "../img/t-breathe.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Then the waiting starts. You check the screen.",
+   "v": {
+    "img": "../img/t-waiting-screen.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You see \"delivered\", then \"read\", and then nothing.",
+   "v": {
+    "mg": "chat",
+    "messages": [
+     [
+      "I can't stop thinking about us.",
+      "me",
+      0.2
+     ]
+    ],
+    "title": "Her",
+    "status": "Read 2:41 AM",
+    "status_at": "@read"
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Or you get a short reply that tells you nothing.",
+   "v": {
+    "mg": "chat",
+    "messages": [
+     [
+      "I can't stop thinking about us.",
+      "me",
+      0.0
+     ],
+     [
+      "ok",
+      "them",
+      "@short"
+     ]
+    ],
+    "title": "Her"
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Or, worst of all, you get a warm one, and it keeps the whole thing alive for another week.",
+   "v": {
+    "mg": "chat",
+    "messages": [
+     [
+      "I can't stop thinking about us.",
+      "me",
+      0.0
+     ],
+     [
+      "I've been thinking about you too.",
+      "them",
+      "@warm"
+     ]
+    ],
+    "title": "Her"
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Whichever way it goes,",
+   "v": {
+    "img": "../img/t-giant-thumb.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "you've handed tomorrow's mood to somebody else's thumb.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-giant-thumb.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "And you've done it at the exact hour",
+   "v": {
+    "img": "../img/t-worst-hour.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4
+   },
+   "in": "cut"
+  },
+  {
+   "text": "when you're least able to cope with the answer.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-worst-hour.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.6
+   }
+  }
+ ]
+}

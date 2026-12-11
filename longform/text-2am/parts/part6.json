@@ -1,0 +1,424 @@
+{
+ "out": "../../output/text-2am/part6.mp4",
+ "audio": "p6.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "night",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "Five. In the morning, in daylight,",
+   "v": {
+    "video": "../stock/wake-morning.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "with some food in you, read it back.",
+   "v": {
+    "img": "../img/t-read-back.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "iris",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And ask three questions.",
+   "v": {
+    "img": "../img/t-three-questions.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "First: what did I want her to do after reading this?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT DID I WANT HER",
+      "white"
+     ],
+     [
+      "TO DO AFTER READING THIS?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@do"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If the honest answer is \"come back\", or \"feel guilty\", or \"reply tonight\",",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "\"COME BACK\"",
+      "white"
+     ],
+     [
+      "\"FEEL GUILTY\"",
+      "white"
+     ],
+     [
+      "\"REPLY TONIGHT\"",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@feel",
+     "@reply"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "then it isn't a message. It's a request she can't safely grant.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "NOT A MESSAGE.",
+     "A REQUEST SHE CAN'T SAFELY GRANT."
+    ],
+    "mark": [
+     "A REQUEST SHE CAN'T SAFELY GRANT."
+    ],
+    "times": [
+     0.0,
+     "@request"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Second: would I send this at two in the afternoon?",
+   "v": {
+    "img": "../img/t-two-pm.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Not two in the morning.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT TWO",
+      "white"
+     ],
+     [
+      "IN THE MORNING.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@in"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Two in the afternoon, rested,",
+   "v": {
+    "img": "../img/t-two-pm.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.55
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "with a friend beside me who could read it over my shoulder?",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-two-pm.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.19
+   }
+  },
+  {
+   "text": "Third: will this change anything, or only how tonight feels?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "CHANGE ANYTHING?",
+      "white"
+     ],
+     [
+      "OR ONLY TONIGHT?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@only"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Most of the time, you'll find the letter did its job at 2 AM.",
+   "v": {
+    "img": "../img/t-clock-wall.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It carried the weight out of your chest and put it on the page.",
+   "v": {
+    "img": "../img/t-page-holds.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And the page can take it.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "AND THE PAGE",
+      "white"
+     ],
+     [
+      "CAN TAKE IT.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@take"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "And if you read it in daylight and still believe something in it needs to be said,",
+   "v": {
+    "img": "../img/t-morning-window.jpg",
+    "focus": [
+     0.72,
+     0.45
+    ],
+    "zoom": 1.7,
+    "drift": 0.03
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "wait one more day.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/t-morning-window.jpg",
+    "focus": [
+     0.72,
+     0.45
+    ],
+    "zoom": 1.31
+   }
+  },
+  {
+   "text": "Then write a new version, shorter, calmer, with no accusations and no questions that demand an answer.",
+   "v": {
+    "mg": "checklist",
+    "title": "THE SECOND VERSION",
+    "items": [
+     "SHORTER",
+     "CALMER",
+     "NO ACCUSATIONS",
+     "NO DEMANDING QUESTIONS"
+    ],
+    "times": [
+     "@shorter",
+     "@calmer",
+     "@accusations",
+     "@questions"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If that one still feels right, that's a decision, not a reflex.",
+   "v": {
+    "img": "../img/t-reflex-decision.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And that's a very different thing to send.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "THAT'S A VERY",
+     "DIFFERENT THING TO SEND."
+    ],
+    "mark": [
+     "DIFFERENT THING TO SEND."
+    ],
+    "times": [
+     0.0,
+     "@different"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

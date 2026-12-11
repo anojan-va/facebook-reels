@@ -1,0 +1,299 @@
+{
+ "out": "../../output/text-2am/part4.mp4",
+ "audio": "p4.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  }
+ ],
+ "music_volume": 0.32,
+ "progress": true,
+ "style": {
+  "grade": "night",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.4,
+  "grain": 4
+ },
+ "shots": [
+  {
+   "text": "Almost every 2 AM text falls into one of three kinds.",
+   "v": {
+    "mg": "list",
+    "headline": "3 KINDS OF 2 AM TEXT",
+    "n": 3
+   },
+   "captions": false
+  },
+  {
+   "text": "The apology. \"I'm sorry, I was wrong about everything.\"",
+   "v": {
+    "mg": "quote",
+    "text": "\"I'm sorry, I was wrong about everything.\"",
+    "end": "@everything",
+    "width": 34
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "You mean it right now.",
+   "v": {
+    "img": "../img/t-apology.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But you'd have to mean it at noon too, and tomorrow, and a month from now, and you might not.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "AT NOON?",
+      "white"
+     ],
+     [
+      "TOMORROW?",
+      "white"
+     ],
+     [
+      "A MONTH FROM NOW?",
+      "white"
+     ],
+     [
+      "YOU MIGHT NOT.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@tomorrow",
+     "@month",
+     "@might"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The accusation. \"I just wanted you to know how much you hurt me.\"",
+   "v": {
+    "mg": "quote",
+    "text": "\"I just wanted you to know how much you hurt me.\"",
+    "end": "@me",
+    "width": 22
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "It feels like honesty.",
+   "v": {
+    "img": "../img/t-accusation.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "To her it reads like an attack, and it almost guarantees the reply you dread.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "READS LIKE",
+      "white"
+     ],
+     [
+      "AN ATTACK.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@attack"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "And the check-in. \"Hey, how are you?\"",
+   "v": {
+    "mg": "quote",
+    "text": "\"Hey, how are you?\"",
+    "end": "@you",
+    "width": 30
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "It looks harmless.",
+   "v": {
+    "img": "../img/t-check-in.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But you're not asking how she is.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOU'RE NOT ASKING",
+      "white"
+     ],
+     [
+      "HOW SHE IS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@how"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "You're asking whether you still exist to her,",
+   "v": {
+    "video": "../stock/city-night.mp4",
+    "start": 3.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and a casual answer will land like a slap.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/city-night.mp4",
+    "start": 5.47,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "None of these are bad people's texts.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NONE OF THESE ARE",
+      "white"
+     ],
+     [
+      "BAD PEOPLE'S TEXTS.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@bad"
+    ]
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "They're tired people's texts.",
+   "v": {
+    "img": "../img/t-tired-sleeping-sit.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.3,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  }
+ ]
+}
