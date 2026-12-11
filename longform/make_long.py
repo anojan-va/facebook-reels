@@ -11,8 +11,8 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box" | "mono", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
-          # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava
+  "look": {"captions": "box" | "mono" | "pill", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+          # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
     "v": {"img": "img/a.jpg", "focus": [x, y], "zoom": 1.1, "drift": 0.06,           # AI image / photo
@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -683,6 +683,29 @@ def caption_box_layer(words, active, accent=(255, 122, 26)):
     return np.asarray(Image.alpha_composite(sh, im))
 
 
+@lru_cache(maxsize=48)
+def caption_pill_layer(words, active, accent=(180, 108, 255)):
+    """Alternate caption look 'pill': sentence-case words on a frosted dark rounded pill, centred; the active word in
+    the accent colour with a small accent dot under it."""
+    f = ImageFont.truetype(INTER, 54)
+    sp = f.getlength(" ")
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    h = asc + desc + 40
+    im = Image.new("RGBA", (tw + 76, h + 14), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, im.width - 1, h], h // 2, fill=(12, 8, 22, 190), outline=(*accent, 120), width=2)
+    x = 38
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        col = (*accent, 255) if k == active else (245, 243, 250, 255)
+        d.text((x, 16), w, font=f, fill=col)
+        if k == active:
+            d.ellipse([x + wl / 2 - 5, h + 2, x + wl / 2 + 5, h + 12], fill=(*accent, 255))
+        x += wl + sp
+    return np.asarray(im)
+
+
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
 
 
@@ -720,7 +743,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1056,6 +1079,18 @@ def main():
                 elif kind == "push":
                     off = int(W * ease_io(p))
                     fr = np.hstack([A[:, off:], B[:, :off]]) if off > 0 else A
+                elif kind == "warp":
+                    # hyperspace jump: A rushes forward with radial streaks and an RGB split, a violet-white flash,
+                    # then B settles back from a zoom
+                    w = math.sin(math.pi * p)
+                    wsrc = zoom_blur(warp(A, .5, .5, 1 + 0.9 * p), 0.4 * w) if p < 0.5 else \
+                        zoom_blur(warp(B, .5, .5, 1 + 0.9 * (1 - p)), 0.4 * w)
+                    k = int(28 * w)
+                    if k:
+                        wsrc = wsrc.copy()
+                        wsrc[..., 2] = np.roll(wsrc[..., 2], k, axis=1)
+                        wsrc[..., 0] = np.roll(wsrc[..., 0], -k, axis=1)
+                    fr = np.clip(wsrc.astype(np.float32) + np.array([255, 120, 200], np.float32) * (w ** 3) * 0.55, 0, 255).astype(np.uint8)
                 elif kind == "iris":
                     m = iris_mask(p)
                     fr = (A.astype(np.float32) * (1 - m) + B.astype(np.float32) * m).astype(np.uint8)
@@ -1098,6 +1133,10 @@ def main():
                         k_in = ease_out((T - s) / 0.10)
                         lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
                         blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "pill":
+                        k_in = ease_out((T - s) / 0.12)
+                        blit(fr, caption_pill_layer(wds, act, tuple(look.get("accent", (180, 108, 255)))), W / 2,
+                             H * 0.855 - bar_h * 0.3 + 22 * (1 - k_in), alpha=k_in)
                     elif look.get("captions") == "box":
                         k_in = ease_out((T - s) / 0.14)
                         blit(fr, caption_box_layer(wds, act), W / 2, H * 0.80 - bar_h * 0.3 + 18 * (1 - k_in), alpha=k_in)

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"rank","type":"string","label":"Rank","default":"10"},{"id":"name","type":"string","label":"Name","default":"KEPLER-16b"},{"id":"nick","type":"string","label":"Nickname","default":"THE PLANET WITH TWO SUNS"},{"id":"dist","type":"string","label":"Distance","default":"~245 LIGHT-YEARS"},{"id":"c1","type":"string","label":"Planet colour 1","default":"#e8b878"},{"id":"c2","type":"string","label":"Planet colour 2","default":"#6b3d1e"},{"id":"lit","type":"string","label":"Ladder position (1-10, 0 none)","default":"10"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: radial-gradient(ellipse at 70% 45%, #2a1446 0%, #0b0716 55%, #05040a 100%); }
+  #ring { left: 1080px; top: 170px; width: 700px; height: 700px; border-radius: 50%; border: 3px solid #b46cff55; }
+  #ring2 { left: 1030px; top: 120px; width: 800px; height: 800px; border-radius: 50%; border: 2px dashed #b46cff33; }
+  #orb { left: 1180px; top: 270px; width: 500px; height: 500px; border-radius: 50%;
+         box-shadow: inset -90px -60px 140px #000d, 0 0 120px #b46cff44; }
+  #hash { left: 120px; top: 140px; font-size: 120px; color: #b46cff; }
+  #rank { left: 120px; top: 150px; font-size: 430px; color: #fff; text-shadow: 0 0 60px #b46cffaa; }
+  #name { left: 130px; top: 640px; font-size: 104px; color: #fff; letter-spacing: 2px; white-space: nowrap; }
+  #nick { left: 134px; top: 772px; font: 800 38px Mont; letter-spacing: 7px; color: #c9a4ff; text-transform: uppercase; }
+  #dist { left: 134px; top: 846px; font: 800 26px Mont; letter-spacing: 6px; color: #8fe9ff; text-transform: uppercase; }
+  #ladder { left: 134px; top: 960px; display: flex; gap: 14px; }
+  .seg { width: 64px; height: 12px; border-radius: 6px; background: #ffffff22; }
+  .seg.on { background: #b46cff; box-shadow: 0 0 18px #b46cff; }
+  #lad-t { left: 134px; top: 918px; font: 800 20px Mont; letter-spacing: 6px; color: #ffffff77; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+  <div class="stars" id="st"></div>
+  <div id="ring2" class="abs"></div><div id="ring" class="abs"></div><div id="orb" class="abs"></div>
+  <div id="rank" class="abs anton"></div>
+  <div id="name" class="abs anton"></div>
+  <div id="nick" class="abs"></div><div id="dist" class="abs"></div>
+  <div id="lad-t" class="abs">STRANGENESS RANKING</div>
+  <div id="ladder" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("rank").textContent = V.rank.length <= 2 && /^\d+$/.test(V.rank) ? "#" + V.rank : V.rank;
+  if (!/^\d+$/.test(V.rank)) { const r = document.getElementById("rank"); r.style.fontSize = "220px"; r.style.top = "330px"; }
+  document.getElementById("name").textContent = V.name;
+  document.getElementById("nick").textContent = V.nick;
+  document.getElementById("dist").textContent = V.dist;
+  document.getElementById("orb").style.background =
+    `radial-gradient(circle at 35% 30%, ${V.c1} 0%, ${V.c2} 62%, #000 100%)`;
+  const lad = document.getElementById("ladder"), lit = parseInt(V.lit || "0");
+  for (let i = 10; i >= 1; i--) { const d = document.createElement("div"); d.className = "seg" + (i === lit ? " on" : "") + (i > lit && lit ? " done" : ""); lad.appendChild(d); }
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#st", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 0)
+    .fromTo("#orb", { scale: 0.2, opacity: 0, rotation: -30 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.9, ease: "power3.out" }, 0.05)
+    .fromTo(["#ring", "#ring2"], { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.0, ease: "power2.out", stagger: 0.1 }, 0.1)
+    .fromTo("#ring2", { rotation: 0 }, { rotation: 40, duration: 10, ease: "none" }, 0)
+    .fromTo("#rank", { scale: 2.2, opacity: 0, y: -40 }, { scale: 1, opacity: 1, y: 0, duration: 0.28, ease: "power4.in" }, 0.35)
+    .fromTo("#root", { x: 0 }, { x: 10, duration: 0.04, yoyo: true, repeat: 3 }, 0.63)
+    .fromTo("#name", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power2.out" }, 0.8)
+    .fromTo("#nick", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4 }, 1.2)
+    .fromTo("#dist", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.5)
+    .fromTo(["#lad-t", ".seg"], { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.2, stagger: 0.04 }, 1.6)
+    .fromTo(".seg.on", { scaleX: 0.3 }, { scaleX: 1, duration: 0.3, ease: "back.out(3)" }, 2.1)
+    .fromTo("#orb", { x: 0 }, { x: -30, duration: 10, ease: "none" }, 0)
+    .fromTo("#root", { scale: 1 }, { scale: 1.04, duration: 10, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

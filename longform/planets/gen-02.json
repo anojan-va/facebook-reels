@@ -1,0 +1,47 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 8,
+ "jobs": [
+  {
+   "out": "img/jupiter.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the planet Jupiter with NO rings, its orange, cream and brown cloud bands and the Great Red Spot, a perfect sphere brightly lit.",
+   "seed": 21000
+  },
+  {
+   "out": "img/hubble.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the Hubble Space Telescope: a long silver cylindrical tube with an open circular aperture door at one end and two flat blue rectangular solar panel wings, orbiting above the blue Earth.",
+   "seed": 21001
+  },
+  {
+   "out": "img/jwst.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the James Webb Space Telescope: a large golden primary mirror made of eighteen hexagonal segments forming a honeycomb, mounted above a huge flat kite-shaped silver multi-layer sunshield, floating in deep space.",
+   "seed": 21002
+  },
+  {
+   "out": "img/kepler-telescope.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a cylindrical space telescope with a slanted sunshade over its open top and a single flat dark solar panel array on one side, floating in front of a dense starfield.",
+   "seed": 21003
+  },
+  {
+   "out": "img/solar-system.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the eight planets of our solar system lined up in order, small grey Mercury, cream Venus, blue Earth, red Mars, big banded Jupiter, ringed Saturn, pale cyan Uranus and deep blue Neptune, with the edge of the bright Sun at the far left.",
+   "seed": 21004
+  },
+  {
+   "out": "img/wasp76-rain.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: glowing droplets of molten iron falling like rain through the dark night sky above dark clouds on a giant planet, orange-hot streaks of liquid metal.",
+   "seed": 21005
+  },
+  {
+   "out": "img/k16-twosuns.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: seen from low orbit above the pale tan cloud tops of a giant gas planet, two suns, one large orange and one smaller red, side by side low on the curved horizon, setting together.",
+   "seed": 21006
+  },
+  {
+   "out": "img/cnc-atmos.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a whole spherical rocky planet seen from orbit, its surface an ocean of glowing orange lava, wrapped in a thin glowing hazy orange atmosphere, a bright star nearby.",
+   "seed": 21007
+  }
+ ]
+}

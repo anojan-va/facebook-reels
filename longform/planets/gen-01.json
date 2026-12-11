@@ -1,0 +1,262 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/neptune.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the planet Neptune, a deep blue ice giant with faint white cloud streaks, seen from space, half in shadow.",
+   "seed": 20000
+  },
+  {
+   "out": "img/diamond-rain.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: deep inside a blue ice giant's dark atmosphere, glowing sparkling diamonds slowly sinking through thick blue-violet haze, crushing pressure.",
+   "seed": 20001
+  },
+  {
+   "out": "img/lab-laser.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: a high-power laser physics laboratory, a steel vacuum target chamber with bright green laser beams converging on a tiny sample, dark room.",
+   "seed": 20002
+  },
+  {
+   "out": "img/telescope-night.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: a large white observatory telescope dome open at night under a brilliant Milky Way, desert mountain top.",
+   "seed": 20003
+  },
+  {
+   "out": "img/exo-lineup.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: many very different alien planets floating in a long line across a starfield: a lava world, a blue gas giant, a black planet, a silver planet, a ringed planet.",
+   "seed": 20004
+  },
+  {
+   "out": "img/ship-window.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: view from inside a dark spaceship cockpit through a wide curved window, an alien gas giant planet glowing outside, cockpit edges in silhouette.",
+   "seed": 20005
+  },
+  {
+   "out": "img/k16-twosuns.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: two suns, one large orange and one smaller red, setting together over the banded cloud tops of a Saturn-sized gas giant, seen from low orbit.",
+   "seed": 20006
+  },
+  {
+   "out": "img/k16-system.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a tan-coloured gas giant planet in front of a close pair of stars, one large orange star and one smaller red star orbiting each other.",
+   "seed": 20007
+  },
+  {
+   "out": "img/k16-cold.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the cold pale cloud bands of a frozen gas giant, faint frost haze, lit weakly by two distant suns.",
+   "seed": 20008
+  },
+  {
+   "out": "img/desert-twosuns.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: an empty sandy desert with dunes at dusk, two suns setting side by side on the horizon, science fiction mood.",
+   "seed": 20009
+  },
+  {
+   "out": "img/kepler-telescope.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a space telescope with a large black sunshade and solar panels floating in space above a starfield.",
+   "seed": 20010
+  },
+  {
+   "out": "img/transit-dim.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a dark planet silhouette crossing in front of a bright glowing star, seen from far away.",
+   "seed": 20011
+  },
+  {
+   "out": "img/tres-black.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a pitch black Jupiter-sized planet, darker than coal, silhouetted against its bright yellow star, with only a faint dull red glow on its night side.",
+   "seed": 20012
+  },
+  {
+   "out": "img/tres-ember.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: close view of a coal-black giant planet glowing a very faint deep red like the last embers of a fire, in dark space.",
+   "seed": 20013
+  },
+  {
+   "out": "img/coal.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: macro photograph of pieces of black coal with a faint red ember glow between them, dark background.",
+   "seed": 20014
+  },
+  {
+   "out": "img/jupiter.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the planet Jupiter with its colourful bands and the Great Red Spot, brightly lit.",
+   "seed": 20015
+  },
+  {
+   "out": "img/ltt-mirror.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a brilliant silvery mirror-like planet the size of Neptune, its bright metallic clouds reflecting the light of a huge nearby star.",
+   "seed": 20016
+  },
+  {
+   "out": "img/ltt-clouds.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: close view of shimmering silver and white metallic clouds on a scorching hot planet, glinting like polished metal, glowing heat haze.",
+   "seed": 20017
+  },
+  {
+   "out": "img/cheops.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a small space telescope satellite with a sunshield and solar panels orbiting high above Earth, starfield behind.",
+   "seed": 20018
+  },
+  {
+   "out": "img/wasp193-puff.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a gigantic pale puffy gas giant planet with soft hazy fluffy edges and faint pastel pink and cream bands, looking light as air.",
+   "seed": 20019
+  },
+  {
+   "out": "img/cotton-candy.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: macro photograph of fluffy pink cotton candy on a dark background, soft light.",
+   "seed": 20020
+  },
+  {
+   "out": "img/bathtub-planet.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: surreal whimsical scene: a huge pastel gas giant planet floating gently on the water of an enormous bathtub drifting in outer space.",
+   "seed": 20021
+  },
+  {
+   "out": "img/wasp12-egg.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: an egg-shaped stretched glowing orange gas giant planet very close to a huge bright yellow star, its atmosphere streaming toward the star in a glowing ribbon.",
+   "seed": 20022
+  },
+  {
+   "out": "img/wasp12-stream.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: close view of a stream of glowing gas being pulled off a planet and spiralling into a giant blazing star surface.",
+   "seed": 20023
+  },
+  {
+   "out": "img/wasp12-spiral.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a doomed planet spiralling inward toward a giant blazing star, a curved glowing trail of its orbit behind it.",
+   "seed": 20024
+  },
+  {
+   "out": "img/gj436-tail.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a blue Neptune-sized planet with an enormous glowing blue comet-like tail of hydrogen gas streaming behind it, orbiting a small red star.",
+   "seed": 20025
+  },
+  {
+   "out": "img/gj436-ice.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: exotic glowing ice crystals squeezed under immense pressure deep inside a planet, hot steam and blue-white light, scientific illustration.",
+   "seed": 20026
+  },
+  {
+   "out": "img/red-dwarf.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a small dim red dwarf star with a mottled surface glowing in dark space.",
+   "seed": 20027
+  },
+  {
+   "out": "img/hubble.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the Hubble Space Telescope orbiting high above the blue Earth, silver body and solar panels.",
+   "seed": 20028
+  },
+  {
+   "out": "img/hd189-blue.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a deep cobalt blue gas giant planet seen from space, looking like a beautiful blue marble with no continents, its star glinting behind it.",
+   "seed": 20029
+  },
+  {
+   "out": "img/hd189-glass.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: in the atmosphere of a blue gas giant, shards of glowing glass rain streaking sideways across the sky, driven by furious winds.",
+   "seed": 20030
+  },
+  {
+   "out": "img/hd189-storm.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: violent supersonic winds tearing across deep blue cloud bands of a gas giant, streaks and swirls.",
+   "seed": 20031
+  },
+  {
+   "out": "img/rotten-egg.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: a cracked old egg on a dark table, greenish yellow, wisps of smelly vapour, comic and gross.",
+   "seed": 20032
+  },
+  {
+   "out": "img/jwst.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the James Webb Space Telescope in deep space, gold hexagonal mirror segments and a large five-layer silver sunshield.",
+   "seed": 20033
+  },
+  {
+   "out": "img/wasp76-split.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a tidally locked giant planet, one half blazing orange-white hot daylight, the other half in deep dark night, sharp glowing boundary.",
+   "seed": 20034
+  },
+  {
+   "out": "img/wasp76-rain.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: glowing droplets of molten iron raining down through the dark night sky of a giant planet, orange-hot streaks falling into darkness.",
+   "seed": 20035
+  },
+  {
+   "out": "img/wasp76-day.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the blinding hot day side atmosphere of a giant planet, glowing orange vapour and heat shimmer, metal vapour clouds.",
+   "seed": 20036
+  },
+  {
+   "out": "img/molten-iron.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: molten iron being poured in a foundry, glowing bright orange stream and sparks, dark background.",
+   "seed": 20037
+  },
+  {
+   "out": "img/vlt.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: four large telescope domes on a dry desert mountain top in Chile at night under a starry sky.",
+   "seed": 20038
+  },
+  {
+   "out": "img/pulsar-beams.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a tiny spinning neutron star emitting two bright blue-white beams of radiation sweeping through space like a lighthouse, a dark rocky planet nearby.",
+   "seed": 20039
+  },
+  {
+   "out": "img/supernova.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a massive star exploding as a supernova, a brilliant white-blue flash and expanding shells of glowing gas.",
+   "seed": 20040
+  },
+  {
+   "out": "img/pulsar-planet.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the dark barren rocky surface of a lifeless planet, in its black sky a tiny bright pulsar sends sweeping blue beams overhead.",
+   "seed": 20041
+  },
+  {
+   "out": "img/arecibo.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all screens blank. No people. Scene: a giant radio telescope dish built into a green jungle valley, with a suspended receiver platform hanging above it on cables.",
+   "seed": 20042
+  },
+  {
+   "out": "img/zombie-planets.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: three dark ghostly grey planets orbiting a tiny flickering dead star, eerie blue light, spooky mood.",
+   "seed": 20043
+  },
+  {
+   "out": "img/cnc-lava.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a rocky planet covered in glowing orange lava oceans, very close to a huge bright star filling the sky.",
+   "seed": 20044
+  },
+  {
+   "out": "img/cnc-surface.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: on the surface of a lava planet, waves of glowing molten rock under a burning orange sky, a giant star on the horizon.",
+   "seed": 20045
+  },
+  {
+   "out": "img/cnc-diamond.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a cutaway view of a rocky planet with a lava surface and a sparkling crystal diamond interior layer inside.",
+   "seed": 20046
+  },
+  {
+   "out": "img/cnc-atmos.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a lava planet with a thin glowing hazy atmosphere above its molten surface, gas bubbling up, seen from orbit.",
+   "seed": 20047
+  },
+  {
+   "out": "img/solar-system.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: our solar system's eight planets lined up in a row in front of the Sun, from Mercury to Neptune.",
+   "seed": 20048
+  },
+  {
+   "out": "img/ship-orbit.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: a small spaceship in orbit above the cloud tops of a giant planet while two suns rise over its horizon.",
+   "seed": 20049
+  },
+  {
+   "out": "img/galaxy-planets.jpg",
+   "prompt": "Cinematic space art, photorealistic astronomical illustration in the style of a NASA or ESA artist's impression, deep black space, dramatic lighting, high detail, horizontal 16:9 widescreen composition. No text, letters, numbers, logos, labels or watermarks anywhere. No people. Scene: the Milky Way galaxy with countless faint planets and stars, sense of endless worlds.",
+   "seed": 20050
+  }
+ ]
+}

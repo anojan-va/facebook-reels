@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"name","type":"string","label":"Name","default":"KEPLER-16b"},{"id":"stats","type":"string","label":"Stats LABEL=VALUE;...","default":"DISTANCE=~245 LIGHT-YEARS;YEAR=229 DAYS;SIZE=ABOUT SATURN;FOUND=2011 · KEPLER"},{"id":"c1","type":"string","label":"Colour 1","default":"#e8b878"},{"id":"c2","type":"string","label":"Colour 2","default":"#6b3d1e"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: radial-gradient(ellipse at 25% 50%, #24123d 0%, #0a0714 60%, #05040a 100%); }
+  #orb { left: 150px; top: 250px; width: 580px; height: 580px; border-radius: 50%; overflow: hidden;
+         box-shadow: inset -110px -70px 160px #000e, 0 0 140px #b46cff40; }
+  #bands { position: absolute; left: -580px; top: 0; width: 1740px; height: 580px; opacity: .35;
+           background: repeating-linear-gradient(8deg, #fff0 0 38px, #0006 38px 64px, #fff2 64px 90px); }
+  #tag { left: 860px; top: 150px; font: 800 26px Mont; letter-spacing: 8px; color: #b46cff; }
+  #name { left: 855px; top: 192px; font-size: 120px; color: #fff; white-space: nowrap; }
+  .row { position: absolute; left: 860px; width: 920px; height: 120px; border-top: 2px solid #ffffff22; }
+  .lab { position: absolute; left: 0; top: 18px; font: 800 24px Mont; letter-spacing: 6px; color: #8fe9ff; }
+  .val { position: absolute; left: 0; top: 52px; font-family: Anton; font-size: 58px; color: #fff; text-transform: uppercase; }
+  .dot { position: absolute; right: 0; top: 30px; width: 18px; height: 18px; border-radius: 50%; background: #b46cff; box-shadow: 0 0 16px #b46cff; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+  <div class="stars"></div>
+  <div id="orb" class="abs"><div id="bands"></div></div>
+  <div id="tag" class="abs">PLANET DOSSIER</div>
+  <div id="name" class="abs anton"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("name").textContent = V.name;
+  document.getElementById("orb").style.background = `radial-gradient(circle at 35% 30%, ${V.c1} 0%, ${V.c2} 65%, #000 100%)`;
+  const root = document.getElementById("root");
+  V.stats.split(";").forEach((s, i) => {
+    const [l, v] = s.split("=");
+    const r = document.createElement("div"); r.className = "row"; r.id = "r" + i; r.style.top = (370 + i * 140) + "px";
+    r.innerHTML = `<div class="lab">${l}</div><div class="val">${v}</div><div class="dot"></div>`;
+    root.appendChild(r);
+  });
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#orb", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: "power3.out" }, 0)
+    .fromTo("#bands", { x: 0 }, { x: 580, duration: 8, ease: "none" }, 0)
+    .fromTo("#tag", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.3)
+    .fromTo("#name", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.5 }, 0.4)
+    .fromTo(".row", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.35, stagger: 0.55, ease: "power3.out" }, 0.9)
+    .fromTo(".dot", { scale: 0 }, { scale: 1, duration: 0.25, stagger: 0.55, ease: "back.out(4)" }, 1.1)
+    .fromTo("#root", { scale: 1 }, { scale: 1.035, duration: 8, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

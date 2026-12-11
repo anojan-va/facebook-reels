@@ -1,0 +1,5225 @@
+{
+ "out": "../output/planets-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav",
+  "chapters/take9.wav",
+  "chapters/take10.wav",
+  "chapters/take11.wav",
+  "chapters/take12.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "start": 162.865,
+   "volume": 1.0
+  },
+  {
+   "shot": 15,
+   "music": "../../reels/audio/music/trapanomics.mp3",
+   "volume": 0.56,
+   "start": 0.0
+  },
+  {
+   "shot": 24,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 43,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 59,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 77,
+   "music": "../../reels/audio/music/trapanomics.mp3",
+   "volume": 0.56
+  },
+  {
+   "shot": 96,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 113,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 130,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 148,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 167,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 188,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 212,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  }
+ ],
+ "music_volume": 0.36,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "pill",
+  "accent": [
+   180,
+   108,
+   255
+  ],
+  "hud_dot": [
+   180,
+   108,
+   255
+  ],
+  "grade": "space"
+ },
+ "shots": [
+  {
+   "text": "On Neptune, it rains diamonds.",
+   "v": {
+    "img": "img/neptune.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "punch": true,
+   "sfx": [
+    "hook"
+   ],
+   "hud": "THE STRANGE PLANETS TOUR"
+  },
+  {
+   "text": "Deep inside the planet,",
+   "v": {
+    "img": "img/diamond-rain.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.65
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the pressure is so extreme that carbon gets squeezed into crystals,",
+   "v": {
+    "img": "img/diamond-rain.jpg",
+    "focus": [
+     0.62,
+     0.65
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.65
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "which sink slowly toward the core.",
+   "v": {
+    "img": "img/diamond-rain.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.85
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "In twenty seventeen, scientists blasted plastic with powerful lasers",
+   "v": {
+    "img": "img/lab-laser.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "SLAC LAB · 2017",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "@lasers"
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "and actually made tiny diamonds in the lab.",
+   "v": {
+    "img": "img/diamond-rain.jpg",
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.4
+    ],
+    "to_zoom": 1.9
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": "@diamonds"
+    }
+   ],
+   "in": "zoom"
+  },
+  {
+   "text": "Sounds crazy, right?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SOUNDS CRAZY,",
+      "white"
+     ],
+     [
+      "RIGHT?",
+      [
+       180,
+       108,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@right"
+    ],
+    "size": 160
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Well, that's the normal stuff. That's our own solar system.",
+   "v": {
+    "video": "stock/earth.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Out there, around other stars,",
+   "v": {
+    "video": "stock/milkyway.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.1
+   },
+   "in": "cut"
+  },
+  {
+   "text": "astronomers have now found more than six thousand planets.",
+   "v": {
+    "img": "img/telescope-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/n6000",
+     "at": "@six-0.1"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "And some of them are",
+   "v": {
+    "img": "img/exo-lineup.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "so strange they sound made up.",
+   "v": {
+    "img": "img/exo-lineup.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A planet with two suns.",
+   "v": {
+    "img": "img/k16-twosuns.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "A planet blacker than coal.",
+   "v": {
+    "img": "img/tres-black.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "A planet where it rains iron.",
+   "v": {
+    "img": "img/wasp76-rain.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "glass",
+     "at": "@iron",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Today, we're going on a tour.",
+   "v": {
+    "img": "img/ship-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Ten worlds, ranked from strange to absolutely unbelievable.",
+   "v": {
+    "video": "motion/ladder0.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Every fact is real,",
+   "v": {
+    "video": "stock/deepfield.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.3
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "and every planet is out there right now.",
+   "v": {
+    "video": "stock/deepfield.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "And for every stop,",
+   "v": {
+    "img": "img/ship-orbit.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "I'll show you what it would actually be like to be there.",
+   "v": {
+    "img": "img/ship-orbit.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Buckle up.",
+   "v": {
+    "video": "stock/rocket.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "trailer",
+     "at": 0.0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Our first stop is about two",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 0.5,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "warp",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "hundred and forty five light years away.",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 3.5,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Number ten. Kepler sixteen b. The planet with two suns.",
+   "v": {
+    "video": "motion/r10.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 1 OF 10 · #10 KEPLER-16b",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "If you've seen Star Wars,",
+   "v": {
+    "img": "img/desert-twosuns.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "you remember Luke Skywalker watching two suns set over the desert.",
+   "v": {
+    "img": "img/desert-twosuns.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "In twenty eleven,",
+   "v": {
+    "img": "img/kepler-telescope.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "NASA KEPLER · 2011",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "NASA's Kepler space telescope found a real version.",
+   "v": {
+    "img": "img/kepler-telescope.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Astronomers spotted it by watching the",
+   "v": {
+    "img": "img/transit-dim.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "two stars dim, again and again,",
+   "v": {
+    "img": "img/transit-dim.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut"
+  },
+  {
+   "text": "as the planet crossed in front of them.",
+   "v": {
+    "img": "img/transit-dim.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Kepler sixteen b circles not one star, but two.",
+   "v": {
+    "img": "img/k16-system.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "voice_fx": {
+    "at": "@two",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The two stars dance around each other every forty one days,",
+   "v": {
+    "video": "motion/binary.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "and the planet goes around both of them every two hundred and twenty nine days.",
+   "v": {
+    "video": "motion/binary.mp4",
+    "start": 2.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "So the sky has two sunrises and two sunsets.",
+   "v": {
+    "img": "img/k16-twosuns.jpg",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.35,
+     0.4
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "There's just one problem.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ONE",
+      "white"
+     ],
+     [
+      "PROBLEM.",
+      [
+       180,
+       108,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@problem"
+    ],
+    "size": 180
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    },
+    {
+     "name": "glitch",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Kepler sixteen b is a gas giant, about the size of Saturn.",
+   "v": {
+    "video": "motion/d10.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "whip",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "There's no desert, no ground, nowhere to stand.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NO DESERT.",
+      "white"
+     ],
+     [
+      "NO GROUND.",
+      "white"
+     ],
+     [
+      "NOWHERE TO STAND.",
+      [
+       180,
+       108,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@ground",
+     "@nowhere"
+    ],
+    "size": 130
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@ground"
+    },
+    {
+     "name": "bass",
+     "at": "@nowhere"
+    }
+   ],
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "And it's freezing,",
+   "v": {
+    "img": "img/k16-cold.jpg",
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.4
+    ],
+    "to_zoom": 1.7
+   },
+   "grade": "cold",
+   "in": "cut"
+  },
+  {
+   "text": "somewhere around minus seventy to minus a hundred degrees Celsius.",
+   "v": {
+    "img": "img/k16-cold.jpg",
+    "focus": [
+     0.48,
+     0.4
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.48,
+     0.4
+    ],
+    "to_zoom": 2.15
+   },
+   "grade": "cold",
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "−70 TO −100 °C",
+       [
+        143,
+        233,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@minus"
+     ],
+     "size": 110,
+     "dy": 300,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "So the view is incredible.",
+   "v": {
+    "img": "img/ship-orbit.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.4
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "You'd just have to enjoy it from a spaceship.",
+   "v": {
+    "img": "img/ship-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Number nine. TrES two b. The planet blacker than coal.",
+   "v": {
+    "video": "motion/r9.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 2 OF 10 · #9 TrES-2b",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "This planet is about the size of Jupiter,",
+   "v": {
+    "img": "img/jupiter.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "and it sits around seven",
+   "v": {
+    "video": "stock/cluster.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "~750 LIGHT-YEARS",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "hundred and fifty light years away.",
+   "v": {
+    "video": "stock/cluster.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "In twenty eleven, astronomers measured how much light it reflects.",
+   "v": {
+    "img": "img/telescope-night.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "KIPPING & SPIEGEL · 2011",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "The answer?",
+   "v": {
+    "img": "img/tres-black.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.15
+   },
+   "music_fx": "muffle",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Less than one percent.",
+   "v": {
+    "video": "motion/reflect9.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "flash",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "text": "For comparison, Jupiter reflects about a third of the sunlight that hits it.",
+   "v": {
+    "video": "motion/reflect9.mp4",
+    "start": 2.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "That makes it darker than coal, darker than black paint,",
+   "v": {
+    "img": "img/coal.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "DARKER THAN COAL.",
+       "white"
+      ],
+      [
+       "DARKER THAN BLACK PAINT.",
+       [
+        180,
+        108,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@coal",
+      "@paint"
+     ],
+     "size": 90,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "darker than any planet or moon in our solar system.",
+   "v": {
+    "img": "img/tres-black.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's so hot, more than a thousand degrees,",
+   "v": {
+    "img": "img/tres-ember.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "that it gives off a very faint red glow.",
+   "v": {
+    "img": "img/tres-ember.jpg",
+    "focus": [
+     0.48,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.48,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "Imagine a giant black ball,",
+   "v": {
+    "video": "stock/embers.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "grade": "space",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "glowing like the last embers of a campfire.",
+   "v": {
+    "video": "stock/embers.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "Nobody knows exactly what makes it so dark.",
+   "v": {
+    "img": "img/tres-ember.jpg",
+    "focus": [
+     0.65,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.65,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Scientists think its atmosphere may be full of gases that swallow almost all the light.",
+   "v": {
+    "video": "motion/d9.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "whip",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Number eight. LTT nine seven seven nine b. The mirror planet.",
+   "v": {
+    "video": "motion/r8.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 3 OF 10 · #8 LTT 9779b",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "If our last planet was the darkest,",
+   "v": {
+    "img": "img/ltt-mirror.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "this one is the opposite.",
+   "v": {
+    "img": "img/ltt-mirror.jpg",
+    "focus": [
+     0.5700000000000001,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.5700000000000001,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's about the size of Neptune, roughly two hundred and sixty light years away, and its year lasts just nineteen hours.",
+   "v": {
+    "video": "motion/d8.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "whip",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In twenty twenty three, the European space telescope CHEOPS",
+   "v": {
+    "img": "img/cheops.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "ESA CHEOPS · 2023",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "found that it reflects about three quarters of the light that hits it.",
+   "v": {
+    "video": "motion/reflect8.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "That makes it the shiniest planet ever found outside our solar system.",
+   "v": {
+    "video": "motion/reflect8.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": "@shiniest"
+    }
+   ]
+  },
+  {
+   "text": "The reason is its clouds.",
+   "v": {
+    "img": "img/ltt-clouds.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "They're made of glass and metal.",
+   "v": {
+    "img": "img/ltt-clouds.jpg",
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.45
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "GLASS",
+       "white"
+      ],
+      [
+       "& METAL",
+       [
+        180,
+        108,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@glass",
+      "@metal"
+     ],
+     "size": 130,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "On the day side it's around two thousand degrees.",
+   "v": {
+    "video": "stock/alien-sun.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "grade": "lava",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "That should be too hot for clouds at all.",
+   "v": {
+    "img": "img/ltt-mirror.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "But the air is so full of",
+   "v": {
+    "video": "stock/molten.mp4",
+    "start": 0.3,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "metal vapour that the clouds form anyway.",
+   "v": {
+    "video": "stock/molten.mp4",
+    "start": 3.3,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And scientists think those clouds act like a giant mirror,",
+   "v": {
+    "img": "img/ltt-mirror.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "bouncing heat away and stopping",
+   "v": {
+    "img": "img/ltt-clouds.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.35
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "the planet from boiling off completely.",
+   "v": {
+    "img": "img/ltt-clouds.jpg",
+    "focus": [
+     0.62,
+     0.35
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.35
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A planet wearing a suit",
+   "v": {
+    "img": "img/ltt-mirror.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut"
+  },
+  {
+   "text": "of metal clouds, just to survive.",
+   "v": {
+    "img": "img/ltt-mirror.jpg",
+    "focus": [
+     0.43000000000000005,
+     0.5
+    ],
+    "zoom": 2.1,
+    "drift": 0,
+    "to": [
+     0.43000000000000005,
+     0.5
+    ],
+    "to_zoom": 2.35
+   },
+   "voice_fx": {
+    "at": "@survive",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Number seven. WASP one nine three b. The cotton candy planet.",
+   "v": {
+    "video": "motion/r7.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 4 OF 10 · #7 WASP-193b",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "This one is about one",
+   "v": {
+    "video": "stock/deepfield.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "~1,200 LIGHT-YEARS",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "thousand two hundred light years away,",
+   "v": {
+    "video": "stock/deepfield.mp4",
+    "start": 9.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and it's huge, about fifty percent wider than Jupiter.",
+   "v": {
+    "img": "img/wasp193-puff.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But it weighs almost nothing.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT WEIGHS",
+      "white"
+     ],
+     [
+      "ALMOST NOTHING",
+      [
+       180,
+       108,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@almost"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "pop",
+     "at": "@nothing"
+    }
+   ],
+   "in": "flash",
+   "captions": false
+  },
+  {
+   "text": "When scientists measured its mass in twenty twenty four,",
+   "v": {
+    "video": "motion/d7.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "whip",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "they found it's about seven times less dense than Jupiter.",
+   "v": {
+    "video": "motion/d7.mp4",
+    "start": 2.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Its density is close to cotton candy.",
+   "v": {
+    "video": "stock/cottoncandy.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@cotton"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Saturn is famous for being",
+   "v": {
+    "img": "img/cotton-candy.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "light enough to float on water.",
+   "v": {
+    "img": "img/cotton-candy.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "This planet is more than fifteen times less dense than water.",
+   "v": {
+    "video": "motion/density.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "If you could find a bathtub big enough,",
+   "v": {
+    "img": "img/bathtub-planet.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "this planet would float. Easily.",
+   "v": {
+    "img": "img/bathtub-planet.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@float"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "And here's the strange part.",
+   "v": {
+    "img": "img/wasp193-puff.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "glitch",
+   "music_fx": "muffle",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Nobody can explain it.",
+   "v": {
+    "img": "img/wasp193-puff.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/unexplained",
+     "at": 0.1
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The researchers said it doesn't fit any of",
+   "v": {
+    "img": "img/galaxy-planets.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "the theories we have for how planets form.",
+   "v": {
+    "img": "img/galaxy-planets.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A giant puff of gas that,",
+   "v": {
+    "img": "img/wasp193-puff.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "according to our textbooks, shouldn't exist.",
+   "v": {
+    "img": "img/wasp193-puff.jpg",
+    "focus": [
+     0.5700000000000001,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.5700000000000001,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And from here on,",
+   "v": {
+    "video": "stock/lava-fountain.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "glitch",
+   "grade": "lava",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the planets stop being just strange. They start being violent.",
+   "v": {
+    "video": "stock/lava-fountain.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "grade": "lava",
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@violent",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Number six. WASP twelve b. The planet being eaten by its star.",
+   "v": {
+    "video": "motion/r6.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 5 OF 10 · #6 WASP-12b",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "WASP twelve b is a giant planet that orbits so close to its star that a whole year lasts about twenty six hours.",
+   "v": {
+    "video": "motion/spiral.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It's so close that the star's gravity has",
+   "v": {
+    "img": "img/wasp12-egg.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "stretched it into the shape of an egg.",
+   "v": {
+    "img": "img/wasp12-egg.jpg",
+    "focus": [
+     0.5700000000000001,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.5700000000000001,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "It's also one of the hottest planets known,",
+   "v": {
+    "video": "stock/alien-sun2.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "at more than two thousand degrees.",
+   "v": {
+    "video": "stock/alien-sun2.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Its atmosphere is being pulled away,",
+   "v": {
+    "img": "img/wasp12-stream.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.65,
+     0.45
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "streaming off toward the star.",
+   "v": {
+    "img": "img/wasp12-stream.jpg",
+    "focus": [
+     0.77,
+     0.45
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.77,
+     0.45
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And it gets worse.",
+   "v": {
+    "img": "img/wasp12-stream.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "glitch",
+   "music_fx": "muffle",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Astronomers have watched its orbit shrink, year after year.",
+   "v": {
+    "video": "motion/spiral.mp4",
+    "start": 2.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "WASP twelve b is spiraling inward.",
+   "v": {
+    "img": "img/wasp12-spiral.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "riser",
+     "at": 0.0,
+     "gain": 0.4
+    }
+   ],
+   "in": "whip"
+  },
+  {
+   "text": "Studies estimate that in a few million years, it will be swallowed completely.",
+   "v": {
+    "video": "motion/spiral.mp4",
+    "start": 4.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@swallowed",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "text": "That sounds like a long time.",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "But for a planet, it's the final moment.",
+   "v": {
+    "img": "img/wasp12-egg.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "We are watching a world die in slow motion.",
+   "v": {
+    "img": "img/wasp12-stream.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "voice_fx": {
+    "at": "@motion",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Number five. Gliese four three six b. The planet with a comet tail.",
+   "v": {
+    "video": "motion/r5.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 6 OF 10 · #5 GLIESE 436b",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "This one is close, only about thirty light years away.",
+   "v": {
+    "video": "stock/milkyway2.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "space",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "~30 LIGHT-YEARS",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "It's about the size of Neptune and orbits a small red star every two and a half days.",
+   "v": {
+    "video": "motion/d5.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "whip",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In twenty fifteen, the Hubble telescope spotted something nobody expected.",
+   "v": {
+    "img": "img/hubble.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/hubble15",
+     "at": "@hubble"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "A giant cloud of hydrogen pouring off the planet,",
+   "v": {
+    "img": "img/gj436-tail.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "trailing behind it like the tail of a comet.",
+   "v": {
+    "img": "img/gj436-tail.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.3,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The cloud is about fifty",
+   "v": {
+    "img": "img/red-dwarf.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "~50×",
+       [
+        180,
+        108,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@fifty"
+     ],
+     "size": 120,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "times bigger than the star itself.",
+   "v": {
+    "img": "img/red-dwarf.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "BIGGER THAN ITS STAR",
+       "white"
+      ]
+     ],
+     "times": [
+      "@bigger"
+     ],
+     "size": 120,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Every second, around a thousand",
+   "v": {
+    "img": "img/gj436-tail.jpg",
+    "focus": [
+     0.65,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.65,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "~1,000 TONNES / SECOND",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "tonnes of gas escape into space.",
+   "v": {
+    "img": "img/gj436-tail.jpg",
+    "focus": [
+     0.77,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.77,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So picture a planet with a glowing tail,",
+   "v": {
+    "video": "stock/deepfield.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "racing around its star.",
+   "v": {
+    "video": "stock/deepfield.mp4",
+    "start": 9.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And it gets weirder.",
+   "v": {
+    "img": "img/gj436-ice.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Some scientists think water deep inside may be squeezed",
+   "v": {
+    "img": "img/gj436-ice.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "so hard that it turns into strange forms of ice.",
+   "v": {
+    "img": "img/gj436-ice.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Ice that stays solid even at hundreds of degrees.",
+   "v": {
+    "img": "img/gj436-ice.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Hot ice, on a planet with a tail.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HOT ICE.",
+      "white"
+     ],
+     [
+      "+ A TAIL.",
+      [
+       180,
+       108,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@tail"
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@tail"
+    }
+   ],
+   "in": "flash",
+   "captions": false
+  },
+  {
+   "text": "Number four. HD one eight nine seven three three b. The beautiful blue killer.",
+   "v": {
+    "video": "motion/r4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 7 OF 10 · #4 HD 189733b",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "From far away, this planet looks just like home.",
+   "v": {
+    "img": "img/hd189-blue.jpg",
+    "focus": [
+     0.4,
+     0.55
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.55
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A deep, cobalt blue.",
+   "v": {
+    "img": "img/hd189-blue.jpg",
+    "focus": [
+     0.52,
+     0.55
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.55
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's only about sixty four light years away, and the Hubble telescope revealed its colour in twenty thirteen.",
+   "v": {
+    "video": "motion/d4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "whip",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "But that blue doesn't come from oceans.",
+   "v": {
+    "video": "stock/earth-clouds.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It's a gas giant, at around a thousand degrees.",
+   "v": {
+    "img": "img/hd189-storm.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Scientists think the blue comes from",
+   "v": {
+    "img": "img/hd189-glass.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "tiny particles of glass in its clouds.",
+   "v": {
+    "img": "img/hd189-glass.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And when it rains here, it rains glass.",
+   "v": {
+    "img": "img/hd189-glass.jpg",
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.4
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "glass",
+     "at": "@glass"
+    }
+   ]
+  },
+  {
+   "text": "Sideways.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SIDEWAYS.",
+      [
+       180,
+       108,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 220
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "swoosh-fast",
+     "at": 0.0
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Winds race around this planet at",
+   "v": {
+    "img": "img/hd189-storm.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.65,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "around eight thousand kilometres an hour,",
+   "v": {
+    "img": "img/hd189-storm.jpg",
+    "focus": [
+     0.77,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.77,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "~8,000 KM/H",
+       [
+        143,
+        233,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@eight"
+     ],
+     "size": 120,
+     "dy": 300,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "so the glass rain flies sideways through the sky.",
+   "v": {
+    "video": "stock/rain.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And in twenty twenty four,",
+   "v": {
+    "img": "img/jwst.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "the James Webb telescope added one more detail.",
+   "v": {
+    "img": "img/jwst.jpg",
+    "focus": [
+     0.43000000000000005,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.43000000000000005,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/jwst24",
+     "at": "@james"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "Its air contains hydrogen sulfide.",
+   "v": {
+    "img": "img/rotten-egg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The gas that smells like rotten eggs.",
+   "v": {
+    "img": "img/rotten-egg.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "@rotten"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "So it's a planet of sideways glass rain that stinks.",
+   "v": {
+    "img": "img/hd189-blue.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Number three. WASP seventy six b. The planet where it rains iron.",
+   "v": {
+    "video": "motion/r3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 8 OF 10 · #3 WASP-76b",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "This giant planet is about six hundred and forty light years away.",
+   "v": {
+    "video": "motion/d3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "whip",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It always shows the same face to its star,",
+   "v": {
+    "img": "img/wasp76-split.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "so one side is in endless daylight, and the other is in endless night.",
+   "v": {
+    "img": "img/wasp76-split.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "On the day side, temperatures climb above two thousand four hundred degrees.",
+   "v": {
+    "video": "motion/temp76.mp4",
+    "start": 0.3,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "That's hot enough to turn metal into gas.",
+   "v": {
+    "img": "img/wasp76-day.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "grade": "lava",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "So iron evaporates, like water does on Earth.",
+   "v": {
+    "video": "stock/foundry.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Then powerful winds carry that iron vapour",
+   "v": {
+    "img": "img/wasp76-split.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "around to the night side, where it's cooler.",
+   "v": {
+    "img": "img/wasp76-split.jpg",
+    "focus": [
+     0.67,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.67,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "And there, scientists think,",
+   "v": {
+    "img": "img/wasp76-rain.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "it condenses into drops, and falls as rain.",
+   "v": {
+    "img": "img/wasp76-rain.jpg",
+    "focus": [
+     0.38,
+     0.6
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.6
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Molten iron rain, falling through an endless night.",
+   "v": {
+    "video": "stock/molten.mp4",
+    "start": 2.5,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "voice_fx": {
+    "at": "@night",
+    "fx": "echo"
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "In twenty twenty,",
+   "v": {
+    "img": "img/vlt.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "captions": false,
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "astronomers using the Very Large Telescope in Chile found the evidence.",
+   "v": {
+    "img": "img/vlt.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/vlt20",
+     "at": "@very"
+    }
+   ],
+   "captions": false,
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "Iron vapour on the evening side of the planet,",
+   "v": {
+    "img": "img/wasp76-split.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "EVENING: IRON",
+       [
+        180,
+        108,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@evening"
+     ],
+     "size": 100,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "but not on the morning side.",
+   "v": {
+    "img": "img/wasp76-split.jpg",
+    "focus": [
+     0.43000000000000005,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.43000000000000005,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "MORNING: NONE",
+       "white"
+      ]
+     ],
+     "times": [
+      "@morning"
+     ],
+     "size": 100,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "The iron was disappearing in the dark.",
+   "v": {
+    "img": "img/wasp76-rain.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Iron rain sounds like the strangest thing in the universe.",
+   "v": {
+    "video": "stock/lava-night.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "But two planets on this list are even stranger.",
+   "v": {
+    "video": "motion/ladder9.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "glitch",
+   "captions": false,
+   "music_fx": "muffle",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Number two. The zombie planets of PSR B twelve fifty seven.",
+   "v": {
+    "video": "motion/r2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 9 OF 10 · #2 PSR B1257+12",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "About two thousand three hundred light years away,",
+   "v": {
+    "video": "stock/cluster.mp4",
+    "start": 2.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "~2,300 LIGHT-YEARS",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "grade": "cold",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "there's a star that already died.",
+   "v": {
+    "video": "stock/cluster.mp4",
+    "start": 5.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "grade": "cold",
+   "in": "cut"
+  },
+  {
+   "text": "It exploded as a supernova,",
+   "v": {
+    "img": "img/supernova.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "flash",
+   "shake": [
+    "@supernova"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@supernova"
+    }
+   ]
+  },
+  {
+   "text": "and what's left is a pulsar.",
+   "v": {
+    "img": "img/pulsar-beams.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A tiny, dead star, only a few kilometres wide,",
+   "v": {
+    "img": "img/pulsar-beams.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "spinning around about one hundred and sixty one times every second.",
+   "v": {
+    "video": "motion/pulsar.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "And it blasts beams of deadly radiation across space, like a cosmic lighthouse.",
+   "v": {
+    "video": "motion/pulsar.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "You'd think nothing could survive near something like that.",
+   "v": {
+    "img": "img/pulsar-planet.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But in nineteen ninety two,",
+   "v": {
+    "img": "img/arecibo.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "ARECIBO · WOLSZCZAN & FRAIL · 1992",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "grade": "space",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "astronomers Aleksander Wolszczan and Dale Frail found planets orbiting it.",
+   "v": {
+    "img": "img/arecibo.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "These weren't just strange planets.",
+   "v": {
+    "img": "img/zombie-planets.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "cold",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "They were the first planets",
+   "v": {
+    "img": "img/zombie-planets.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/first",
+     "at": "@first-0.1"
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "ever confirmed outside our solar system.",
+   "v": {
+    "img": "img/zombie-planets.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "The very first ones we found were circling a corpse.",
+   "v": {
+    "img": "img/pulsar-planet.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 1.6
+   },
+   "voice_fx": {
+    "at": "@corpse",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Today they even have spooky names.",
+   "v": {
+    "img": "img/zombie-planets.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.3,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Draugr, Poltergeist and Phobetor.",
+   "v": {
+    "video": "motion/d2.mp4",
+    "start": 3.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Draugr is one of the smallest planets ever found,",
+   "v": {
+    "img": "img/pulsar-planet.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut"
+  },
+  {
+   "text": "not much heavier than our Moon.",
+   "v": {
+    "img": "img/pulsar-planet.jpg",
+    "focus": [
+     0.38,
+     0.7
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.7
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut"
+  },
+  {
+   "text": "How they survived the explosion,",
+   "v": {
+    "img": "img/supernova.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "or whether they formed afterwards from the wreckage, is still a mystery.",
+   "v": {
+    "img": "img/supernova.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "And number one. Fifty five Cancri e. The planet of lava.",
+   "v": {
+    "video": "motion/r1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "TOUR STOP 10 OF 10 · #1 55 CANCRI e",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "It's about forty one light years away, almost twice as wide as Earth, and around eight times heavier.",
+   "v": {
+    "video": "motion/d1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "whip",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "It orbits so close to its star",
+   "v": {
+    "img": "img/cnc-lava.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "that a year lasts less than eighteen hours.",
+   "v": {
+    "img": "img/cnc-lava.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "On the side facing the star,",
+   "v": {
+    "video": "stock/lava-glow.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "the surface is so hot that rock melts.",
+   "v": {
+    "video": "stock/lava-glow.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Scientists think much of the planet",
+   "v": {
+    "img": "img/cnc-surface.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "is covered in an ocean of lava.",
+   "v": {
+    "img": "img/cnc-surface.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And years ago, one study suggested something even wilder.",
+   "v": {
+    "video": "stock/lava-aerial.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "That this planet could be so rich in carbon",
+   "v": {
+    "img": "img/cnc-diamond.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "grade": "space",
+   "in": "cut"
+  },
+  {
+   "text": "that a big part of it might be diamond.",
+   "v": {
+    "img": "img/cnc-diamond.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "grade": "space",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": "@diamond"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Later studies have questioned that idea,",
+   "v": {
+    "img": "img/cnc-diamond.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "DIAMOND THEORY · QUESTIONED",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "so it may not be a diamond planet after all.",
+   "v": {
+    "img": "img/cnc-diamond.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But in twenty twenty four,",
+   "v": {
+    "img": "img/jwst.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "the James Webb telescope found something just as exciting.",
+   "v": {
+    "img": "img/jwst.jpg",
+    "focus": [
+     0.5700000000000001,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.5700000000000001,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/jwst55",
+     "at": "@james"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "Signs of a real atmosphere,",
+   "v": {
+    "img": "img/cnc-atmos.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "probably made of carbon dioxide or carbon monoxide.",
+   "v": {
+    "img": "img/cnc-atmos.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "grade": "lava",
+   "in": "cut"
+  },
+  {
+   "text": "Gas that may be bubbling",
+   "v": {
+    "video": "stock/lava-fountain.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "up from the lava ocean itself.",
+   "v": {
+    "video": "stock/lava-fountain.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's one of the best signs yet of",
+   "v": {
+    "img": "img/cnc-atmos.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "an atmosphere on a rocky planet around another star.",
+   "v": {
+    "img": "img/cnc-atmos.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut"
+  },
+  {
+   "text": "A world with lava oceans,",
+   "v": {
+    "img": "img/cnc-surface.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "LAVA OCEANS.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@lava"
+     ],
+     "size": 96,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "a burning sky and, maybe, a heart of diamond.",
+   "v": {
+    "img": "img/cnc-surface.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 2.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "BURNING SKY.",
+       "white"
+      ],
+      [
+       "HEART OF DIAMOND?",
+       [
+        180,
+        108,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@burning",
+      "@heart"
+     ],
+     "size": 96,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "That's why it's number one.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "#1",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 260
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.1
+    },
+    {
+     "name": "sparkle",
+     "at": 0.2
+    }
+   ],
+   "in": "flash",
+   "captions": false
+  },
+  {
+   "text": "So which one would I visit?",
+   "v": {
+    "video": "motion/host.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "hud": "HOST TAKE",
+   "grade": "warm",
+   "in": "warp",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "name": "reveal",
+     "at": 0.85,
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Honestly, after making this video, my answer surprised me.",
+   "v": {
+    "video": "stock/milkyway.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Not the lava planet. Not the iron rain.",
+   "v": {
+    "img": "img/cnc-surface.jpg",
+    "focus": [
+     0.5,
+     0.75
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.75
+    ],
+    "to_zoom": 1.5
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "NOT THE LAVA.",
+       "white"
+      ],
+      [
+       "NOT THE IRON RAIN.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@lava",
+      "@iron"
+     ],
+     "size": 96,
+     "dy": -260,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "I'd like to come back alive.",
+   "v": {
+    "img": "img/cnc-surface.jpg",
+    "focus": [
+     0.62,
+     0.75
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.75
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut"
+  },
+  {
+   "text": "I'd choose Kepler sixteen b.",
+   "v": {
+    "video": "motion/ladder10.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "I'd park my spaceship in orbit,",
+   "v": {
+    "img": "img/ship-orbit.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and watch two suns rise over the clouds of a giant planet.",
+   "v": {
+    "img": "img/ship-orbit.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut"
+  },
+  {
+   "text": "That's a view no human has ever seen.",
+   "v": {
+    "img": "img/k16-twosuns.jpg",
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.45
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But the thing that stayed",
+   "v": {
+    "img": "img/pulsar-beams.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "grade": "cold",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "with me most was the pulsar.",
+   "v": {
+    "img": "img/pulsar-beams.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "grade": "cold",
+   "in": "cut"
+  },
+  {
+   "text": "The first planets we ever found outside our solar",
+   "v": {
+    "video": "stock/alien-sun.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "system were not around a star like our Sun.",
+   "v": {
+    "video": "stock/alien-sun.mp4",
+    "start": 9.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "They were circling a dead star.",
+   "v": {
+    "img": "img/pulsar-planet.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.5
+   },
+   "grade": "cold",
+   "in": "cut"
+  },
+  {
+   "text": "More than thirty years later,",
+   "v": {
+    "img": "img/exo-lineup.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "we know of thousands of planets,",
+   "v": {
+    "img": "img/exo-lineup.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "and almost every one of them",
+   "v": {
+    "img": "img/galaxy-planets.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "is stranger than anything we imagined.",
+   "v": {
+    "img": "img/galaxy-planets.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Our solar system is not the normal one.",
+   "v": {
+    "video": "stock/earth.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It might be the weird one.",
+   "v": {
+    "video": "stock/earth.mp4",
+    "start": 3.5,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "voice_fx": {
+    "at": "@weird",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Now I want to hear from you.",
+   "v": {
+    "video": "stock/earth-night.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Which of these ten worlds would you visit? And which one should have been number one?",
+   "v": {
+    "video": "motion/ladder10.mp4",
+    "start": 2.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Tell me in the comments.",
+   "v": {
+    "img": "img/ship-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": 0.2
+    }
+   ],
+   "in": "whip"
+  }
+ ]
+}

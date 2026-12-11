@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: radial-gradient(ellipse at 40% 50%, #0d1a33 0%, #05070f 70%); }
+  #core { left: 690px; top: 490px; width: 100px; height: 100px; border-radius: 50%;
+          background: radial-gradient(circle, #ffffff 0%, #bfe8ff 40%, #4aa8ff 80%); box-shadow: 0 0 80px #8fd0ff, 0 0 200px #4a9aff; }
+  #beams { left: 740px; top: 540px; width: 0; height: 0; }
+  .beam { position: absolute; left: -45px; width: 90px; height: 900px; transform-origin: 50% 0;
+          background: linear-gradient(180deg, #d8f2ffee 0%, #7cc4ff66 40%, #7cc4ff00 100%); filter: blur(6px); }
+  #b2 { transform: rotate(180deg); }
+  .orbit { position: absolute; border-radius: 50%; border: 2px dashed #ffffff26; }
+  .pp { position: absolute; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #9aa3b8, #3a3f52 70%, #0b0c12); }
+  #num { left: 1240px; top: 300px; font-size: 220px; color: #fff; text-shadow: 0 0 40px #4aa8ff99; }
+  #lab { left: 1250px; top: 540px; font: 800 34px Mont; letter-spacing: 7px; color: #8fe9ff; }
+  #sub { left: 1250px; top: 610px; font: 800 26px Mont; letter-spacing: 6px; color: #ffffff88; width: 600px; line-height: 1.5; }
+  #cap { left: 120px; top: 70px; font: 800 30px Mont; letter-spacing: 10px; color: #ffffffaa; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="11" data-width="1920" data-height="1080">
+  <div class="stars"></div>
+  <div id="cap" class="abs">PSR B1257+12 · A DEAD STAR</div>
+  <div class="orbit" style="left:560px;top:420px;width:360px;height:240px"></div>
+  <div class="orbit" style="left:460px;top:350px;width:560px;height:380px"></div>
+  <div class="orbit" style="left:360px;top:280px;width:760px;height:520px"></div>
+  <div class="pp" id="p1" style="width:22px;height:22px"></div><div class="pp" id="p2" style="width:48px;height:48px"></div><div class="pp" id="p3" style="width:52px;height:52px"></div>
+  <div id="beams" class="abs"><div class="beam" id="b1"></div><div class="beam" id="b2"></div></div>
+  <div id="core" class="abs"></div>
+  <div id="num" class="abs anton">161</div>
+  <div id="lab" class="abs">SPINS EVERY SECOND</div>
+  <div id="sub" class="abs">PLANETS FOUND 1992 · THE FIRST EVER CONFIRMED</div>
+</div>
+<script>
+  const P = [["#p1", 180, 120, 0.9, 11], ["#p2", 280, 190, 0.55, 24], ["#p3", 380, 260, 0.4, 26]], o = { t: 0 };
+  const place = () => P.forEach(([id, rx, ry, w, r], k) => { const a = o.t * w * 6 + k * 2; const el = document.querySelector(id);
+    el.style.left = (740 + rx * Math.cos(a) - r) + "px"; el.style.top = (540 + ry * Math.sin(a) - r) + "px"; });
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#core", { scale: 0 }, { scale: 1, duration: 0.5, ease: "back.out(3)" }, 0)
+    .fromTo("#beams", { rotation: 0 }, { rotation: 360 * 8, duration: 11, ease: "none" }, 0)
+    .fromTo(".beam", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3)
+    .fromTo(o, { t: 0 }, { t: 1.4, duration: 11, ease: "none", onUpdate: place }, 0)
+    .fromTo("#num", { scale: 1.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.in" }, 0.9)
+    .fromTo("#lab", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.3)
+    .fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.2)
+    .fromTo("#cap", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 11, ease: "none" }, 0);
+  window.__timelines["main"] = tl; place();
+  tl.seek(0);
+</script>
+</body>
+</html>

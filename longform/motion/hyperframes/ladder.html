@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"names","type":"string","label":"Names #10..#1, ? = locked","default":"?;?;?;?;?;?;?;?;?;?"},{"id":"title","type":"string","label":"Title","default":"THE 10 STRANGEST PLANETS"},{"id":"hi","type":"string","label":"Highlight rank (0 none)","default":"0"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: radial-gradient(ellipse at 50% 30%, #23103b 0%, #0a0714 60%, #05040a 100%); }
+  #title { left: 0; width: 1920px; top: 70px; text-align: center; font-size: 92px; color: #fff; }
+  .slot { position: absolute; width: 780px; height: 128px; border-radius: 18px; background: #ffffff0d; border: 2px solid #ffffff1c; }
+  .slot .n { position: absolute; left: 30px; top: 22px; font-family: Anton; font-size: 76px; color: #b46cff; }
+  .slot .t { position: absolute; left: 170px; top: 36px; font: 800 44px Mont; letter-spacing: 3px; color: #fff; text-transform: uppercase; white-space: nowrap; }
+  .slot .t.lock { color: #ffffff40; letter-spacing: 14px; }
+  .slot.hi { background: #b46cff33; border-color: #b46cff; box-shadow: 0 0 40px #b46cff66; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1920" data-height="1080">
+  <div class="stars"></div>
+  <div id="title" class="abs anton"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("title").textContent = V.title;
+  const names = V.names.split(";"), hi = parseInt(V.hi || "0"), root = document.getElementById("root");
+  names.forEach((nm, i) => {           // i = 0 -> #10
+    const rank = 10 - i, col = i < 5 ? 0 : 1, row = i % 5;
+    const s = document.createElement("div"); s.className = "slot" + (rank === hi ? " hi" : "");
+    s.style.left = (150 + col * 840) + "px"; s.style.top = (230 + row * 160) + "px";
+    s.innerHTML = `<div class="n">#${rank}</div><div class="t ${nm === "?" ? "lock" : ""}">${nm === "?" ? "? ? ? ? ?" : nm}</div>`;
+    root.appendChild(s);
+  });
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#title", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.4 }, 0)
+    .fromTo(".slot", { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.3, stagger: 0.12, ease: "power3.out" }, 0.3)
+    .fromTo(".slot.hi", { scale: 1 }, { scale: 1.05, duration: 0.3, yoyo: true, repeat: 1 }, 1.9)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 9, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>
