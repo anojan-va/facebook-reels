@@ -162,14 +162,12 @@
    ],
    "gfx": [
     {
-     "t": "ct",
-     "from": 1,
-     "to": 6,
-     "prefix": "1/",
+     "t": "stamp",
+     "text": "1/6 OF EARTH'S GRAVITY",
      "at": "sixth",
-     "dur": 0.6,
-     "label": "OF EARTH'S GRAVITY",
-     "y": 0.25
+     "y": 0.24,
+     "size": 70,
+     "color": "#ffd23f"
     }
    ],
    "sfx": [
@@ -725,7 +723,7 @@
      "hi": [
       "EARTH"
      ],
-     "y": 0.62,
+     "y": 0.2,
      "at": "earth"
     }
    ],
