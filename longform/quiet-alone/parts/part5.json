@@ -1,0 +1,444 @@
+{
+ "out": "../../output/quiet-alone/part5.mp4",
+ "audio": "p5.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  }
+ ],
+ "music_volume": 0.28,
+ "progress": true,
+ "style": {
+  "grade": "cool",
+  "captions": "underline",
+  "caption_y": 0.86,
+  "vignette": 0.45,
+  "grain": 5
+ },
+ "shots": [
+  {
+   "text": "Notice when it's loudest.",
+   "v": {
+    "video": "../stock/window-night.mp4",
+    "start": 7.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "It's rarely at noon on a busy Tuesday.",
+   "v": {
+    "video": "../stock/city-deck.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's the doorway at six o'clock,",
+   "v": {
+    "img": "../img/q-doorway-six.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "when you come home and nobody asks about your day.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-doorway-six.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "It's Sunday afternoon.",
+   "v": {
+    "img": "../img/q-sunday-sofa.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's the minute before you fall asleep,",
+   "v": {
+    "img": "../img/q-bed-ceiling.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "when the day finally lets go of you and there's nothing left between you and the thoughts.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-bed-ceiling.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "These aren't random.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THESE AREN'T",
+      "white"
+     ],
+     [
+      "RANDOM.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@random"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "They're the exact hours that used to belong to someone.",
+   "v": {
+    "video": "../stock/sunset-window.mp4",
+    "start": 8.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The hours the relationship lived in.",
+   "v": {
+    "img": "../img/q-apt-empty.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "A habit doesn't disappear on the day a relationship ends.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A HABIT DOESN'T",
+      "white"
+     ],
+     [
+      "DISAPPEAR.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@disappear"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It waits.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT WAITS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Your body keeps the old schedule long after your life has torn it up.",
+   "v": {
+    "img": "../img/q-hallway-door.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "At six o'clock the old reflex fires: tell them about the day.",
+   "v": {
+    "img": "../img/q-reflex-turn.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Share the funny thing. Check whether they've texted.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-reflex-turn.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "And the reflex finds an empty room.",
+   "v": {
+    "img": "../img/q-reflex-turn.jpg",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Each time that happens, it feels like a fresh loss.",
+   "v": {
+    "video": "../stock/rain-traffic.mp4",
+    "start": 9.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But it isn't fresh.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "BUT IT ISN'T",
+      "white"
+     ],
+     [
+      "FRESH.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@fresh"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It's an old signal arriving at an address that no longer exists.",
+   "v": {
+    "img": "../img/q-signal-lot.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And signals like that fade.",
+   "v": {
+    "mg": "wave",
+    "label": "THE SIGNAL FADES",
+    "run": 2.6
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Slowly, unevenly,",
+   "v": {
+    "img": "../img/q-fading-waves.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and usually when you've stopped watching for it.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-fading-waves.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "But they do fade.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "BUT THEY DO",
+      "white"
+     ],
+     [
+      "FADE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@fade"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

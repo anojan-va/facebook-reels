@@ -1,0 +1,408 @@
+{
+ "out": "../../output/quiet-alone/part3.mp4",
+ "audio": "p3.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  }
+ ],
+ "music_volume": 0.28,
+ "progress": true,
+ "style": {
+  "grade": "cool",
+  "captions": "underline",
+  "caption_y": 0.86,
+  "vignette": 0.45,
+  "grain": 5
+ },
+ "shots": [
+  {
+   "text": "There's a piece of research that puts a name to this.",
+   "v": {
+    "video": "../stock/notes.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "In 2010, a psychologist named Erica Slotter and her colleagues,",
+   "v": {
+    "img": "../img/q-mirror-q.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "overlays": [
+    {
+     "mg": "lower_third",
+     "title": "SLOTTER, GARDNER & FINKEL (2010)",
+     "sub": "How a breakup changes the sense of self",
+     "at": "@colleagues"
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    },
+    {
+     "name": "swoosh-fast",
+     "at": "@colleagues",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Wendi Gardner and Eli Finkel,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-mirror-q.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "followed people through the end of a relationship",
+   "v": {
+    "img": "../img/q-long-walk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and asked a very simple kind of question:",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-long-walk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "how clearly do you know who you are?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HOW CLEARLY DO YOU",
+      "white"
+     ],
+     [
+      "KNOW WHO YOU ARE?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@know"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "They found that after a breakup,",
+   "v": {
+    "img": "../img/q-blur-self.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "people's sense of who they were became less clear and less stable.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-blur-self.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "The researchers called it a drop in self-concept clarity.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A DROP IN",
+      "white"
+     ],
+     [
+      "SELF-CONCEPT CLARITY.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@drop"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "And it was strongest in people whose relationship had",
+   "v": {
+    "video": "../stock/mug-sip.mp4",
+    "start": 8.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "been a big part of how they saw themselves.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/mug-sip.mp4",
+    "start": 11.26,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Think about what that means in a quiet room.",
+   "v": {
+    "img": "../img/q-plain-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "When you were together, a lot of your sense of self was held up from outside.",
+   "v": {
+    "img": "../img/q-held-strings.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "By their reactions, by the inside jokes, by the way they described you to other people.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THEIR REACTIONS.",
+      "white"
+     ],
+     [
+      "THE INSIDE JOKES.",
+      "white"
+     ],
+     [
+      "HOW THEY DESCRIBED YOU.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@inside",
+     "@way"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Now nobody is holding that up,",
+   "v": {
+    "img": "../img/q-blur-self.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and you're left alone with a self that has gone a little blurry.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-blur-self.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.6
+   }
+  },
+  {
+   "text": "So the quiet isn't empty.",
+   "v": {
+    "video": "../stock/window-night.mp4",
+    "start": 12.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's full of a question you haven't had to ask for a long time.",
+   "v": {
+    "img": "../img/q-floor-question.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Who am I, when nobody is watching me be me?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHO AM I, WHEN NOBODY",
+      "white"
+     ],
+     [
+      "IS WATCHING ME BE ME?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@watching"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

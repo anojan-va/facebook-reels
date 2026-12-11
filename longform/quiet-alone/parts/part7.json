@@ -1,0 +1,431 @@
+{
+ "out": "../../output/quiet-alone/part7.mp4",
+ "audio": "p7.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.28,
+ "progress": true,
+ "style": {
+  "grade": "cool",
+  "captions": "underline",
+  "caption_y": 0.86,
+  "vignette": 0.45,
+  "grain": 5
+ },
+ "shots": [
+  {
+   "text": "What helps is smaller than you'd think, and it doesn't come in steps.",
+   "v": {
+    "video": "../stock/coffee-cup.mp4",
+    "start": 6.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "It starts with letting the quiet be a little less of an enemy.",
+   "v": {
+    "img": "../img/q-still-here.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.4,
+    "to_zoom": 1.75,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Sit in it for ten minutes, on purpose,",
+   "v": {
+    "mg": "timer",
+    "seconds": 600,
+    "label": "TEN MINUTES",
+    "end_label": "NO SCREEN",
+    "run": 2.2
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "with a window open and something warm to drink, and no screen.",
+   "v": {
+    "img": "../img/q-window-sit.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Not to meditate, not to get over anything.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT TO MEDITATE.",
+      "white"
+     ],
+     [
+      "NOT TO GET OVER ANYTHING.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@get"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Only to find out that you can.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ONLY TO FIND OUT",
+      "white"
+     ],
+     [
+      "THAT YOU CAN.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@that"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "The first few evenings it will feel like standing in a draught.",
+   "v": {
+    "img": "../img/q-loud-bed.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Then one day it won't feel like very much at all.",
+   "v": {
+    "video": "../stock/sunset-window.mp4",
+    "start": 12.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Then you start to give the hours back to yourself.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "GIVE THE HOURS",
+      "white"
+     ],
+     [
+      "BACK TO YOURSELF.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@back"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The six o'clock hour that used",
+   "v": {
+    "img": "../img/q-doorway-six.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0.03
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "to belong to two people becomes yours.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-doorway-six.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.15
+   }
+  },
+  {
+   "text": "You cook something you like.",
+   "v": {
+    "img": "../img/q-cooking.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You walk the long way home.",
+   "v": {
+    "img": "../img/q-long-walk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You call someone who knew you before.",
+   "v": {
+    "img": "../img/q-call-friend.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Not as a cure,",
+   "v": {
+    "img": "../img/q-signal-lot.jpg",
+    "focus": [
+     0.7,
+     0.6
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "but as a way of telling the old reflex that the address has changed.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-signal-lot.jpg",
+    "focus": [
+     0.7,
+     0.6
+    ],
+    "zoom": 1.6
+   }
+  },
+  {
+   "text": "And slowly the blurry self begins to take shape again.",
+   "v": {
+    "img": "../img/q-sketch-self.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Not the old one.",
+   "v": {
+    "video": "../stock/walk-alone.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "A new one, with your own opinions in it,",
+   "v": {
+    "img": "../img/q-own-shelf.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "your own jokes, your own habits, none of them borrowed.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-own-shelf.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "That's what the quiet turns out to be for, once it stops being a threat.",
+   "v": {
+    "video": "../stock/window-night.mp4",
+    "start": 13.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's the room where you find out who is still here.",
+   "v": {
+    "img": "../img/q-still-here.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "overlays": [
+    {
+     "mg": "title",
+     "text": "WHO IS STILL HERE",
+     "at": "@who",
+     "y": 0.66,
+     "size": 96
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": "@who",
+     "gain": 0.5
+    }
+   ]
+  }
+ ]
+}

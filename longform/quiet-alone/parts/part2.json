@@ -1,0 +1,450 @@
+{
+ "out": "../../output/quiet-alone/part2.mp4",
+ "audio": "p2.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  }
+ ],
+ "music_volume": 0.28,
+ "progress": true,
+ "style": {
+  "grade": "cool",
+  "captions": "underline",
+  "caption_y": 0.86,
+  "vignette": 0.45,
+  "grain": 5
+ },
+ "shots": [
+  {
+   "text": "Start with something simple.",
+   "v": {
+    "video": "../stock/mug-sip.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "Being alone is not new to you.",
+   "v": {
+    "img": "../img/q-still-here.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Before this person, you spent plenty of evenings by yourself,",
+   "v": {
+    "video": "../stock/pour-water.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and most of them were fine.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/pour-water.mp4",
+    "start": 4.62,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Some were even good.",
+   "v": {
+    "img": "../img/q-mug-shelf.jpg",
+    "focus": [
+     0.3,
+     0.55
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "So why does this solitude feel so different?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHY DOES THIS",
+      "white"
+     ],
+     [
+      "FEEL SO DIFFERENT?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@feel"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Because it isn't the same kind of alone.",
+   "v": {
+    "img": "../img/q-couch-dent.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Before, you were alone in a space where nobody was expected.",
+   "v": {
+    "video": "../stock/window-night.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Now you're alone in a space where somebody is expected,",
+   "v": {
+    "img": "../img/q-bump-wall.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "by your habits, by your body,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-bump-wall.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "by the part of your mind that",
+   "v": {
+    "img": "../img/q-two-cups.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "still reaches for two cups without asking you.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-two-cups.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Over months and years,",
+   "v": {
+    "img": "../img/q-architecture.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "a relationship becomes a kind of background architecture.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-architecture.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "The time they usually got home.",
+   "v": {
+    "img": "../img/q-doorway-six.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The way a weekend had a shape, because two people were shaping it.",
+   "v": {
+    "video": "../stock/sunset-window.mp4",
+    "start": 3.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "All the small questions you never had to answer alone: what shall we eat, what shall we watch, did you hear that?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT SHALL WE EAT?",
+      "white"
+     ],
+     [
+      "WHAT SHALL WE WATCH?",
+      "white"
+     ],
+     [
+      "DID YOU HEAR THAT?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@watch",
+     "@hear"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "When the person leaves, the architecture stays.",
+   "v": {
+    "img": "../img/q-architecture.jpg",
+    "focus": [
+     0.7,
+     0.55
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Your mind keeps walking through rooms that are no longer there,",
+   "v": {
+    "img": "../img/q-bump-wall.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.25,
+    "to_zoom": 1.56,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and keeps bumping into the walls.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-bump-wall.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.56
+   }
+  },
+  {
+   "text": "That bump is the noise.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THAT BUMP",
+      "white"
+     ],
+     [
+      "IS THE NOISE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@noise"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The silence isn't what's loud.",
+   "v": {
+    "video": "../stock/moon.mp4",
+    "start": 5.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's the expectation hitting nothing, again and again, all day.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "THE EXPECTATION",
+     "HITTING NOTHING."
+    ],
+    "mark": [
+     "HITTING NOTHING."
+    ],
+    "times": [
+     0.0,
+     "@hitting"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

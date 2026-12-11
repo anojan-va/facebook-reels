@@ -1,0 +1,389 @@
+{
+ "out": "../../output/quiet-alone/part1.mp4",
+ "audio": "p1.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  }
+ ],
+ "music_volume": 0.28,
+ "progress": true,
+ "style": {
+  "grade": "cool",
+  "captions": "underline",
+  "caption_y": 0.86,
+  "vignette": 0.45,
+  "grain": 5
+ },
+ "shots": [
+  {
+   "text": "Nothing in your apartment has changed.",
+   "v": {
+    "img": "../img/q-apt-empty.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "sfx": [
+    "hook"
+   ],
+   "punch": true
+  },
+  {
+   "text": "The couch is where it was. The mug is still on the shelf.",
+   "v": {
+    "img": "../img/q-mug-shelf.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The light still comes through the window at the same angle, at the same time of day.",
+   "v": {
+    "img": "../img/q-light-floor.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And yet the place has never been this loud.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "AND YET",
+      "white"
+     ],
+     [
+      "NEVER THIS LOUD.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@never"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It isn't a sound you can point to.",
+   "v": {
+    "img": "../img/q-hands-ears.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The fridge hums, a neighbour's door closes,",
+   "v": {
+    "video": "../stock/rain-traffic.mp4",
+    "start": 2.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "a car goes by outside,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/rain-traffic.mp4",
+    "start": 4.8,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "and each of them seems to arrive from a great distance,",
+   "v": {
+    "img": "../img/q-fading-waves.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "through a silence that has a shape.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-fading-waves.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "It has the shape of the person who used",
+   "v": {
+    "img": "../img/q-hallway-door.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "to make a different kind of noise in this room.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-hallway-door.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Footsteps. A phone call in the next room.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "FOOTSTEPS.",
+      "white"
+     ],
+     [
+      "A PHONE CALL.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@phone"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Someone saying your name from the kitchen,",
+   "v": {
+    "img": "../img/q-kitchen-call.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "not because it mattered, just because they could.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-kitchen-call.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "This video is about that.",
+   "v": {
+    "video": "../stock/man-shadows.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Not how to fix the silence, or how to fill it.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT HOW TO FIX",
+      "white"
+     ],
+     [
+      "THE SILENCE.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@silence"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Only why, after a breakup,",
+   "v": {
+    "img": "../img/q-couch-dent.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "being alone starts to feel louder than it ever did before you met them,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-couch-dent.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "and why it was never really quiet in the first place.",
+   "v": {
+    "video": "../stock/window-night.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Take your time with this one. There's no list, and there's no hurry.",
+   "v": {
+    "video": "../stock/coffee-cup.mp4",
+    "start": 2.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  }
+ ]
+}

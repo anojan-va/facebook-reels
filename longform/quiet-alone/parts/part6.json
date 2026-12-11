@@ -1,0 +1,436 @@
+{
+ "out": "../../output/quiet-alone/part6.mp4",
+ "audio": "p6.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  }
+ ],
+ "music_volume": 0.28,
+ "progress": true,
+ "style": {
+  "grade": "cool",
+  "captions": "underline",
+  "caption_y": 0.86,
+  "vignette": 0.45,
+  "grain": 5
+ },
+ "shots": [
+  {
+   "text": "Most of us react to all this in the same way.",
+   "v": {
+    "video": "../stock/man-shadows.mp4",
+    "start": 4.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "We make more noise.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WE MAKE",
+      "white"
+     ],
+     [
+      "MORE NOISE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@more"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The television stays on all day. The music goes up.",
+   "v": {
+    "img": "../img/q-tv-noise.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "We scroll until our eyes sting.",
+   "v": {
+    "video": "../stock/texting.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "We say yes to every plan, we text everyone we know,",
+   "v": {
+    "video": "../stock/balcony-night.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "we stay out later than we want to,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/balcony-night.mp4",
+    "start": 4.51,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "just so we don't have to walk back into that apartment at the end of the night.",
+   "v": {
+    "img": "../img/q-night-street.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And a little of that is fine.",
+   "v": {
+    "video": "../stock/walk-music.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Noise is a kind of first aid.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOISE IS A KIND",
+      "white"
+     ],
+     [
+      "OF FIRST AID.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@first"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "There's no shame in leaving a podcast on while you cook.",
+   "v": {
+    "img": "../img/q-cooking.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But there's a quieter cost.",
+   "v": {
+    "video": "../stock/window-night.mp4",
+    "start": 10.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "When you fill every gap,",
+   "v": {
+    "img": "../img/q-light-floor.jpg",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "you never find out that the gap is survivable.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-light-floor.jpg",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "zoom": 1.5
+   }
+  },
+  {
+   "text": "The silence stays a monster precisely because you never look",
+   "v": {
+    "img": "../img/q-hands-ears.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.5,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "at it long enough to see that it's only a room.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-hands-ears.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.15
+   }
+  },
+  {
+   "text": "And some noise isn't neutral at all.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SOME NOISE ISN'T",
+      "white"
+     ],
+     [
+      "NEUTRAL AT ALL.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@neutral"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Checking their profile. Playing the songs you shared. Reading old messages at midnight.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "CHECKING THEIR PROFILE.",
+      "white"
+     ],
+     [
+      "PLAYING YOUR SONGS.",
+      "white"
+     ],
+     [
+      "READING OLD MESSAGES.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@playing",
+     "@reading"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Those don't fill the silence. They pipe the person straight into it.",
+   "v": {
+    "img": "../img/q-phone-pipe.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "You're not escaping the quiet. You're furnishing it with the exact thing that's missing.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "NOT ESCAPING THE QUIET.",
+     "FURNISHING IT WITH WHAT'S MISSING."
+    ],
+    "mark": [
+     "FURNISHING IT WITH WHAT'S MISSING."
+    ],
+    "times": [
+     0.0,
+     "@furnishing"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "So the question isn't how to get rid of the silence.",
+   "v": {
+    "img": "../img/q-couch-dent.jpg",
+    "focus": [
+     0.65,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's what kind of company you're keeping inside it.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT KIND OF COMPANY",
+      "white"
+     ],
+     [
+      "ARE YOU KEEPING?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@keeping"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "out": "../../output/quiet-alone/part4.mp4",
+ "audio": "p4.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  }
+ ],
+ "music_volume": 0.28,
+ "progress": true,
+ "style": {
+  "grade": "cool",
+  "captions": "underline",
+  "caption_y": 0.86,
+  "vignette": 0.45,
+  "grain": 5
+ },
+ "shots": [
+  {
+   "text": "Now add a second problem.",
+   "v": {
+    "video": "../stock/man-shadows.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "Most of us are surprisingly bad at being alone with our own thoughts,",
+   "v": {
+    "img": "../img/q-thought-loops.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "even when nothing is wrong.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-thought-loops.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "In 2014, a team led by Timothy Wilson at the University of Virginia asked people to sit in a plain,",
+   "v": {
+    "img": "../img/q-plain-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "overlays": [
+    {
+     "mg": "lower_third",
+     "title": "WILSON & TEAM (2014)",
+     "sub": "University of Virginia: alone with your thoughts",
+     "at": "@team"
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "at": "@team",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "empty room for a few minutes with nothing to do.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-plain-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "No phone, no book, no music. Just their own minds.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NO PHONE.",
+      "white"
+     ],
+     [
+      "NO BOOK.",
+      "white"
+     ],
+     [
+      "NO MUSIC.",
+      "white"
+     ],
+     [
+      "JUST THEIR OWN MINDS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@book",
+     "@music",
+     "@just"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Most of them said they didn't enjoy it.",
+   "v": {
+    "img": "../img/q-plain-room.jpg",
+    "focus": [
+     0.5,
+     0.62
+    ],
+    "zoom": 1.5,
+    "to_zoom": 1.88,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And then came the odd part.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THEN CAME THE",
+      "white"
+     ],
+     [
+      "ODD PART.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@odd"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "In one experiment, the researchers gave people a button that would deliver a mild electric shock,",
+   "v": {
+    "img": "../img/q-shock-button.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "a shock they had already said they'd pay to avoid.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-shock-button.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "A surprising number of them pressed it, rather than keep sitting there with nothing.",
+   "v": {
+    "img": "../img/q-shock-button.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.7,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Now picture that same plain room, but with a breakup in it.",
+   "v": {
+    "img": "../img/q-plain-room.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The thoughts waiting for you aren't neutral thoughts. They're the loudest ones you own.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT NEUTRAL THOUGHTS.",
+      "white"
+     ],
+     [
+      "THE LOUDEST ONES YOU OWN.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@loudest"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "What happened. What you said. What you should have said.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT HAPPENED.",
+      "white"
+     ],
+     [
+      "WHAT YOU SAID.",
+      "white"
+     ],
+     [
+      "WHAT YOU SHOULD HAVE SAID.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.9,
+     1.8
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Whether they're okay, whether they're already fine.",
+   "v": {
+    "img": "../img/q-thought-loops.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.1,
+    "to_zoom": 1.38,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "That's why the evenings feel the way they do.",
+   "v": {
+    "video": "../stock/city-deck.mp4",
+    "start": 6.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's not a flaw in you. It's how a mind works.",
+   "v": {
+    "img": "../img/q-couch-dent.jpg",
+    "focus": [
+     0.7,
+     0.5
+    ],
+    "zoom": 1.4,
+    "to_zoom": 1.75,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "A mind with nothing to do goes looking for something to chew on,",
+   "v": {
+    "img": "../img/q-pantry-jar.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and right now the only thing in the pantry is this.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-pantry-jar.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "out": "../../output/quiet-alone/part8.mp4",
+ "audio": "p8.wav",
+ "speed": 1.0,
+ "tail": 2.0,
+ "music_fade": 2.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.28,
+ "fade_out": 2.0,
+ "progress": true,
+ "style": {
+  "grade": "cool",
+  "captions": "underline",
+  "caption_y": 0.86,
+  "vignette": 0.45,
+  "grain": 5
+ },
+ "shots": [
+  {
+   "text": "Maybe tonight is still loud.",
+   "v": {
+    "img": "../img/q-loud-bed.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   }
+  },
+  {
+   "text": "That's allowed.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THAT'S",
+      "white"
+     ],
+     [
+      "ALLOWED.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@allowed"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It was always going to be, for a while.",
+   "v": {
+    "video": "../stock/moon.mp4",
+    "start": 8.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But I'd like you to hold on to one thing.",
+   "v": {
+    "img": "../img/q-lamp-off.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The noise you're hearing isn't proof that something is wrong with you.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT PROOF THAT SOMETHING",
+      "white"
+     ],
+     [
+      "IS WRONG WITH YOU.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@wrong"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It's the sound of a bond that was real,",
+   "v": {
+    "img": "../img/q-bond-leaving.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "leaving a room it used to fill.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-bond-leaving.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "It's loud because it mattered.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT'S LOUD",
+      "white"
+     ],
+     [
+      "BECAUSE IT MATTERED.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@because"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Give it time, and one evening you'll notice the fridge humming again,",
+   "v": {
+    "img": "../img/q-normal-sounds.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and the neighbour's door, and the car going by outside,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-normal-sounds.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "and they'll just be sounds.",
+   "v": {
+    "video": "../stock/rain-traffic.mp4",
+    "start": 14.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And if the quiet ever stops feeling like an echo",
+   "v": {
+    "img": "../img/q-call-friend.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and starts feeling like something you can't carry, tell someone.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/q-call-friend.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "A friend, someone in your family,",
+   "v": {
+    "video": "../stock/mug-sip.mp4",
+    "start": 5.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "or a crisis line in your country.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/mug-sip.mp4",
+    "start": 7.14,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "You don't have to be alone with the loud.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOU DON'T HAVE TO BE",
+      "white"
+     ],
+     [
+      "ALONE WITH THE LOUD.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@alone"
+    ]
+   },
+   "in": "push",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "For now, open the window a little.",
+   "v": {
+    "img": "../img/q-window-open.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Let the room sound like a room again.",
+   "v": {
+    "video": "../stock/sunset-window.mp4",
+    "start": 6.0,
+    "zoom": 1.08
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.45
+    }
+   ]
+  }
+ ]
+}

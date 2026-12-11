@@ -168,3 +168,4 @@ warm/pill/chip, slide+blur · 3 miss-you bw/punch/letterbox, iris+push · 4 cant
 5 nice-ignored film/karaoke, wipe, stamps/gauge/sticky · 6 focus teal/highlight/progress, pixel+rgb,
 tabs/countdown/battery/rooms/wave.
 8 miss-her amber/pill/progress, slide+push+spin, qcard+lean · 9 text-2am night/highlight/progress, zoom into graphics + blur out + iris stock→image, chat/brain/timer/checklist graphics (7 parts, ~6:50, letter-to-the-viewer script, thumbnails bottom-banner/left via `thumbtext_over.py` modes).
+10 quiet-alone cool/underline/progress, soft blur on every picture-type change + push into graphics, few graphics and long calm shots (8 parts, ~8:30, slow quiet essay with no list, two studies, neutral "they" for the ex; thumbnails: photo-style dark-blue rooms, text top / bottom / left via `thumbtext_over.py` after brightening the art).
