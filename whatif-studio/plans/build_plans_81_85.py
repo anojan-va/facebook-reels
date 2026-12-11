@@ -1,0 +1,222 @@
+#!/usr/bin/env python3
+"""Writes story/plan.json for Reels 81-85 (What-If 3D Studio, plan-driven shots)."""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_plans import kin, S, P, crowd, WH, ROOT
+
+PLANS = {}
+ROCK = lambda r, pos, mv, name="rock": [P("planet", pos=pos, o={"type": "lava", "r": r, "seed": 21}, move=mv, name=name, spinY=0.8),
+                                       P("glow", pos=pos, o={"color": "#ff8a3a", "size": r * 5, "opacity": 0.85}, move=mv)]
+
+# ---------------------------------------------------------------- 81 ASTEROID
+PLANS["what-if-asteroid"] = {"hook": {"line": "AN ASTEROID", "hi": "HIT EARTH?"}, "style": "cosmic",
+ "highlight": ["city", "seventy", "billion", "crater", "tsunamis", "fire", "years", "collapse", "dinosaurs", "scan"],
+ "music": [{"at": 0, "mood": "tension", "intensity": 0.6}, {"at": 2, "mood": "action", "intensity": 0.85}, {"at": 6, "mood": "dark", "intensity": 0.65}, {"at": 9, "mood": "hopeful", "intensity": 0.55}],
+ "shots": [
+  {"line": 0, "scene": "A glowing asteroid streaks in from deep space toward Earth", "world": "space", "w": {"phase": 2.4, "props": ROCK(0.35, [9, 3, 3], ["in", [-6.6, -2.2, -1.6]])},
+   "cam": {"type": "push", "d": 12, "h": 1.2, "a": 0.35}, "events": [{"e": "in", "at": 0.2, "dur": 2.6}],
+   "gfx": [{"t": "ret", "anchor": "rock", "r": 70, "at": "asteroid", "color": "#ff3b3b"}], "sfx": [S(0, "riser", -10, 2.4), S("asteroid", "whoosh", -8)]},
+  {"line": 1, "scene": "Close on the burning rock racing past the camera", "world": "space", "w": {"phase": 1.4, "focus": [0, 0, 0], "props": ROCK(1.3, [6, 1.4, 4], ["fly", [-9, -1.8, -2]])},
+   "cam": {"type": "slide", "d": 10, "h": 0.8}, "in": {"type": "flash", "dur": 0.3}, "events": [{"e": "fly", "at": 0, "dur": 4.6}],
+   "gfx": [{"t": "chip", "text": "10 KM WIDE", "at": "ten", "align": "center", "y": 0.2, "bg": "#ff3b3b", "out": "seventy"},
+           {"t": "ct", "from": 0, "to": 70000, "suffix": " KM/H", "label": "IMPACT SPEED", "at": "seventy", "dur": 1.2, "y": 0.22}],
+   "sfx": [WH(), S("ten", "hit", -10), S("seventy", "counter", -8)]},
+  {"line": 2, "scene": "Impact: a blinding fireball erupts on the horizon", "world": "land", "w": {"time": "apocalypse", "hills": 18, "fog": [60, 500],
+     "props": [P("glow", pos=[0, 8, -60], o={"color": "#ffb04a", "size": 70, "opacity": 0.95}, show="blast", pop=True), P("fire", at=[0, -40], o={"count": 200, "size": 6}, show="blast"),
+               P("smoke", at=[0, -40], o={"count": 120}, show="blast"), P("pine", rep={"n": 16, "area": [40, 10]}, at=[0, -10], seed=4, s=1.4)], "focus": [0, 6, -30], "dist": 30, "height": 2},
+   "cam": {"type": "push", "from": 1.1, "to": 0.95, "shake": [{"at": "blast", "amp": 1.0, "dur": 1.5}]}, "in": {"type": "cut"}, "events": [{"e": "blast", "at": "blast", "dur": 0.8}],
+   "gfx": [{"t": "flash", "at": "blast", "dur": 0.4}, {"t": "ct", "from": 0, "to": 1, "suffix": " BILLION", "label": "ATOMIC BOMBS", "at": "billion", "dur": 0.8, "y": 0.2}],
+   "sfx": [S("blast", "boom_real", -2), S("blast+0.1", "impact", -6), S("billion", "counter", -10)], "amb": {"name": "wind", "gain": -16}},
+  {"line": 3, "scene": "Top-down: a vast smoking crater scorched into the land", "world": "land", "w": {"time": "apocalypse", "palette": "desert", "hills": 30, "flat": 10,
+     "props": [P("box", rep={"n": 1, "area": [0, 0]}, at=[0, 0], o={"size": [60, 0.2, 60], "color": "#1a0c08", "emissive": "#ff3a10", "ei": 0.15}, ry=0),
+               P("fire", rep={"n": 10, "area": [24, 24]}, at=[0, 0], o={"count": 40, "size": 2.5}, seed=3), P("smoke", at=[0, 0], o={"count": 140})], "focus": [0, 0, 0], "dist": 46, "height": 30},
+   "cam": {"type": "top", "d": 48}, "in": {"type": "whip", "dir": 1},
+   "gfx": [{"t": "ct", "from": 0, "to": 150, "suffix": " KM", "label": "CRATER", "at": "hundred", "dur": 1.0, "y": 0.2}], "sfx": [S("carve", "slide_down", -8), S("hundred", "impact", -8)], "amb": {"name": "wind", "gain": -18}},
+  {"line": 4, "scene": "A coastal city as a towering tsunami surges in", "world": "land", "w": {"time": "storm", "terrain": False, "ground": "#5a6a4a", "water": "#1d5a80", "amp": 2.2, "riseEv": "surge", "riseBy": 5,
+     "city": {"blocks": 8, "spacing": 10, "height": 40, "lit": 0.4}, "cityAt": [0, 0, -40], "rain": True, "focus": [0, 4, -20], "dist": 34, "height": 6},
+   "cam": {"type": "low", "h": 2, "up": 6, "shake": [{"at": "race", "amp": 0.6, "dur": 1.2}]}, "in": {"type": "flash", "dur": 0.3}, "events": [{"e": "surge", "at": "giant", "dur": 3.2}],
+   "gfx": [{"t": "banner", "text": "TSUNAMI  •  ", "at": "tsunamis", "y": 0.2, "color": "#ff3b3b"}, {"t": "ct", "from": 0, "to": 300, "suffix": " M", "label": "WAVE HEIGHT", "at": "hundreds", "dur": 1.0, "y": 0.3}],
+   "sfx": [S("giant", "riser", -8, 1.5), S("race", "boom_real", -8)], "amb": {"name": "rain", "gain": -14}},
+  {"line": 5, "scene": "Glowing debris rains on a forest, fires spreading", "world": "land", "w": {"time": "apocalypse", "hills": 18,
+     "props": [P("pine", rep={"n": 40, "area": [40, 26]}, at=[0, -8], seed=7, s=1.4), P("fire", rep={"n": 14, "area": [36, 20]}, at=[0, -8], o={"count": 50, "size": 3}, show="fire", rnd=True, seed=5),
+               P("glow", rep={"n": 10, "area": [30, 10]}, at=[0, -10], y=30, o={"color": "#ff7a2a", "size": 3}, move=["rain", [0, -30, 0]], seed=2), P("smoke", at=[0, -14], o={"count": 100})], "focus": [0, 3, -6], "dist": 20, "height": 5},
+   "cam": {"type": "slide", "h": 4}, "in": {"type": "whip", "dir": -1}, "events": [{"e": "rain", "at": "rain", "dur": 1.4}, {"e": "fire", "at": "burning", "dur": 2.0}],
+   "gfx": [{"t": "tint", "color": "#ff5010", "at": "fire", "a": 0.18}, kin("FORESTS ON FIRE", ["FIRE"], at="forests", color="#ff7a2a")], "sfx": [S("burning", "whoosh", -8), S("fire", "boom_real", -12)], "amb": {"name": "wind", "gain": -16}},
+  {"line": 6, "scene": "Earth from orbit turns brown and grey as soot shrouds the planet", "world": "space", "w": {"phase": 2.0, "stripEv": "dust", "lightsEv": "dust"},
+   "cam": {"type": "orbit", "d": 10, "h": 0.6, "from": 0.3, "to": -0.2}, "in": {"type": "fade", "dur": 0.4}, "events": [{"e": "dust", "at": "dust", "dur": 1.8}],
+   "gfx": [{"t": "tint", "color": "#000000", "at": "block", "dur": 1.0, "a": 0.45}, {"t": "stamp", "text": "NO SUN FOR YEARS", "at": "years", "y": 0.22, "size": 80, "color": "#ffd23f"}],
+   "sfx": [S("dust", "slowmo", -10), S("years", "dun_dun", -8)], "amb": {"name": "hum", "gain": -22}},
+  {"line": 7, "scene": "Dark frozen field, dead trees, a starving figure", "world": "land", "w": {"time": "dusk", "palette": "snow", "hills": 14, "snow": True,
+     "props": [P("tree", rep={"n": 10, "area": [30, 12]}, at=[0, -8], seed=9, s=1.3), P("person", at=[0, 0], ry=0.3, anim={"slump": 1, "shiver": 1})], "focus": [0, 1.3, 0], "dist": 8},
+   "cam": {"type": "push", "h": 1.8}, "in": {"type": "cut"},
+   "gfx": [{"t": "bar", "label": "FOOD CHAIN", "value": 0.12, "vt": "COLLAPSING", "at": "food", "color": "#ff3b3b", "y": 0.22}], "sfx": [S("die", "sad_trombone", -14), S("collapse", "impact", -8)], "amb": {"name": "wind", "gain": -14}},
+  {"line": 8, "scene": "Prehistoric forest at dusk; the giant rock glows in the sky above", "world": "land", "w": {"time": "dusk", "hills": 24, "sun": [30, 30, -60],
+     "props": [P("pine", rep={"n": 30, "area": [60, 30]}, at=[0, -12], seed=11, s=2.2), P("planet", pos=[-30, 80, -160], o={"type": "lava", "r": 6}, move=["fall", [26, -60, 60]], name="rock"),
+               P("glow", pos=[-30, 80, -160], o={"color": "#ff8a3a", "size": 40}, move=["fall", [26, -60, 60]])], "focus": [0, 12, -20], "dist": 30, "height": 1},
+   "cam": {"type": "low", "h": 1, "up": 10}, "in": {"type": "flash", "dur": 0.3}, "events": [{"e": "fall", "at": 0.1, "dur": 3.2}],
+   "gfx": [{"t": "stamp", "text": "DINOSAURS", "at": "dinosaurs", "y": 0.18, "size": 110, "color": "#ff3b3b"}, {"t": "ct", "from": 0, "to": 66, "suffix": " MILLION", "label": "YEARS AGO", "at": "sixty", "dur": 0.9, "y": 0.3}],
+   "sfx": [S("exactly", "riser", -10, 1.4), S("dinosaurs", "stinger", -6), S("sixty", "boom_real", -10)]},
+  {"line": 9, "scene": "Observatory domes under a starry night; a scientist looks up", "world": "land", "w": {"time": "dusk", "hills": 20,
+     "props": [P("dome", at=[-4, -6], o={"r": 3}), P("dome", at=[5, -12], o={"r": 2.4}), P("person", at=[1, 1], ry=3.14, anim={"look": 0.4}), P("tree", rep={"n": 6, "area": [40, 8]}, at=[0, -20], seed=2, s=1.4)], "focus": [0, 2.5, -4], "dist": 11, "height": 1.4},
+   "cam": {"type": "crane", "from": 1, "to": 4}, "in": {"type": "fade", "dur": 0.5},
+   "gfx": [kin("WE'LL SEE THE NEXT ONE", ["NEXT"], y=0.2, at="see"), {"t": "check", "at": "coming", "y": 0.42, "r": 80}], "sfx": [S("scan", "blip", -8), S("coming", "ding", -6)], "amb": {"name": "crickets", "gain": -20}},
+ ]}
+
+# ---------------------------------------------------------------- 82 FAST SPIN
+PLANS["what-if-fast-spin"] = {"hook": {"line": "EARTH SPUN", "hi": "TWICE AS FAST?"}, "style": "cosmic",
+ "highlight": ["twelve", "six", "hurricanes", "equator", "bulge", "less", "chaos", "never"],
+ "music": [{"at": 0, "mood": "wonder", "intensity": 0.6}, {"at": 3, "mood": "action", "intensity": 0.8}, {"at": 6, "mood": "playful", "intensity": 0.5}, {"at": 8, "mood": "epic", "intensity": 0.6}],
+ "shots": [
+  {"line": 0, "scene": "Earth suddenly whirls at double speed", "world": "space", "w": {"phase": 1.6, "spin": 6},
+   "cam": {"type": "push", "d": 10, "h": 0.6, "a": 0.2}, "gfx": [{"t": "ct", "from": 1, "to": 2, "suffix": "X", "label": "SPIN SPEED", "at": "twice", "dur": 0.6, "y": 0.22}], "sfx": [S(0, "riser", -12, 1.4), S("twice", "whoosh", -6)]},
+  {"line": 1, "scene": "A clock face: the day shrinks from 24 to 12 hours", "world": "space", "w": {"phase": 2.6, "spin": 10, "sun": True},
+   "cam": {"type": "orbit", "d": 9, "h": 0.4, "from": 0.4, "to": -0.4}, "in": {"type": "flash", "dur": 0.3},
+   "gfx": [{"t": "ct", "from": 24, "to": 12, "suffix": " HOURS", "label": "ONE DAY", "at": "twelve", "dur": 0.9, "y": 0.22}], "sfx": [S("day", "clock", -8), S("twelve", "impact", -8)]},
+  {"line": 2, "scene": "A town flips from sunlight to darkness fast", "world": "land", "w": {"time": "day", "hills": 14, "props": [P("house", rep={"n": 8, "area": [24, 10]}, at=[0, -6], o={"lit": True}, seed=4), P("tree", rep={"n": 8, "area": [30, 8]}, at=[0, -14], seed=3, s=1.4)], "focus": [0, 2, -4], "dist": 16, "height": 4},
+   "cam": {"type": "slide", "h": 4}, "in": {"type": "whip", "dir": 1},
+   "gfx": [{"t": "chip", "text": "6 HOURS OF SUN", "at": "sunlight", "bg": "#f39c12", "align": "center", "y": 0.2, "out": "darkness"}, {"t": "tint", "color": "#020414", "at": "darkness", "dur": 0.5, "a": 0.75},
+           {"t": "chip", "text": "6 HOURS OF NIGHT", "at": "darkness", "bg": "#34495e", "align": "center", "y": 0.2}], "sfx": [S("sunlight", "shimmer", -10), S("darkness", "slide_down", -8)]},
+  {"line": 3, "scene": "Storm lashes the coast, trees bending, rain sideways", "world": "land", "w": {"time": "storm", "hills": 12, "rain": True, "water": "#2a5a78", "amp": 1.4,
+     "props": [P("tree", rep={"n": 12, "area": [30, 8]}, at=[0, -4], seed=5, s=1.4, rz=0.25), P("house", rep={"n": 4, "area": [20, 4]}, at=[0, -10], seed=6)], "focus": [0, 2, -4], "dist": 14, "height": 3},
+   "cam": {"type": "push", "shake": [{"at": "violently", "amp": 0.6, "dur": 1.2}]}, "in": {"type": "cut"},
+   "gfx": [kin("STRONGER HURRICANES", ["HURRICANES"], at="winds", color="#3fe0ff"), {"t": "flash", "at": "violently", "dur": 0.2}], "sfx": [S("winds", "wind", -6, 3), S("violently", "thunder", -4)], "amb": {"name": "rain", "gain": -12}},
+  {"line": 4, "scene": "Ocean rises and floods a coastal city", "world": "land", "w": {"time": "storm", "terrain": False, "ground": "#5a6a4a", "water": "#1d5a80", "amp": 1.0, "riseEv": "flood", "riseBy": 4,
+     "city": {"blocks": 8, "spacing": 10, "height": 36, "lit": 0.5}, "cityAt": [0, 0, -40], "focus": [0, 3, -20], "dist": 32, "height": 8},
+   "cam": {"type": "crane", "from": 6, "to": 3}, "in": {"type": "whip", "dir": -1}, "events": [{"e": "flood", "at": "slosh", "dur": 3.0}],
+   "gfx": [kin("COASTAL CITIES FLOOD", ["FLOOD"], at="flooding", color="#3fe0ff")], "sfx": [S("slosh", "slide_up", -8), S("flooding", "boom_real", -10)], "amb": {"name": "rain", "gain": -16}},
+  {"line": 5, "scene": "Earth squashes: fat at the equator, flat poles", "world": "space", "w": {"phase": 2.2, "spin": 6, "squashEv": "bulge", "squash": 0.16},
+   "cam": {"type": "orbit", "d": 10, "h": 0.2, "from": -0.2, "to": 0.2}, "in": {"type": "zoom"}, "events": [{"e": "bulge", "at": "bulge", "dur": 1.4}],
+   "gfx": [{"t": "call", "anchor": "earth", "text": "BULGING EQUATOR", "at": "bulge", "dx": 160, "dy": 220}, kin("FLATTER POLES", ["POLES"], y=0.2, at="poles")], "sfx": [S("bulge", "boing", -8), S("poles", "pop", -8)]},
+  {"line": 6, "scene": "A man on scales at the equator, weight ticks down", "world": "land", "w": {"time": "golden", "palette": "desert", "hills": 12, "props": [P("person", at=[0, 0], ry=0.3, anim={"cheer": 1}), P("box", at=[0, 0], o={"size": [1.2, 0.15, 1.2], "color": "#dddddd"}), P("tree", rep={"n": 6, "area": [30, 8]}, at=[0, -10], seed=8, s=1.5)], "focus": [0, 1.3, 0], "dist": 6.5},
+   "cam": {"type": "push", "h": 1.6}, "in": {"type": "flash", "dur": 0.3},
+   "gfx": [{"t": "ct", "from": 70.0, "to": 69.5, "decimals": 1, "suffix": " KG", "label": "AT THE EQUATOR", "at": "weigh", "dur": 1.0, "y": 0.22}], "sfx": [S("weigh", "counter", -8), S("less", "ding", -8)]},
+  {"line": 7, "scene": "Sleepless in bed as the light flickers day-night-day", "world": "room", "w": {"kind": "bedroom", "props": [P("bed", at=[0, 0], ry=0), P("person", at=[0, 1.35], y=0.5, anim={"sleep": 1})], "focus": [0, 1, 0], "dist": 6, "height": 3},
+   "cam": {"type": "orbit", "from": -0.4, "to": 0.4}, "in": {"type": "cut"},
+   "gfx": [{"t": "tint", "color": "#000010", "at": "clock", "dur": 0.25, "a": 0.7, "out": "chaos"}, {"t": "glitch", "at": "chaos", "dur": 0.6}, kin("BODY CLOCK: CHAOS", ["CHAOS"], at="chaos", color="#ff3b3b")],
+   "sfx": [S("clock", "clock", -6), S("chaos", "glitch", -6)]},
+  {"line": 8, "scene": "Earth spinning fast against the stars; slow pull back", "world": "space", "w": {"phase": 2.8, "spin": 8, "moon": True, "moonAt": [6, 1.4, 2]},
+   "cam": {"type": "pull", "from": 0.8, "to": 1.4, "a": 0.4, "h": 0.8}, "in": {"type": "fade", "dur": 0.5},
+   "gfx": [kin("A PLANET THAT NEVER SLOWS DOWN", ["NEVER"], y=0.2, size=92, at="planet")], "sfx": [S("adapt", "shimmer", -10), S("never", "stinger", -8)]},
+ ]}
+
+# ---------------------------------------------------------------- 83 OZONE
+UV = lambda at: {"t": "tint", "color": "#a040ff", "at": at, "a": 0.18}
+PLANS["what-if-ozone"] = {"hook": {"line": "THE OZONE LAYER", "hi": "DISAPPEARED?"}, "style": "cosmic",
+ "highlight": ["ultraviolet", "minutes", "cancer", "crops", "plankton", "shade", "night", "banned", "wins"],
+ "music": [{"at": 0, "mood": "mystery", "intensity": 0.6}, {"at": 1, "mood": "tension", "intensity": 0.75}, {"at": 6, "mood": "dark", "intensity": 0.6}, {"at": 8, "mood": "triumph", "intensity": 0.65}],
+ "shots": [
+  {"line": 0, "scene": "Earth's glowing blue shield fades away", "world": "space", "w": {"phase": 2.2, "earthOpts": {"atmoStrength": 3.0, "atmoColor": "#6ab8ff"}, "stripEv": "gone"},
+   "cam": {"type": "push", "d": 10, "h": 0.4, "a": 0.3}, "events": [{"e": "gone", "at": "disappeared", "dur": 1.0}], "sfx": [S(0, "riser", -12, 1.6), S("disappeared", "zip_away", -6)]},
+  {"line": 1, "scene": "Harsh violet-white sunlight blasts a bare landscape", "world": "land", "w": {"time": "day", "palette": "desert", "hills": 18, "sun": [-10, 60, -40], "props": [P("person", at=[0, 0], ry=0.2, anim={"shiver": 1}, seed=2), P("house", rep={"n": 3, "area": [16, 4]}, at=[0, -8], seed=4), P("tree", rep={"n": 6, "area": [30, 10]}, at=[0, -12], seed=4, s=1.4)], "focus": [0, 1.4, 0], "dist": 7, "height": 1.2},
+   "cam": {"type": "push", "from": 1.2, "to": 0.9}, "in": {"type": "flash", "dur": 0.35},
+   "gfx": [UV("ultraviolet"), {"t": "flash", "at": "full", "dur": 0.3}, kin("FULL-STRENGTH UV", ["UV"], at="ultraviolet", color="#c87aff")], "sfx": [S("ultraviolet", "shimmer", -6), S("full", "impact", -8)]},
+  {"line": 2, "scene": "A person on the beach turns red within minutes", "world": "land", "w": {"time": "day", "palette": "desert", "hills": 6, "props": [P("person", at=[0, 0], ry=0.3, anim={"slump": 0.4}, name="me", o={"skin": "#f1c7a0"})], "focus": [0, 1.4, 0], "dist": 6},
+   "cam": {"type": "push", "h": 1.6}, "in": {"type": "whip", "dir": 1},
+   "gfx": [{"t": "tint", "color": "#ff2a10", "at": "sunburn", "dur": 1.2, "a": 0.3}, {"t": "ct", "from": 0, "to": 5, "suffix": " MIN", "label": "TO SUNBURN", "at": "few", "dur": 0.8, "y": 0.22}], "sfx": [S("sunburn", "hit", -8), S("minutes", "clock", -10)]},
+  {"line": 3, "scene": "Clinic: doctor talks to a worried patient", "world": "room", "w": {"kind": "clinic", "props": [P("person", at=[-0.9, 0], ry=0.8, o={"shirt": "#ffffff"}, anim={"talk": 1}), P("person", at=[0.9, 0], ry=-0.8, anim={"slump": 0.6}, seed=4)], "focus": [0, 1.6, 0], "dist": 6},
+   "cam": {"type": "push"}, "in": {"type": "cut"},
+   "gfx": [{"t": "steps", "items": [{"label": "1", "text": "SKIN CANCER"}, {"label": "2", "text": "EYE DAMAGE"}], "at": "skin", "every": 0.9, "y": 0.16}, {"t": "banner", "text": "RISING  •  ", "at": "rise", "y": 0.36, "color": "#ff3b3b"}],
+   "sfx": [S("skin", "hit", -10), S("eye", "hit", -10), S("dramatically", "dun_dun", -8)], "amb": {"name": "hospital", "gain": -22}},
+  {"line": 4, "scene": "Golden wheat fields wilt and brown", "world": "land", "w": {"time": "golden", "hills": 16, "props": [P("box", rep={"n": 30, "area": [40, 30]}, at=[0, -8], o={"size": [6, 0.6, 3], "color": "#c8a23a"}, ry=0, rj=0.05, seed=9), P("house", at=[7, -8], seed=2)], "focus": [0, 1, -4], "dist": 20, "height": 8},
+   "cam": {"type": "slide"}, "in": {"type": "flash", "dur": 0.3},
+   "gfx": [{"t": "tint", "color": "#6a3a10", "at": "struggle", "dur": 1.2, "a": 0.35}, {"t": "bar", "label": "WHEAT & RICE", "value": 0.35, "vt": "HARVEST DOWN", "at": "crops", "color": "#ff3b3b", "y": 0.22}], "sfx": [S("crops", "whoosh", -10), S("struggle", "sad_trombone", -14)]},
+  {"line": 5, "scene": "Underwater: plankton glow fades, the fish vanish", "world": "sea", "w": {"goneEv": "gone", "algaeEv": "gone", "jelly": 4, "jellyEv": "gone"},
+   "cam": {"type": "orbit", "from": -0.4, "to": 0.3, "h": 4}, "in": {"type": "fade", "dur": 0.4}, "events": [{"e": "gone", "at": "die", "dur": 3.0}],
+   "gfx": [kin("PLANKTON DIE", ["DIE"], at="plankton", out="whole", color="#ff3b3b"), kin("THE FOOD CHAIN SUFFERS", ["CHAIN"], at="whole", size=96)], "sfx": [S("plankton", "blip", -8), S("die", "slide_down", -8), S("suffer", "dun_dun", -10)], "amb": {"name": "hum", "gain": -22}},
+  {"line": 6, "scene": "Bears hiding in the shade of trees at midday", "world": "land", "w": {"time": "day", "palette": "desert", "hills": 14, "props": [P("tree", rep={"n": 5, "area": [16, 4]}, at=[0, -2], seed=3, s=2.0), P("bear", rep={"n": 3, "area": [10, 2]}, at=[0, -1], ry=0.4, seed=4)], "focus": [0, 1.5, -1], "dist": 12, "height": 2},
+   "cam": {"type": "push"}, "in": {"type": "whip", "dir": -1}, "gfx": [UV(0), kin("HIDING FROM THE SUN", ["SUN"], at="hide")], "sfx": [WH(), S("shade", "gasp_man", -14)]},
+  {"line": 7, "scene": "A city wakes at night: people walking under the street lights", "world": "land", "w": {"time": "dusk", "terrain": False, "ground": "#4a4a56", "city": {"blocks": 9, "spacing": 10, "height": 40, "lit": 0.9}, "cityAt": [0, 0, -60],
+     "props": [crowd(14, [14, 8], seed=5, anim={"walk": 0.5}, drive=[0.5, 0], wrap=24)], "focus": [0, 1.6, 0], "dist": 14, "height": 4},
+   "cam": {"type": "crane", "from": 1.6, "to": 6}, "in": {"type": "cut"}, "gfx": [kin("LIFE ONLY AT NIGHT", ["NIGHT"], at="outside")], "sfx": [S("night", "shimmer", -10)], "amb": {"name": "city", "gain": -20}},
+  {"line": 8, "scene": "Earth with a hole over Antarctica; 1987 ban stamped", "world": "space", "w": {"phase": 3.2, "earthOpts": {"atmoStrength": 2.4, "atmoColor": "#6ab8ff"}},
+   "cam": {"type": "crane", "d": 9, "from": -2, "to": 0.5}, "in": {"type": "flash", "dur": 0.3},
+   "gfx": [{"t": "chip", "text": "1980s: THE OZONE HOLE", "at": "1980s", "bg": "#ff3b3b", "align": "center", "y": 0.18, "out": "banned"}, {"t": "stamp", "text": "BANNED · 1987", "at": "banned", "y": 0.22, "size": 90, "color": "#3fe07a"}],
+   "sfx": [S("almost", "dun_dun", -10), S("banned", "punch_real", -6)]},
+  {"line": 9, "scene": "Healthy Earth with a glowing blue shield; slow pull back", "world": "space", "w": {"phase": 2.4, "earthOpts": {"atmoStrength": 3.4, "atmoColor": "#6ab8ff"}, "moon": True},
+   "cam": {"type": "pull", "from": 0.8, "to": 1.3, "a": 0.5}, "in": {"type": "fade", "dur": 0.4},
+   "gfx": [kin("ONE OF OUR BIGGEST WINS", ["WINS"], y=0.2, at="one"), {"t": "check", "at": "wins", "y": 0.42, "r": 80}], "sfx": [S("biggest", "cheer", -12), S("wins", "ding", -6)]},
+ ]}
+
+# ---------------------------------------------------------------- 84 SITTING
+DESKW = lambda extra=(), anim=None, **k: {"kind": "office", "props": [P("desk", at=[0, 0], ry=3.14, o={"computer": False}), P("box", at=[0, 0.05], y=1.04, o={"size": [0.7, 0.03, 0.45], "color": "#333"}), P("box", pos=[0, 1.06, 0.3], rx=-0.25, o={"size": [0.7, 0.42, 0.03], "color": "#222", "emissive": "#3a7aff", "ei": 0.3}), P("chair", at=[0, -1.0]), P("person", at=[0, -0.95], ry=0, anim=anim or {"sit": 1}, name="me")] + list(extra), "focus": [0, 1.1, 0], "dist": 5.5, "height": 1.8, **k}
+PLANS["what-if-sitting"] = {"hook": {"line": "YOU SAT ALL DAY", "hi": "FOR A YEAR?"}, "style": "cosmic",
+ "highlight": ["shrink", "hips", "pain", "calories", "clots", "sugar", "heart", "mood", "stand", "move"],
+ "music": [{"at": 0, "mood": "playful", "intensity": 0.5}, {"at": 1, "mood": "mystery", "intensity": 0.6}, {"at": 4, "mood": "tension", "intensity": 0.75}, {"at": 8, "mood": "hopeful", "intensity": 0.6}],
+ "shots": [
+  {"line": 0, "scene": "Office: a man glued to his chair as the calendar flips", "world": "room", "w": DESKW([P("calendar", at=[3.2, -3], y=2.2, s=0.8)]),
+   "cam": {"type": "push", "from": 1.3, "to": 0.9}, "gfx": [{"t": "ct", "from": 1, "to": 365, "suffix": " DAYS", "at": "year", "dur": 1.0, "y": 0.22}], "sfx": [S(0, "riser", -12, 1.4), S("sat", "punch", -10), S("year", "clock", -8)]},
+  {"line": 1, "scene": "Low shot: legs dangling still under the desk, shrinking", "world": "room", "w": DESKW(dist=4.2, height=0.4, focus=[0, 0.6, 0]),
+   "cam": {"type": "low", "h": 0.4, "up": 0.8}, "in": {"type": "flash", "dur": 0.3},
+   "gfx": [{"t": "bar", "label": "LEG MUSCLE", "value": 0.55, "vt": "SHRINKING", "at": "muscles", "color": "#ff3b3b", "y": 0.22}], "sfx": [S("muscles", "slide_down", -8), S("shrink", "sad_trombone", -14)]},
+  {"line": 2, "scene": "The man hunches, stiff back glowing red", "world": "room", "w": DESKW(anim={"sit": 1, "slump": 1}),
+   "cam": {"type": "orbit", "from": 0.6, "to": 1.2, "h": 1.6}, "in": {"type": "whip", "dir": 1},
+   "gfx": [{"t": "tint", "color": "#ff2010", "at": "pain", "a": 0.2}, kin("TIGHT HIPS • BACK PAIN", ["PAIN"], at="hips", color="#ff3b3b")], "sfx": [S("tighten", "hit", -10), S("pain", "punch_real", -8)]},
+  {"line": 3, "scene": "Snacks at the desk, the calorie burn meter drops", "world": "room", "w": DESKW([P("box", row={"n": 3, "dx": 0.5}, at=[0, 0.3], y=1.0, o={"size": [0.3, 0.4, 0.2], "color": "#e74c3c"})], anim={"sit": 1, "heavy": 0.6}),
+   "cam": {"type": "push", "h": 1.6}, "in": {"type": "cut"},
+   "gfx": [{"t": "ct", "from": 2400, "to": 1900, "suffix": " KCAL", "label": "BURNED A DAY", "at": "burn", "dur": 1.0, "y": 0.2}, {"t": "stamp", "text": "+ WEIGHT", "at": "weight", "y": 0.34, "size": 80, "color": "#ff3b3b"}],
+   "sfx": [S("burn", "counter", -10), S("weight", "boing", -6)]},
+  {"line": 4, "scene": "Inside a leg vein: blood slows and a clot forms", "world": "body", "w": {"kind": "blood", "dist": 9, "props": [P("glow", pos=[0, 0, -2], o={"color": "#8a0010", "size": 6, "opacity": 0.9}, show="clot", pop=True)]},
+   "cam": {"type": "push", "h": 0.3}, "in": {"type": "zoom"}, "events": [{"e": "clot", "at": "clots", "dur": 0.8}],
+   "gfx": [{"t": "chip", "text": "BLOOD POOLS", "at": "pool", "align": "center", "y": 0.2, "bg": "#8a0010", "out": "clots"}, {"t": "stamp", "text": "BLOOD CLOT RISK", "at": "clots", "y": 0.22, "size": 80, "color": "#ff3b3b"}],
+   "sfx": [S("pool", "slide_down", -10), S("clots", "dun_dun", -6)], "amb": {"name": "heartbeat", "gain": -18}},
+  {"line": 5, "scene": "Blood vessel with gauges climbing", "world": "body", "w": {"kind": "blood", "dist": 11},
+   "cam": {"type": "slide", "h": 0.4}, "in": {"type": "whip", "dir": -1},
+   "gfx": [{"t": "steps", "items": [{"label": "↑", "text": "BLOOD SUGAR"}, {"label": "↑", "text": "BLOOD PRESSURE"}], "at": "sugar", "every": 0.8, "y": 0.16}], "sfx": [S("sugar", "slide_up", -8), S("pressure", "slide_up", -8)], "amb": {"name": "heartbeat", "gain": -18}},
+  {"line": 6, "scene": "A struggling heart, beating weak", "world": "body", "w": {"kind": "heart", "weakEv": "weak"},
+   "cam": {"type": "push", "d": 9, "h": 0.4}, "in": {"type": "flash", "dur": 0.3}, "events": [{"e": "weak", "at": "risk", "dur": 1.0}],
+   "gfx": [kin("HEART DISEASE RISK ↑", ["HEART"], color="#ff3b3b")], "sfx": [S(0.1, "heartbeat", -4, 1.4)]},
+  {"line": 7, "scene": "Dim office at night, the man alone and slumped", "world": "room", "w": DESKW(anim={"sit": 1, "slump": 1}, dimEv="dim"),
+   "cam": {"type": "pull", "from": 0.9, "to": 1.3, "h": 2.4}, "in": {"type": "cut"}, "events": [{"e": "dim", "at": "mood", "dur": 1.2}],
+   "gfx": [{"t": "steps", "items": [{"label": "↓", "text": "MOOD"}, {"label": "↑", "text": "ANXIETY"}, {"label": "↑", "text": "STRESS"}], "at": "mood", "every": 0.6, "y": 0.16}], "sfx": [S("drop", "slide_down", -10), S("stress", "buzz", -10)]},
+  {"line": 8, "scene": "He stands up, stretches and walks; a check mark", "world": "room", "w": {"kind": "office", "props": [P("desk", at=[0, 0], ry=3.14, o={"computer": False}), P("chair", at=[0, -1.0]), P("person", at=[0, -1.3], ry=0, anim={"armsUp": 1}, jumpEv="up", jumpH=0.3)], "focus": [0, 1.4, 0], "dist": 6},
+   "cam": {"type": "push", "h": 1.6}, "in": {"type": "flash", "dur": 0.35}, "events": [{"e": "up", "at": "stand", "dur": 0.6}],
+   "gfx": [kin("STAND UP • MOVE • EVERY HOUR", ["MOVE"], size=92, at="stand"), {"t": "check", "at": "hour", "y": 0.42, "r": 80}], "sfx": [S("stand", "powerup", -8), S("hour", "ding", -6)]},
+ ]}
+
+# ---------------------------------------------------------------- 85 MARATHON
+ROAD = lambda n=1, **k: {"time": k.pop("time", "golden"), "hills": 14, "road": {"w": 8}, "props": [P("person", rep={"n": n, "area": [4, 6]} if n > 1 else None, at=[0, 0], ry=3.14, anim={"walk": 1, "run": 1}, drive=[0, -2.2], wrap=30, seed=k.pop("seed", 3), name="me", o={"shirt": "#ff5a1a"})] if n else [] + k.pop("extra", []), "focus": [0, 1.2, 0], "dist": 8, "height": 2, **k}
+def road(n=1, extra=(), **k):
+    runner = P("person", at=[0, 0], ry=0, anim={"walk": 1, "run": 1}, seed=k.pop("seed", 3), name="me", o={"shirt": "#ff5a1a"})
+    if n > 1: runner["rep"] = {"n": n, "area": [5, 10]}
+    return {"time": k.pop("time", "golden"), "hills": 14, "road": {"w": 8}, "props": [runner, P("tree", rep={"n": 14, "area": [3, 60]}, at=[-7, 0], seed=2, s=1.5, drive=[0, 4], wrap=60), P("tree", rep={"n": 14, "area": [3, 60]}, at=[7, 0], seed=5, s=1.5, drive=[0, 4], wrap=60)] + list(extra), "focus": [0, 1.2, 0], "dist": 8, "height": 2, **k}
+PLANS["what-if-marathon"] = {"hook": {"line": "YOU RAN A MARATHON", "hi": "EVERY DAY?"}, "style": "cosmic",
+ "highlight": ["forty", "three", "heart", "joints", "fractures", "immune", "runners", "recover"],
+ "music": [{"at": 0, "mood": "action", "intensity": 0.7}, {"at": 3, "mood": "triumph", "intensity": 0.6}, {"at": 4, "mood": "tension", "intensity": 0.7}, {"at": 7, "mood": "epic", "intensity": 0.7}],
+ "shots": [
+  {"line": 0, "scene": "A lone runner on an endless road at sunrise", "world": "land", "w": road(),
+   "cam": {"type": "push", "from": 1.3, "to": 0.85, "h": 1.6}, "sfx": [S(0, "riser", -12, 1.4), S("marathon", "footstep", -6)]},
+  {"line": 1, "scene": "Distance counter rolls to 42 km; calendar flips", "world": "land", "w": road(time="day"),
+   "cam": {"type": "slide", "d": 9, "h": 1.6}, "in": {"type": "flash", "dur": 0.3},
+   "gfx": [{"t": "ct", "from": 0, "to": 42, "suffix": " KM", "label": "EVERY DAY", "at": "forty", "dur": 1.0, "y": 0.22, "out": "whole"}, {"t": "ct", "from": 1, "to": 365, "suffix": " DAYS", "at": "whole", "dur": 0.9, "y": 0.22}],
+   "sfx": [S("forty", "counter", -8), S("whole", "whoosh", -8)]},
+  {"line": 2, "scene": "Runner glowing hot, burning fuel", "world": "land", "w": road(time="golden", extra=[P("glow", at=[0, 0], y=1.2, o={"color": "#ff7a2a", "size": 4, "opacity": 0.6})]),
+   "cam": {"type": "low", "h": 0.6, "up": 1.4, "d": 7}, "in": {"type": "whip", "dir": 1},
+   "gfx": [{"t": "ct", "from": 0, "to": 3000, "suffix": " KCAL", "label": "EXTRA EVERY DAY", "at": "three", "dur": 1.0, "y": 0.22}], "sfx": [S("burn", "whoosh", -8), S("three", "counter", -8)]},
+  {"line": 3, "scene": "A big strong heart beating slow and steady", "world": "body", "w": {"kind": "heart"},
+   "cam": {"type": "push", "d": 9, "h": 0.4}, "in": {"type": "zoom"},
+   "gfx": [kin("BIGGER • STRONGER", ["STRONGER"], at="bigger"), {"t": "ct", "from": 70, "to": 40, "label": "RESTING BPM", "at": "slower", "dur": 1.0, "y": 0.32}], "sfx": [S(0.1, "heartbeat", -6, 3), S("stronger", "powerup", -10)]},
+  {"line": 4, "scene": "Runner's feet pounding the road in slow motion", "world": "land", "w": road(dist=4, height=0.3, focus=[0, 0.5, 0]),
+   "cam": {"type": "low", "h": 0.3, "up": 0.6, "shake": [{"at": "pounding", "amp": 0.4, "dur": 0.8}]}, "in": {"type": "cut"},
+   "gfx": [{"t": "steps", "items": [{"label": "!", "text": "JOINTS"}, {"label": "!", "text": "TENDONS"}, {"label": "!", "text": "BONES"}], "at": "joints", "every": 0.6, "y": 0.16}],
+   "sfx": [S("joints", "punch", -8), S("tendons", "punch", -8), S("bones", "punch", -8), S("pounding", "impact", -6)]},
+  {"line": 5, "scene": "Limping runner, red flash on the shins", "world": "land", "w": {"time": "dusk", "hills": 14, "road": {"w": 8}, "props": [P("person", at=[0, 0], ry=0.4, anim={"walk": 0.4, "slump": 0.6}, seed=3, o={"shirt": "#ff5a1a"}), P("tree", rep={"n": 16, "area": [60, 6]}, at=[0, -16], seed=2, s=1.5)], "focus": [0, 1, 0], "dist": 6, "height": 1.4},
+   "cam": {"type": "push"}, "in": {"type": "flash", "dur": 0.3},
+   "gfx": [{"t": "tint", "color": "#ff2010", "at": "fractures", "a": 0.22}, {"t": "stamp", "text": "STRESS FRACTURES", "at": "fractures", "y": 0.22, "size": 80, "color": "#ff3b3b"}], "sfx": [S("fractures", "glass_break", -10), S("shins", "hit", -8)]},
+  {"line": 6, "scene": "Sick in bed, immune defences weakening", "world": "room", "w": {"kind": "bedroom", "props": [P("bed", at=[0, 0], ry=0), P("person", at=[0, 1.35], y=0.5, anim={"sleep": 1}, o={"shirt": "#ff5a1a"})], "focus": [0, 1, 0], "dist": 6, "height": 3},
+   "cam": {"type": "orbit", "from": -0.3, "to": 0.3}, "in": {"type": "whip", "dir": -1},
+   "gfx": [{"t": "bar", "label": "IMMUNE SYSTEM", "value": 0.35, "vt": "WEAKER", "at": "immune", "color": "#ff3b3b", "y": 0.22}], "sfx": [S("immune", "slide_down", -8), S("sick", "gasp_man", -12)]},
+  {"line": 7, "scene": "A pack of runners racing past a cheering crowd", "world": "land", "w": road(n=5, seed=6, time="golden", extra=[crowd(8, [2, 16], at=(-6, 0), seed=4, ry=1.57, anim={"cheer": 1}), crowd(8, [2, 16], at=(6, 0), seed=9, ry=-1.57, anim={"cheer": 1})], dist=12, height=4),
+   "cam": {"type": "crane", "from": 2, "to": 6}, "in": {"type": "cut"},
+   "gfx": [{"t": "stamp", "text": "365 MARATHONS IN 365 DAYS", "at": "marathon", "y": 0.2, "size": 64, "color": "#ffd23f"}], "sfx": [S("runners", "cheer", -10), S("marathon", "applause", -12)], "amb": {"name": "murmur", "gain": -20}},
+  {"line": 8, "scene": "Runner crosses a finish line at sunset, arms up", "world": "land", "w": {"time": "dusk", "hills": 14, "road": {"w": 8}, "props": [P("person", at=[0, 0], ry=0, anim={"cheer": 1}, seed=3, o={"shirt": "#ff5a1a"}), P("box", at=[0, -1.5], o={"size": [9, 0.3, 0.3], "color": "#ffffff"}, y=2.8), P("box", at=[-4.4, -1.5], o={"size": [0.2, 3, 0.2], "color": "#dddddd"}), P("box", at=[4.4, -1.5], o={"size": [0.2, 3, 0.2], "color": "#dddddd"})], "focus": [0, 1.8, 0], "dist": 9, "height": 1.4},
+   "cam": {"type": "pull", "from": 0.8, "to": 1.2}, "in": {"type": "fade", "dur": 0.4},
+   "gfx": [kin("GIVE IT TIME TO RECOVER", ["RECOVER"], y=0.2, at="give"), {"t": "check", "at": "recover", "y": 0.42, "r": 80}], "sfx": [S("adapt", "powerup", -10), S("recover", "ding", -6)]},
+ ]}
+del ROAD
+
+if __name__ == "__main__":
+    only = sys.argv[1:]
+    for slug, plan in PLANS.items():
+        if only and slug not in only: continue
+        p = os.path.join(ROOT, "projects", slug, "story", "plan.json")
+        json.dump(plan, open(p, "w"), indent=1, ensure_ascii=False); print("wrote", p)

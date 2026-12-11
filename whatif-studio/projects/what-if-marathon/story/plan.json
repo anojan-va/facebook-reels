@@ -1,0 +1,1018 @@
+{
+ "hook": {
+  "line": "YOU RAN A MARATHON",
+  "hi": "EVERY DAY?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "forty",
+  "three",
+  "heart",
+  "joints",
+  "fractures",
+  "immune",
+  "runners",
+  "recover"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "action",
+   "intensity": 0.7
+  },
+  {
+   "at": 3,
+   "mood": "triumph",
+   "intensity": 0.6
+  },
+  {
+   "at": 4,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "at": 7,
+   "mood": "epic",
+   "intensity": 0.7
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A lone runner on an endless road at sunrise",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 14,
+    "road": {
+     "w": 8
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "walk": 1,
+       "run": 1
+      },
+      "seed": 3,
+      "name": "me",
+      "o": {
+       "shirt": "#ff5a1a"
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       -7,
+       0
+      ],
+      "seed": 2,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       7,
+       0
+      ],
+      "seed": 5,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 8,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.3,
+    "to": 0.85,
+    "h": 1.6
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "marathon",
+     "name": "footstep",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "Distance counter rolls to 42 km; calendar flips",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 14,
+    "road": {
+     "w": 8
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "walk": 1,
+       "run": 1
+      },
+      "seed": 3,
+      "name": "me",
+      "o": {
+       "shirt": "#ff5a1a"
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       -7,
+       0
+      ],
+      "seed": 2,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       7,
+       0
+      ],
+      "seed": 5,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 8,
+    "height": 2
+   },
+   "cam": {
+    "type": "slide",
+    "d": 9,
+    "h": 1.6
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 42,
+     "suffix": " KM",
+     "label": "EVERY DAY",
+     "at": "forty",
+     "dur": 1.0,
+     "y": 0.22,
+     "out": "whole"
+    },
+    {
+     "t": "ct",
+     "from": 1,
+     "to": 365,
+     "suffix": " DAYS",
+     "at": "whole",
+     "dur": 0.9,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "forty",
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": "whole",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Runner glowing hot, burning fuel",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 14,
+    "road": {
+     "w": 8
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "walk": 1,
+       "run": 1
+      },
+      "seed": 3,
+      "name": "me",
+      "o": {
+       "shirt": "#ff5a1a"
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       -7,
+       0
+      ],
+      "seed": 2,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       7,
+       0
+      ],
+      "seed": 5,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     },
+     {
+      "type": "glow",
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.2,
+      "o": {
+       "color": "#ff7a2a",
+       "size": 4,
+       "opacity": 0.6
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 8,
+    "height": 2
+   },
+   "cam": {
+    "type": "low",
+    "h": 0.6,
+    "up": 1.4,
+    "d": 7
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 3000,
+     "suffix": " KCAL",
+     "label": "EXTRA EVERY DAY",
+     "at": "three",
+     "dur": 1.0,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "burn",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "three",
+     "name": "counter",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "A big strong heart beating slow and steady",
+   "world": "body",
+   "w": {
+    "kind": "heart"
+   },
+   "cam": {
+    "type": "push",
+    "d": 9,
+    "h": 0.4
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "BIGGER • STRONGER",
+     "sync": true,
+     "hi": [
+      "STRONGER"
+     ],
+     "y": 0.24,
+     "at": "bigger"
+    },
+    {
+     "t": "ct",
+     "from": 70,
+     "to": 40,
+     "label": "RESTING BPM",
+     "at": "slower",
+     "dur": 1.0,
+     "y": 0.32
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -6,
+     "dur": 3
+    },
+    {
+     "at": "stronger",
+     "name": "powerup",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Runner's feet pounding the road in slow motion",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 14,
+    "road": {
+     "w": 8
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "walk": 1,
+       "run": 1
+      },
+      "seed": 3,
+      "name": "me",
+      "o": {
+       "shirt": "#ff5a1a"
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       -7,
+       0
+      ],
+      "seed": 2,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       7,
+       0
+      ],
+      "seed": 5,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     }
+    ],
+    "focus": [
+     0,
+     0.5,
+     0
+    ],
+    "dist": 4,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "low",
+    "h": 0.3,
+    "up": 0.6,
+    "shake": [
+     {
+      "at": "pounding",
+      "amp": 0.4,
+      "dur": 0.8
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "!",
+       "text": "JOINTS"
+      },
+      {
+       "label": "!",
+       "text": "TENDONS"
+      },
+      {
+       "label": "!",
+       "text": "BONES"
+      }
+     ],
+     "at": "joints",
+     "every": 0.6,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "at": "joints",
+     "name": "punch",
+     "gain": -8
+    },
+    {
+     "at": "tendons",
+     "name": "punch",
+     "gain": -8
+    },
+    {
+     "at": "bones",
+     "name": "punch",
+     "gain": -8
+    },
+    {
+     "at": "pounding",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Limping runner, red flash on the shins",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 14,
+    "road": {
+     "w": 8
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.4,
+      "anim": {
+       "walk": 0.4,
+       "slump": 0.6
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a"
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        6
+       ]
+      },
+      "at": [
+       0,
+       -16
+      ],
+      "seed": 2,
+      "s": 1.5
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 6,
+    "height": 1.4
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff2010",
+     "at": "fractures",
+     "a": 0.22
+    },
+    {
+     "t": "stamp",
+     "text": "STRESS FRACTURES",
+     "at": "fractures",
+     "y": 0.22,
+     "size": 80,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fractures",
+     "name": "glass_break",
+     "gain": -10
+    },
+    {
+     "at": "shins",
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Sick in bed, immune defences weakening",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       1.35
+      ],
+      "y": 0.5,
+      "anim": {
+       "sleep": 1
+      },
+      "o": {
+       "shirt": "#ff5a1a"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 6,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "IMMUNE SYSTEM",
+     "value": 0.35,
+     "vt": "WEAKER",
+     "at": "immune",
+     "color": "#ff3b3b",
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "immune",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "sick",
+     "name": "gasp_man",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "A pack of runners racing past a cheering crowd",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 14,
+    "road": {
+     "w": 8
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "walk": 1,
+       "run": 1
+      },
+      "seed": 6,
+      "name": "me",
+      "o": {
+       "shirt": "#ff5a1a"
+      },
+      "rep": {
+       "n": 5,
+       "area": [
+        5,
+        10
+       ]
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       -7,
+       0
+      ],
+      "seed": 2,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        60
+       ]
+      },
+      "at": [
+       7,
+       0
+      ],
+      "seed": 5,
+      "s": 1.5,
+      "drive": [
+       0,
+       4
+      ],
+      "wrap": 60
+     },
+     {
+      "type": "person",
+      "rep": {
+       "n": 8,
+       "area": [
+        2,
+        16
+       ]
+      },
+      "at": [
+       -6,
+       0
+      ],
+      "seed": 4,
+      "ry": 1.57,
+      "anim": {
+       "cheer": 1
+      }
+     },
+     {
+      "type": "person",
+      "rep": {
+       "n": 8,
+       "area": [
+        2,
+        16
+       ]
+      },
+      "at": [
+       6,
+       0
+      ],
+      "seed": 9,
+      "ry": -1.57,
+      "anim": {
+       "cheer": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 12,
+    "height": 4
+   },
+   "cam": {
+    "type": "crane",
+    "from": 2,
+    "to": 6
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "365 MARATHONS IN 365 DAYS",
+     "at": "marathon",
+     "y": 0.2,
+     "size": 64,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "runners",
+     "name": "cheer",
+     "gain": -10
+    },
+    {
+     "at": "marathon",
+     "name": "applause",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Runner crosses a finish line at sunset, arms up",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 14,
+    "road": {
+     "w": 8
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "cheer": 1
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a"
+      }
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.5
+      ],
+      "o": {
+       "size": [
+        9,
+        0.3,
+        0.3
+       ],
+       "color": "#ffffff"
+      },
+      "y": 2.8
+     },
+     {
+      "type": "box",
+      "at": [
+       -4.4,
+       -1.5
+      ],
+      "o": {
+       "size": [
+        0.2,
+        3,
+        0.2
+       ],
+       "color": "#dddddd"
+      }
+     },
+     {
+      "type": "box",
+      "at": [
+       4.4,
+       -1.5
+      ],
+      "o": {
+       "size": [
+        0.2,
+        3,
+        0.2
+       ],
+       "color": "#dddddd"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     0
+    ],
+    "dist": 9,
+    "height": 1.4
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.2
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "GIVE IT TIME TO RECOVER",
+     "sync": true,
+     "hi": [
+      "RECOVER"
+     ],
+     "y": 0.2,
+     "at": "give"
+    },
+    {
+     "t": "check",
+     "at": "recover",
+     "y": 0.42,
+     "r": 80
+    }
+   ],
+   "sfx": [
+    {
+     "at": "adapt",
+     "name": "powerup",
+     "gain": -10
+    },
+    {
+     "at": "recover",
+     "name": "ding",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

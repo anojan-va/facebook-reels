@@ -17,6 +17,7 @@ const BUILD = {
   box: (o) => { const m = new THREE.Mesh(new THREE.BoxGeometry(...(o.size || [1, 1, 1])), new THREE.MeshStandardMaterial({ color: o.color || '#888', roughness: 0.8, emissive: o.emissive || '#000', emissiveIntensity: o.ei ?? 0.6 })); m.position.y = (o.size || [1, 1, 1])[1] / 2; m.castShadow = m.receiveShadow = true; return m; },
   glow: (o) => W.glow(o.color || '#ffcf8a', o.size || 2, o.opacity ?? 0.8),
   fire: (o) => W.fire(o), smoke: (o) => W.smoke(o),
+  chair: (o) => { const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: o.color || '#2a2e36', roughness: 0.7 }); const seat = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.1, 0.7), m); seat.position.y = 0.45; const back = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.8, 0.08), m); back.position.set(0, 0.85, -0.33); const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.45, 8), m); leg.position.y = 0.22; g.add(seat, back, leg); g.traverse(c => { if (c.isMesh) c.castShadow = true; }); return g; },
 };
 function placeProps(st, list = [], anchors) {
   const items = [];
@@ -91,7 +92,7 @@ export const WORLDS = {
     const items = placeProps(st, o.props, anchors);
     return { stage: st, anchors, focus: o.focus || [0, 0, 0], dist: o.dist || R * 5.2, height: o.height ?? R * 0.5,
       update(t, ev) {
-        if (earth) { earth.update(t); const g = o.growEv ? lerp(1, o.growTo || 2, ease.inOut(ev(o.growEv))) : 1; earth.scale.setScalar(g); if (o.stripEv) { const k = ev(o.stripEv); if (earth.atmo) earth.atmo.material.uniforms.strength.value = lerp(1.3, 0.05, k); if (earth.cloudLayer) earth.cloudLayer.material.opacity = lerp(0.9, 0.0, k); earth.uniforms.tint.value.set(new THREE.Color('#ffffff').lerp(new THREE.Color('#d8906a'), k)); }
+        if (earth) { earth.update(t, 0.05 * (o.spin || 1)); const g = o.growEv ? lerp(1, o.growTo || 2, ease.inOut(ev(o.growEv))) : 1; const q = o.squashEv ? ease.inOut(ev(o.squashEv)) * (o.squash || 0.12) : 0; earth.scale.set(g * (1 + q), g * (1 - q), g * (1 + q)); if (o.stripEv) { const k = ev(o.stripEv); if (earth.atmo) earth.atmo.material.uniforms.strength.value = lerp(1.3, 0.05, k); if (earth.cloudLayer) earth.cloudLayer.material.opacity = lerp(0.9, 0.0, k); earth.uniforms.tint.value.set(new THREE.Color('#ffffff').lerp(new THREE.Color('#d8906a'), k)); }
           if (o.lightsEv) earth.uniforms.nightK.value = lerp(1, 0, ev(o.lightsEv)); if (o.lightsUpEv) earth.uniforms.nightK.value = lerp(1, 2.6, ev(o.lightsUpEv)); }
         if (ghost) ghost.update(t);
         if (field) { const off = o.fieldEv ? ev(o.fieldEv) : 0; field.mat.opacity = 0.55 * (1 - off) * (0.85 + 0.15 * Math.sin(t * 3)); field.visible = off < 0.99; field.rotation.y = t * 0.05; if (earth) field.scale.setScalar(earth.scale.x); }
@@ -121,7 +122,7 @@ export const WORLDS = {
     const mtn = o.mountain ? (() => { const m = new THREE.Mesh(new THREE.ConeGeometry(o.mountain.r || 60, o.mountain.h || 90, 9, 4), new THREE.MeshStandardMaterial({ color: '#7a7a82', flatShading: true, roughness: 1 })); const cap = new THREE.Mesh(new THREE.ConeGeometry((o.mountain.r || 60) * 0.32, (o.mountain.h || 90) * 0.32, 9), new THREE.MeshStandardMaterial({ color: '#ffffff', flatShading: true })); cap.position.y = (o.mountain.h || 90) * 0.34; m.add(cap); m.position.set(...(o.mountain.at || [0, (o.mountain.h || 90) / 2 - 2, -200])); st.add(m); anchors.mountain = m; return m; })() : null;
     return { stage: st, anchors, focus: o.focus || [0, 1.2, 0], dist: o.dist || 9, height: o.height ?? 2.2,
       update(t, ev) {
-        if (sea) sea.update(t); if (snow) snow.update(t + 3); if (rain) rain.update(t); if (earthSky) earthSky.update(t * 0.2);
+        if (sea) { sea.update(t); if (o.riseEv) sea.position.y = (o.waterY ?? (o.ground ? -0.8 : 0)) + ev(o.riseEv) * (o.riseBy || 3); } if (snow) snow.update(t + 3); if (rain) rain.update(t); if (earthSky) earthSky.update(t * 0.2);
         if (aur) { const k = o.auroraEv ? ev(o.auroraEv) : 1; aur.children.forEach((m, i) => { m.material.opacity = (0.35 + 0.15 * Math.sin(t * 1.4 + i)) * (0.25 + k * 0.75) * 1.6; const p = m.geometry.attributes.position; for (let j = 0; j < p.count; j++) { const x = p.getX(j); p.setZ(j, Math.sin(x * 0.03 + t * 0.8 + i) * 12); } p.needsUpdate = true; }); }
         if (city && o.lightsEv) city.material.emissiveIntensity = lerp(o.city.glow ?? 0.8, 0.03, ev(o.lightsEv));
         if (mtn && o.shrinkEv) { const k = ev(o.shrinkEv); mtn.scale.y = lerp(1, 0.5, ease.inOut(k)); mtn.position.y = (o.mountain.h || 90) / 2 * mtn.scale.y - 2; }

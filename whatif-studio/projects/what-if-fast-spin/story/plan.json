@@ -1,0 +1,688 @@
+{
+ "hook": {
+  "line": "EARTH SPUN",
+  "hi": "TWICE AS FAST?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "twelve",
+  "six",
+  "hurricanes",
+  "equator",
+  "bulge",
+  "less",
+  "chaos",
+  "never"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "action",
+   "intensity": 0.8
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "at": 8,
+   "mood": "epic",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Earth suddenly whirls at double speed",
+   "world": "space",
+   "w": {
+    "phase": 1.6,
+    "spin": 6
+   },
+   "cam": {
+    "type": "push",
+    "d": 10,
+    "h": 0.6,
+    "a": 0.2
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 1,
+     "to": 2,
+     "suffix": "X",
+     "label": "SPIN SPEED",
+     "at": "twice",
+     "dur": 0.6,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "twice",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "A clock face: the day shrinks from 24 to 12 hours",
+   "world": "space",
+   "w": {
+    "phase": 2.6,
+    "spin": 10,
+    "sun": true
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 9,
+    "h": 0.4,
+    "from": 0.4,
+    "to": -0.4
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 24,
+     "to": 12,
+     "suffix": " HOURS",
+     "label": "ONE DAY",
+     "at": "twelve",
+     "dur": 0.9,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "day",
+     "name": "clock",
+     "gain": -8
+    },
+    {
+     "at": "twelve",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "A town flips from sunlight to darkness fast",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 14,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 8,
+       "area": [
+        24,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "o": {
+       "lit": true
+      },
+      "seed": 4
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        30,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -14
+      ],
+      "seed": 3,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "dist": 16,
+    "height": 4
+   },
+   "cam": {
+    "type": "slide",
+    "h": 4
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "6 HOURS OF SUN",
+     "at": "sunlight",
+     "bg": "#f39c12",
+     "align": "center",
+     "y": 0.2,
+     "out": "darkness"
+    },
+    {
+     "t": "tint",
+     "color": "#020414",
+     "at": "darkness",
+     "dur": 0.5,
+     "a": 0.75
+    },
+    {
+     "t": "chip",
+     "text": "6 HOURS OF NIGHT",
+     "at": "darkness",
+     "bg": "#34495e",
+     "align": "center",
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sunlight",
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": "darkness",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Storm lashes the coast, trees bending, rain sideways",
+   "world": "land",
+   "w": {
+    "time": "storm",
+    "hills": 12,
+    "rain": true,
+    "water": "#2a5a78",
+    "amp": 1.4,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 12,
+       "area": [
+        30,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -4
+      ],
+      "seed": 5,
+      "s": 1.4,
+      "rz": 0.25
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 4,
+       "area": [
+        20,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "seed": 6
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "dist": 14,
+    "height": 3
+   },
+   "cam": {
+    "type": "push",
+    "shake": [
+     {
+      "at": "violently",
+      "amp": 0.6,
+      "dur": 1.2
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "STRONGER HURRICANES",
+     "sync": true,
+     "hi": [
+      "HURRICANES"
+     ],
+     "y": 0.24,
+     "at": "winds",
+     "hiColor": "#3fe0ff"
+    },
+    {
+     "t": "flash",
+     "at": "violently",
+     "dur": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "winds",
+     "name": "wind",
+     "gain": -6,
+     "dur": 3
+    },
+    {
+     "at": "violently",
+     "name": "thunder",
+     "gain": -4
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -12
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Ocean rises and floods a coastal city",
+   "world": "land",
+   "w": {
+    "time": "storm",
+    "terrain": false,
+    "ground": "#5a6a4a",
+    "water": "#1d5a80",
+    "amp": 1.0,
+    "riseEv": "flood",
+    "riseBy": 4,
+    "city": {
+     "blocks": 8,
+     "spacing": 10,
+     "height": 36,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -40
+    ],
+    "focus": [
+     0,
+     3,
+     -20
+    ],
+    "dist": 32,
+    "height": 8
+   },
+   "cam": {
+    "type": "crane",
+    "from": 6,
+    "to": 3
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "flood",
+     "at": "slosh",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "COASTAL CITIES FLOOD",
+     "sync": true,
+     "hi": [
+      "FLOOD"
+     ],
+     "y": 0.24,
+     "at": "flooding",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "slosh",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "flooding",
+     "name": "boom_real",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -16
+   }
+  },
+  {
+   "line": 5,
+   "scene": "Earth squashes: fat at the equator, flat poles",
+   "world": "space",
+   "w": {
+    "phase": 2.2,
+    "spin": 6,
+    "squashEv": "bulge",
+    "squash": 0.16
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 10,
+    "h": 0.2,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "bulge",
+     "at": "bulge",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "earth",
+     "text": "BULGING EQUATOR",
+     "at": "bulge",
+     "dx": 160,
+     "dy": 220
+    },
+    {
+     "t": "kin",
+     "text": "FLATTER POLES",
+     "sync": true,
+     "hi": [
+      "POLES"
+     ],
+     "y": 0.2,
+     "at": "poles"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "bulge",
+     "name": "boing",
+     "gain": -8
+    },
+    {
+     "at": "poles",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "A man on scales at the equator, weight ticks down",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 12,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "cheer": 1
+      }
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        1.2,
+        0.15,
+        1.2
+       ],
+       "color": "#dddddd"
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 6,
+       "area": [
+        30,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "seed": 8,
+      "s": 1.5
+     }
+    ],
+    "focus": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 6.5
+   },
+   "cam": {
+    "type": "push",
+    "h": 1.6
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 70.0,
+     "to": 69.5,
+     "decimals": 1,
+     "suffix": " KG",
+     "label": "AT THE EQUATOR",
+     "at": "weigh",
+     "dur": 1.0,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "weigh",
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": "less",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Sleepless in bed as the light flickers day-night-day",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       1.35
+      ],
+      "y": 0.5,
+      "anim": {
+       "sleep": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 6,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#000010",
+     "at": "clock",
+     "dur": 0.25,
+     "a": 0.7,
+     "out": "chaos"
+    },
+    {
+     "t": "glitch",
+     "at": "chaos",
+     "dur": 0.6
+    },
+    {
+     "t": "kin",
+     "text": "BODY CLOCK: CHAOS",
+     "sync": true,
+     "hi": [
+      "CHAOS"
+     ],
+     "y": 0.24,
+     "at": "chaos",
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "clock",
+     "name": "clock",
+     "gain": -6
+    },
+    {
+     "at": "chaos",
+     "name": "glitch",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Earth spinning fast against the stars; slow pull back",
+   "world": "space",
+   "w": {
+    "phase": 2.8,
+    "spin": 8,
+    "moon": true,
+    "moonAt": [
+     6,
+     1.4,
+     2
+    ]
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.4,
+    "a": 0.4,
+    "h": 0.8
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "A PLANET THAT NEVER SLOWS DOWN",
+     "sync": true,
+     "hi": [
+      "NEVER"
+     ],
+     "y": 0.2,
+     "size": 92,
+     "at": "planet"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "adapt",
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": "never",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,757 @@
+{
+ "title": "What If Earth Spun Twice As Fast",
+ "duration": 29.678,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.493,
+   "line": "What if Earth spun twice as fast?",
+   "scene": "Earth suddenly whirls at double speed",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 1.6,
+     "spin": 6
+    },
+    "cam": {
+     "type": "push",
+     "d": 10,
+     "h": 0.6,
+     "a": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 1,
+      "to": 2,
+      "suffix": "X",
+      "label": "SPIN SPEED",
+      "at": 1.338,
+      "dur": 0.6,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 1.338,
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.493,
+   "end": 4.838,
+   "line": "A whole day would last just twelve hours.",
+   "scene": "A clock face: the day shrinks from 24 to 12 hours",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.6,
+     "spin": 10,
+     "sun": true
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 9,
+     "h": 0.4,
+     "from": 0.4,
+     "to": -0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 24,
+      "to": 12,
+      "suffix": " HOURS",
+      "label": "ONE DAY",
+      "at": 1.4,
+      "dur": 0.9,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.531,
+     "name": "clock",
+     "gain": -8
+    },
+    {
+     "at": 1.4,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.838,
+   "end": 8.219,
+   "line": "Six hours of sunlight, then six hours of darkness.",
+   "scene": "A town flips from sunlight to darkness fast",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "hills": 14,
+     "props": [
+      {
+       "type": "house",
+       "rep": {
+        "n": 8,
+        "area": [
+         24,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "o": {
+        "lit": true
+       },
+       "seed": 4
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -14
+       ],
+       "seed": 3,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -4
+     ],
+     "dist": 16,
+     "height": 4
+    },
+    "cam": {
+     "type": "slide",
+     "h": 4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "6 HOURS OF SUN",
+      "at": 0.822,
+      "bg": "#f39c12",
+      "align": "center",
+      "y": 0.2,
+      "out": 2.502
+     },
+     {
+      "t": "tint",
+      "color": "#020414",
+      "at": 2.502,
+      "dur": 0.5,
+      "a": 0.75
+     },
+     {
+      "t": "chip",
+      "text": "6 HOURS OF NIGHT",
+      "at": 2.502,
+      "bg": "#34495e",
+      "align": "center",
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.822,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 2.502,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.219,
+   "end": 12.051,
+   "line": "Winds would get stronger, and hurricanes would spin even more violently.",
+   "scene": "Storm lashes the coast, trees bending, rain sideways",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "hills": 12,
+     "rain": true,
+     "water": "#2a5a78",
+     "amp": 1.4,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 12,
+        "area": [
+         30,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -4
+       ],
+       "seed": 5,
+       "s": 1.4,
+       "rz": 0.25
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         20,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 6
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -4
+     ],
+     "dist": 14,
+     "height": 3
+    },
+    "cam": {
+     "type": "push",
+     "shake": [
+      {
+       "at": 2.972,
+       "amp": 0.6,
+       "dur": 1.2
+      }
+     ]
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "STRONGER HURRICANES",
+      "sync": true,
+      "hi": [
+       "HURRICANES"
+      ],
+      "y": 0.24,
+      "at": 0.15,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       0.829,
+       1.561
+      ]
+     },
+     {
+      "t": "flash",
+      "at": 2.972,
+      "dur": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "wind",
+     "gain": -6,
+     "dur": 3
+    },
+    {
+     "at": 2.972,
+     "name": "thunder",
+     "gain": -4
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -12
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.051,
+   "end": 15.726,
+   "line": "The oceans would slosh toward the equator, flooding coastal cities.",
+   "scene": "Ocean rises and floods a coastal city",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "terrain": false,
+     "ground": "#5a6a4a",
+     "water": "#1d5a80",
+     "amp": 1.0,
+     "riseEv": "flood",
+     "riseBy": 4,
+     "city": {
+      "blocks": 8,
+      "spacing": 10,
+      "height": 36,
+      "lit": 0.5
+     },
+     "cityAt": [
+      0,
+      0,
+      -40
+     ],
+     "focus": [
+      0,
+      3,
+      -20
+     ],
+     "dist": 32,
+     "height": 8
+    },
+    "cam": {
+     "type": "crane",
+     "from": 6,
+     "to": 3
+    },
+    "events": [
+     {
+      "e": "flood",
+      "at": 0.904,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "COASTAL CITIES FLOOD",
+      "sync": true,
+      "hi": [
+       "FLOOD"
+      ],
+      "y": 0.24,
+      "at": 2.197,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.628,
+       3.005,
+       3.125
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.904,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 2.197,
+     "name": "boom_real",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s06",
+   "start": 15.726,
+   "end": 19.281,
+   "line": "Earth would bulge more around the middle, while the poles flattened.",
+   "scene": "Earth squashes: fat at the equator, flat poles",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.2,
+     "spin": 6,
+     "squashEv": "bulge",
+     "squash": 0.16
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 10,
+     "h": 0.2,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [
+     {
+      "e": "bulge",
+      "at": 0.671,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "earth",
+      "text": "BULGING EQUATOR",
+      "at": 0.671,
+      "dx": 160,
+      "dy": 220
+     },
+     {
+      "t": "kin",
+      "text": "FLATTER POLES",
+      "sync": true,
+      "hi": [
+       "POLES"
+      ],
+      "y": 0.2,
+      "at": 2.495,
+      "wt": [
+       2.495,
+       2.495
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.671,
+     "name": "boing",
+     "gain": -8
+    },
+    {
+     "at": 2.495,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 19.281,
+   "end": 21.354,
+   "line": "You'd even weigh a little less at the equator.",
+   "scene": "A man on scales at the equator, weight ticks down",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "palette": "desert",
+     "hills": 12,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.3,
+       "anim": {
+        "cheer": 1
+       }
+      },
+      {
+       "type": "box",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         1.2,
+         0.15,
+         1.2
+        ],
+        "color": "#dddddd"
+       }
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 6,
+        "area": [
+         30,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 8,
+       "s": 1.5
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 6.5
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 70.0,
+      "to": 69.5,
+      "decimals": 1,
+      "suffix": " KG",
+      "label": "AT THE EQUATOR",
+      "at": 0.484,
+      "dur": 1.0,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.484,
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": 1.026,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "start": 21.354,
+   "end": 24.858,
+   "line": "Your body clock would be thrown into chaos every single day.",
+   "scene": "Sleepless in bed as the light flickers day-night-day",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        1.35
+       ],
+       "y": 0.5,
+       "anim": {
+        "sleep": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "dist": 6,
+     "height": 3
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#000010",
+      "at": 0.645,
+      "dur": 0.25,
+      "a": 0.7,
+      "out": 2.008
+     },
+     {
+      "t": "glitch",
+      "at": 2.008,
+      "dur": 0.6
+     },
+     {
+      "t": "kin",
+      "text": "BODY CLOCK: CHAOS",
+      "sync": true,
+      "hi": [
+       "CHAOS"
+      ],
+      "y": 0.24,
+      "at": 2.008,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       0.398,
+       0.645,
+       2.008
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.645,
+     "name": "clock",
+     "gain": -6
+    },
+    {
+     "at": 2.008,
+     "name": "glitch",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 24.858,
+   "end": 29.678,
+   "line": "Life would have to adapt to a planet that never slows down.",
+   "scene": "Earth spinning fast against the stars; slow pull back",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.8,
+     "spin": 8,
+     "moon": true,
+     "moonAt": [
+      6,
+      1.4,
+      2
+     ]
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.8,
+     "to": 1.4,
+     "a": 0.4,
+     "h": 0.8
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "A PLANET THAT NEVER SLOWS DOWN",
+      "sync": true,
+      "hi": [
+       "NEVER"
+      ],
+      "y": 0.2,
+      "size": 92,
+      "at": 1.764,
+      "wt": [
+       1.159,
+       1.764,
+       2.168,
+       2.437,
+       2.773,
+       3.109
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.159,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 2.437,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 8.219
+  },
+  {
+   "start": 8.219,
+   "mood": "action",
+   "intensity": 0.8,
+   "end": 19.281
+  },
+  {
+   "start": 19.281,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 24.858
+  },
+  {
+   "start": 24.858,
+   "mood": "epic",
+   "intensity": 0.6,
+   "end": 29.678
+  }
+ ]
+}

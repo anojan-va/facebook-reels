@@ -1,0 +1,1005 @@
+{
+ "title": "What If You Sat Down All Day For A Year",
+ "duration": 29.391,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.411,
+   "line": "What if you sat down all day for a whole year?",
+   "scene": "Office: a man glued to his chair as the calendar flips",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "o": {
+        "computer": false
+       }
+      },
+      {
+       "type": "box",
+       "at": [
+        0,
+        0.05
+       ],
+       "y": 1.04,
+       "o": {
+        "size": [
+         0.7,
+         0.03,
+         0.45
+        ],
+        "color": "#333"
+       }
+      },
+      {
+       "type": "box",
+       "pos": [
+        0,
+        1.06,
+        0.3
+       ],
+       "rx": -0.25,
+       "o": {
+        "size": [
+         0.7,
+         0.42,
+         0.03
+        ],
+        "color": "#222",
+        "emissive": "#3a7aff",
+        "ei": 0.3
+       }
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -1.0
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -0.95
+       ],
+       "ry": 0,
+       "anim": {
+        "sit": 1
+       },
+       "name": "me"
+      },
+      {
+       "type": "calendar",
+       "at": [
+        3.2,
+        -3
+       ],
+       "y": 2.2,
+       "s": 0.8
+      }
+     ],
+     "focus": [
+      0,
+      1.1,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.3,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 1,
+      "to": 365,
+      "suffix": " DAYS",
+      "at": 1.901,
+      "dur": 1.0,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 0.786,
+     "name": "punch",
+     "gain": -10
+    },
+    {
+     "at": 1.901,
+     "name": "clock",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.411,
+   "end": 6.367,
+   "line": "Your muscles, especially in your legs, would start to shrink.",
+   "scene": "Low shot: legs dangling still under the desk, shrinking",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "o": {
+        "computer": false
+       }
+      },
+      {
+       "type": "box",
+       "at": [
+        0,
+        0.05
+       ],
+       "y": 1.04,
+       "o": {
+        "size": [
+         0.7,
+         0.03,
+         0.45
+        ],
+        "color": "#333"
+       }
+      },
+      {
+       "type": "box",
+       "pos": [
+        0,
+        1.06,
+        0.3
+       ],
+       "rx": -0.25,
+       "o": {
+        "size": [
+         0.7,
+         0.42,
+         0.03
+        ],
+        "color": "#222",
+        "emissive": "#3a7aff",
+        "ei": 0.3
+       }
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -1.0
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -0.95
+       ],
+       "ry": 0,
+       "anim": {
+        "sit": 1
+       },
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      0.6,
+      0
+     ],
+     "dist": 4.2,
+     "height": 0.4
+    },
+    "cam": {
+     "type": "low",
+     "h": 0.4,
+     "up": 0.8
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "LEG MUSCLE",
+      "value": 0.55,
+      "vt": "SHRINKING",
+      "at": 0.388,
+      "color": "#ff3b3b",
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.388,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 3.065,
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.367,
+   "end": 9.181,
+   "line": "Your hips would tighten, and back pain would creep in.",
+   "scene": "The man hunches, stiff back glowing red",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "o": {
+        "computer": false
+       }
+      },
+      {
+       "type": "box",
+       "at": [
+        0,
+        0.05
+       ],
+       "y": 1.04,
+       "o": {
+        "size": [
+         0.7,
+         0.03,
+         0.45
+        ],
+        "color": "#333"
+       }
+      },
+      {
+       "type": "box",
+       "pos": [
+        0,
+        1.06,
+        0.3
+       ],
+       "rx": -0.25,
+       "o": {
+        "size": [
+         0.7,
+         0.42,
+         0.03
+        ],
+        "color": "#222",
+        "emissive": "#3a7aff",
+        "ei": 0.3
+       }
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -1.0
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -0.95
+       ],
+       "ry": 0,
+       "anim": {
+        "sit": 1,
+        "slump": 1
+       },
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      1.1,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "orbit",
+     "from": 0.6,
+     "to": 1.2,
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff2010",
+      "at": 1.626,
+      "a": 0.2
+     },
+     {
+      "t": "kin",
+      "text": "TIGHT HIPS \u2022 BACK PAIN",
+      "sync": true,
+      "hi": [
+       "PAIN"
+      ],
+      "y": 0.24,
+      "at": 0.347,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       0.79,
+       0.91,
+       1.429,
+       1.626
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.79,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 1.626,
+     "name": "punch_real",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 9.181,
+   "end": 12.354,
+   "line": "You'd burn fewer calories, and the weight would pile on.",
+   "scene": "Snacks at the desk, the calorie burn meter drops",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "o": {
+        "computer": false
+       }
+      },
+      {
+       "type": "box",
+       "at": [
+        0,
+        0.05
+       ],
+       "y": 1.04,
+       "o": {
+        "size": [
+         0.7,
+         0.03,
+         0.45
+        ],
+        "color": "#333"
+       }
+      },
+      {
+       "type": "box",
+       "pos": [
+        0,
+        1.06,
+        0.3
+       ],
+       "rx": -0.25,
+       "o": {
+        "size": [
+         0.7,
+         0.42,
+         0.03
+        ],
+        "color": "#222",
+        "emissive": "#3a7aff",
+        "ei": 0.3
+       }
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -1.0
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -0.95
+       ],
+       "ry": 0,
+       "anim": {
+        "sit": 1,
+        "heavy": 0.6
+       },
+       "name": "me"
+      },
+      {
+       "type": "box",
+       "row": {
+        "n": 3,
+        "dx": 0.5
+       },
+       "at": [
+        0,
+        0.3
+       ],
+       "y": 1.0,
+       "o": {
+        "size": [
+         0.3,
+         0.4,
+         0.2
+        ],
+        "color": "#e74c3c"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.1,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 2400,
+      "to": 1900,
+      "suffix": " KCAL",
+      "label": "BURNED A DAY",
+      "at": 0.37,
+      "dur": 1.0,
+      "y": 0.2
+     },
+     {
+      "t": "stamp",
+      "text": "+ WEIGHT",
+      "at": 1.8,
+      "y": 0.34,
+      "size": 80,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.37,
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": 1.8,
+     "name": "boing",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.354,
+   "end": 16.417,
+   "line": "Blood would pool in your legs, raising the risk of dangerous clots.",
+   "scene": "Inside a leg vein: blood slows and a clot forms",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood",
+     "dist": 9,
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        0,
+        -2
+       ],
+       "o": {
+        "color": "#8a0010",
+        "size": 6,
+        "opacity": 0.9
+       },
+       "show": "clot",
+       "pop": true
+      }
+     ]
+    },
+    "cam": {
+     "type": "push",
+     "h": 0.3
+    },
+    "events": [
+     {
+      "e": "clot",
+      "at": 3.279,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "BLOOD POOLS",
+      "at": 0.752,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#8a0010",
+      "out": 3.279
+     },
+     {
+      "t": "stamp",
+      "text": "BLOOD CLOT RISK",
+      "at": 3.279,
+      "y": 0.22,
+      "size": 80,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.752,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 3.279,
+     "name": "dun_dun",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "heartbeat",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s06",
+   "start": 16.417,
+   "end": 18.941,
+   "line": "Your blood sugar and blood pressure would slowly climb.",
+   "scene": "Blood vessel with gauges climbing",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood",
+     "dist": 11
+    },
+    "cam": {
+     "type": "slide",
+     "h": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "\u2191",
+        "text": "BLOOD SUGAR"
+       },
+       {
+        "label": "\u2191",
+        "text": "BLOOD PRESSURE"
+       }
+      ],
+      "at": 0.542,
+      "every": 0.8,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.542,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 1.107,
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "amb": {
+    "name": "heartbeat",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s07",
+   "start": 18.941,
+   "end": 20.728,
+   "line": "Your risk of heart disease would go up.",
+   "scene": "A struggling heart, beating weak",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "heart",
+     "weakEv": "weak"
+    },
+    "cam": {
+     "type": "push",
+     "d": 9,
+     "h": 0.4
+    },
+    "events": [
+     {
+      "e": "weak",
+      "at": 0.326,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "HEART DISEASE RISK \u2191",
+      "sync": true,
+      "hi": [
+       "HEART"
+      ],
+      "y": 0.24,
+      "hiColor": "#ff3b3b",
+      "at": 0.15,
+      "wt": [
+       0.591,
+       0.812,
+       0.932,
+       1.052
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -4,
+     "dur": 1.4
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "start": 20.728,
+   "end": 24.281,
+   "line": "Even your mood could drop, with more anxiety and stress.",
+   "scene": "Dim office at night, the man alone and slumped",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "o": {
+        "computer": false
+       }
+      },
+      {
+       "type": "box",
+       "at": [
+        0,
+        0.05
+       ],
+       "y": 1.04,
+       "o": {
+        "size": [
+         0.7,
+         0.03,
+         0.45
+        ],
+        "color": "#333"
+       }
+      },
+      {
+       "type": "box",
+       "pos": [
+        0,
+        1.06,
+        0.3
+       ],
+       "rx": -0.25,
+       "o": {
+        "size": [
+         0.7,
+         0.42,
+         0.03
+        ],
+        "color": "#222",
+        "emissive": "#3a7aff",
+        "ei": 0.3
+       }
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -1.0
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -0.95
+       ],
+       "ry": 0,
+       "anim": {
+        "sit": 1,
+        "slump": 1
+       },
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      1.1,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8,
+     "dimEv": "dim"
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.3,
+     "h": 2.4
+    },
+    "events": [
+     {
+      "e": "dim",
+      "at": 0.649,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "\u2193",
+        "text": "MOOD"
+       },
+       {
+        "label": "\u2191",
+        "text": "ANXIETY"
+       },
+       {
+        "label": "\u2191",
+        "text": "STRESS"
+       }
+      ],
+      "at": 0.649,
+      "every": 0.6,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.21,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 2.769,
+     "name": "buzz",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 24.281,
+   "end": 29.391,
+   "line": "The fix is simple. Stand up and move for a few minutes every hour.",
+   "scene": "He stands up, stretches and walks; a check mark",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "o": {
+        "computer": false
+       }
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -1.0
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.3
+       ],
+       "ry": 0,
+       "anim": {
+        "armsUp": 1
+       },
+       "jumpEv": "up",
+       "jumpH": 0.3
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [
+     {
+      "e": "up",
+      "at": 1.241,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "STAND UP \u2022 MOVE \u2022 EVERY HOUR",
+      "sync": true,
+      "hi": [
+       "MOVE"
+      ],
+      "y": 0.24,
+      "size": 92,
+      "at": 1.241,
+      "wt": [
+       1.241,
+       1.561,
+       1.882,
+       3.101,
+       3.421
+      ]
+     },
+     {
+      "t": "check",
+      "at": 3.421,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.241,
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": 3.421,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 2.411
+  },
+  {
+   "start": 2.411,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 12.354
+  },
+  {
+   "start": 12.354,
+   "mood": "tension",
+   "intensity": 0.75,
+   "end": 24.281
+  },
+  {
+   "start": 24.281,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 29.391
+  }
+ ]
+}

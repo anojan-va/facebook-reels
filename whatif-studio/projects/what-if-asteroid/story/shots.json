@@ -1,0 +1,1169 @@
+{
+ "title": "What If An Asteroid Hit Earth",
+ "duration": 38.458,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.086,
+   "line": "What if an asteroid the size of a city hit Earth?",
+   "scene": "A glowing asteroid streaks in from deep space toward Earth",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.4,
+     "props": [
+      {
+       "type": "planet",
+       "pos": [
+        9,
+        3,
+        3
+       ],
+       "o": {
+        "type": "lava",
+        "r": 0.35,
+        "seed": 21
+       },
+       "move": [
+        "in",
+        [
+         -6.6,
+         -2.2,
+         -1.6
+        ]
+       ],
+       "name": "rock",
+       "spinY": 0.8
+      },
+      {
+       "type": "glow",
+       "pos": [
+        9,
+        3,
+        3
+       ],
+       "o": {
+        "color": "#ff8a3a",
+        "size": 1.75,
+        "opacity": 0.85
+       },
+       "move": [
+        "in",
+        [
+         -6.6,
+         -2.2,
+         -1.6
+        ]
+       ]
+      }
+     ]
+    },
+    "cam": {
+     "type": "push",
+     "d": 12,
+     "h": 1.2,
+     "a": 0.35
+    },
+    "events": [
+     {
+      "e": "in",
+      "at": 0.2,
+      "dur": 2.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "ret",
+      "anchor": "rock",
+      "r": 70,
+      "at": 0.845,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -10,
+     "dur": 2.4
+    },
+    {
+     "at": 0.845,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 3.086,
+   "end": 7.95,
+   "line": "A rock ten kilometres wide would strike at seventy thousand kilometres per hour.",
+   "scene": "Close on the burning rock racing past the camera",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 1.4,
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "props": [
+      {
+       "type": "planet",
+       "pos": [
+        6,
+        1.4,
+        4
+       ],
+       "o": {
+        "type": "lava",
+        "r": 1.3,
+        "seed": 21
+       },
+       "move": [
+        "fly",
+        [
+         -9,
+         -1.8,
+         -2
+        ]
+       ],
+       "name": "rock",
+       "spinY": 0.8
+      },
+      {
+       "type": "glow",
+       "pos": [
+        6,
+        1.4,
+        4
+       ],
+       "o": {
+        "color": "#ff8a3a",
+        "size": 6.5,
+        "opacity": 0.85
+       },
+       "move": [
+        "fly",
+        [
+         -9,
+         -1.8,
+         -2
+        ]
+       ]
+      }
+     ]
+    },
+    "cam": {
+     "type": "slide",
+     "d": 10,
+     "h": 0.8
+    },
+    "events": [
+     {
+      "e": "fly",
+      "at": 0.0,
+      "dur": 4.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "10 KM WIDE",
+      "at": 0.529,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#ff3b3b",
+      "out": 2.422
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 70000,
+      "suffix": " KM/H",
+      "label": "IMPACT SPEED",
+      "at": 2.422,
+      "dur": 1.2,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.529,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 2.422,
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 7.95,
+   "end": 11.343,
+   "line": "The blast would release more energy than a billion atomic bombs.",
+   "scene": "Impact: a blinding fireball erupts on the horizon",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "apocalypse",
+     "hills": 18,
+     "fog": [
+      60,
+      500
+     ],
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        8,
+        -60
+       ],
+       "o": {
+        "color": "#ffb04a",
+        "size": 70,
+        "opacity": 0.95
+       },
+       "show": "blast",
+       "pop": true
+      },
+      {
+       "type": "fire",
+       "at": [
+        0,
+        -40
+       ],
+       "o": {
+        "count": 200,
+        "size": 6
+       },
+       "show": "blast"
+      },
+      {
+       "type": "smoke",
+       "at": [
+        0,
+        -40
+       ],
+       "o": {
+        "count": 120
+       },
+       "show": "blast"
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 16,
+        "area": [
+         40,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 4,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      -30
+     ],
+     "dist": 30,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.95,
+     "shake": [
+      {
+       "at": 0.308,
+       "amp": 1.0,
+       "dur": 1.5
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "blast",
+      "at": 0.308,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "flash",
+      "at": 0.308,
+      "dur": 0.4
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 1,
+      "suffix": " BILLION",
+      "label": "ATOMIC BOMBS",
+      "at": 2.051,
+      "dur": 0.8,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.308,
+     "name": "boom_real",
+     "gain": -2
+    },
+    {
+     "at": 0.408,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 2.051,
+     "name": "counter",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s04",
+   "start": 11.343,
+   "end": 14.796,
+   "line": "It would carve a crater over one hundred and fifty kilometres wide.",
+   "scene": "Top-down: a vast smoking crater scorched into the land",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "apocalypse",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 10,
+     "props": [
+      {
+       "type": "box",
+       "rep": {
+        "n": 1,
+        "area": [
+         0,
+         0
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         60,
+         0.2,
+         60
+        ],
+        "color": "#1a0c08",
+        "emissive": "#ff3a10",
+        "ei": 0.15
+       },
+       "ry": 0
+      },
+      {
+       "type": "fire",
+       "rep": {
+        "n": 10,
+        "area": [
+         24,
+         24
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "count": 40,
+        "size": 2.5
+       },
+       "seed": 3
+      },
+      {
+       "type": "smoke",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "count": 140
+       }
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 46,
+     "height": 30
+    },
+    "cam": {
+     "type": "top",
+     "d": 48
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 150,
+      "suffix": " KM",
+      "label": "CRATER",
+      "at": 1.518,
+      "dur": 1.0,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.505,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 1.518,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s05",
+   "start": 14.796,
+   "end": 19.22,
+   "line": "Giant tsunamis hundreds of metres high would race across the oceans.",
+   "scene": "A coastal city as a towering tsunami surges in",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "terrain": false,
+     "ground": "#5a6a4a",
+     "water": "#1d5a80",
+     "amp": 2.2,
+     "riseEv": "surge",
+     "riseBy": 5,
+     "city": {
+      "blocks": 8,
+      "spacing": 10,
+      "height": 40,
+      "lit": 0.4
+     },
+     "cityAt": [
+      0,
+      0,
+      -40
+     ],
+     "rain": true,
+     "focus": [
+      0,
+      4,
+      -20
+     ],
+     "dist": 34,
+     "height": 6
+    },
+    "cam": {
+     "type": "low",
+     "h": 2,
+     "up": 6,
+     "shake": [
+      {
+       "at": 2.696,
+       "amp": 0.6,
+       "dur": 1.2
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "surge",
+      "at": 0.15,
+      "dur": 3.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "banner",
+      "text": "TSUNAMI  \u2022  ",
+      "at": 0.485,
+      "y": 0.2,
+      "color": "#ff3b3b"
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 300,
+      "suffix": " M",
+      "label": "WAVE HEIGHT",
+      "at": 1.021,
+      "dur": 1.0,
+      "y": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "riser",
+     "gain": -8,
+     "dur": 1.5
+    },
+    {
+     "at": 2.696,
+     "name": "boom_real",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -14
+   }
+  },
+  {
+   "id": "s06",
+   "start": 19.22,
+   "end": 23.681,
+   "line": "Burning debris would rain down and set forests on fire around the world.",
+   "scene": "Glowing debris rains on a forest, fires spreading",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "apocalypse",
+     "hills": 18,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 40,
+        "area": [
+         40,
+         26
+        ]
+       },
+       "at": [
+        0,
+        -8
+       ],
+       "seed": 7,
+       "s": 1.4
+      },
+      {
+       "type": "fire",
+       "rep": {
+        "n": 14,
+        "area": [
+         36,
+         20
+        ]
+       },
+       "at": [
+        0,
+        -8
+       ],
+       "o": {
+        "count": 50,
+        "size": 3
+       },
+       "show": "fire",
+       "rnd": true,
+       "seed": 5
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "y": 30,
+       "o": {
+        "color": "#ff7a2a",
+        "size": 3
+       },
+       "move": [
+        "rain",
+        [
+         0,
+         -30,
+         0
+        ]
+       ],
+       "seed": 2
+      },
+      {
+       "type": "smoke",
+       "at": [
+        0,
+        -14
+       ],
+       "o": {
+        "count": 100
+       }
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -6
+     ],
+     "dist": 20,
+     "height": 5
+    },
+    "cam": {
+     "type": "slide",
+     "h": 4
+    },
+    "events": [
+     {
+      "e": "rain",
+      "at": 1.337,
+      "dur": 1.4
+     },
+     {
+      "e": "fire",
+      "at": 0.15,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff5010",
+      "at": 2.854,
+      "a": 0.18
+     },
+     {
+      "t": "kin",
+      "text": "FORESTS ON FIRE",
+      "sync": true,
+      "hi": [
+       "FIRE"
+      ],
+      "y": 0.24,
+      "at": 2.261,
+      "hiColor": "#ff7a2a",
+      "wt": [
+       2.261,
+       2.722,
+       2.854
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 2.854,
+     "name": "boom_real",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s07",
+   "start": 23.681,
+   "end": 26.354,
+   "line": "Then dust and soot would block out the Sun for years.",
+   "scene": "Earth from orbit turns brown and grey as soot shrouds the planet",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.0,
+     "stripEv": "dust",
+     "lightsEv": "dust"
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 10,
+     "h": 0.6,
+     "from": 0.3,
+     "to": -0.2
+    },
+    "events": [
+     {
+      "e": "dust",
+      "at": 0.357,
+      "dur": 1.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#000000",
+      "at": 1.186,
+      "dur": 1.0,
+      "a": 0.45
+     },
+     {
+      "t": "stamp",
+      "text": "NO SUN FOR YEARS",
+      "at": 2.066,
+      "y": 0.22,
+      "size": 80,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.357,
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": 2.066,
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s08",
+   "start": 26.354,
+   "end": 29.168,
+   "line": "Plants would die, and food chains would collapse.",
+   "scene": "Dark frozen field, dead trees, a starving figure",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "palette": "snow",
+     "hills": 14,
+     "snow": true,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -8
+       ],
+       "seed": 9,
+       "s": 1.3
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.3,
+       "anim": {
+        "slump": 1,
+        "shiver": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 8
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.8
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "FOOD CHAIN",
+      "value": 0.12,
+      "vt": "COLLAPSING",
+      "at": 1.25,
+      "color": "#ff3b3b",
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.755,
+     "name": "sad_trombone",
+     "gain": -14
+    },
+    {
+     "at": 2.075,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -14
+   }
+  },
+  {
+   "id": "s09",
+   "start": 29.168,
+   "end": 33.068,
+   "line": "That's exactly what wiped out the dinosaurs sixty six million years ago.",
+   "scene": "Prehistoric forest at dusk; the giant rock glows in the sky above",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 24,
+     "sun": [
+      30,
+      30,
+      -60
+     ],
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 30,
+        "area": [
+         60,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -12
+       ],
+       "seed": 11,
+       "s": 2.2
+      },
+      {
+       "type": "planet",
+       "pos": [
+        -30,
+        80,
+        -160
+       ],
+       "o": {
+        "type": "lava",
+        "r": 6
+       },
+       "move": [
+        "fall",
+        [
+         26,
+         -60,
+         60
+        ]
+       ],
+       "name": "rock"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        -30,
+        80,
+        -160
+       ],
+       "o": {
+        "color": "#ff8a3a",
+        "size": 40
+       },
+       "move": [
+        "fall",
+        [
+         26,
+         -60,
+         60
+        ]
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      12,
+      -20
+     ],
+     "dist": 30,
+     "height": 1
+    },
+    "cam": {
+     "type": "low",
+     "h": 1,
+     "up": 10
+    },
+    "events": [
+     {
+      "e": "fall",
+      "at": 0.1,
+      "dur": 3.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "DINOSAURS",
+      "at": 1.709,
+      "y": 0.18,
+      "size": 110,
+      "color": "#ff3b3b"
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 66,
+      "suffix": " MILLION",
+      "label": "YEARS AGO",
+      "at": 2.229,
+      "dur": 0.9,
+      "y": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.439,
+     "name": "riser",
+     "gain": -10,
+     "dur": 1.4
+    },
+    {
+     "at": 1.709,
+     "name": "stinger",
+     "gain": -6
+    },
+    {
+     "at": 2.229,
+     "name": "boom_real",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s10",
+   "start": 33.068,
+   "end": 38.458,
+   "line": "Today, scientists scan the sky so we can see the next one coming.",
+   "scene": "Observatory domes under a starry night; a scientist looks up",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 20,
+     "props": [
+      {
+       "type": "dome",
+       "at": [
+        -4,
+        -6
+       ],
+       "o": {
+        "r": 3
+       }
+      },
+      {
+       "type": "dome",
+       "at": [
+        5,
+        -12
+       ],
+       "o": {
+        "r": 2.4
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        1,
+        1
+       ],
+       "ry": 3.14,
+       "anim": {
+        "look": 0.4
+       }
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 6,
+        "area": [
+         40,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -20
+       ],
+       "seed": 2,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      2.5,
+      -4
+     ],
+     "dist": 11,
+     "height": 1.4
+    },
+    "cam": {
+     "type": "crane",
+     "from": 1,
+     "to": 4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "WE'LL SEE THE NEXT ONE",
+      "sync": true,
+      "hi": [
+       "NEXT"
+      ],
+      "y": 0.2,
+      "at": 2.606,
+      "wt": [
+       2.606,
+       2.606,
+       2.816,
+       3.027,
+       3.308
+      ]
+     },
+     {
+      "t": "check",
+      "at": 3.518,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.413,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 3.518,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": -20
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 7.95
+  },
+  {
+   "start": 7.95,
+   "mood": "action",
+   "intensity": 0.85,
+   "end": 23.681
+  },
+  {
+   "start": 23.681,
+   "mood": "dark",
+   "intensity": 0.65,
+   "end": 33.068
+  },
+  {
+   "start": 33.068,
+   "mood": "hopeful",
+   "intensity": 0.55,
+   "end": 38.458
+  }
+ ]
+}

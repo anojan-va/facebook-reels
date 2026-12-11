@@ -1,0 +1,882 @@
+{
+ "title": "What If The Ozone Layer Disappeared",
+ "duration": 32.191,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.303,
+   "line": "What if the ozone layer suddenly disappeared?",
+   "scene": "Earth's glowing blue shield fades away",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.2,
+     "earthOpts": {
+      "atmoStrength": 3.0,
+      "atmoColor": "#6ab8ff"
+     },
+     "stripEv": "gone"
+    },
+    "cam": {
+     "type": "push",
+     "d": 10,
+     "h": 0.4,
+     "a": 0.3
+    },
+    "events": [
+     {
+      "e": "gone",
+      "at": 1.943,
+      "dur": 1.0
+     }
+    ],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.6
+    },
+    {
+     "at": 1.943,
+     "name": "zip_away",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 3.303,
+   "end": 6.497,
+   "line": "Ultraviolet rays from the Sun would hit the ground at full strength.",
+   "scene": "Harsh violet-white sunlight blasts a bare landscape",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "palette": "desert",
+     "hills": 18,
+     "sun": [
+      -10,
+      60,
+      -40
+     ],
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "anim": {
+        "shiver": 1
+       },
+       "seed": 2
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 3,
+        "area": [
+         16,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -8
+       ],
+       "seed": 4
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 6,
+        "area": [
+         30,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -12
+       ],
+       "seed": 4,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 7,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.2,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#a040ff",
+      "at": 0.15,
+      "a": 0.18
+     },
+     {
+      "t": "flash",
+      "at": 2.231,
+      "dur": 0.3
+     },
+     {
+      "t": "kin",
+      "text": "FULL-STRENGTH UV",
+      "sync": true,
+      "hi": [
+       "UV"
+      ],
+      "y": 0.24,
+      "at": 0.15,
+      "hiColor": "#c87aff",
+      "wt": [
+       2.231,
+       2.351
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": 2.231,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.497,
+   "end": 8.53,
+   "line": "You could get a sunburn in just a few minutes.",
+   "scene": "A person on the beach turns red within minutes",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "palette": "desert",
+     "hills": 6,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.3,
+       "anim": {
+        "slump": 0.4
+       },
+       "name": "me",
+       "o": {
+        "skin": "#f1c7a0"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff2a10",
+      "at": 0.701,
+      "dur": 1.2,
+      "a": 0.3
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 5,
+      "suffix": " MIN",
+      "label": "TO SUNBURN",
+      "at": 1.338,
+      "dur": 0.8,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.701,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 1.465,
+     "name": "clock",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.53,
+   "end": 11.776,
+   "line": "Skin cancer and eye damage would rise dramatically.",
+   "scene": "Clinic: doctor talks to a worried patient",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "clinic",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        -0.9,
+        0
+       ],
+       "ry": 0.8,
+       "o": {
+        "shirt": "#ffffff"
+       },
+       "anim": {
+        "talk": 1
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0.9,
+        0
+       ],
+       "ry": -0.8,
+       "anim": {
+        "slump": 0.6
+       },
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 6
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "SKIN CANCER"
+       },
+       {
+        "label": "2",
+        "text": "EYE DAMAGE"
+       }
+      ],
+      "at": 0.15,
+      "every": 0.9,
+      "y": 0.16
+     },
+     {
+      "t": "banner",
+      "text": "RISING  \u2022  ",
+      "at": 1.764,
+      "y": 0.36,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 0.927,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 2.003,
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "hospital",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s05",
+   "start": 11.776,
+   "end": 14.727,
+   "line": "Crops like wheat and rice would struggle to grow.",
+   "scene": "Golden wheat fields wilt and brown",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 16,
+     "props": [
+      {
+       "type": "box",
+       "rep": {
+        "n": 30,
+        "area": [
+         40,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -8
+       ],
+       "o": {
+        "size": [
+         6,
+         0.6,
+         3
+        ],
+        "color": "#c8a23a"
+       },
+       "ry": 0,
+       "rj": 0.05,
+       "seed": 9
+      },
+      {
+       "type": "house",
+       "at": [
+        7,
+        -8
+       ],
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      -4
+     ],
+     "dist": 20,
+     "height": 8
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#6a3a10",
+      "at": 1.74,
+      "dur": 1.2,
+      "a": 0.35
+     },
+     {
+      "t": "bar",
+      "label": "WHEAT & RICE",
+      "value": 0.35,
+      "vt": "HARVEST DOWN",
+      "at": 0.15,
+      "color": "#ff3b3b",
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.74,
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s06",
+   "start": 14.727,
+   "end": 19.371,
+   "line": "In the ocean, tiny plankton would die, and the whole food chain would suffer.",
+   "scene": "Underwater: plankton glow fades, the fish vanish",
+   "params": {
+    "world": "sea",
+    "w": {
+     "goneEv": "gone",
+     "algaeEv": "gone",
+     "jelly": 4,
+     "jellyEv": "gone"
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.3,
+     "h": 4
+    },
+    "events": [
+     {
+      "e": "gone",
+      "at": 1.98,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "PLANKTON DIE",
+      "sync": true,
+      "hi": [
+       "DIE"
+      ],
+      "y": 0.24,
+      "out": 2.712,
+      "at": 1.187,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       1.187,
+       1.98
+      ]
+     },
+     {
+      "t": "kin",
+      "text": "THE FOOD CHAIN SUFFERS",
+      "sync": true,
+      "hi": [
+       "CHAIN"
+      ],
+      "y": 0.24,
+      "size": 96,
+      "at": 2.712,
+      "wt": [
+       0.272,
+       3.017,
+       3.261,
+       3.871
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.187,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 1.98,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 3.871,
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s07",
+   "start": 19.371,
+   "end": 21.524,
+   "line": "Animals would hide in the shade during the day.",
+   "scene": "Bears hiding in the shade of trees at midday",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "palette": "desert",
+     "hills": 14,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 5,
+        "area": [
+         16,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -2
+       ],
+       "seed": 3,
+       "s": 2.0
+      },
+      {
+       "type": "bear",
+       "rep": {
+        "n": 3,
+        "area": [
+         10,
+         2
+        ]
+       },
+       "at": [
+        0,
+        -1
+       ],
+       "ry": 0.4,
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      -1
+     ],
+     "dist": 12,
+     "height": 2
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#a040ff",
+      "at": 0.0,
+      "a": 0.18
+     },
+     {
+      "t": "kin",
+      "text": "HIDING FROM THE SUN",
+      "sync": true,
+      "hi": [
+       "SUN"
+      ],
+      "y": 0.24,
+      "at": 0.656,
+      "wt": [
+       0.656,
+       0.776,
+       0.909,
+       1.029
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.036,
+     "name": "gasp_man",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 21.524,
+   "end": 23.937,
+   "line": "And humans might only go outside at night.",
+   "scene": "A city wakes at night: people walking under the street lights",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "terrain": false,
+     "ground": "#4a4a56",
+     "city": {
+      "blocks": 9,
+      "spacing": 10,
+      "height": 40,
+      "lit": 0.9
+     },
+     "cityAt": [
+      0,
+      0,
+      -60
+     ],
+     "props": [
+      {
+       "type": "person",
+       "rep": {
+        "n": 14,
+        "area": [
+         14,
+         8
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 5,
+       "ry": 0.0,
+       "anim": {
+        "walk": 0.5
+       },
+       "drive": [
+        0.5,
+        0
+       ],
+       "wrap": 24
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 14,
+     "height": 4
+    },
+    "cam": {
+     "type": "crane",
+     "from": 1.6,
+     "to": 6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "LIFE ONLY AT NIGHT",
+      "sync": true,
+      "hi": [
+       "NIGHT"
+      ],
+      "y": 0.24,
+      "at": 1.199,
+      "wt": [
+       1.199,
+       0.884,
+       1.566,
+       1.671
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.671,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s09",
+   "start": 23.937,
+   "end": 28.921,
+   "line": "In the 1980s, we almost lost it, until the world banned the chemicals destroying it.",
+   "scene": "Earth with a hole over Antarctica; 1987 ban stamped",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 3.2,
+     "earthOpts": {
+      "atmoStrength": 2.4,
+      "atmoColor": "#6ab8ff"
+     }
+    },
+    "cam": {
+     "type": "crane",
+     "d": 9,
+     "from": -2,
+     "to": 0.5
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "1980s: THE OZONE HOLE",
+      "at": 0.446,
+      "bg": "#ff3b3b",
+      "align": "center",
+      "y": 0.18,
+      "out": 2.696
+     },
+     {
+      "t": "stamp",
+      "text": "BANNED \u00b7 1987",
+      "at": 2.696,
+      "y": 0.22,
+      "size": 90,
+      "color": "#3fe07a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.038,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 2.696,
+     "name": "punch_real",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s10",
+   "start": 28.921,
+   "end": 32.191,
+   "line": "It's one of the biggest wins for our planet ever.",
+   "scene": "Healthy Earth with a glowing blue shield; slow pull back",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.4,
+     "earthOpts": {
+      "atmoStrength": 3.4,
+      "atmoColor": "#6ab8ff"
+     },
+     "moon": true
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.8,
+     "to": 1.3,
+     "a": 0.5
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "ONE OF OUR BIGGEST WINS",
+      "sync": true,
+      "hi": [
+       "WINS"
+      ],
+      "y": 0.2,
+      "at": 0.287,
+      "wt": [
+       0.287,
+       0.425,
+       1.296,
+       1.416,
+       1.536
+      ]
+     },
+     {
+      "t": "check",
+      "at": 0.975,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.654,
+     "name": "cheer",
+     "gain": -12
+    },
+    {
+     "at": 0.975,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 3.303
+  },
+  {
+   "start": 3.303,
+   "mood": "tension",
+   "intensity": 0.75,
+   "end": 19.371
+  },
+  {
+   "start": 19.371,
+   "mood": "dark",
+   "intensity": 0.6,
+   "end": 23.937
+  },
+  {
+   "start": 23.937,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 32.191
+  }
+ ]
+}

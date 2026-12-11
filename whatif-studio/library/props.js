@@ -54,6 +54,7 @@ export function person(o = {}) {
     if (u.talk) mouth.scale.y = 0.6 + Math.abs(Math.sin(t * 13)) * 1.2; else mouth.scale.y = 1;
     if (u.sleep) { const k = clamp(u.sleep); g.rotation.x = -Math.PI / 2 * k; g.position.y = 0.35 * k; eyes.forEach((e, j) => e.scale.y = (j % 2 ? 0.045 : 0.085) * (1 - 0.9 * k)); } else { g.rotation.x = 0; eyes.forEach((e, j) => e.scale.y = j % 2 ? 0.045 : 0.085); }
     if (u.look != null) head.rotation.y = u.look;
+    if (u.sit) { const k = clamp(u.sit); legL.rotation.x = -1.5 * k; legR.rotation.x = -1.5 * k; g.position.y = -0.36 * k + (u.slump ? -0.08 : 0); }
   };
   root.update(0); return root;
 }

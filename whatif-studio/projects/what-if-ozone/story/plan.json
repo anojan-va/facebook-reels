@@ -1,0 +1,800 @@
+{
+ "hook": {
+  "line": "THE OZONE LAYER",
+  "hi": "DISAPPEARED?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "ultraviolet",
+  "minutes",
+  "cancer",
+  "crops",
+  "plankton",
+  "shade",
+  "night",
+  "banned",
+  "wins"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 1,
+   "mood": "tension",
+   "intensity": 0.75
+  },
+  {
+   "at": 6,
+   "mood": "dark",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Earth's glowing blue shield fades away",
+   "world": "space",
+   "w": {
+    "phase": 2.2,
+    "earthOpts": {
+     "atmoStrength": 3.0,
+     "atmoColor": "#6ab8ff"
+    },
+    "stripEv": "gone"
+   },
+   "cam": {
+    "type": "push",
+    "d": 10,
+    "h": 0.4,
+    "a": 0.3
+   },
+   "events": [
+    {
+     "e": "gone",
+     "at": "disappeared",
+     "dur": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.6
+    },
+    {
+     "at": "disappeared",
+     "name": "zip_away",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "Harsh violet-white sunlight blasts a bare landscape",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "desert",
+    "hills": 18,
+    "sun": [
+     -10,
+     60,
+     -40
+    ],
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.2,
+      "anim": {
+       "shiver": 1
+      },
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 3,
+       "area": [
+        16,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -8
+      ],
+      "seed": 4
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 6,
+       "area": [
+        30,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -12
+      ],
+      "seed": 4,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 7,
+    "height": 1.2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.2,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#a040ff",
+     "at": "ultraviolet",
+     "a": 0.18
+    },
+    {
+     "t": "flash",
+     "at": "full",
+     "dur": 0.3
+    },
+    {
+     "t": "kin",
+     "text": "FULL-STRENGTH UV",
+     "sync": true,
+     "hi": [
+      "UV"
+     ],
+     "y": 0.24,
+     "at": "ultraviolet",
+     "hiColor": "#c87aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ultraviolet",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "full",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "A person on the beach turns red within minutes",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "desert",
+    "hills": 6,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "slump": 0.4
+      },
+      "name": "me",
+      "o": {
+       "skin": "#f1c7a0"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 6
+   },
+   "cam": {
+    "type": "push",
+    "h": 1.6
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff2a10",
+     "at": "sunburn",
+     "dur": 1.2,
+     "a": 0.3
+    },
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 5,
+     "suffix": " MIN",
+     "label": "TO SUNBURN",
+     "at": "few",
+     "dur": 0.8,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sunburn",
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": "minutes",
+     "name": "clock",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Clinic: doctor talks to a worried patient",
+   "world": "room",
+   "w": {
+    "kind": "clinic",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       -0.9,
+       0
+      ],
+      "ry": 0.8,
+      "o": {
+       "shirt": "#ffffff"
+      },
+      "anim": {
+       "talk": 1
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       0.9,
+       0
+      ],
+      "ry": -0.8,
+      "anim": {
+       "slump": 0.6
+      },
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "1",
+       "text": "SKIN CANCER"
+      },
+      {
+       "label": "2",
+       "text": "EYE DAMAGE"
+      }
+     ],
+     "at": "skin",
+     "every": 0.9,
+     "y": 0.16
+    },
+    {
+     "t": "banner",
+     "text": "RISING  •  ",
+     "at": "rise",
+     "y": 0.36,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "skin",
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": "eye",
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": "dramatically",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hospital",
+    "gain": -22
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Golden wheat fields wilt and brown",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 16,
+    "props": [
+     {
+      "type": "box",
+      "rep": {
+       "n": 30,
+       "area": [
+        40,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -8
+      ],
+      "o": {
+       "size": [
+        6,
+        0.6,
+        3
+       ],
+       "color": "#c8a23a"
+      },
+      "ry": 0,
+      "rj": 0.05,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "at": [
+       7,
+       -8
+      ],
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     -4
+    ],
+    "dist": 20,
+    "height": 8
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#6a3a10",
+     "at": "struggle",
+     "dur": 1.2,
+     "a": 0.35
+    },
+    {
+     "t": "bar",
+     "label": "WHEAT & RICE",
+     "value": 0.35,
+     "vt": "HARVEST DOWN",
+     "at": "crops",
+     "color": "#ff3b3b",
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "crops",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "struggle",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Underwater: plankton glow fades, the fish vanish",
+   "world": "sea",
+   "w": {
+    "goneEv": "gone",
+    "algaeEv": "gone",
+    "jelly": 4,
+    "jellyEv": "gone"
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.4,
+    "to": 0.3,
+    "h": 4
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [
+    {
+     "e": "gone",
+     "at": "die",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "PLANKTON DIE",
+     "sync": true,
+     "hi": [
+      "DIE"
+     ],
+     "y": 0.24,
+     "out": "whole",
+     "at": "plankton",
+     "hiColor": "#ff3b3b"
+    },
+    {
+     "t": "kin",
+     "text": "THE FOOD CHAIN SUFFERS",
+     "sync": true,
+     "hi": [
+      "CHAIN"
+     ],
+     "y": 0.24,
+     "size": 96,
+     "at": "whole"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "plankton",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "die",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "suffer",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -22
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Bears hiding in the shade of trees at midday",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "desert",
+    "hills": 14,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 5,
+       "area": [
+        16,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -2
+      ],
+      "seed": 3,
+      "s": 2.0
+     },
+     {
+      "type": "bear",
+      "rep": {
+       "n": 3,
+       "area": [
+        10,
+        2
+       ]
+      },
+      "at": [
+       0,
+       -1
+      ],
+      "ry": 0.4,
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     -1
+    ],
+    "dist": 12,
+    "height": 2
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#a040ff",
+     "at": 0,
+     "a": 0.18
+    },
+    {
+     "t": "kin",
+     "text": "HIDING FROM THE SUN",
+     "sync": true,
+     "hi": [
+      "SUN"
+     ],
+     "y": 0.24,
+     "at": "hide"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "shade",
+     "name": "gasp_man",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "A city wakes at night: people walking under the street lights",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "terrain": false,
+    "ground": "#4a4a56",
+    "city": {
+     "blocks": 9,
+     "spacing": 10,
+     "height": 40,
+     "lit": 0.9
+    },
+    "cityAt": [
+     0,
+     0,
+     -60
+    ],
+    "props": [
+     {
+      "type": "person",
+      "rep": {
+       "n": 14,
+       "area": [
+        14,
+        8
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 5,
+      "ry": 0.0,
+      "anim": {
+       "walk": 0.5
+      },
+      "drive": [
+       0.5,
+       0
+      ],
+      "wrap": 24
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 14,
+    "height": 4
+   },
+   "cam": {
+    "type": "crane",
+    "from": 1.6,
+    "to": 6
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "LIFE ONLY AT NIGHT",
+     "sync": true,
+     "hi": [
+      "NIGHT"
+     ],
+     "y": 0.24,
+     "at": "outside"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "night",
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -20
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Earth with a hole over Antarctica; 1987 ban stamped",
+   "world": "space",
+   "w": {
+    "phase": 3.2,
+    "earthOpts": {
+     "atmoStrength": 2.4,
+     "atmoColor": "#6ab8ff"
+    }
+   },
+   "cam": {
+    "type": "crane",
+    "d": 9,
+    "from": -2,
+    "to": 0.5
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "1980s: THE OZONE HOLE",
+     "at": "1980s",
+     "bg": "#ff3b3b",
+     "align": "center",
+     "y": 0.18,
+     "out": "banned"
+    },
+    {
+     "t": "stamp",
+     "text": "BANNED · 1987",
+     "at": "banned",
+     "y": 0.22,
+     "size": 90,
+     "color": "#3fe07a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "almost",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "banned",
+     "name": "punch_real",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "scene": "Healthy Earth with a glowing blue shield; slow pull back",
+   "world": "space",
+   "w": {
+    "phase": 2.4,
+    "earthOpts": {
+     "atmoStrength": 3.4,
+     "atmoColor": "#6ab8ff"
+    },
+    "moon": true
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.3,
+    "a": 0.5
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "ONE OF OUR BIGGEST WINS",
+     "sync": true,
+     "hi": [
+      "WINS"
+     ],
+     "y": 0.2,
+     "at": "one"
+    },
+    {
+     "t": "check",
+     "at": "wins",
+     "y": 0.42,
+     "r": 80
+    }
+   ],
+   "sfx": [
+    {
+     "at": "biggest",
+     "name": "cheer",
+     "gain": -12
+    },
+    {
+     "at": "wins",
+     "name": "ding",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}
