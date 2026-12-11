@@ -1,0 +1,803 @@
+{
+ "title": "What If You Stopped Eating Salt",
+ "duration": 32.301,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.723,
+   "line": "What if you cut every bit of salt out of your diet?",
+   "scene": "Kitchen table: a salt shaker gets a big red X",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 2.4
+       }
+      },
+      {
+       "type": "salt",
+       "at": [
+        0,
+        0
+       ],
+       "y": 1.06,
+       "s": 1.0,
+       "name": "salt"
+      },
+      {
+       "type": "person",
+       "at": [
+        2.2,
+        -1.2
+       ],
+       "ry": -0.6,
+       "anim": {
+        "think": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6.5,
+     "height": 1.4
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.3,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "xmark",
+      "at": 1.466,
+      "y": 0.56,
+      "r": 110
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.6
+    },
+    {
+     "at": 1.466,
+     "name": "record_scratch",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.723,
+   "end": 5.155,
+   "line": "In the first days, your blood pressure would drop a little.",
+   "scene": "Inside a blood vessel, a pressure gauge dips",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood",
+     "dist": 10
+    },
+    "cam": {
+     "type": "slide",
+     "h": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "BLOOD PRESSURE",
+      "value": 0.42,
+      "vt": "\u2193 A LITTLE",
+      "at": 0.955,
+      "y": 0.24
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.645,
+     "name": "slide_down",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "heartbeat",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.155,
+   "end": 8.603,
+   "line": "But your body needs sodium. Your nerves use it to send every signal.",
+   "scene": "A glowing neuron firing signals, sodium ions around it",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      4,
+      0,
+      -1
+     ],
+     "dist": 12
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.3,
+     "h": 1.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "NERVES NEED SODIUM",
+      "sync": true,
+      "hi": [
+       "SODIUM"
+      ],
+      "y": 0.24,
+      "at": 0.2,
+      "wt": [
+       1.678,
+       1.798,
+       1.918
+      ]
+     },
+     {
+      "t": "call",
+      "anchor": "cell",
+      "text": "SIGNAL",
+      "at": 2.836,
+      "dx": 140,
+      "dy": 240
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.993,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.836,
+     "name": "zip_away",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.603,
+   "end": 11.333,
+   "line": "Your kidneys would fight to hold on to every bit they could.",
+   "scene": "Kidneys hold on: sodium ions held in the bloodstream",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood",
+     "dist": 8
+    },
+    "cam": {
+     "type": "push",
+     "h": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "KIDNEYS: HOLD ON!",
+      "at": 0.336,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#ff3b3b"
+     },
+     {
+      "t": "kin",
+      "text": "EVERY BIT",
+      "sync": true,
+      "hi": [
+       "BIT"
+      ],
+      "y": 0.3,
+      "at": 1.59,
+      "wt": [
+       1.59,
+       1.823
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.336,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.219,
+     "name": "punch",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s05",
+   "start": 11.333,
+   "end": 15.04,
+   "line": "Soon you'd get headaches, cramps and constant tiredness.",
+   "scene": "Tired man slumped at home, headache",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0.5,
+        0
+       ],
+       "ry": 0.3,
+       "anim": {
+        "slump": 1
+       },
+       "name": "me"
+      },
+      {
+       "type": "bed",
+       "at": [
+        -2.6,
+        -2.5
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 6
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "HEADACHES"
+       },
+       {
+        "label": "2",
+        "text": "CRAMPS"
+       },
+       {
+        "label": "3",
+        "text": "TIREDNESS"
+       }
+      ],
+      "at": 0.801,
+      "every": 0.7,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.801,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 1.512,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 2.519,
+     "name": "snore",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 15.04,
+   "end": 18.824,
+   "line": "Your muscles, even your heart, need sodium to contract.",
+   "scene": "A beating heart that weakens",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "heart",
+     "weakEv": "weak"
+    },
+    "cam": {
+     "type": "push",
+     "d": 9,
+     "h": 0.4
+    },
+    "events": [
+     {
+      "e": "weak",
+      "at": 2.837,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "YOUR HEART NEEDS SODIUM",
+      "sync": true,
+      "hi": [
+       "HEART",
+       "SODIUM"
+      ],
+      "y": 0.24,
+      "size": 100,
+      "at": 0.15,
+      "wt": [
+       0.15,
+       1.557,
+       2.069,
+       2.325
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.557,
+     "name": "heartbeat",
+     "gain": -4,
+     "dur": 2.5
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s07",
+   "start": 18.824,
+   "end": 23.457,
+   "line": "If levels fell too low, confusion, seizures and even coma could follow.",
+   "scene": "Neuron signals sputter and die as sodium drains away; red warning",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "slowEv": "slow",
+     "drainEv": "slow",
+     "focus": [
+      3,
+      0,
+      -1
+     ],
+     "dist": 11
+    },
+    "cam": {
+     "type": "push",
+     "h": 0.8,
+     "shake": [
+      {
+       "at": 2.235,
+       "amp": 0.5,
+       "dur": 0.8
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "slow",
+      "at": 0.655,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff1010",
+      "at": 1.476,
+      "a": 0.25
+     },
+     {
+      "t": "kin",
+      "text": "CONFUSION \u2022 SEIZURES \u2022 COMA",
+      "sync": true,
+      "hi": [
+       "COMA"
+      ],
+      "y": 0.24,
+      "size": 96,
+      "hiColor": "#ff3b3b",
+      "at": 0.15,
+      "wt": [
+       1.476,
+       2.235,
+       3.182
+      ]
+     },
+     {
+      "t": "glitch",
+      "at": 2.235,
+      "dur": 0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.476,
+     "name": "glitch",
+     "gain": -8
+    },
+    {
+     "at": 2.235,
+     "name": "glitch",
+     "gain": -6
+    },
+    {
+     "at": 3.182,
+     "name": "flatline",
+     "gain": -10,
+     "dur": 1.5
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "amb": {
+    "name": "hospital",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s08",
+   "start": 23.457,
+   "end": 25.53,
+   "line": "Doctors call it hyponatremia.",
+   "scene": "Hospital room: patient in bed, diagnosis stamped",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "clinic",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        1.35
+       ],
+       "y": 0.5,
+       "anim": {
+        "sleep": 1
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        2,
+        -1
+       ],
+       "ry": -0.8,
+       "o": {
+        "shirt": "#ffffff"
+       },
+       "anim": {
+        "talk": 1
+       }
+      }
+     ],
+     "focus": [
+      0.5,
+      1,
+      0
+     ],
+     "dist": 7
+    },
+    "cam": {
+     "type": "orbit",
+     "h": 2.6,
+     "from": -0.3,
+     "to": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "HYPONATREMIA",
+      "at": 0.948,
+      "y": 0.22,
+      "size": 84,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.948,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "hospital",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s09",
+   "start": 25.53,
+   "end": 28.481,
+   "line": "Most people eat too much salt, but zero isn't the answer.",
+   "scene": "Two salt shakers: too much versus none",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 2.6
+       }
+      },
+      {
+       "type": "salt",
+       "at": [
+        -0.9,
+        0
+       ],
+       "y": 1.06,
+       "grow": [
+        "much",
+        1.6
+       ]
+      },
+      {
+       "type": "salt",
+       "at": [
+        0.9,
+        0
+       ],
+       "y": 1.06,
+       "hide": "zero"
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 6.5,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [
+     {
+      "e": "much",
+      "at": 0.992,
+      "dur": 0.6
+     },
+     {
+      "e": "zero",
+      "at": 1.728,
+      "dur": 0.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "ZERO ISN'T THE ANSWER",
+      "sync": true,
+      "hi": [
+       "ZERO"
+      ],
+      "y": 0.24,
+      "at": 1.728,
+      "wt": [
+       1.728,
+       1.939,
+       2.149,
+       2.307
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.992,
+     "name": "boing",
+     "gain": -10
+    },
+    {
+     "at": 1.728,
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s10",
+   "start": 28.481,
+   "end": 32.301,
+   "line": "Your body needs about one and a half grams of sodium a day.",
+   "scene": "One salt shaker, with the healthy daily amount",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 2.4
+       }
+      },
+      {
+       "type": "salt",
+       "at": [
+        0,
+        0
+       ],
+       "y": 1.06,
+       "s": 1.0,
+       "name": "salt"
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 5.5,
+     "height": 0.8
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 1.5,
+      "decimals": 1,
+      "suffix": " G",
+      "label": "SODIUM A DAY",
+      "at": 1.008,
+      "dur": 1.0,
+      "y": 0.22
+     },
+     {
+      "t": "check",
+      "at": 2.295,
+      "y": 0.42,
+      "r": 90
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.008,
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": 2.295,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 5.155
+  },
+  {
+   "start": 5.155,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 18.824
+  },
+  {
+   "start": 18.824,
+   "mood": "tension",
+   "intensity": 0.8,
+   "end": 25.53
+  },
+  {
+   "start": 25.53,
+   "mood": "hopeful",
+   "intensity": 0.55,
+   "end": 32.301
+  }
+ ]
+}

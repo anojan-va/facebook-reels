@@ -1,0 +1,826 @@
+{
+ "hook": {
+  "line": "YOU LIVED A YEAR",
+  "hi": "ON THE MOON?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "sixth",
+  "higher",
+  "weaken",
+  "darkness",
+  "120",
+  "130",
+  "buried",
+  "glass",
+  "Earth",
+  "forever"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 4,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "at": 7,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "sad",
+   "intensity": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Astronaut beside a lunar base dome, Earth in the black sky",
+   "world": "land",
+   "w": {
+    "palette": "moon",
+    "hills": 14,
+    "earthSky": {
+     "r": 14,
+     "at": [
+      40,
+      60,
+      -240
+     ]
+    },
+    "props": [
+     {
+      "type": "astronaut",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.5,
+      "anim": {
+       "wave": 1
+      },
+      "name": "me"
+     },
+     {
+      "type": "dome",
+      "at": [
+       -6,
+       -8
+      ],
+      "o": {
+       "r": 3.5
+      }
+     },
+     {
+      "type": "dome",
+      "at": [
+       5,
+       -14
+      ],
+      "o": {
+       "r": 2.5
+      }
+     }
+    ]
+   },
+   "cam": {
+    "type": "push",
+    "d": 9,
+    "h": 1.6,
+    "a": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 2
+    },
+    {
+     "at": "moon",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Astronaut bounces gently; gravity readout",
+   "world": "land",
+   "w": {
+    "palette": "moon",
+    "hills": 14,
+    "earthSky": {
+     "r": 14,
+     "at": [
+      40,
+      60,
+      -240
+     ]
+    },
+    "props": [
+     {
+      "type": "astronaut",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "jumpEv": "hop",
+      "jumpH": 1.2,
+      "name": "me"
+     }
+    ]
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 7,
+    "h": 1.2,
+    "from": 0.6,
+    "to": 1.2
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "events": [
+    {
+     "e": "hop",
+     "at": "sixth",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 1,
+     "to": 6,
+     "prefix": "1/",
+     "at": "sixth",
+     "dur": 0.6,
+     "label": "OF EARTH'S GRAVITY",
+     "y": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "sixth",
+     "name": "boing",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Astronaut leaps six times higher, Earth behind",
+   "world": "land",
+   "w": {
+    "palette": "moon",
+    "hills": 14,
+    "earthSky": {
+     "r": 12,
+     "at": [
+      -20,
+      45,
+      -200
+     ]
+    },
+    "props": [
+     {
+      "type": "astronaut",
+      "at": [
+       0,
+       0
+      ],
+      "jumpEv": "jump",
+      "jumpH": 5,
+      "name": "me"
+     }
+    ]
+   },
+   "cam": {
+    "type": "low",
+    "d": 9,
+    "h": 0.5,
+    "up": 3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "jump",
+     "at": "jump",
+     "dur": 1.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 1,
+     "to": 6,
+     "suffix": "X HIGHER",
+     "at": "six",
+     "dur": 0.7,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "jump",
+     "name": "boing",
+     "gain": -8
+    },
+    {
+     "at": "jump",
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "from": "but",
+   "scene": "Inside the dome: the astronaut slumps, weak",
+   "world": "room",
+   "w": {
+    "kind": "lab",
+    "props": [
+     {
+      "type": "astronaut",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.4,
+      "anim": {
+       "slump": 1
+      }
+     },
+     {
+      "type": "bed",
+      "at": [
+       3,
+       -2
+      ],
+      "ry": -0.3
+     },
+     {
+      "type": "desk",
+      "at": [
+       -3,
+       -3
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "type": "push",
+    "d": 6,
+    "h": 1.8
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "MUSCLE & BONE",
+     "value": 0.45,
+     "vt": "WEAKER",
+     "at": "muscles",
+     "color": "#ff3b3b",
+     "y": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "at": "weaken",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Lunar landscape: two weeks of sun, then two weeks of night falls",
+   "world": "land",
+   "w": {
+    "palette": "moon",
+    "hills": 14,
+    "earthSky": {
+     "r": 14,
+     "at": [
+      40,
+      60,
+      -240
+     ]
+    },
+    "props": [
+     {
+      "type": "dome",
+      "at": [
+       0,
+       -4
+      ],
+      "o": {
+       "r": 3
+      }
+     },
+     {
+      "type": "astronaut",
+      "at": [
+       3,
+       2
+      ],
+      "ry": -0.6
+     }
+    ]
+   },
+   "cam": {
+    "type": "slide",
+    "d": 14,
+    "h": 3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "14 DAYS OF SUN",
+     "at": "sunlight",
+     "bg": "#f39c12",
+     "align": "center",
+     "y": 0.2,
+     "out": "darkness"
+    },
+    {
+     "t": "tint",
+     "color": "#000010",
+     "at": "darkness",
+     "dur": 0.8,
+     "a": 0.7
+    },
+    {
+     "t": "chip",
+     "text": "14 DAYS OF DARK",
+     "at": "darkness",
+     "bg": "#34495e",
+     "align": "center",
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sunlight",
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": "darkness",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Temperature swings: scorching red then frozen blue",
+   "world": "land",
+   "w": {
+    "palette": "moon",
+    "hills": 14,
+    "earthSky": {
+     "r": 14,
+     "at": [
+      40,
+      60,
+      -240
+     ]
+    },
+    "props": [
+     {
+      "type": "astronaut",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.2,
+      "anim": {
+       "shiver": 1
+      }
+     }
+    ]
+   },
+   "cam": {
+    "type": "push",
+    "d": 6,
+    "h": 1.5
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff3010",
+     "at": 0,
+     "dur": 0.5,
+     "a": 0.35,
+     "out": "minus"
+    },
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 120,
+     "suffix": "°C",
+     "at": 0.3,
+     "dur": 1.0,
+     "y": 0.22,
+     "out": "minus"
+    },
+    {
+     "t": "tint",
+     "color": "#2a80ff",
+     "at": "minus",
+     "dur": 0.5,
+     "a": 0.35
+    },
+    {
+     "t": "ct",
+     "from": 0,
+     "to": -130,
+     "suffix": "°C",
+     "at": "minus",
+     "dur": 1.0,
+     "y": 0.22,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1
+    },
+    {
+     "at": "minus",
+     "name": "freeze",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "The base dome sinks under a mound of moon dust as a radiation shield",
+   "world": "land",
+   "w": {
+    "palette": "moon",
+    "hills": 14,
+    "earthSky": {
+     "r": 14,
+     "at": [
+      40,
+      60,
+      -240
+     ]
+    },
+    "props": [
+     {
+      "type": "dome",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "r": 4
+      },
+      "sink": "bury",
+      "sinkBy": 3.2,
+      "name": "home"
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 14,
+    "h": 4,
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "bury",
+     "at": "buried",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "banner",
+     "text": "RADIATION  •  ",
+     "at": "radiation",
+     "y": 0.2,
+     "color": "#ff3b3b"
+    },
+    {
+     "t": "call",
+     "anchor": "home",
+     "text": "BURIED HOME",
+     "at": "buried",
+     "dx": 160,
+     "dy": -260
+    }
+   ],
+   "sfx": [
+    {
+     "at": "radiation",
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": "buried",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Extreme close-up of jagged moon dust shards like glass",
+   "world": "land",
+   "w": {
+    "palette": "moon",
+    "hills": 4,
+    "earthSky": {
+     "r": 14,
+     "at": [
+      40,
+      60,
+      -240
+     ]
+    },
+    "props": [
+     {
+      "type": "box",
+      "rep": {
+       "n": 70,
+       "area": [
+        4,
+        4
+       ]
+      },
+      "o": {
+       "size": [
+        0.06,
+        0.35,
+        0.06
+       ],
+       "color": "#b8b8bc"
+      },
+      "rz": 0.6,
+      "ry": 0.0,
+      "rj": 3,
+      "seed": 4
+     },
+     {
+      "type": "astronaut",
+      "at": [
+       0.8,
+       -1.5
+      ],
+      "ry": 0.2,
+      "s": 1
+     }
+    ],
+    "focus": [
+     0,
+     0.3,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.3,
+    "to": 0.8
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SHARP AS GLASS",
+     "sync": true,
+     "hi": [
+      "GLASS"
+     ],
+     "y": 0.24,
+     "hiColor": "#ff3b3b"
+    },
+    {
+     "t": "flash",
+     "at": "glass",
+     "dur": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "at": "dangerous",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "glass",
+     "name": "glass_break",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Astronaut gazes up at a huge blue Earth hanging in the black sky",
+   "world": "land",
+   "w": {
+    "palette": "moon",
+    "hills": 14,
+    "earthSky": {
+     "r": 22,
+     "at": [
+      0,
+      38,
+      -150
+     ]
+    },
+    "props": [
+     {
+      "type": "astronaut",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 3.14,
+      "anim": {
+       "look": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "cam": {
+    "type": "crane",
+    "d": 7,
+    "from": 0.4,
+    "to": 2.4,
+    "look": [
+     0,
+     5,
+     0
+    ]
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "EARTH IN YOUR SKY",
+     "sync": false,
+     "hi": [
+      "EARTH"
+     ],
+     "y": 0.62,
+     "at": "earth"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "angelic",
+     "gain": -12
+    },
+    {
+     "at": "earth",
+     "name": "shimmer",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Back on Earth: the returning astronaut walks slowly, weaker",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 16,
+    "props": [
+     {
+      "type": "astronaut",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 1.2,
+      "anim": {
+       "walk": 0.5,
+       "heavy": 1
+      },
+      "drive": [
+       0.4,
+       0
+      ],
+      "wrap": 30
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -16
+      ],
+      "seed": 2,
+      "s": 1.4
+     }
+    ]
+   },
+   "cam": {
+    "type": "slide",
+    "d": 8,
+    "h": 1.8,
+    "from": -0.5,
+    "to": 1
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "WEAKER • CHANGED FOREVER",
+     "sync": true,
+     "hi": [
+      "CHANGED",
+      "FOREVER"
+     ],
+     "y": 0.24,
+     "size": 100
+    }
+   ],
+   "sfx": [
+    {
+     "at": "weaker",
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": "forever",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

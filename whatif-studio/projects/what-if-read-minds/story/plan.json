@@ -1,0 +1,1095 @@
+{
+ "hook": {
+  "line": "YOU COULD",
+  "hi": "READ MINDS?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "impossible",
+  "exposed",
+  "boss",
+  "survive",
+  "secrets",
+  "thousand",
+  "everyone",
+  "crime",
+  "privacy",
+  "power"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 1,
+   "mood": "playful",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "at": 9,
+   "mood": "dark",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "City street: thought bubbles pop up above everyone's head",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "terrain": false,
+    "ground": "#5a5a66",
+    "city": {
+     "blocks": 8,
+     "spacing": 10,
+     "height": 36,
+     "lit": 0.6
+    },
+    "cityAt": [
+     0,
+     0,
+     -70
+    ],
+    "props": [
+     {
+      "type": "person",
+      "rep": {
+       "n": 8,
+       "area": [
+        12,
+        6
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2,
+      "ry": 0.0,
+      "anim": {
+       "walk": 0.4
+      }
+     },
+     {
+      "type": "bubble",
+      "rep": {
+       "n": 8,
+       "area": [
+        12,
+        6
+       ]
+      },
+      "y": 3.2,
+      "o": {
+       "text": "?"
+      },
+      "show": "minds",
+      "rnd": true,
+      "seed": 2,
+      "jitter": false
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     0
+    ],
+    "dist": 12
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.3,
+    "to": 0.9
+   },
+   "events": [
+    {
+     "e": "minds",
+     "at": "read",
+     "dur": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "minds",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "minds+0.2",
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Two people talking; one's bubble reveals the lie",
+   "world": "room",
+   "w": {
+    "kind": "office",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       -0.9,
+       0
+      ],
+      "ry": 0.8,
+      "anim": {
+       "talk": 1
+      },
+      "seed": 1
+     },
+     {
+      "type": "person",
+      "at": [
+       0.9,
+       0
+      ],
+      "ry": -0.8,
+      "seed": 5
+     },
+     {
+      "type": "bubble",
+      "at": [
+       -0.9,
+       0
+      ],
+      "y": 3.1,
+      "o": {
+       "text": "LIE!",
+       "w": 2
+      },
+      "show": "lie",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     0
+    ],
+    "dist": 6
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "lie",
+     "at": "lying",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "LYING: IMPOSSIBLE",
+     "sync": true,
+     "hi": [
+      "IMPOSSIBLE"
+     ],
+     "y": 0.24,
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lying",
+     "name": "buzz",
+     "gain": -8
+    },
+    {
+     "at": "impossible",
+     "name": "record_scratch",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Dinner party: polite smiles, honest bubbles",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "type": "person",
+      "at": [
+       -1.6,
+       1.2
+      ],
+      "ry": 2.4,
+      "anim": {
+       "talk": 1
+      },
+      "seed": 2
+     },
+     {
+      "type": "person",
+      "at": [
+       1.6,
+       1.2
+      ],
+      "ry": -2.4,
+      "seed": 6,
+      "female": true
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       -1.8
+      ],
+      "ry": 0,
+      "seed": 9
+     },
+     {
+      "type": "bubble",
+      "at": [
+       1.6,
+       1.2
+      ],
+      "y": 3.1,
+      "o": {
+       "text": "BORING...",
+       "w": 2.8
+      },
+      "show": "smile",
+      "pop": true
+     },
+     {
+      "type": "bubble",
+      "at": [
+       0,
+       -1.8
+      ],
+      "y": 3.1,
+      "o": {
+       "text": "UGH",
+       "w": 2
+      },
+      "show": "white",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 7.5,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit"
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "white",
+     "at": "white",
+     "dur": 0.4
+    },
+    {
+     "e": "smile",
+     "at": "smile",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "EXPOSED",
+     "at": "exposed",
+     "y": 0.22,
+     "size": 100,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "white",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "smile",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "exposed",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Boss reads the worker's mind: I HATE THIS JOB",
+   "world": "room",
+   "w": {
+    "kind": "office",
+    "props": [
+     {
+      "type": "desk",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "ry": 3.14
+     },
+     {
+      "type": "person",
+      "at": [
+       0.8,
+       -0.5
+      ],
+      "ry": -0.3,
+      "seed": 3,
+      "anim": {
+       "slump": 0.5
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       -1.4,
+       0.8
+      ],
+      "ry": 1.2,
+      "o": {
+       "shirt": "#222222"
+      },
+      "s": 1.1,
+      "seed": 7
+     },
+     {
+      "type": "bubble",
+      "at": [
+       0.8,
+       -0.5
+      ],
+      "y": 3.1,
+      "o": {
+       "text": "I HATE THIS JOB",
+       "w": 3.6
+      },
+      "show": "think",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     0
+    ],
+    "dist": 6.5
+   },
+   "cam": {
+    "type": "push",
+    "a": -0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "think",
+     "at": "think",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BOSS",
+     "at": "boss",
+     "bg": "#222",
+     "x": 90,
+     "y": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "at": "boss",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "think",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "job",
+     "name": "gasp_man",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "A couple in the park; a bubble ends the relationship",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 12,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       -0.8,
+       0
+      ],
+      "ry": 0.9,
+      "seed": 4,
+      "anim": {
+       "talk": 1
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       0.8,
+       0
+      ],
+      "ry": -0.9,
+      "seed": 8,
+      "female": true
+     },
+     {
+      "type": "bubble",
+      "at": [
+       -0.8,
+       0
+      ],
+      "y": 3.1,
+      "o": {
+       "text": "WHO'S SAM?",
+       "w": 2.8
+      },
+      "show": "truth",
+      "pop": true
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        30,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "seed": 2,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     0
+    ],
+    "dist": 6.5
+   },
+   "cam": {
+    "type": "orbit",
+    "from": 0.4,
+    "to": -0.2
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "truth",
+     "at": "survive",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "WOULDN'T SURVIVE THE TRUTH",
+     "sync": true,
+     "hi": [
+      "TRUTH"
+     ],
+     "y": 0.24,
+     "size": 96,
+     "at": "wouldn't"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "survive",
+     "name": "gasp_woman",
+     "gain": -8
+    },
+    {
+     "at": "truth",
+     "name": "glass_break",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Poker table: the opponent's bubble shows his hand",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "color": "#1e7a44"
+      }
+     },
+     {
+      "type": "cards",
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       -2
+      ],
+      "ry": 0,
+      "seed": 3
+     },
+     {
+      "type": "person",
+      "at": [
+       1.8,
+       0.8
+      ],
+      "ry": -2.0,
+      "seed": 10
+     },
+     {
+      "type": "bubble",
+      "at": [
+       0,
+       -2
+      ],
+      "y": 3.1,
+      "o": {
+       "text": "ROYAL FLUSH!",
+       "w": 3.2
+      },
+      "show": "poker",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6.5,
+    "height": 2.6
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "poker",
+     "at": "poker",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "POKER • SURPRISES • SECRETS",
+     "sync": true,
+     "hi": [
+      "SECRETS"
+     ],
+     "y": 0.24,
+     "size": 90
+    }
+   ],
+   "sfx": [
+    {
+     "at": "poker",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "surprise",
+     "name": "doorbell",
+     "gain": -12
+    },
+    {
+     "at": "disappear",
+     "name": "zip_away",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "One person with a storm of thoughts swirling",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "terrain": false,
+    "ground": "#4a4a56",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "seed": 5,
+      "anim": {
+       "think": 1
+      }
+     },
+     {
+      "type": "bubble",
+      "rep": {
+       "n": 14,
+       "area": [
+        6,
+        3
+       ]
+      },
+      "y": 3.4,
+      "o": {
+       "text": "...",
+       "w": 1.4
+      },
+      "show": "th",
+      "rnd": true,
+      "bob": 0.4,
+      "seed": 6,
+      "jitter": false
+     }
+    ],
+    "focus": [
+     0,
+     2.4,
+     0
+    ],
+    "dist": 7
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.5,
+    "to": 0.5
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "th",
+     "at": "thousand",
+     "dur": 1.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 6000,
+     "suffix": "+",
+     "label": "THOUGHTS A DAY",
+     "at": "six",
+     "dur": 1.2,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "six",
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": "thoughts",
+     "name": "murmur",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "A crowd, every head buzzing with thought bubbles at once",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "terrain": false,
+    "ground": "#5a5a66",
+    "city": {
+     "blocks": 8,
+     "spacing": 10,
+     "height": 36,
+     "lit": 0.6
+    },
+    "cityAt": [
+     0,
+     0,
+     -70
+    ],
+    "props": [
+     {
+      "type": "person",
+      "rep": {
+       "n": 16,
+       "area": [
+        14,
+        8
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 8,
+      "ry": 0.0,
+      "anim": {
+       "walk": 0.3
+      }
+     },
+     {
+      "type": "bubble",
+      "rep": {
+       "n": 16,
+       "area": [
+        14,
+        8
+       ]
+      },
+      "y": 3.2,
+      "o": {
+       "text": "BLAH",
+       "w": 1.8
+      },
+      "show": "all",
+      "rnd": true,
+      "seed": 8,
+      "jitter": false
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     0
+    ],
+    "dist": 13,
+    "height": 5
+   },
+   "cam": {
+    "type": "crane",
+    "from": 2,
+    "to": 9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "all",
+     "at": "hearing",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "FROM EVERYONE",
+     "sync": true,
+     "hi": [
+      "EVERYONE"
+     ],
+     "y": 0.24,
+     "at": "everyone"
+    },
+    {
+     "t": "glitch",
+     "at": "everyone",
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hearing",
+     "name": "murmur",
+     "gain": -6,
+     "dur": 2.5
+    },
+    {
+     "at": "everyone",
+     "name": "glitch",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Night alley: a thief's plan revealed in a bubble",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "terrain": false,
+    "ground": "#3a3a44",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "o": {
+       "shirt": "#111111",
+       "hat": true
+      },
+      "anim": {
+       "sneak": 1
+      }
+     },
+     {
+      "type": "bubble",
+      "at": [
+       0,
+       0
+      ],
+      "y": 3.1,
+      "o": {
+       "text": "ROB THE BANK",
+       "w": 3
+      },
+      "show": "plan",
+      "pop": true
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 4,
+       "area": [
+        16,
+        2
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "o": {
+       "lit": true
+      },
+      "seed": 3
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     0
+    ],
+    "dist": 7
+   },
+   "cam": {
+    "type": "low",
+    "h": 0.8,
+    "up": 1.8
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "plan",
+     "at": "plan",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "CRIME MIGHT FALL",
+     "sync": true,
+     "hi": [
+      "CRIME"
+     ],
+     "y": 0.24,
+     "at": "crime"
+    },
+    {
+     "t": "xmark",
+     "at": "plan+0.3",
+     "y": 0.42,
+     "r": 90
+    }
+   ],
+   "sfx": [
+    {
+     "at": "crime",
+     "name": "sneak",
+     "gain": -10
+    },
+    {
+     "at": "plan",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "plan+0.4",
+     "name": "whistle",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "scene": "Lone figure under a spotlight, every thought public",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2,
+      "anim": {
+       "think": 1
+      }
+     },
+     {
+      "type": "bubble",
+      "at": [
+       0,
+       0
+      ],
+      "y": 3.1,
+      "o": {
+       "text": "?",
+       "w": 1.6
+      },
+      "show": "q",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.4,
+    "to": 0.85
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "events": [
+    {
+     "e": "q",
+     "at": "would",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "PRIVACY GONE",
+     "sync": true,
+     "hi": [
+      "GONE"
+     ],
+     "y": 0.24,
+     "out": "would",
+     "at": "privacy",
+     "hiColor": "#ff3b3b"
+    },
+    {
+     "t": "kin",
+     "text": "WOULD YOU WANT THIS POWER?",
+     "sync": true,
+     "hi": [
+      "POWER"
+     ],
+     "y": 0.24,
+     "size": 96,
+     "at": "would"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "privacy",
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": "power",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,775 @@
+{
+ "hook": {
+  "line": "POPULATION",
+  "hi": "DOUBLED?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "sixteen",
+  "twice",
+  "overwhelmed",
+  "empty",
+  "ten",
+  "water",
+  "explode",
+  "thin"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "action",
+   "intensity": 0.75
+  },
+  {
+   "at": 5,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "at": 8,
+   "mood": "dark",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "City square: a crowd suddenly doubles",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "terrain": false,
+    "ground": "#6a6a70",
+    "city": {
+     "blocks": 9,
+     "spacing": 10,
+     "height": 44,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -60
+    ],
+    "props": [
+     {
+      "type": "person",
+      "rep": {
+       "n": 14,
+       "area": [
+        16,
+        10
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2,
+      "ry": 0.0,
+      "anim": {
+       "walk": 0.5
+      },
+      "drive": [
+       0.5,
+       0
+      ],
+      "wrap": 24
+     },
+     {
+      "type": "person",
+      "rep": {
+       "n": 14,
+       "area": [
+        16,
+        10
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 40,
+      "ry": 0.0,
+      "anim": {
+       "walk": 0.5
+      },
+      "show": "double",
+      "rnd": true
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 14,
+    "height": 5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.3,
+    "to": 0.95
+   },
+   "events": [
+    {
+     "e": "double",
+     "at": "doubled",
+     "dur": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.6
+    },
+    {
+     "at": "doubled",
+     "name": "boom_real",
+     "gain": -8
+    },
+    {
+     "at": "doubled",
+     "name": "murmur",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -22
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Earth's night lights blaze twice as bright; 8 billion becomes 16",
+   "world": "space",
+   "w": {
+    "lightsUpEv": "up",
+    "phase": 3.4
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 9,
+    "h": 0.8
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "up",
+     "at": "sixteen",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 8,
+     "to": 16,
+     "suffix": " BILLION",
+     "at": "sixteen",
+     "dur": 1.0,
+     "y": 0.2,
+     "label": "PEOPLE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "eight",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "sixteen",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Morning streets packed shoulder to shoulder",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "terrain": false,
+    "ground": "#6a6a70",
+    "city": {
+     "blocks": 9,
+     "spacing": 10,
+     "height": 44,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -60
+    ],
+    "props": [
+     {
+      "type": "person",
+      "rep": {
+       "n": 36,
+       "area": [
+        16,
+        10
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 5,
+      "ry": 0.0,
+      "anim": {
+       "walk": 0.5
+      },
+      "drive": [
+       0.5,
+       0
+      ],
+      "wrap": 24
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 14,
+    "height": 5
+   },
+   "cam": {
+    "type": "crane",
+    "from": 1.5,
+    "to": 8
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "TWICE AS MANY PEOPLE",
+     "sync": true,
+     "hi": [
+      "TWICE"
+     ],
+     "y": 0.24
+    }
+   ],
+   "sfx": [
+    {
+     "at": "twice",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -18
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Gridlocked road, bumper to bumper",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "terrain": false,
+    "ground": "#5a6a4a",
+    "road": {
+     "w": 14
+    },
+    "city": {
+     "blocks": 8,
+     "spacing": 10,
+     "height": 40,
+     "lit": 0.4
+    },
+    "cityAt": [
+     0,
+     0,
+     -80
+    ],
+    "props": [
+     {
+      "type": "car",
+      "rep": {
+       "n": 16,
+       "area": [
+        10,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "rj": 0.1,
+      "seed": 3,
+      "drive": [
+       0,
+       0.4
+      ],
+      "wrap": 60
+     },
+     {
+      "type": "truck",
+      "at": [
+       3,
+       6
+      ],
+      "ry": 0,
+      "drive": [
+       0,
+       0.4
+      ],
+      "wrap": 60
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 20,
+    "height": 9
+   },
+   "cam": {
+    "type": "top",
+    "d": 26
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "TRAINS • ROADS • HOSPITALS",
+     "sync": true,
+     "hi": [],
+     "y": 0.24,
+     "size": 92
+    },
+    {
+     "t": "banner",
+     "text": "OVERWHELMED  •  ",
+     "at": "overwhelmed",
+     "y": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "at": "roads",
+     "name": "car_horn",
+     "gain": -8
+    },
+    {
+     "at": "overwhelmed",
+     "name": "car_horn",
+     "gain": -6
+    },
+    {
+     "at": "overwhelmed",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -16
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Supermarket shelves emptying fast",
+   "world": "room",
+   "w": {
+    "kind": "store",
+    "props": [
+     {
+      "type": "shelf",
+      "row": {
+       "n": 2,
+       "dx": 7
+      },
+      "at": [
+       0,
+       -3
+      ],
+      "call": {
+       "empty": "empty"
+      }
+     },
+     {
+      "type": "person",
+      "rep": {
+       "n": 6,
+       "area": [
+        10,
+        3
+       ]
+      },
+      "at": [
+       0,
+       0.5
+      ],
+      "seed": 7,
+      "ry": 0.0,
+      "anim": {
+       "walk": 0.6
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 9
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "empty",
+     "at": "supermarkets",
+     "dur": 1.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "EMPTY WITHIN DAYS",
+     "sync": true,
+     "hi": [
+      "EMPTY"
+     ],
+     "y": 0.24,
+     "at": "empty",
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "supermarkets",
+     "name": "murmur",
+     "gain": -12,
+     "dur": 2
+    },
+    {
+     "at": "empty",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Farmland: food for 10 billion, not 16",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 20,
+    "props": [
+     {
+      "type": "box",
+      "rep": {
+       "n": 40,
+       "area": [
+        40,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "o": {
+       "size": [
+        6,
+        0.6,
+        3
+       ],
+       "color": "#7cb342"
+      },
+      "ry": 0,
+      "rj": 0.05,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "at": [
+       6,
+       -6
+      ],
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     -4
+    ],
+    "dist": 20,
+    "height": 8
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "FOOD WE GROW",
+     "value": 0.625,
+     "vt": "10 OF 16 BILLION",
+     "at": "food",
+     "y": 0.22
+    },
+    {
+     "t": "xmark",
+     "at": "sixteen",
+     "y": 0.4,
+     "r": 80
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ten",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "sixteen",
+     "name": "buzz",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Dry cracked land, dusty sky: water runs short",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 22,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.4,
+      "anim": {
+       "slump": 1
+      }
+     },
+     {
+      "type": "tree",
+      "at": [
+       -3,
+       -4
+      ],
+      "s": 1.2
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 9
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff8a20",
+     "at": 0,
+     "a": 0.2
+    },
+    {
+     "t": "kin",
+     "text": "WATER RUNS SHORT",
+     "sync": true,
+     "hi": [
+      "WATER"
+     ],
+     "y": 0.24,
+     "at": "water"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "water",
+     "name": "gulp",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Houses with price tags shooting up",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 12,
+    "props": [
+     {
+      "type": "house",
+      "row": {
+       "n": 4,
+       "dx": 6
+      },
+      "at": [
+       0,
+       -2
+      ],
+      "seed": 3
+     },
+     {
+      "type": "tag",
+      "row": {
+       "n": 4,
+       "dx": 6
+      },
+      "at": [
+       0,
+       -2
+      ],
+      "y": 6,
+      "o": {
+       "text": "$$$"
+      },
+      "show": "prices",
+      "pop": true,
+      "bob": 0.4
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 18
+   },
+   "cam": {
+    "type": "low",
+    "h": 1,
+    "up": 3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "prices",
+     "at": "prices",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "HOUSE PRICES EXPLODE",
+     "sync": true,
+     "hi": [
+      "EXPLODE"
+     ],
+     "y": 0.24,
+     "at": "house"
+    },
+    {
+     "t": "flash",
+     "at": "explode",
+     "dur": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "at": "prices",
+     "name": "cash",
+     "gain": -6
+    },
+    {
+     "at": "explode",
+     "name": "boom_real",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Earth from space, its resources stretched thin; slow pull back",
+   "world": "space",
+   "w": {
+    "phase": 2.0
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.4
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SHARED TWICE AS THIN",
+     "sync": true,
+     "hi": [
+      "THIN"
+     ],
+     "y": 0.2,
+     "at": "shared"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "resource",
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": "thin",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

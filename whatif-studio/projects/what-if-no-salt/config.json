@@ -1,0 +1,52 @@
+{
+ "title": "What If You Stopped Eating Salt",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "cosmic",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 32.301,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.4,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -5
+ },
+ "loudness": -14,
+ "preset": "whatif",
+ "compositor": "hyperframes",
+ "hook": null,
+ "captionStyle": {
+  "y": 0.7,
+  "max": 3,
+  "size": 92
+ },
+ "compose": {
+  "hook": {
+   "top": "WHAT IF",
+   "line": "YOU QUIT",
+   "hi": "SALT FOREVER?"
+  },
+  "highlight": [
+   "drop",
+   "sodium",
+   "signal",
+   "kidneys",
+   "headaches",
+   "cramps",
+   "heart",
+   "seizures",
+   "coma",
+   "hyponatremia",
+   "zero"
+  ],
+  "wordsPerPage": 3
+ }
+}

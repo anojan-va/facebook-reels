@@ -1,0 +1,940 @@
+{
+ "title": "What If Everyone Worked A 4 Day Week",
+ "duration": 33.272,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.776,
+   "line": "What if everyone worked just four days a week?",
+   "scene": "A giant week calendar: Friday flips from work to day off",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "calendar",
+       "at": [
+        0,
+        -2
+       ],
+       "y": 1.0,
+       "call": {
+        "setWork": [
+         "four",
+         5,
+         4
+        ]
+       },
+       "name": "cal"
+      }
+     ],
+     "focus": [
+      0,
+      2.2,
+      -2
+     ],
+     "dist": 11,
+     "height": 0.4
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.15,
+     "to": 0.95
+    },
+    "events": [
+     {
+      "e": "four",
+      "at": 1.574,
+      "dur": 0.3
+     }
+    ],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": 1.574,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 2.101,
+     "name": "ding",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.776,
+   "end": 6.64,
+   "line": "In a UK trial with 61 companies, most decided to keep it.",
+   "scene": "UK trial: 61 companies, most keep the 4-day week",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14
+      },
+      {
+       "type": "person",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        -0.9
+       ],
+       "seed": 2,
+       "anim": {
+        "talk": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 10,
+     "height": 2.2
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "UK TRIAL",
+      "at": 0.423,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#2a4aa8"
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 61,
+      "label": "COMPANIES",
+      "at": 1.174,
+      "dur": 0.9,
+      "y": 0.25
+     },
+     {
+      "t": "check",
+      "at": 3.016,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.174,
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": 3.016,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.64,
+   "end": 8.343,
+   "line": "Revenue stayed about the same.",
+   "scene": "Revenue chart holding steady",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14
+      },
+      {
+       "type": "person",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        -0.9
+       ],
+       "seed": 5,
+       "anim": {
+        "talk": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 10,
+     "height": 2.2
+    },
+    "cam": {
+     "type": "push",
+     "a": -0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "REVENUE",
+      "value": 1.0,
+      "vt": "SAME",
+      "at": 0.15,
+      "y": 0.24,
+      "color": "#3ddc84"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "cash",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.343,
+   "end": 10.671,
+   "line": "Sick days fell by about two thirds.",
+   "scene": "A sick man in bed; sick-day counter drops",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        1.35
+       ],
+       "y": 0.5,
+       "anim": {
+        "sleep": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "dist": 6,
+     "height": 2.6
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 65,
+      "prefix": "\u2212",
+      "suffix": "%",
+      "label": "SICK DAYS",
+      "at": 0.65,
+      "dur": 1.0,
+      "y": 0.22,
+      "color": "#3ddc84"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "snore",
+     "gain": -12
+    },
+    {
+     "at": 0.65,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 10.671,
+   "end": 13.431,
+   "line": "Burnout dropped, and far fewer people quit.",
+   "scene": "Relaxed office workers cheer",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14
+      },
+      {
+       "type": "person",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        -0.9
+       ],
+       "seed": 8,
+       "anim": {
+        "cheer": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 10,
+     "height": 2.2
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "LESS BURNOUT \u2022 FEWER QUIT",
+      "sync": true,
+      "hi": [
+       "BURNOUT"
+      ],
+      "y": 0.24,
+      "size": 96,
+      "at": 0.15,
+      "wt": [
+       0.15,
+       0.15,
+       1.395,
+       1.991
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.991,
+     "name": "cheer",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s06",
+   "start": 13.431,
+   "end": 17.552,
+   "line": "When Microsoft Japan tried it, productivity jumped by 40 percent.",
+   "scene": "Microsoft Japan office: productivity counter jumps",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14
+      },
+      {
+       "type": "person",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        -0.9
+       ],
+       "seed": 11,
+       "anim": {
+        "talk": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 10,
+     "height": 2.2
+    },
+    "cam": {
+     "type": "low",
+     "h": 0.8,
+     "up": 1.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "MICROSOFT JAPAN",
+      "at": 0.39,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#ff3b3b"
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 40,
+      "prefix": "+",
+      "suffix": "%",
+      "label": "PRODUCTIVITY",
+      "at": 2.55,
+      "dur": 1.0,
+      "y": 0.26
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.39,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.55,
+     "name": "powerup",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 17.552,
+   "end": 22.256,
+   "line": "With a three day weekend, people would have more time for family, and spend more money too.",
+   "scene": "Family picnic in a sunny park on the three-day weekend",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 14,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        -1,
+        0
+       ],
+       "ry": 0.5,
+       "anim": {
+        "wave": 1
+       },
+       "seed": 1
+      },
+      {
+       "type": "person",
+       "at": [
+        1,
+        0.3
+       ],
+       "ry": -0.4,
+       "anim": {
+        "talk": 1
+       },
+       "seed": 4,
+       "female": true
+      },
+      {
+       "type": "person",
+       "rep": {
+        "n": 2,
+        "area": [
+         3,
+         2
+        ]
+       },
+       "at": [
+        0,
+        1.6
+       ],
+       "seed": 7,
+       "ry": 0.0,
+       "anim": {
+        "jump": 0.4
+       },
+       "kid": true
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         40,
+         14
+        ]
+       },
+       "at": [
+        0,
+        -12
+       ],
+       "seed": 3,
+       "s": 1.5
+      }
+     ],
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "dist": 8
+    },
+    "cam": {
+     "type": "orbit"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "3 DAY WEEKEND",
+      "sync": false,
+      "hi": [
+       "WEEKEND"
+      ],
+      "y": 0.24,
+      "at": 0.465,
+      "hiColor": "#3ddc84"
+     },
+     {
+      "t": "chip",
+      "text": "+ MORE SPENDING",
+      "at": 3.402,
+      "align": "center",
+      "y": 0.33,
+      "bg": "#f39c12"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.885,
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": 3.402,
+     "name": "cash",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s08",
+   "start": 22.256,
+   "end": 25.479,
+   "line": "Fewer commutes would mean less traffic and less pollution.",
+   "scene": "A quiet road with just a few cars",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "terrain": false,
+     "ground": "#5a7a4a",
+     "road": {
+      "w": 12
+     },
+     "city": {
+      "blocks": 8,
+      "spacing": 10,
+      "height": 34,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -90
+     ],
+     "props": [
+      {
+       "type": "car",
+       "at": [
+        -3,
+        0
+       ],
+       "drive": [
+        0,
+        4
+       ],
+       "wrap": 80
+      },
+      {
+       "type": "car",
+       "at": [
+        3,
+        -20
+       ],
+       "ry": 3.14,
+       "drive": [
+        0,
+        -4
+       ],
+       "wrap": 80,
+       "seed": 3
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "dist": 20,
+     "height": 8
+    },
+    "cam": {
+     "type": "top",
+     "d": 22
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "LESS TRAFFIC \u2022 LESS POLLUTION",
+      "sync": true,
+      "hi": [
+       "TRAFFIC",
+       "POLLUTION"
+      ],
+      "y": 0.24,
+      "size": 92,
+      "at": 0.15,
+      "wt": [
+       1.339,
+       1.555,
+       2.095,
+       2.311
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.42,
+     "name": "carpass",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 25.479,
+   "end": 29.762,
+   "line": "But hospitals, shops and schools would need more staff to stay open.",
+   "scene": "Hospital: one nurse for several patients \u2014 need more staff",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "clinic",
+     "props": [
+      {
+       "type": "bed",
+       "row": {
+        "n": 3,
+        "dx": 3
+       },
+       "at": [
+        0,
+        -1.5
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0.5,
+        1
+       ],
+       "ry": 0.4,
+       "o": {
+        "shirt": "#2a9a8a"
+       },
+       "anim": {
+        "walk": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "dist": 8,
+     "height": 2.4
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "NEED MORE STAFF",
+      "sync": true,
+      "hi": [
+       "STAFF"
+      ],
+      "y": 0.24,
+      "at": 2.382,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       2.382,
+       2.637,
+       2.892
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.341,
+     "name": "hospital",
+     "gain": -12
+    },
+    {
+     "at": 2.892,
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s10",
+   "start": 29.762,
+   "end": 33.272,
+   "line": "Working less might actually make us better at work.",
+   "scene": "Happy, focused office; camera pulls back",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14
+      },
+      {
+       "type": "person",
+       "row": {
+        "n": 3,
+        "dx": 2.7
+       },
+       "at": [
+        0,
+        -0.9
+       ],
+       "seed": 3,
+       "anim": {
+        "cheer": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 10,
+     "height": 2.2
+    },
+    "cam": {
+     "type": "pull"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "BETTER AT WORK",
+      "sync": true,
+      "hi": [
+       "BETTER"
+      ],
+      "y": 0.24,
+      "at": 1.564,
+      "wt": [
+       1.564,
+       1.846,
+       1.941
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.564,
+     "name": "ding",
+     "gain": -6
+    },
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 13.431
+  },
+  {
+   "start": 13.431,
+   "mood": "triumph",
+   "intensity": 0.6,
+   "end": 17.552
+  },
+  {
+   "start": 17.552,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 25.479
+  },
+  {
+   "start": 25.479,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 29.762
+  },
+  {
+   "start": 29.762,
+   "mood": "triumph",
+   "intensity": 0.6,
+   "end": 33.272
+  }
+ ]
+}

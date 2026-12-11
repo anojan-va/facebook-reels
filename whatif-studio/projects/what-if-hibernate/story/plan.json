@@ -1,0 +1,746 @@
+{
+ "hook": {
+  "line": "HUMANS COULD",
+  "hi": "HIBERNATE?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "slow",
+  "months",
+  "winter",
+  "strong",
+  "ageing",
+  "Mars",
+  "sleep",
+  "stars"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "calm",
+   "intensity": 0.5
+  },
+  {
+   "at": 4,
+   "mood": "hopeful",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "wonder",
+   "intensity": 0.65
+  },
+  {
+   "at": 8,
+   "mood": "epic",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Snowy night: a man and a bear curled up asleep side by side",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "palette": "snow",
+    "hills": 20,
+    "snow": true,
+    "props": [
+     {
+      "type": "bear",
+      "at": [
+       -1.4,
+       0
+      ],
+      "ry": 0.8
+     },
+     {
+      "type": "person",
+      "at": [
+       1.2,
+       0.8
+      ],
+      "y": 0,
+      "ry": -0.4,
+      "anim": {
+       "sleep": 1
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 24,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "o": {
+       "snow": true
+      },
+      "seed": 3,
+      "s": 1.5
+     }
+    ],
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "dist": 7,
+    "height": 2.6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.3,
+    "to": 0.9
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -14,
+     "dur": 1.6
+    },
+    {
+     "at": "bears",
+     "name": "snore_real",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A heart beating slower and slower; body cools to blue",
+   "world": "body",
+   "w": {
+    "kind": "heart",
+    "weakEv": "slow"
+   },
+   "cam": {
+    "type": "push",
+    "d": 9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "slow",
+     "at": "slow",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 70,
+     "to": 4,
+     "label": "BEATS PER MINUTE",
+     "at": "slow",
+     "dur": 1.6,
+     "y": 0.22
+    },
+    {
+     "t": "tint",
+     "color": "#2a80ff",
+     "at": "cool",
+     "a": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -6,
+     "dur": 2.5
+    },
+    {
+     "at": "cool",
+     "name": "freeze",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Asleep in bed for months, calendar months flying",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "night": true,
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       1.35
+      ],
+      "y": 0.5,
+      "anim": {
+       "sleep": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 6,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.5,
+    "to": 0.4
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "MONTHS",
+     "at": "months",
+     "y": 0.2,
+     "size": 100
+    },
+    {
+     "t": "kin",
+     "text": "LIVING OFF BODY FAT",
+     "sync": true,
+     "hi": [
+      "FAT"
+     ],
+     "y": 0.3,
+     "at": "living"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sleep",
+     "name": "snore_real",
+     "gain": -8
+    },
+    {
+     "at": "months",
+     "name": "clock",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Blizzard over a dark town; winter skipped",
+   "world": "land",
+   "w": {
+    "time": "storm",
+    "palette": "snow",
+    "hills": 16,
+    "snow": true,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 8,
+       "area": [
+        30,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "o": {
+       "lit": true
+      },
+      "seed": 5
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 16,
+       "area": [
+        50,
+        20
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "o": {
+       "snow": true
+      },
+      "seed": 8,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "dist": 16,
+    "height": 3
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SKIP WINTER",
+     "sync": true,
+     "hi": [
+      "WINTER"
+     ],
+     "y": 0.24,
+     "at": "skip"
+    },
+    {
+     "t": "xmark",
+     "at": "winter",
+     "y": 0.45,
+     "r": 110
+    }
+   ],
+   "sfx": [
+    {
+     "at": "skip",
+     "name": "zip_away",
+     "gain": -8
+    },
+    {
+     "at": "winter",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Bear wakes in spring, strong; man stretches awake",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 18,
+    "props": [
+     {
+      "type": "bear",
+      "at": [
+       -2,
+       0
+      ],
+      "ry": 0.6
+     },
+     {
+      "type": "person",
+      "at": [
+       1.5,
+       0
+      ],
+      "ry": -0.3,
+      "anim": {
+       "cheer": 1
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        40,
+        16
+       ]
+      },
+      "at": [
+       0,
+       -14
+      ],
+      "seed": 4,
+      "s": 1.5
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 8,
+    "height": 1.4
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "MUSCLE & BONE KEPT",
+     "value": 0.95,
+     "at": "muscle",
+     "y": 0.22,
+     "color": "#3ddc84"
+    },
+    {
+     "t": "kin",
+     "text": "WAKE UP STRONG",
+     "sync": true,
+     "hi": [
+      "STRONG"
+     ],
+     "y": 0.33,
+     "at": "wake"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "wake",
+     "name": "powerup",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -28
+   }
+  },
+  {
+   "line": 5,
+   "scene": "Lab: a sleeping pod with a slowed clock",
+   "world": "room",
+   "w": {
+    "kind": "lab",
+    "props": [
+     {
+      "type": "pod",
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.05,
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       1.7
+      ],
+      "y": 0.55,
+      "anim": {
+       "sleep": 1
+      }
+     },
+     {
+      "type": "desk",
+      "at": [
+       -3,
+       -2.5
+      ],
+      "ry": 0.3
+     },
+     {
+      "type": "person",
+      "at": [
+       2.4,
+       -1
+      ],
+      "ry": -0.7,
+      "o": {
+       "shirt": "#ffffff"
+      },
+      "anim": {
+       "think": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 7
+   },
+   "cam": {
+    "type": "orbit",
+    "from": 0.4,
+    "to": -0.3,
+    "h": 2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SLOW DOWN AGEING?",
+     "sync": true,
+     "hi": [
+      "AGEING"
+     ],
+     "y": 0.24,
+     "at": "slow"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "slow",
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": "ageing",
+     "name": "thinking",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "A spaceship heading for Mars",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "mars": true,
+    "marsR": 3,
+    "marsAt": [
+     0,
+     -1,
+     -14
+    ],
+    "ship": true,
+    "shipAt": [
+     -7,
+     2,
+     -3
+    ],
+    "shipDrive": 0.7,
+    "shipS": 0.6,
+    "focus": [
+     0,
+     0,
+     -4
+    ],
+    "dist": 12
+   },
+   "cam": {
+    "type": "push",
+    "h": 1
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "MARS",
+     "at": "mars",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ff7a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "mars",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Inside the ship: astronauts sleep in a row of glass pods",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "pod",
+      "row": {
+       "n": 4,
+       "dx": 2.6
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.05,
+      "ry": 0
+     },
+     {
+      "type": "astronaut",
+      "row": {
+       "n": 4,
+       "dx": 2.6
+      },
+      "at": [
+       0,
+       1.7
+      ],
+      "y": 0.55,
+      "anim": {
+       "sleep": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 8,
+    "height": 3
+   },
+   "cam": {
+    "type": "slide",
+    "span": 3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "LESS",
+       "text": "FOOD"
+      },
+      {
+       "label": "LESS",
+       "text": "WATER"
+      },
+      {
+       "label": "LESS",
+       "text": "OXYGEN"
+      }
+     ],
+     "at": "food",
+     "every": 0.55,
+     "y": 0.15
+    }
+   ],
+   "sfx": [
+    {
+     "at": "food",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "water",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "oxygen",
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -22
+   }
+  },
+  {
+   "line": 8,
+   "scene": "The ship sails off into the stars past Earth",
+   "world": "space",
+   "w": {
+    "ship": true,
+    "shipAt": [
+     3.5,
+     2.6,
+     0.5
+    ],
+    "shipDrive": 0.5,
+    "shipS": 0.45,
+    "phase": 2.2,
+    "focus": [
+     1,
+     0.5,
+     0
+    ]
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.4,
+    "a": 0.8,
+    "h": 1.2
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "TAKE US TO THE STARS",
+     "sync": true,
+     "hi": [
+      "STARS"
+     ],
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "stars",
+     "name": "angelic",
+     "gain": -10
+    }
+   ]
+  }
+ ]
+}

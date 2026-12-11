@@ -1,0 +1,712 @@
+{
+ "title": "What If All The Fish Disappeared",
+ "duration": 31.146,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.843,
+   "line": "What if every fish in the ocean disappeared?",
+   "scene": "A huge school of fish over a reef blinks out of existence",
+   "params": {
+    "world": "sea",
+    "w": {
+     "goneEv": "gone"
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.2,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "gone",
+      "at": 1.768,
+      "dur": 0.9
+     }
+    ],
+    "gfx": [
+     {
+      "t": "glitch",
+      "at": 1.768,
+      "dur": 0.4
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.6
+    },
+    {
+     "at": 1.768,
+     "name": "zip_away",
+     "gain": -6
+    },
+    {
+     "at": 1.768,
+     "name": "glitch",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.843,
+   "end": 5.947,
+   "line": "About three billion people rely on fish for much of their protein.",
+   "scene": "Fish market crowd: billions of people rely on fish",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "water": true,
+     "terrain": false,
+     "ground": "#c8b088",
+     "groundSize": 60,
+     "props": [
+      {
+       "type": "person",
+       "rep": {
+        "n": 14,
+        "area": [
+         8,
+         8
+        ]
+       },
+       "at": [
+        0,
+        4
+       ],
+       "seed": 2,
+       "ry": 0.0,
+       "anim": {
+        "talk": 1
+       }
+      },
+      {
+       "type": "boat",
+       "rep": {
+        "n": 3,
+        "area": [
+         20,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -12
+       ],
+       "bob": 0.3,
+       "seed": 1
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      2
+     ],
+     "dist": 14,
+     "height": 4
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 3,
+      "suffix": " BILLION",
+      "label": "PEOPLE RELY ON FISH",
+      "at": 0.391,
+      "dur": 0.8,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.633,
+     "name": "counter",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.947,
+   "end": 8.563,
+   "line": "Millions of fishermen would lose their jobs overnight.",
+   "scene": "Harbour: empty boats bobbing, fishermen slump",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "water": true,
+     "terrain": false,
+     "ground": "#6a5a4a",
+     "groundSize": 40,
+     "props": [
+      {
+       "type": "boat",
+       "rep": {
+        "n": 5,
+        "area": [
+         24,
+         6
+        ]
+       },
+       "at": [
+        0,
+        -14
+       ],
+       "bob": 0.3,
+       "seed": 4
+      },
+      {
+       "type": "person",
+       "rep": {
+        "n": 4,
+        "area": [
+         8,
+         3
+        ]
+       },
+       "at": [
+        0,
+        6
+       ],
+       "seed": 5,
+       "ry": 0.0,
+       "anim": {
+        "slump": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 16,
+     "height": 3
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "JOBS LOST OVERNIGHT",
+      "sync": true,
+      "hi": [
+       "LOST"
+      ],
+      "y": 0.24,
+      "hiColor": "#ff3b3b",
+      "at": 0.15,
+      "wt": [
+       1.719,
+       1.839,
+       1.909
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.719,
+     "name": "sad_trombone",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.563,
+   "end": 11.655,
+   "line": "Seabirds, seals and dolphins would start to starve.",
+   "scene": "Seabirds, seals and dolphins with nothing to eat",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "water": true,
+     "terrain": false,
+     "props": [
+      {
+       "type": "flock",
+       "pos": [
+        0,
+        9,
+        -4
+       ],
+       "o": {
+        "count": 40,
+        "spread": 14,
+        "speed": 0
+       }
+      },
+      {
+       "type": "seal",
+       "rep": {
+        "n": 3,
+        "area": [
+         8,
+         3
+        ]
+       },
+       "at": [
+        0,
+        2
+       ],
+       "y": 0.1,
+       "bob": 0.15,
+       "seed": 3
+      },
+      {
+       "type": "dolphin",
+       "rep": {
+        "n": 2,
+        "area": [
+         10,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -4
+       ],
+       "bob": 0.5,
+       "seed": 8
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      0
+     ],
+     "dist": 14,
+     "height": 2
+    },
+    "cam": {
+     "type": "low",
+     "h": 1.6,
+     "up": 2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "SEABIRDS \u2022 SEALS \u2022 DOLPHINS",
+      "sync": true,
+      "hi": [],
+      "y": 0.24,
+      "size": 92,
+      "at": 0.15,
+      "wt": [
+       0.15,
+       0.791,
+       1.258
+      ]
+     },
+     {
+      "t": "stamp",
+      "text": "STARVING",
+      "at": 2.425,
+      "y": 0.34,
+      "size": 96,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.425,
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s05",
+   "start": 11.655,
+   "end": 15.209,
+   "line": "Without fish to eat them, jellyfish could take over the seas.",
+   "scene": "Swarms of jellyfish multiply and fill the sea",
+   "params": {
+    "world": "sea",
+    "w": {
+     "fish": false,
+     "jelly": 40,
+     "jellyEv": "jelly"
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "jelly",
+      "at": 1.517,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "JELLYFISH TAKE OVER",
+      "sync": true,
+      "hi": [
+       "JELLYFISH"
+      ],
+      "y": 0.24,
+      "at": 1.517,
+      "hiColor": "#ff9ad8",
+      "wt": [
+       1.517,
+       2.35,
+       2.588
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.517,
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": 2.588,
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s06",
+   "start": 15.209,
+   "end": 19.312,
+   "line": "Coral reefs would be smothered by algae, because fish keep them clean.",
+   "scene": "Colourful coral fades to brown, smothered by algae",
+   "params": {
+    "world": "sea",
+    "w": {
+     "fish": false,
+     "algaeEv": "algae",
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "dist": 10,
+     "height": 3
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [
+     {
+      "e": "algae",
+      "at": 1.038,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "REEFS SMOTHERED BY ALGAE",
+      "sync": true,
+      "hi": [
+       "ALGAE"
+      ],
+      "y": 0.24,
+      "size": 100,
+      "at": 0.15,
+      "wt": [
+       0.411,
+       1.038,
+       1.508,
+       1.612
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.038,
+     "name": "slowmo",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s07",
+   "start": 19.312,
+   "end": 23.883,
+   "line": "Fish also help carry carbon into the deep ocean, so climate change could speed up.",
+   "scene": "Earth with warming red glow: carbon not carried to the deep",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 1.2,
+     "earthOpts": {
+      "atmoColor": "#ff8a5a"
+     }
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 9.5,
+     "h": 0.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "CARBON \u2192 DEEP OCEAN",
+      "at": 1.088,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#2a78a8"
+     },
+     {
+      "t": "tint",
+      "color": "#ff3010",
+      "at": 2.577,
+      "a": 0.25
+     },
+     {
+      "t": "kin",
+      "text": "CLIMATE CHANGE SPEEDS UP",
+      "sync": true,
+      "hi": [
+       "CLIMATE"
+      ],
+      "y": 0.28,
+      "at": 2.577,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       2.577,
+       2.963,
+       3.569,
+       3.845
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.088,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.577,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 23.883,
+   "end": 27.576,
+   "line": "An ocean without fish would be an empty, silent world.",
+   "scene": "Empty, dim, silent ocean with dead coral",
+   "params": {
+    "world": "sea",
+    "w": {
+     "fish": false,
+     "coralCount": 60,
+     "fogFar": 45,
+     "props": [],
+     "algaeEv": "dead"
+    },
+    "cam": {
+     "type": "slide",
+     "span": 4
+    },
+    "events": [
+     {
+      "e": "dead",
+      "at": 0.0,
+      "dur": 0.01
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "EMPTY \u2022 SILENT",
+      "sync": true,
+      "hi": [
+       "SILENT"
+      ],
+      "y": 0.24,
+      "at": 1.957,
+      "wt": [
+       1.957,
+       2.493
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.493,
+     "name": "slowmo",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s09",
+   "start": 27.576,
+   "end": 31.146,
+   "line": "That's why protecting fish matters for all of us.",
+   "scene": "Fish return in a bright, healthy reef; camera pulls back",
+   "params": {
+    "world": "sea",
+    "w": {
+     "fishCount": 280
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.8,
+     "to": 1.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "PROTECT FISH",
+      "sync": true,
+      "hi": [
+       "PROTECT"
+      ],
+      "y": 0.24,
+      "at": 0.565,
+      "wt": [
+       0.565,
+       1.084
+      ]
+     },
+     {
+      "t": "check",
+      "at": 2.071,
+      "y": 0.42,
+      "r": 90
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.565,
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": 2.071,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 8.563
+  },
+  {
+   "start": 8.563,
+   "mood": "sad",
+   "intensity": 0.6,
+   "end": 11.655
+  },
+  {
+   "start": 11.655,
+   "mood": "tension",
+   "intensity": 0.7,
+   "end": 23.883
+  },
+  {
+   "start": 23.883,
+   "mood": "sad",
+   "intensity": 0.5,
+   "end": 27.576
+  },
+  {
+   "start": 27.576,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 31.146
+  }
+ ]
+}

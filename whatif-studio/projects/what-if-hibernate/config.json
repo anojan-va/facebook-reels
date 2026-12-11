@@ -1,0 +1,49 @@
+{
+ "title": "What If Humans Could Hibernate",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "cosmic",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 33.712,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.4,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -5
+ },
+ "loudness": -14,
+ "preset": "whatif",
+ "compositor": "hyperframes",
+ "hook": null,
+ "captionStyle": {
+  "y": 0.7,
+  "max": 3,
+  "size": 92
+ },
+ "compose": {
+  "hook": {
+   "top": "WHAT IF",
+   "line": "HUMANS COULD",
+   "hi": "HIBERNATE?"
+  },
+  "highlight": [
+   "slow",
+   "months",
+   "winter",
+   "strong",
+   "ageing",
+   "Mars",
+   "sleep",
+   "stars"
+  ],
+  "wordsPerPage": 3
+ }
+}

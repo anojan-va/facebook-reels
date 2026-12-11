@@ -1,0 +1,632 @@
+{
+ "hook": {
+  "line": "ALL FISH",
+  "hi": "DISAPPEARED?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "billion",
+  "jobs",
+  "starve",
+  "jellyfish",
+  "algae",
+  "climate",
+  "silent",
+  "protecting"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 3,
+   "mood": "sad",
+   "intensity": 0.6
+  },
+  {
+   "at": 4,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "at": 7,
+   "mood": "sad",
+   "intensity": 0.5
+  },
+  {
+   "at": 8,
+   "mood": "hopeful",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A huge school of fish over a reef blinks out of existence",
+   "world": "sea",
+   "w": {
+    "goneEv": "gone"
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.2,
+    "to": 0.9
+   },
+   "events": [
+    {
+     "e": "gone",
+     "at": "disappeared",
+     "dur": 0.9
+    }
+   ],
+   "gfx": [
+    {
+     "t": "glitch",
+     "at": "disappeared",
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.6
+    },
+    {
+     "at": "disappeared",
+     "name": "zip_away",
+     "gain": -6
+    },
+    {
+     "at": "disappeared",
+     "name": "glitch",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Fish market crowd: billions of people rely on fish",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "water": true,
+    "terrain": false,
+    "ground": "#c8b088",
+    "groundSize": 60,
+    "props": [
+     {
+      "type": "person",
+      "rep": {
+       "n": 14,
+       "area": [
+        8,
+        8
+       ]
+      },
+      "at": [
+       0,
+       4
+      ],
+      "seed": 2,
+      "ry": 0.0,
+      "anim": {
+       "talk": 1
+      }
+     },
+     {
+      "type": "boat",
+      "rep": {
+       "n": 3,
+       "area": [
+        20,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -12
+      ],
+      "bob": 0.3,
+      "seed": 1
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     2
+    ],
+    "dist": 14,
+    "height": 4
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 3,
+     "suffix": " BILLION",
+     "label": "PEOPLE RELY ON FISH",
+     "at": "three",
+     "dur": 0.8,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "billion",
+     "name": "counter",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Harbour: empty boats bobbing, fishermen slump",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "water": true,
+    "terrain": false,
+    "ground": "#6a5a4a",
+    "groundSize": 40,
+    "props": [
+     {
+      "type": "boat",
+      "rep": {
+       "n": 5,
+       "area": [
+        24,
+        6
+       ]
+      },
+      "at": [
+       0,
+       -14
+      ],
+      "bob": 0.3,
+      "seed": 4
+     },
+     {
+      "type": "person",
+      "rep": {
+       "n": 4,
+       "area": [
+        8,
+        3
+       ]
+      },
+      "at": [
+       0,
+       6
+      ],
+      "seed": 5,
+      "ry": 0.0,
+      "anim": {
+       "slump": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 16,
+    "height": 3
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "JOBS LOST OVERNIGHT",
+     "sync": true,
+     "hi": [
+      "LOST"
+     ],
+     "y": 0.24,
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "jobs",
+     "name": "sad_trombone",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Seabirds, seals and dolphins with nothing to eat",
+   "world": "land",
+   "w": {
+    "time": "storm",
+    "water": true,
+    "terrain": false,
+    "props": [
+     {
+      "type": "flock",
+      "pos": [
+       0,
+       9,
+       -4
+      ],
+      "o": {
+       "count": 40,
+       "spread": 14,
+       "speed": 0
+      }
+     },
+     {
+      "type": "seal",
+      "rep": {
+       "n": 3,
+       "area": [
+        8,
+        3
+       ]
+      },
+      "at": [
+       0,
+       2
+      ],
+      "y": 0.1,
+      "bob": 0.15,
+      "seed": 3
+     },
+     {
+      "type": "dolphin",
+      "rep": {
+       "n": 2,
+       "area": [
+        10,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -4
+      ],
+      "bob": 0.5,
+      "seed": 8
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     0
+    ],
+    "dist": 14,
+    "height": 2
+   },
+   "cam": {
+    "type": "low",
+    "h": 1.6,
+    "up": 2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SEABIRDS • SEALS • DOLPHINS",
+     "sync": true,
+     "hi": [],
+     "y": 0.24,
+     "size": 92
+    },
+    {
+     "t": "stamp",
+     "text": "STARVING",
+     "at": "starve",
+     "y": 0.34,
+     "size": 96,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "starve",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Swarms of jellyfish multiply and fill the sea",
+   "world": "sea",
+   "w": {
+    "fish": false,
+    "jelly": 40,
+    "jellyEv": "jelly"
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "jelly",
+     "at": "jellyfish",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "JELLYFISH TAKE OVER",
+     "sync": true,
+     "hi": [
+      "JELLYFISH"
+     ],
+     "y": 0.24,
+     "at": "jellyfish",
+     "hiColor": "#ff9ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "jellyfish",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "over",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "line": 5,
+   "scene": "Colourful coral fades to brown, smothered by algae",
+   "world": "sea",
+   "w": {
+    "fish": false,
+    "algaeEv": "algae",
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 10,
+    "height": 3
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "algae",
+     "at": "smothered",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "REEFS SMOTHERED BY ALGAE",
+     "sync": true,
+     "hi": [
+      "ALGAE"
+     ],
+     "y": 0.24,
+     "size": 100
+    }
+   ],
+   "sfx": [
+    {
+     "at": "smothered",
+     "name": "slowmo",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Earth with warming red glow: carbon not carried to the deep",
+   "world": "space",
+   "w": {
+    "phase": 1.2,
+    "earthOpts": {
+     "atmoColor": "#ff8a5a"
+    }
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 9.5,
+    "h": 0.6
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "CARBON → DEEP OCEAN",
+     "at": "carbon",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#2a78a8"
+    },
+    {
+     "t": "tint",
+     "color": "#ff3010",
+     "at": "climate",
+     "a": 0.25
+    },
+    {
+     "t": "kin",
+     "text": "CLIMATE CHANGE SPEEDS UP",
+     "sync": true,
+     "hi": [
+      "CLIMATE"
+     ],
+     "y": 0.28,
+     "at": "climate",
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "carbon",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "climate",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Empty, dim, silent ocean with dead coral",
+   "world": "sea",
+   "w": {
+    "fish": false,
+    "coralCount": 60,
+    "fogFar": 45,
+    "props": [],
+    "algaeEv": "dead"
+   },
+   "cam": {
+    "type": "slide",
+    "span": 4
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "events": [
+    {
+     "e": "dead",
+     "at": 0,
+     "dur": 0.01
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "EMPTY • SILENT",
+     "sync": true,
+     "hi": [
+      "SILENT"
+     ],
+     "y": 0.24,
+     "at": "empty"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "silent",
+     "name": "slowmo",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -20
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Fish return in a bright, healthy reef; camera pulls back",
+   "world": "sea",
+   "w": {
+    "fishCount": 280
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "PROTECT FISH",
+     "sync": true,
+     "hi": [
+      "PROTECT"
+     ],
+     "y": 0.24,
+     "at": "protecting"
+    },
+    {
+     "t": "check",
+     "at": "us",
+     "y": 0.42,
+     "r": 90
+    }
+   ],
+   "sfx": [
+    {
+     "at": "protecting",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "us",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

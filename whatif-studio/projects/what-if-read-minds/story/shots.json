@@ -1,0 +1,1172 @@
+{
+ "title": "What If You Could Read Minds",
+ "duration": 31.241,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.493,
+   "line": "What if everyone could read minds?",
+   "scene": "City street: thought bubbles pop up above everyone's head",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "terrain": false,
+     "ground": "#5a5a66",
+     "city": {
+      "blocks": 8,
+      "spacing": 10,
+      "height": 36,
+      "lit": 0.6
+     },
+     "cityAt": [
+      0,
+      0,
+      -70
+     ],
+     "props": [
+      {
+       "type": "person",
+       "rep": {
+        "n": 8,
+        "area": [
+         12,
+         6
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 2,
+       "ry": 0.0,
+       "anim": {
+        "walk": 0.4
+       }
+      },
+      {
+       "type": "bubble",
+       "rep": {
+        "n": 8,
+        "area": [
+         12,
+         6
+        ]
+       },
+       "y": 3.2,
+       "o": {
+        "text": "?"
+       },
+       "show": "minds",
+       "rnd": true,
+       "seed": 2,
+       "jitter": false
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      0
+     ],
+     "dist": 12
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.3,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "minds",
+      "at": 1.548,
+      "dur": 0.8
+     }
+    ],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 1.785,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 1.985,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.493,
+   "end": 4.188,
+   "line": "Lying would become impossible.",
+   "scene": "Two people talking; one's bubble reveals the lie",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        -0.9,
+        0
+       ],
+       "ry": 0.8,
+       "anim": {
+        "talk": 1
+       },
+       "seed": 1
+      },
+      {
+       "type": "person",
+       "at": [
+        0.9,
+        0
+       ],
+       "ry": -0.8,
+       "seed": 5
+      },
+      {
+       "type": "bubble",
+       "at": [
+        -0.9,
+        0
+       ],
+       "y": 3.1,
+       "o": {
+        "text": "LIE!",
+        "w": 2
+       },
+       "show": "lie",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      1.8,
+      0
+     ],
+     "dist": 6
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [
+     {
+      "e": "lie",
+      "at": 0.15,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "LYING: IMPOSSIBLE",
+      "sync": true,
+      "hi": [
+       "IMPOSSIBLE"
+      ],
+      "y": 0.24,
+      "hiColor": "#ff3b3b",
+      "at": 0.15,
+      "wt": [
+       0.15,
+       0.917
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "buzz",
+     "gain": -8
+    },
+    {
+     "at": 0.917,
+     "name": "record_scratch",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.188,
+   "end": 8.122,
+   "line": "Every white lie and every polite smile, exposed.",
+   "scene": "Dinner party: polite smiles, honest bubbles",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        -1.6,
+        1.2
+       ],
+       "ry": 2.4,
+       "anim": {
+        "talk": 1
+       },
+       "seed": 2
+      },
+      {
+       "type": "person",
+       "at": [
+        1.6,
+        1.2
+       ],
+       "ry": -2.4,
+       "seed": 6,
+       "female": true
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.8
+       ],
+       "ry": 0,
+       "seed": 9
+      },
+      {
+       "type": "bubble",
+       "at": [
+        1.6,
+        1.2
+       ],
+       "y": 3.1,
+       "o": {
+        "text": "BORING...",
+        "w": 2.8
+       },
+       "show": "smile",
+       "pop": true
+      },
+      {
+       "type": "bubble",
+       "at": [
+        0,
+        -1.8
+       ],
+       "y": 3.1,
+       "o": {
+        "text": "UGH",
+        "w": 2
+       },
+       "show": "white",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 7.5,
+     "height": 3
+    },
+    "cam": {
+     "type": "orbit"
+    },
+    "events": [
+     {
+      "e": "white",
+      "at": 0.533,
+      "dur": 0.4
+     },
+     {
+      "e": "smile",
+      "at": 2.214,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "EXPOSED",
+      "at": 2.826,
+      "y": 0.22,
+      "size": 100,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.533,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.214,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.826,
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.122,
+   "end": 10.465,
+   "line": "Your boss would know what you really think of your job.",
+   "scene": "Boss reads the worker's mind: I HATE THIS JOB",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0.8,
+        0.3
+       ],
+       "ry": 3.14
+      },
+      {
+       "type": "person",
+       "at": [
+        0.8,
+        -0.5
+       ],
+       "ry": -0.3,
+       "seed": 3,
+       "anim": {
+        "slump": 0.5
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        -1.4,
+        0.8
+       ],
+       "ry": 1.2,
+       "o": {
+        "shirt": "#222222"
+       },
+       "s": 1.1,
+       "seed": 7
+      },
+      {
+       "type": "bubble",
+       "at": [
+        0.8,
+        -0.5
+       ],
+       "y": 3.1,
+       "o": {
+        "text": "I HATE THIS JOB",
+        "w": 3.6
+       },
+       "show": "think",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      1.8,
+      0
+     ],
+     "dist": 6.5
+    },
+    "cam": {
+     "type": "push",
+     "a": -0.3
+    },
+    "events": [
+     {
+      "e": "think",
+      "at": 1.375,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "BOSS",
+      "at": 0.313,
+      "bg": "#222",
+      "x": 90,
+      "y": 0.62
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.313,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 1.375,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 1.825,
+     "name": "gasp_man",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 10.465,
+   "end": 13.691,
+   "line": "Some friendships and relationships wouldn't survive the truth.",
+   "scene": "A couple in the park; a bubble ends the relationship",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 12,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        -0.8,
+        0
+       ],
+       "ry": 0.9,
+       "seed": 4,
+       "anim": {
+        "talk": 1
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0.8,
+        0
+       ],
+       "ry": -0.9,
+       "seed": 8,
+       "female": true
+      },
+      {
+       "type": "bubble",
+       "at": [
+        -0.8,
+        0
+       ],
+       "y": 3.1,
+       "o": {
+        "text": "WHO'S SAM?",
+        "w": 2.8
+       },
+       "show": "truth",
+       "pop": true
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 2,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      1.8,
+      0
+     ],
+     "dist": 6.5
+    },
+    "cam": {
+     "type": "orbit",
+     "from": 0.4,
+     "to": -0.2
+    },
+    "events": [
+     {
+      "e": "truth",
+      "at": 2.07,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "WOULDN'T SURVIVE THE TRUTH",
+      "sync": true,
+      "hi": [
+       "TRUTH"
+      ],
+      "y": 0.24,
+      "size": 96,
+      "at": 1.717,
+      "wt": [
+       1.717,
+       2.07,
+       2.424,
+       2.576
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.07,
+     "name": "gasp_woman",
+     "gain": -8
+    },
+    {
+     "at": 2.576,
+     "name": "glass_break",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s06",
+   "start": 13.691,
+   "end": 16.747,
+   "line": "Poker, surprise parties and secrets would disappear.",
+   "scene": "Poker table: the opponent's bubble shows his hand",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#1e7a44"
+       }
+      },
+      {
+       "type": "cards",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -2
+       ],
+       "ry": 0,
+       "seed": 3
+      },
+      {
+       "type": "person",
+       "at": [
+        1.8,
+        0.8
+       ],
+       "ry": -2.0,
+       "seed": 10
+      },
+      {
+       "type": "bubble",
+       "at": [
+        0,
+        -2
+       ],
+       "y": 3.1,
+       "o": {
+        "text": "ROYAL FLUSH!",
+        "w": 3.2
+       },
+       "show": "poker",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 6.5,
+     "height": 2.6
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [
+     {
+      "e": "poker",
+      "at": 0.15,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "POKER \u2022 SURPRISES \u2022 SECRETS",
+      "sync": true,
+      "hi": [
+       "SECRETS"
+      ],
+      "y": 0.24,
+      "size": 90,
+      "at": 0.15,
+      "wt": [
+       0.15,
+       0.589,
+       1.575
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 0.589,
+     "name": "doorbell",
+     "gain": -12
+    },
+    {
+     "at": 2.233,
+     "name": "zip_away",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 16.747,
+   "end": 19.765,
+   "line": "Studies suggest we have over six thousand thoughts a day.",
+   "scene": "One person with a storm of thoughts swirling",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "terrain": false,
+     "ground": "#4a4a56",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "seed": 5,
+       "anim": {
+        "think": 1
+       }
+      },
+      {
+       "type": "bubble",
+       "rep": {
+        "n": 14,
+        "area": [
+         6,
+         3
+        ]
+       },
+       "y": 3.4,
+       "o": {
+        "text": "...",
+        "w": 1.4
+       },
+       "show": "th",
+       "rnd": true,
+       "bob": 0.4,
+       "seed": 6,
+       "jitter": false
+      }
+     ],
+     "focus": [
+      0,
+      2.4,
+      0
+     ],
+     "dist": 7
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.5,
+     "to": 0.5
+    },
+    "events": [
+     {
+      "e": "th",
+      "at": 1.542,
+      "dur": 1.5
+     }
+    ],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 6000,
+      "suffix": "+",
+      "label": "THOUGHTS A DAY",
+      "at": 1.387,
+      "dur": 1.2,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.387,
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": 1.954,
+     "name": "murmur",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "start": 19.765,
+   "end": 23.478,
+   "line": "Imagine hearing all of them, from everyone around you.",
+   "scene": "A crowd, every head buzzing with thought bubbles at once",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "terrain": false,
+     "ground": "#5a5a66",
+     "city": {
+      "blocks": 8,
+      "spacing": 10,
+      "height": 36,
+      "lit": 0.6
+     },
+     "cityAt": [
+      0,
+      0,
+      -70
+     ],
+     "props": [
+      {
+       "type": "person",
+       "rep": {
+        "n": 16,
+        "area": [
+         14,
+         8
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 8,
+       "ry": 0.0,
+       "anim": {
+        "walk": 0.3
+       }
+      },
+      {
+       "type": "bubble",
+       "rep": {
+        "n": 16,
+        "area": [
+         14,
+         8
+        ]
+       },
+       "y": 3.2,
+       "o": {
+        "text": "BLAH",
+        "w": 1.8
+       },
+       "show": "all",
+       "rnd": true,
+       "seed": 8,
+       "jitter": false
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      0
+     ],
+     "dist": 13,
+     "height": 5
+    },
+    "cam": {
+     "type": "crane",
+     "from": 2,
+     "to": 9
+    },
+    "events": [
+     {
+      "e": "all",
+      "at": 0.613,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "FROM EVERYONE",
+      "sync": true,
+      "hi": [
+       "EVERYONE"
+      ],
+      "y": 0.24,
+      "at": 2.136,
+      "wt": [
+       1.871,
+       2.136
+      ]
+     },
+     {
+      "t": "glitch",
+      "at": 2.136,
+      "dur": 0.4
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.613,
+     "name": "murmur",
+     "gain": -6,
+     "dur": 2.5
+    },
+    {
+     "at": 2.136,
+     "name": "glitch",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 23.478,
+   "end": 26.371,
+   "line": "Crime might fall, because nobody could hide a plan.",
+   "scene": "Night alley: a thief's plan revealed in a bubble",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "terrain": false,
+     "ground": "#3a3a44",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.3,
+       "o": {
+        "shirt": "#111111",
+        "hat": true
+       },
+       "anim": {
+        "sneak": 1
+       }
+      },
+      {
+       "type": "bubble",
+       "at": [
+        0,
+        0
+       ],
+       "y": 3.1,
+       "o": {
+        "text": "ROB THE BANK",
+        "w": 3
+       },
+       "show": "plan",
+       "pop": true
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         16,
+         2
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "o": {
+        "lit": true
+       },
+       "seed": 3
+      }
+     ],
+     "focus": [
+      0,
+      1.8,
+      0
+     ],
+     "dist": 7
+    },
+    "cam": {
+     "type": "low",
+     "h": 0.8,
+     "up": 1.8
+    },
+    "events": [
+     {
+      "e": "plan",
+      "at": 2.303,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "CRIME MIGHT FALL",
+      "sync": true,
+      "hi": [
+       "CRIME"
+      ],
+      "y": 0.24,
+      "at": 0.15,
+      "wt": [
+       0.15,
+       0.413,
+       0.675
+      ]
+     },
+     {
+      "t": "xmark",
+      "at": 2.603,
+      "y": 0.42,
+      "r": 90
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "sneak",
+     "gain": -10
+    },
+    {
+     "at": 2.303,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 2.703,
+     "name": "whistle",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s10",
+   "start": 26.371,
+   "end": 31.241,
+   "line": "But privacy would be gone forever. Would you want this power?",
+   "scene": "Lone figure under a spotlight, every thought public",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "seed": 2,
+       "anim": {
+        "think": 1
+       }
+      },
+      {
+       "type": "bubble",
+       "at": [
+        0,
+        0
+       ],
+       "y": 3.1,
+       "o": {
+        "text": "?",
+        "w": 1.6
+       },
+       "show": "q",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.4,
+     "to": 0.85
+    },
+    "events": [
+     {
+      "e": "q",
+      "at": 0.783,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "PRIVACY GONE",
+      "sync": true,
+      "hi": [
+       "GONE"
+      ],
+      "y": 0.24,
+      "out": 0.783,
+      "at": 0.34,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       0.34,
+       1.226
+      ]
+     },
+     {
+      "t": "kin",
+      "text": "WOULD YOU WANT THIS POWER?",
+      "sync": true,
+      "hi": [
+       "POWER"
+      ],
+      "y": 0.24,
+      "size": 96,
+      "at": 0.783,
+      "wt": [
+       0.783,
+       2.428,
+       2.618,
+       2.871,
+       3.124
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.34,
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": 3.124,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 2.493
+  },
+  {
+   "start": 2.493,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 16.747
+  },
+  {
+   "start": 16.747,
+   "mood": "tension",
+   "intensity": 0.7,
+   "end": 26.371
+  },
+  {
+   "start": 26.371,
+   "mood": "dark",
+   "intensity": 0.6,
+   "end": 31.241
+  }
+ ]
+}
