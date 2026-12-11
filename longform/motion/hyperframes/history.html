@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: radial-gradient(ellipse at 40% 50%, #0f2536 0%, #050c13 75%); }
+  #cap { left: 120px; top: 60px; font: 800 30px Mont; letter-spacing: 10px; color: #b9dcf0; }
+  #scale { left: 700px; top: 120px; width: 14px; height: 860px; background: linear-gradient(#1e7fd0, #5fc8ff 36%, #ffffff 37%, #a88b62 100%); border-radius: 7px; }
+  .mk { position: absolute; left: 660px; width: 94px; height: 6px; background: #fff; }
+  .t { position: absolute; left: 790px; white-space: nowrap; }
+  .t b { display: block; font-family: Anton; font-weight: 400; font-size: 72px; color: #fff; line-height: 1; }
+  .t span { font: 800 26px Mont; letter-spacing: 4px; color: #b9dcf0; }
+  #dot { left: 690px; width: 34px; height: 34px; border-radius: 50%; background: #5fc8ff; box-shadow: 0 0 30px #5fc8ff; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="18" data-width="1920" data-height="1080">
+  <div id="cap" class="abs">THE SEA LEVEL DIAL TURNS BOTH WAYS</div>
+  <div id="scale" class="abs"></div>
+  <div class="mk" id="m1"></div><div class="mk" id="m2"></div><div class="mk" id="m3"></div><div class="mk" id="m4"></div>
+  <div class="t" id="t1"><b>~ −120 M</b><span>20,000 YEARS AGO · LAST ICE AGE</span></div>
+  <div class="t" id="t2"><b>0 M</b><span>TODAY</span></div>
+  <div class="t" id="t3"><b>+0.3 TO 1 M</b><span>BY 2100 · IPCC PROJECTIONS</span></div>
+  <div class="t" id="t4"><b>~ +70 M</b><span>ALL THE ICE · THOUSANDS OF YEARS</span></div>
+  <div id="dot" class="abs"></div>
+</div>
+<script>
+  // scale: +70 at top (y=140) down to -120 at bottom (y=960)
+  const y = m => 140 + (70 - m) / 190 * 820;
+  [["m1", "t1", -120], ["m2", "t2", 0], ["m3", "t3", 0.65], ["m4", "t4", 70]].forEach(([m, t, v]) => {
+    document.getElementById(m).style.top = (y(v) - 3) + "px"; document.getElementById(t).style.top = (y(v) - 50 + (t === "t3" ? -120 : t === "t2" ? 40 : 0)) + "px"; });
+  const dot = document.getElementById("dot"), o = { v: -120 };
+  const place = () => dot.style.top = (y(o.v) - 17) + "px";
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(["#cap", "#scale"], { opacity: 0 }, { opacity: 1, duration: 0.5 }, 0)
+    .fromTo(["#m1", "#t1"], { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.6)
+    .fromTo(o, { v: -120 }, { v: 0, duration: 2.5, ease: "power2.inOut", onUpdate: place }, 1.0)
+    .fromTo(["#m2", "#t2"], { opacity: 0 }, { opacity: 1, duration: 0.3 }, 3.2)
+    .to(o, { v: 0.65, duration: 0.8, onUpdate: place }, 4.2)
+    .fromTo(["#m3", "#t3"], { opacity: 0 }, { opacity: 1, duration: 0.3 }, 4.6)
+    .to(o, { v: 70, duration: 2.5, ease: "power2.inOut", onUpdate: place }, 6.0)
+    .fromTo(["#m4", "#t4"], { opacity: 0 }, { opacity: 1, duration: 0.3 }, 8.0)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 18, ease: "none" }, 0);
+  window.__timelines["main"] = tl; place();
+  tl.seek(0);
+</script>
+</body>
+</html>

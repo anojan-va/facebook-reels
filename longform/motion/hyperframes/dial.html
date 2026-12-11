@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"pos","type":"string","label":"Dial position","default":"DIAL POSITION 1"},{"id":"title","type":"string","label":"Title","default":"THE FIRST METRES"},{"id":"value","type":"string","label":"Needle value 0-70","default":"7"},{"id":"readout","type":"string","label":"Readout","default":"+7 M"},{"id":"note","type":"string","label":"Note","default":"GREENLAND ALONE"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: radial-gradient(ellipse at 30% 50%, #0f2a3c 0%, #061019 65%, #03070b 100%); }
+  #face { left: 170px; top: 170px; width: 740px; height: 740px; border-radius: 50%; border: 6px solid #9fd8ff55;
+          background: radial-gradient(circle, #0c2232 0%, #071520 70%); box-shadow: 0 0 80px #5fc8ff22, inset 0 0 60px #000a; }
+  #ticks, #fill { position: absolute; left: 170px; top: 170px; }
+  #needle { position: absolute; left: 536px; top: 230px; width: 8px; height: 310px; background: linear-gradient(#ffffff, #5fc8ff);
+            border-radius: 4px; transform-origin: 50% 100%; box-shadow: 0 0 20px #5fc8ff; }
+  #hub { left: 510px; top: 510px; width: 60px; height: 60px; border-radius: 50%; background: #e8f6ff; box-shadow: 0 0 30px #5fc8ff; }
+  #read { left: 340px; top: 640px; width: 400px; text-align: center; font-size: 96px; color: #fff; }
+  #pos { left: 1040px; top: 300px; font: 800 30px Mont; letter-spacing: 10px; color: #5fc8ff; }
+  #title { left: 1035px; top: 350px; width: 820px; font-size: 120px; line-height: 1.02; color: #fff; }
+  #note { left: 1040px; top: 640px; font: 800 30px Mont; letter-spacing: 6px; color: #b9dcf0; text-transform: uppercase; }
+  #wave { left: 0; top: 960px; width: 3840px; height: 140px; opacity: .35;
+          background: repeating-radial-gradient(ellipse at 50% 0, #5fc8ff 0 2px, transparent 3px 40px); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+  <div id="face" class="abs"></div>
+  <svg id="fill" width="740" height="740"><path id="arc" fill="none" stroke="#5fc8ff" stroke-width="26" stroke-linecap="round"/></svg>
+  <svg id="ticks" width="740" height="740"></svg>
+  <div id="needle"></div><div id="hub" class="abs"></div>
+  <div id="read" class="abs anton"></div>
+  <div id="pos" class="abs"></div><div id="title" class="abs anton"></div><div id="note" class="abs"></div>
+  <div id="wave" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  ["pos", "title", "note"].forEach(k => document.getElementById(k).textContent = V[k]);
+  document.getElementById("read").textContent = V.readout;
+  const cx = 370, cy = 370, R = 300, A0 = -135, A1 = 135, ang = v => A0 + (A1 - A0) * Math.min(1, v / 70);
+  const P = (a, r) => [cx + r * Math.sin(a * Math.PI / 180), cy - r * Math.cos(a * Math.PI / 180)];
+  let t = "";
+  for (let v = 0; v <= 70; v += 5) { const a = ang(v), [x1, y1] = P(a, R - 10), [x2, y2] = P(a, R - (v % 10 ? 30 : 50));
+    t += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#d8efff" stroke-width="${v % 10 ? 3 : 6}"/>`;
+    if (v % 10 === 0) { const [tx, ty] = P(a, R - 90); t += `<text x="${tx}" y="${ty + 12}" fill="#9fc6dd" font-family="Mont" font-weight="800" font-size="30" text-anchor="middle">${v}</text>`; } }
+  document.getElementById("ticks").innerHTML = t;
+  const arc = document.getElementById("arc"), needle = document.getElementById("needle"), o = { v: 0 }, target = parseFloat(V.value);
+  const draw = () => { const a = ang(o.v), [x0, y0] = P(A0, R + 22), [x1, y1] = P(a, R + 22);
+    arc.setAttribute("d", `M${x0},${y0} A${R + 22},${R + 22} 0 ${a - A0 > 180 ? 1 : 0} 1 ${x1},${y1}`);
+    needle.style.transform = `rotate(${a}deg)`; };
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#face", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6, ease: "power3.out" }, 0)
+    .fromTo(["#ticks", "#needle", "#hub"], { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3)
+    .fromTo(o, { v: 0 }, { v: target, duration: 2.2, ease: "power2.inOut", onUpdate: draw }, 0.6)
+    .fromTo("#read", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 }, 2.3)
+    .fromTo("#pos", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.4)
+    .fromTo("#title", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power2.out" }, 0.7)
+    .fromTo("#note", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4 }, 1.4)
+    .fromTo("#wave", { x: 0 }, { x: -1920, duration: 8, ease: "none" }, 0)
+    .fromTo("#root", { scale: 1 }, { scale: 1.035, duration: 8, ease: "none" }, 0);
+  window.__timelines["main"] = tl; draw();
+  tl.seek(0);
+</script>
+</body>
+</html>

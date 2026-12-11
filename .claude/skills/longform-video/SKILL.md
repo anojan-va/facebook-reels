@@ -21,7 +21,7 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 | — | "high user retention edit in audio and visuals" | Every cut has a transition SFX; every reveal has a graphic + hit |
 | 1 | "duration not exceeding 20 minutes, 10–20 is good" | Aim for ~12–14 min (≈1,900–2,200 words at this voice's ~2.8 w/s); check the total before rendering |
 | What-if thumbnail | "do not add human or realistic person in thumbnail" | Thumbnails: no people or realistic faces. Use the subject itself (e.g. fireball over a city) (e.g. fireball over a city). Rotate thumbnail styles (see Anti-template rules); the dark-art + huge words + red arrow formula (`asteroid-full/thumb/make_thumb.py`) is only one of them |
-| Oil thumbnails | "do not follow the same pattern, give me a totally different which we never used" | Thumbnail style must differ from the previous video's. Styles so far: dark art + huge condensed words + arrow/tag (asteroid…oil v1, sun); clean studio minimal, crossed-out 2×2 grid, magnifier zoom bubble (`oil/thumb2/make_thumb.py`); evidence board, data chart, split cross-section (`yellowstone/thumb`); podium ranking, collectible trading cards, ten-item ranking grid (`planets/thumb`) |
+| Oil thumbnails | "do not follow the same pattern, give me a totally different which we never used" | Thumbnail style must differ from the previous video's. Styles so far: dark art + huge condensed words + arrow/tag (asteroid…oil v1, sun); clean studio minimal, crossed-out 2×2 grid, magnifier zoom bubble (`oil/thumb2/make_thumb.py`); evidence board, data chart, split cross-section (`yellowstone/thumb`); podium ranking, collectible trading cards, ten-item ranking grid (`planets/thumb`); waterline ruler, before/after real map, melting ice-cube Earth (`ice/thumb`) |
 | Sun video | "do not follow the same templated editing … so it will not show as templated video" | Every video gets a different look (captions, accent colour, chapter cards, transitions, grade). See Anti-template rules |
 | Channel review | asked whether we are "doing in template way" after a video on YouTube's inauthentic-content demonetisation | Follow the Anti-template rules below on every video, and log each video in `longform/variety-log.md` |
 | What-if timeline graphics | "when the narrator says +1 month or +1000 years the motion graphics not show it correctly" | Every on-screen time stop must match the spoken jump exactly: the timeline card (`motion/hyperframes/timeline.html`, vars stop/from/label/dur) needs a stop for every narrated jump, full labels with units, a big "+ N UNIT" readout, and the highlight landing while the line is spoken. Never reuse a card for a different time. QA: grab a frame at each time-jump shot. |
@@ -49,8 +49,8 @@ Before writing a script, read `longform/variety-log.md` (one row per video) and 
    comment. Mark it in the script (`[HOST TAKE]`) and tell the user it is there; offer that they record it themselves
    (their own voice is the strongest authenticity signal). Never present an AI persona as a real expert.
 3. **Look.** Rotate visual looks; never reuse the previous video's combination of caption style, accent colour,
-   chapter-card design, transition mix and colour grade. Building blocks in `make_long.py` "look" (box / mono / pill captions,
-   letterbox bars, sticky HUD, per-shot grade incl. doc / lava / space, iris/slide/leak/blur/push/warp transitions) and the classic look; new cards are
+   chapter-card design, transition mix and colour grade. Building blocks in `make_long.py` "look" (box / mono / pill / line captions,
+   letterbox bars, sticky HUD, per-shot grade incl. doc / lava / space / ice, iris/slide/leak/blur/push/warp/wave transitions) and the classic look; new cards are
    welcome (each video should add at least one topic-specific graphic nobody has seen on the channel).
 4. **Voice delivery.** Same narrator is fine (series identity), but change the delivery brief per video
    (urgent / awe-struck / playful / calm investigative) and the pace; consider the user's own voice for the host take.
@@ -86,6 +86,11 @@ Before writing a script, read `longform/variety-log.md` (one row per video) and 
 - Gemini TTS: a 429 right after a run of calls can be the 3-per-minute limit (wait 60 s), not the daily one.
   The Pollinations fallback's Algenib is a different-sounding voice (median pitch ~145 Hz against ~105 Hz for
   Gemini Algenib): never mix it into a Gemini-voiced video; wait for the daily reset instead: midnight Pacific time, i.e. 07:00 UTC in summer (PDT) but **08:00 UTC in winter (PST)**. The 429 body names the quota (`GenerateRequestsPerDayPerProjectPerModel-FreeTier`) and the retry delay. **429 responses count against the 10/day too**: stop at the first 429, never retry in a loop; space calls ≥ 65 s (3/min limit). Takes of ~100–200 words; record with `<video>/rec2.py`.
+- **Real maps beat AI maps.** For anything geographic (flooding, coastlines, regions) use real data, never AI-drawn maps:
+  `ice/maps/` builds a 2-arc-minute elevation mosaic from GMT Earth Relief tiles (oceania.generic-mapping-tools.org,
+  `earth_relief_02m_g/*.jp2`, z = 0.5·v − 16384 m), computes ocean-connected flooding per metre (`floodlevel.py`) and renders
+  animated flood maps with city labels (`floodmap.py`, `maps.sh`; `END_ONLY=1` → clean final frames for slow zooms). Only
+  claim a city floods if the data shows it, and say on screen that dykes and land rebound are not modelled.
 - Music levels: trapanomics and silent-descent are ~5 dB louder than echoes/out-of-this-world: cue them with
   `"volume"` 0.56 / 0.62 (fifth-of-february 1.15).
 

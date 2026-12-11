@@ -1,0 +1,5222 @@
+{
+ "out": "../output/ice-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav",
+  "chapters/take9.wav",
+  "chapters/take10.wav",
+  "chapters/take11.wav",
+  "chapters/take12.wav",
+  "chapters/take13.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "start": 0.0,
+   "volume": 0.62
+  },
+  {
+   "shot": 22,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 29,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 47,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 66,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62
+  },
+  {
+   "shot": 86,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 99,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 132,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 188,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62
+  },
+  {
+   "shot": 214,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 225,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  }
+ ],
+ "music_volume": 0.36,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "line",
+  "accent": [
+   95,
+   200,
+   255
+  ],
+  "grade": "ice"
+ },
+ "shots": [
+  {
+   "text": "Right now, about a tenth of all",
+   "v": {
+    "img": "img/earth-ice.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.3
+   },
+   "punch": true,
+   "sfx": [
+    "hook"
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "the land on Earth is covered in ice.",
+   "v": {
+    "img": "img/earth-ice.jpg",
+    "focus": [
+     0.62,
+     0.55
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.55
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Glaciers, ice caps,",
+   "v": {
+    "video": "stock/glacier-aerial.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "and two enormous ice sheets,",
+   "v": {
+    "img": "img/greenland-sheet.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "one on Greenland and one on Antarctica.",
+   "v": {
+    "img": "img/greenland-sheet.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Together, they hold almost seventy percent of",
+   "v": {
+    "img": "img/ice-cave.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "~70% OF EARTH'S FRESH WATER",
+       [
+        95,
+        200,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@seventy"
+     ],
+     "size": 90,
+     "dy": 330,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "all the fresh water on the planet.",
+   "v": {
+    "img": "img/ice-cave.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "So here's a simple",
+   "v": {
+    "video": "stock/bergs.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "question with a terrifying answer.",
+   "v": {
+    "video": "stock/bergs.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "If all of that ice melted,",
+   "v": {
+    "img": "img/tide-gauge.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "how high would the sea rise?",
+   "v": {
+    "img": "img/tide-gauge.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "According to the United States Geological Survey,",
+   "v": {
+    "img": "img/skyscraper-water.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "the answer is about seventy metres.",
+   "v": {
+    "img": "img/skyscraper-water.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/n70",
+     "at": "@seventy-0.2"
+    }
+   ],
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@seventy"
+    }
+   ],
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Some scientists put it a little lower,",
+   "v": {
+    "img": "img/skyscraper-water.jpg",
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "around sixty five. Either way, it's enormous.",
+   "v": {
+    "img": "img/skyscraper-water.jpg",
+    "focus": [
+     0.33,
+     0.45
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.33,
+     0.45
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "That's taller than a twenty storey building.",
+   "v": {
+    "video": "motion/budget.mp4",
+    "start": 6.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "And one of the biggest surprises is",
+   "v": {
+    "img": "img/polar-bear.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "that the ice most people worry about,",
+   "v": {
+    "img": "img/polar-bear.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "the ice at the North Pole,",
+   "v": {
+    "video": "stock/seaice-aerial.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "would hardly raise the sea at all.",
+   "v": {
+    "video": "stock/seaice-aerial.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "voice_fx": {
+    "at": "@all",
+    "fx": "echo"
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "But a number like",
+   "v": {
+    "img": "img/iceberg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "that is hard to picture.",
+   "v": {
+    "img": "img/iceberg.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "So today, we're going to do something different.",
+   "v": {
+    "video": "stock/dark-wave.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "We're going to turn a dial, and raise the sea level, metre by metre.",
+   "v": {
+    "video": "motion/dial0.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Using real elevation data, we'll watch the water climb,",
+   "v": {
+    "video": "motion/map-world.mp4",
+    "start": 0.3,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "and see which coastlines, which cities, and which countries disappear.",
+   "v": {
+    "video": "motion/map-world.mp4",
+    "start": 3.5,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.6
+    }
+   ],
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "And at the end,",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "we'll answer the question that really matters.",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Could this actually happen?",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "music_fx": "muffle",
+   "grade": "ice"
+  },
+  {
+   "text": "Before we turn the dial, we need to know where the water would come from.",
+   "v": {
+    "video": "motion/dial0.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.6,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.2,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.8,
+     "gain": 0.6
+    },
+    {
+     "name": "impact",
+     "at": 2.6,
+     "gain": 0.6
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "And there's a twist that",
+   "v": {
+    "video": "stock/ice-chunks.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "surprises a lot of people.",
+   "v": {
+    "video": "stock/ice-chunks.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "The ice at the North Pole doesn't count.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE NORTH POLE",
+      "white"
+     ],
+     [
+      "DOESN'T COUNT",
+      [
+       95,
+       200,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@doesn't"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@doesn't"
+    }
+   ],
+   "in": "wave",
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "The Arctic is mostly frozen ocean.",
+   "v": {
+    "video": "stock/floes-aerial.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "That ice is already floating.",
+   "v": {
+    "video": "stock/floes-aerial.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Think of an ice cube",
+   "v": {
+    "img": "img/ice-glass.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "in a glass of water.",
+   "v": {
+    "img": "img/ice-glass.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "sfx": [
+    {
+     "name": "glass",
+     "at": "@glass",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "When it melts, the water level doesn't change,",
+   "v": {
+    "video": "motion/icecube.mp4",
+    "start": 1.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "because floating ice already pushes aside its own weight in water.",
+   "v": {
+    "video": "motion/icecube.mp4",
+    "start": 4.8,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "So if all the sea",
+   "v": {
+    "video": "stock/sea-ice-shore.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "ice in the Arctic disappeared tomorrow,",
+   "v": {
+    "video": "stock/sea-ice-shore.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "it would change the climate.",
+   "v": {
+    "video": "stock/sea-ice-shore.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "But it would barely change the sea level.",
+   "v": {
+    "img": "img/sea-ice.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "What matters is ice sitting on land.",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "voice_fx": {
+    "at": "@land",
+    "fx": "echo"
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "All the mountain glaciers on Earth,",
+   "v": {
+    "img": "img/alps-glacier.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "from the Alps to the Himalayas,",
+   "v": {
+    "img": "img/alps-glacier.jpg",
+    "focus": [
+     0.62,
+     0.6
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.6
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "would add less than half a metre.",
+   "v": {
+    "video": "motion/budget.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Greenland is a much bigger story.",
+   "v": {
+    "video": "stock/glacier-lagoon.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Its ice sheet is up to three kilometres thick, and it holds enough water to raise the sea by about seven metres.",
+   "v": {
+    "video": "motion/budget.mp4",
+    "start": 2.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "It's so heavy that it has",
+   "v": {
+    "img": "img/greenland-sheet.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "pushed the middle of the island down,",
+   "v": {
+    "img": "img/greenland-sheet.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "until parts of the rock",
+   "v": {
+    "video": "stock/glacier-cracks.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "underneath sit below sea level.",
+   "v": {
+    "video": "stock/glacier-cracks.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "And then there's Antarctica.",
+   "v": {
+    "img": "img/antarctica-plateau.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@antarctica",
+     "gain": 0.4
+    }
+   ],
+   "in": "dip",
+   "grade": "ice"
+  },
+  {
+   "text": "Antarctica holds about ninety percent",
+   "v": {
+    "img": "img/earth-ice.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.6
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "~90%",
+       [
+        95,
+        200,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@ninety"
+     ],
+     "size": 110,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "of all the ice on Earth.",
+   "v": {
+    "img": "img/earth-ice.jpg",
+    "focus": [
+     0.62,
+     0.6
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.6
+    ],
+    "to_zoom": 2.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "OF ALL THE ICE ON EARTH",
+       "white"
+      ]
+     ],
+     "times": [
+      "@ice"
+     ],
+     "size": 110,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "On average, its ice is",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "more than two kilometres thick,",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.62,
+     0.4
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.4
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "and in some places",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "it's nearly five kilometres deep.",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.26,
+     0.4
+    ],
+    "zoom": 2.25,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.4
+    ],
+    "to_zoom": 2.5
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "If you could pick up all of that",
+   "v": {
+    "img": "img/antarctica-plateau.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "ice and spread it over the United States,",
+   "v": {
+    "img": "img/antarctica-plateau.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "it would bury the whole country under almost three kilometres of ice.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "~3 KM",
+      "white"
+     ],
+     [
+      "OF ICE",
+      [
+       95,
+       200,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@ice"
+    ],
+    "size": 200
+   },
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.1
+    }
+   ],
+   "in": "wave",
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "If it all melted, it would raise the sea by nearly sixty metres on its own.",
+   "v": {
+    "video": "motion/budget.mp4",
+    "start": 4.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "So that's our recipe. Half a metre from glaciers, seven from Greenland, sixty from Antarctica.",
+   "v": {
+    "video": "motion/budget.mp4",
+    "start": 7.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "Let's start turning the dial.",
+   "v": {
+    "video": "stock/dark-wave.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Dial position one. The first metres.",
+   "v": {
+    "video": "motion/dial1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.6,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.2,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.8,
+     "gain": 0.6
+    },
+    {
+     "name": "impact",
+     "at": 2.6,
+     "gain": 0.6
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "The sea is already rising.",
+   "v": {
+    "video": "stock/surf.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Since satellites started measuring",
+   "v": {
+    "img": "img/satellite-ocean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/nasa93",
+     "at": "@satellites"
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "it in nineteen ninety three,",
+   "v": {
+    "img": "img/satellite-ocean.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "the global ocean has risen by about nine centimetres.",
+   "v": {
+    "video": "motion/riseline.mp4",
+    "start": 0.3,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "That sounds tiny. But the speed has doubled, from about two millimetres a year to about four and a half.",
+   "v": {
+    "video": "motion/riseline.mp4",
+    "start": 3.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "Part of that comes from melting ice.",
+   "v": {
+    "video": "stock/drips.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "The rest comes from",
+   "v": {
+    "img": "img/warm-ocean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "warm",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the ocean itself getting warmer,",
+   "v": {
+    "img": "img/warm-ocean.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "because warm water takes up more space.",
+   "v": {
+    "img": "img/warm-ocean.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "And the first metre is",
+   "v": {
+    "img": "img/venice-flood.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "where it starts to hurt.",
+   "v": {
+    "img": "img/venice-flood.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Venice already floods so",
+   "v": {
+    "img": "img/venice-flood.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "often that it built giant",
+   "v": {
+    "img": "img/venice-flood.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "gates across its lagoon",
+   "v": {
+    "img": "img/venice-flood.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "to hold back the sea.",
+   "v": {
+    "img": "img/venice-flood.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "And every extra centimetre helps",
+   "v": {
+    "video": "stock/crash.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "storm surges reach further inland.",
+   "v": {
+    "video": "stock/crash.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "at": "@storm",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "About one in every ten people on Earth",
+   "v": {
+    "img": "img/world-coast-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "1 IN 10 PEOPLE",
+       [
+        95,
+        200,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@one"
+     ],
+     "size": 96,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "lives less than ten metres above the sea.",
+   "v": {
+    "img": "img/world-coast-night.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "LIVES < 10 M ABOVE THE SEA",
+       "white"
+      ]
+     ],
+     "times": [
+      "@lives"
+     ],
+     "size": 96,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Now let's turn the dial to seven metres. That's what Greenland alone could add.",
+   "v": {
+    "video": "motion/dial1.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Seven metres is about the",
+   "v": {
+    "img": "img/two-storey.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "height of a two storey house.",
+   "v": {
+    "img": "img/two-storey.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Look at the Netherlands.",
+   "v": {
+    "video": "motion/map-nl7.mp4",
+    "start": 0.0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Without its dykes and pumps, much of the country would be underwater.",
+   "v": {
+    "video": "motion/map-nl7.mp4",
+    "start": 1.8,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "In Florida, the water creeps into Miami and across the southern tip of the state.",
+   "v": {
+    "video": "motion/map-fl7.mp4",
+    "start": 0.6,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "And in Bangladesh, the sea pushes deep into the delta,",
+   "v": {
+    "video": "motion/map-bd7.mp4",
+    "start": 0.6,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "where tens of millions",
+   "v": {
+    "img": "img/bangladesh-delta.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "of people live and farm.",
+   "v": {
+    "img": "img/bangladesh-delta.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "On our map, Shanghai, Ho Chi Minh City, Alexandria and Basra all have water in their streets.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SHANGHAI",
+      "white"
+     ],
+     [
+      "HO CHI MINH CITY",
+      "white"
+     ],
+     [
+      "ALEXANDRIA",
+      "white"
+     ],
+     [
+      "BASRA",
+      [
+       95,
+       200,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     "@shanghai",
+     "@ho",
+     "@alexandria",
+     "@basra"
+    ],
+    "size": 110
+   },
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "pop",
+     "at": "@shanghai"
+    },
+    {
+     "name": "pop",
+     "at": "@ho"
+    },
+    {
+     "name": "pop",
+     "at": "@alexandria"
+    },
+    {
+     "name": "pop",
+     "at": "@basra"
+    }
+   ],
+   "in": "wave",
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "Seven metres would already redraw",
+   "v": {
+    "video": "stock/coast.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "the coastlines of the world.",
+   "v": {
+    "video": "stock/coast.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "And we haven't even touched Antarctica yet.",
+   "v": {
+    "img": "img/antarctica-plateau.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "music_fx": "muffle",
+   "voice_fx": {
+    "at": "@yet",
+    "fx": "echo"
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Dial position two. Seventy metres.",
+   "v": {
+    "video": "motion/dial2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.6,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.2,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.8,
+     "gain": 0.6
+    },
+    {
+     "name": "impact",
+     "at": 2.6,
+     "gain": 0.6
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "This is the world with every glacier and ice sheet gone.",
+   "v": {
+    "video": "motion/map-world.mp4",
+    "start": 0.3,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Let's start in Europe.",
+   "v": {
+    "video": "motion/map-europe.mp4",
+    "start": 0.0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "London is gone, and so are Amsterdam and Copenhagen.",
+   "v": {
+    "video": "motion/map-europe.mp4",
+    "start": 2.4,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "The Netherlands and Denmark almost completely disappear.",
+   "v": {
+    "img": "img/mapend-europe.jpg",
+    "focus": [
+     0.42,
+     0.35
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.42,
+     0.35
+    ],
+    "to_zoom": 1.7,
+    "grade": false
+   },
+   "in": "zoom",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The water spreads across the plains of northern Germany, all the way to Berlin.",
+   "v": {
+    "img": "img/mapend-europe.jpg",
+    "focus": [
+     0.5,
+     0.38
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.4
+    ],
+    "to_zoom": 1.9,
+    "grade": false
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Venice disappears completely.",
+   "v": {
+    "img": "img/venice-under.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "But look at Paris. It sits just high enough to stay above the water.",
+   "v": {
+    "img": "img/mapend-europe.jpg",
+    "focus": [
+     0.36,
+     0.52
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.36,
+     0.52
+    ],
+    "to_zoom": 2.1,
+    "grade": false
+   },
+   "in": "zoom",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Now the United States.",
+   "v": {
+    "video": "motion/map-usa.mp4",
+    "start": 0.0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Florida simply vanishes. The whole peninsula becomes open sea.",
+   "v": {
+    "video": "motion/map-usa.mp4",
+    "start": 3.0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Along the east coast, New York,",
+   "v": {
+    "img": "img/nyc-flood.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "and much of Washington, slip under the waves.",
+   "v": {
+    "img": "img/nyc-flood.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "New Orleans and Houston are gone, and the Gulf of Mexico pushes far inland.",
+   "v": {
+    "img": "img/mapend-usa.jpg",
+    "focus": [
+     0.4,
+     0.7
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.3,
+     0.7
+    ],
+    "to_zoom": 1.7,
+    "grade": false
+   },
+   "in": "zoom",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In Asia, the change is even bigger.",
+   "v": {
+    "video": "motion/map-asia.mp4",
+    "start": 0.0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Shanghai disappears. So do Bangkok, Dhaka and Kolkata.",
+   "v": {
+    "video": "motion/map-asia.mp4",
+    "start": 3.0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Even Beijing, more than a hundred kilometres from the coast, ends up below the water line.",
+   "v": {
+    "img": "img/mapend-asia.jpg",
+    "focus": [
+     0.65,
+     0.15
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.65,
+     0.15
+    ],
+    "to_zoom": 2.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Tokyo, Karachi and Lagos lose",
+   "v": {
+    "img": "img/shanghai-flood.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "most of their land as well.",
+   "v": {
+    "img": "img/shanghai-flood.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "In the Middle East, the sea floods the Nile delta, swallowing Alexandria and reaching Cairo.",
+   "v": {
+    "video": "motion/map-mideast.mp4",
+    "start": 0.6,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "And the Persian Gulf runs up the valley of the Tigris and Euphrates, past Baghdad.",
+   "v": {
+    "img": "img/mapend-mideast.jpg",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.75,
+     0.5
+    ],
+    "to_zoom": 1.7,
+    "grade": false
+   },
+   "in": "zoom",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Further north, the Black Sea grows, and joins up with the Caspian Sea.",
+   "v": {
+    "img": "img/mapend-world.jpg",
+    "focus": [
+     0.6,
+     0.3
+    ],
+    "zoom": 2.6,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.3
+    ],
+    "to_zoom": 2.9,
+    "grade": false
+   },
+   "in": "zoom",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "In South America, the Amazon becomes a giant arm of the Atlantic, reaching deep into the rainforest.",
+   "v": {
+    "video": "motion/map-samerica.mp4",
+    "start": 0.6,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "And Buenos Aires, at the mouth of the River Plate, is underwater too.",
+   "v": {
+    "img": "img/mapend-samerica.jpg",
+    "focus": [
+     0.5,
+     0.72
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.72
+    ],
+    "to_zoom": 1.6,
+    "grade": false
+   },
+   "in": "zoom",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Our map doesn't include dykes, or the slow rise of land once the ice is gone. But the big picture is clear.",
+   "v": {
+    "img": "img/mapend-world.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.15,
+    "grade": false
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Studies estimate that around a third of humanity",
+   "v": {
+    "img": "img/world-coast-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "~1 IN 3 PEOPLE",
+       [
+        95,
+        200,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@third"
+     ],
+     "size": 96,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "lives less than a",
+   "v": {
+    "img": "img/world-coast-night.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "LIVES < 100 M ABOVE THE SEA",
+       "white"
+      ]
+     ],
+     "times": [
+      "@lives"
+     ],
+     "size": 96,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "hundred metres above the sea.",
+   "v": {
+    "img": "img/world-coast-night.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 2.15,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.4
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Many of the world's greatest cities",
+   "v": {
+    "video": "stock/skyline.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "were built right on the water's edge.",
+   "v": {
+    "video": "stock/skyline.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Ports, farms, factories,",
+   "v": {
+    "img": "img/port-cranes.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "and the fertile river deltas",
+   "v": {
+    "img": "img/port-cranes.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "that feed billions of people.",
+   "v": {
+    "img": "img/port-cranes.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "They're almost all in the low ground.",
+   "v": {
+    "img": "img/delta-river.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Dial position three. A planet without ice.",
+   "v": {
+    "video": "motion/dial3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.6,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.2,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.8,
+     "gain": 0.6
+    },
+    {
+     "name": "impact",
+     "at": 2.6,
+     "gain": 0.6
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "The coastlines are only half the story.",
+   "v": {
+    "video": "stock/icebergs-calm.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Take away the ice from Antarctica,",
+   "v": {
+    "img": "img/antarctica-nolce.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "and you'd find a very different continent underneath.",
+   "v": {
+    "img": "img/antarctica-nolce.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "The ice is so heavy that",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "it has pushed the land down.",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.38,
+     0.6
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.6
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Under one glacier in East Antarctica,",
+   "v": {
+    "img": "img/denman.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/denman",
+     "at": "@glacier"
+    }
+   ],
+   "captions": false,
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "the rock sits about three and",
+   "v": {
+    "img": "img/denman.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "a half kilometres below sea level.",
+   "v": {
+    "img": "img/denman.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.25
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "It's the deepest point",
+   "v": {
+    "img": "img/denman.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "on land anywhere on Earth.",
+   "v": {
+    "img": "img/denman.jpg",
+    "focus": [
+     0.38,
+     0.7
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.7
+    ],
+    "to_zoom": 2.25
+   },
+   "voice_fx": {
+    "at": "@earth",
+    "fx": "echo"
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Much of West Antarctica",
+   "v": {
+    "img": "img/thwaites.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "is actually below sea level.",
+   "v": {
+    "img": "img/thwaites.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Without the ice,",
+   "v": {
+    "img": "img/antarctica-nolce.jpg",
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.45
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "it would become a scattering",
+   "v": {
+    "img": "img/antarctica-nolce.jpg",
+    "focus": [
+     0.48,
+     0.45
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.48,
+     0.45
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "of islands and open sea.",
+   "v": {
+    "img": "img/antarctica-nolce.jpg",
+    "focus": [
+     0.36,
+     0.45
+    ],
+    "zoom": 2.35,
+    "drift": 0,
+    "to": [
+     0.36,
+     0.45
+    ],
+    "to_zoom": 2.6
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Over thousands of years,",
+   "v": {
+    "video": "stock/alpenglow.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "the land would slowly rise back up,",
+   "v": {
+    "video": "stock/alpenglow.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "just like Scandinavia is still rising today,",
+   "v": {
+    "img": "img/fjord-norway.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "more than ten thousand",
+   "v": {
+    "img": "img/fjord-norway.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "years after its ice melted.",
+   "v": {
+    "img": "img/fjord-norway.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Greenland would look strange too.",
+   "v": {
+    "video": "stock/glacier-lake.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "grade": "ice",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "A ring of mountains around a huge low basin,",
+   "v": {
+    "video": "stock/glacier-lake.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "grade": "ice",
+   "in": "cut"
+  },
+  {
+   "text": "parts of it below sea level.",
+   "v": {
+    "video": "stock/glacier-lake.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "grade": "ice",
+   "in": "cut"
+  },
+  {
+   "text": "The climate would change too.",
+   "v": {
+    "video": "stock/lighthouse-storm.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Fresh snow can reflect up to ninety percent of the sunlight that hits it.",
+   "v": {
+    "video": "motion/albedo.mp4",
+    "start": 0.8,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Dark ocean reflects only about six percent.",
+   "v": {
+    "video": "motion/albedo.mp4",
+    "start": 3.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "So the less ice there is,",
+   "v": {
+    "img": "img/dark-ocean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "the more heat the planet absorbs.",
+   "v": {
+    "img": "img/dark-ocean.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "And the faster the",
+   "v": {
+    "video": "stock/drips.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "rest of the ice melts.",
+   "v": {
+    "video": "stock/drips.mp4",
+    "start": 7.0,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "In summer, ships could sail straight",
+   "v": {
+    "img": "img/arctic-ship.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "across the top of the world,",
+   "v": {
+    "img": "img/arctic-ship.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "through an open Arctic Ocean.",
+   "v": {
+    "img": "img/arctic-ship.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "And all that fresh water",
+   "v": {
+    "video": "stock/dark-wave.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "pouring into the North Atlantic",
+   "v": {
+    "video": "stock/dark-wave.mp4",
+    "start": 5.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "could weaken the ocean currents",
+   "v": {
+    "video": "stock/dark-wave.mp4",
+    "start": 5.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "that carry warm water north,",
+   "v": {
+    "video": "stock/dark-wave.mp4",
+    "start": 8.0,
+    "zoom": 1.42,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "and keep western Europe mild.",
+   "v": {
+    "video": "stock/ams-aerial.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "And then there's drinking water.",
+   "v": {
+    "video": "stock/stream.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "grade": "ice",
+   "in": "cut"
+  },
+  {
+   "text": "Almost two billion people",
+   "v": {
+    "img": "img/himalaya.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "~2 BILLION PEOPLE",
+       [
+        95,
+        200,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@two"
+     ],
+     "size": 110,
+     "dy": 320,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "depend on water from mountains,",
+   "v": {
+    "img": "img/himalaya.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "where snow and glaciers store water in",
+   "v": {
+    "img": "img/mountain-river.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "winter and release it slowly in summer.",
+   "v": {
+    "img": "img/mountain-river.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Without that ice,",
+   "v": {
+    "img": "img/dry-river.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "none",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "many rivers would flood in spring",
+   "v": {
+    "img": "img/dry-river.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "and run low in the dry season.",
+   "v": {
+    "img": "img/dry-river.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Has Earth ever looked like this before? Yes.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "About fifty million years ago,",
+   "v": {
+    "img": "img/eocene-antarctica.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "ANTARCTICA · ~50 MILLION YEARS AGO",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "grade": "warm",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "there were palm trees growing",
+   "v": {
+    "img": "img/eocene-antarctica.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "on the coast of Antarctica.",
+   "v": {
+    "img": "img/eocene-antarctica.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.25
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "The big ice sheets only started to",
+   "v": {
+    "img": "img/glacier-front.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "ice",
+   "in": "cut"
+  },
+  {
+   "text": "form around thirty four million years ago.",
+   "v": {
+    "img": "img/glacier-front.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "ice",
+   "in": "cut"
+  },
+  {
+   "text": "Our ice is not permanent.",
+   "v": {
+    "video": "stock/bergs2.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "It's just the world",
+   "v": {
+    "video": "stock/bergs2.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "we happen to live in.",
+   "v": {
+    "video": "stock/bergs2.mp4",
+    "start": 7.0,
+    "zoom": 1.42,
+    "drift": 0.06
+   },
+   "voice_fx": {
+    "at": "@live",
+    "fx": "echo"
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Dial position four. Could it actually happen?",
+   "v": {
+    "video": "motion/dial4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.6,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.2,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.8,
+     "gain": 0.6
+    },
+    {
+     "name": "impact",
+     "at": 2.6,
+     "gain": 0.6
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Here's the good news. Not tomorrow,",
+   "v": {
+    "img": "img/sunrise-sea.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "and not in our lifetime.",
+   "v": {
+    "img": "img/sunrise-sea.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/notlife",
+     "at": "@not-0.1"
+    }
+   ],
+   "captions": false,
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Ice sheets that are",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "kilometres thick can't melt overnight.",
+   "v": {
+    "img": "img/ice-cliff-thick.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Even with extreme warming,",
+   "v": {
+    "video": "stock/glacier-aerial.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "scientists think melting all the ice",
+   "v": {
+    "video": "stock/glacier-aerial.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "on Earth would take thousands of years.",
+   "v": {
+    "video": "stock/glacier-aerial.mp4",
+    "start": 10.0,
+    "zoom": 1.42,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Some estimate more than five thousand.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "5,000+",
+      "white"
+     ],
+     [
+      "YEARS",
+      [
+       95,
+       200,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@thousand"
+    ],
+    "size": 200
+   },
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.1
+    }
+   ],
+   "in": "wave",
+   "captions": false,
+   "grade": "ice"
+  },
+  {
+   "text": "But the dial can turn in both directions.",
+   "v": {
+    "video": "motion/history.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "About twenty thousand years ago,",
+   "v": {
+    "img": "img/ice-age.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "at the peak of the last ice age,",
+   "v": {
+    "img": "img/ice-age.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "the sea was around one hundred and twenty metres lower than today.",
+   "v": {
+    "video": "motion/history.mp4",
+    "start": 1.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "You could walk from Britain",
+   "v": {
+    "img": "img/land-bridge.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "to the rest of Europe,",
+   "v": {
+    "img": "img/land-bridge.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "and from Asia to Alaska.",
+   "v": {
+    "img": "img/land-bridge.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Then the ice melted, and the sea came up. More than a hundred metres, in a few thousand years.",
+   "v": {
+    "video": "motion/history.mp4",
+    "start": 2.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "So the ocean has moved like this before.",
+   "v": {
+    "video": "stock/surf.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "The difference is that today,",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "hundreds of millions of us",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "live right on the coast.",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "The latest climate reports project that by the year twenty one hundred,",
+   "v": {
+    "video": "motion/history.mp4",
+    "start": 4.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "the sea will rise somewhere between",
+   "v": {
+    "img": "img/tide-gauge.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.6
+   },
+   "captions": false,
+   "grade": "ice",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "about thirty centimetres and one metre,",
+   "v": {
+    "img": "img/tide-gauge.jpg",
+    "focus": [
+     0.62,
+     0.55
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.55
+    ],
+    "to_zoom": 2.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ipcc",
+     "at": "@thirty-0.2"
+    }
+   ],
+   "captions": false,
+   "grade": "ice",
+   "in": "cut"
+  },
+  {
+   "text": "depending on how much",
+   "v": {
+    "img": "img/tide-gauge.jpg",
+    "focus": [
+     0.38,
+     0.55
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.55
+    ],
+    "to_zoom": 2.05
+   },
+   "captions": false,
+   "grade": "ice",
+   "in": "cut"
+  },
+  {
+   "text": "we keep warming the planet.",
+   "v": {
+    "img": "img/tide-gauge.jpg",
+    "focus": [
+     0.26,
+     0.55
+    ],
+    "zoom": 2.25,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.55
+    ],
+    "to_zoom": 2.5
+   },
+   "captions": false,
+   "grade": "ice",
+   "in": "cut"
+  },
+  {
+   "text": "And scientists worry about tipping points.",
+   "v": {
+    "img": "img/thwaites.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "In West Antarctica,",
+   "v": {
+    "img": "img/thwaites.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "many glaciers sit on rock that",
+   "v": {
+    "img": "img/thwaites.jpg",
+    "focus": [
+     0.72,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.72,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "slopes downwards as you go inland.",
+   "v": {
+    "img": "img/thwaites.jpg",
+    "focus": [
+     0.8,
+     0.5
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.8,
+     0.5
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Once they start to retreat,",
+   "v": {
+    "img": "img/under-shelf.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "warm ocean water can",
+   "v": {
+    "img": "img/under-shelf.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "keep eating away underneath them,",
+   "v": {
+    "img": "img/under-shelf.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "and that could be very hard to stop.",
+   "v": {
+    "video": "stock/bergs.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "And it won't stop in twenty one hundred.",
+   "v": {
+    "img": "img/calving.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "Ice sheets respond slowly.",
+   "v": {
+    "img": "img/calving.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@slowly",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "What we do this century will keep raising the sea for hundreds of years.",
+   "v": {
+    "video": "motion/history.mp4",
+    "start": 8.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "So, should we be scared of seventy metres?",
+   "v": {
+    "video": "motion/host.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "grade": "warm",
+   "in": "wave",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.6,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.2,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.8,
+     "gain": 0.6
+    },
+    {
+     "name": "impact",
+     "at": 2.6,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Honestly, after making this video,",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "no. Not of seventy metres.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "That world is thousands of years away, if it ever comes at all.",
+   "v": {
+    "img": "img/mapend-world.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "What surprised me most was",
+   "v": {
+    "img": "img/venice-flood.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.5
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "how much the first metre matters.",
+   "v": {
+    "img": "img/venice-flood.jpg",
+    "focus": [
+     0.62,
+     0.55
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.55
+    ],
+    "to_zoom": 1.95
+   },
+   "grade": "warm",
+   "in": "cut"
+  },
+  {
+   "text": "Nine centimetres in thirty years doesn't sound like much.",
+   "v": {
+    "video": "motion/riseline.mp4",
+    "start": 6.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "wave",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh2",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "But it means more flooding on high tides,",
+   "v": {
+    "img": "img/flood-farmland.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "HIGH TIDES.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@flooding"
+     ],
+     "size": 90,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "more storm surges, more salt water in farmland.",
+   "v": {
+    "img": "img/flood-farmland.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "STORM SURGES.",
+       "white"
+      ],
+      [
+       "SALT IN FARMLAND.",
+       [
+        95,
+        200,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@storm",
+      "@salt"
+     ],
+     "size": 90,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "And the thing I didn't",
+   "v": {
+    "video": "stock/seaice-aerial.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "expect at all: the ice",
+   "v": {
+    "video": "stock/seaice-aerial.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "that worries scientists most isn't",
+   "v": {
+    "video": "stock/seaice-aerial.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "the ice at the North Pole.",
+   "v": {
+    "video": "stock/seaice-aerial.mp4",
+    "start": 10.0,
+    "zoom": 1.42,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "It's the ice sitting on land,",
+   "v": {
+    "img": "img/greenland-sheet.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "ice"
+  },
+  {
+   "text": "in Greenland and Antarctica.",
+   "v": {
+    "img": "img/greenland-sheet.jpg",
+    "focus": [
+     0.38,
+     0.45
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.45
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "So here's what I did after making this.",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "I looked up how high my",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.33,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.33,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "own city is above the sea.",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 2.05,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 2.3
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "I'd love you to do the same.",
+   "v": {
+    "img": "img/coastal-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "ice"
+  },
+  {
+   "text": "Tell me in the comments where you live, and how many metres above sea level you are.",
+   "v": {
+    "img": "img/mapend-world.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.5,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Let's see who would still",
+   "v": {
+    "img": "img/skyscraper-water.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": 0.2
+    }
+   ],
+   "grade": "ice",
+   "in": "zoom"
+  },
+  {
+   "text": "be dry at seventy metres.",
+   "v": {
+    "img": "img/skyscraper-water.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "captions": false,
+   "grade": "ice",
+   "in": "cut"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/earth-ice.jpg",
+   "prompt": "Cinematic space art, photorealistic, NASA satellite image style, horizontal 16:9 composition. No text, labels or watermarks. Scene: planet Earth seen from space with the bright white Antarctic ice sheet and southern ocean, sunlight.",
+   "seed": 30000
+  },
+  {
+   "out": "img/greenland-sheet.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: aerial view over the vast white Greenland ice sheet stretching to the horizon, crevasses and meltwater streams.",
+   "seed": 30001
+  },
+  {
+   "out": "img/antarctica-plateau.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: the endless flat white Antarctic plateau under a deep blue sky, wind-carved snow ridges, low sun.",
+   "seed": 30002
+  },
+  {
+   "out": "img/glacier-front.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a massive tidewater glacier front, a tall cliff of blue and white ice meeting dark sea, small icebergs.",
+   "seed": 30003
+  },
+  {
+   "out": "img/calving.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a huge chunk of ice calving off a glacier face and crashing into the sea with a big splash.",
+   "seed": 30004
+  },
+  {
+   "out": "img/iceberg.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a huge tabular iceberg floating in a calm dark polar sea, mist, soft light.",
+   "seed": 30005
+  },
+  {
+   "out": "img/ice-cave.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: inside a glacier ice cave, translucent deep blue ice walls and ceiling, light glowing through.",
+   "seed": 30006
+  },
+  {
+   "out": "img/skyscraper-water.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: a modern twenty storey office building standing in open sea, calm water up to its top floors, overcast sky, eerie.",
+   "seed": 30007
+  },
+  {
+   "out": "img/tide-gauge.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a tall weathered tide gauge measuring post with painted depth stripes standing in the sea next to a harbour wall.",
+   "seed": 30008
+  },
+  {
+   "out": "img/sea-ice.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: aerial view of broken Arctic sea ice floes floating on dark ocean water, white and blue patterns.",
+   "seed": 30009
+  },
+  {
+   "out": "img/ice-glass.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: macro photograph of a single ice cube floating in a clear glass of water on a dark table, side view, water line visible.",
+   "seed": 30010
+  },
+  {
+   "out": "img/polar-bear.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a polar bear standing on a small floating piece of sea ice in the Arctic ocean.",
+   "seed": 30011
+  },
+  {
+   "out": "img/alps-glacier.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a mountain glacier in the European Alps flowing between rocky peaks, summer, crevasses.",
+   "seed": 30012
+  },
+  {
+   "out": "img/himalaya.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: snowy Himalayan peaks and a long debris-covered glacier valley, thin air, bright sun.",
+   "seed": 30013
+  },
+  {
+   "out": "img/ice-cliff-thick.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a towering vertical wall of layered ancient ice in Antarctica, dwarfing the landscape, blue stripes of compressed snow.",
+   "seed": 30014
+  },
+  {
+   "out": "img/satellite-ocean.jpg",
+   "prompt": "Cinematic space art, photorealistic, NASA satellite image style, horizontal 16:9 composition. No text, labels or watermarks. Scene: an ocean altimetry satellite with solar panels orbiting above the blue ocean of Earth.",
+   "seed": 30015
+  },
+  {
+   "out": "img/warm-ocean.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: aerial view of turquoise warm ocean water with sun glitter, heat haze, tropical.",
+   "seed": 30016
+  },
+  {
+   "out": "img/venice-flood.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: St Mark's Square in Venice flooded with sea water at high tide, reflections of the basilica in the water, no people.",
+   "seed": 30017
+  },
+  {
+   "out": "img/venice-gates.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: large yellow steel flood barrier gates raised above the water at the entrance of the Venice lagoon.",
+   "seed": 30018
+  },
+  {
+   "out": "img/storm-surge.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: huge storm waves crashing over a concrete sea wall onto a coastal road, dark stormy sky.",
+   "seed": 30019
+  },
+  {
+   "out": "img/dutch-dyke.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a long grassy dyke holding back the sea in the Netherlands, low green polder fields and a windmill on the other side lower than the water.",
+   "seed": 30020
+  },
+  {
+   "out": "img/miami-flood.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a flooded street in Miami Beach with palm trees and art deco buildings, sea water covering the road, no people.",
+   "seed": 30021
+  },
+  {
+   "out": "img/bangladesh-delta.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: aerial view of a vast river delta in Bangladesh, green rice fields cut by wide brown channels, small wooden boats, villages.",
+   "seed": 30022
+  },
+  {
+   "out": "img/two-storey.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: a two storey house with water up to its roof, calm flood water, overcast.",
+   "seed": 30023
+  },
+  {
+   "out": "img/london-flood.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: the Houses of Parliament and Elizabeth Tower in London standing in open sea, water up to the clock face, misty, eerie.",
+   "seed": 30024
+  },
+  {
+   "out": "img/amsterdam-flood.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: Amsterdam canal houses with sea water up to their upper windows, boats floating among gables.",
+   "seed": 30025
+  },
+  {
+   "out": "img/nyc-flood.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: the New York skyline rising out of the sea, lower buildings submerged, water filling the streets of Manhattan, dusk.",
+   "seed": 30026
+  },
+  {
+   "out": "img/shanghai-flood.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: the Shanghai skyline with tall towers standing in open sea, lower city completely submerged, haze.",
+   "seed": 30027
+  },
+  {
+   "out": "img/venice-under.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: the bell tower of St Mark's in Venice poking out of open sea, the rest of the city underwater, calm water.",
+   "seed": 30028
+  },
+  {
+   "out": "img/delta-river.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: aerial view of a huge river delta meeting the sea, fertile green fields and winding channels, golden hour.",
+   "seed": 30029
+  },
+  {
+   "out": "img/port-cranes.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a huge container port with cranes and stacked containers right at the edge of the sea, sunset.",
+   "seed": 30030
+  },
+  {
+   "out": "img/antarctica-nolce.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: Antarctica without its ice: a rugged brown and grey rocky continent and scattered islands in a dark sea, deep fjords, seen from high altitude.",
+   "seed": 30031
+  },
+  {
+   "out": "img/denman.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a vast Antarctic glacier flowing through a deep valley towards the sea, aerial view, scale enormous.",
+   "seed": 30032
+  },
+  {
+   "out": "img/fjord-norway.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a deep Norwegian fjord with steep green walls, still water, small village on the shore.",
+   "seed": 30033
+  },
+  {
+   "out": "img/snowfield-sun.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a dazzling bright snowfield reflecting intense sunlight, blinding white, blue sky.",
+   "seed": 30034
+  },
+  {
+   "out": "img/dark-ocean.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: aerial view of dark open ocean water, deep navy, small waves, no ice.",
+   "seed": 30035
+  },
+  {
+   "out": "img/arctic-ship.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a large cargo ship sailing through open Arctic ocean with a few scattered ice floes, grey sky.",
+   "seed": 30036
+  },
+  {
+   "out": "img/mountain-river.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a glacier meltwater river rushing down a mountain valley, milky turquoise water, rocks.",
+   "seed": 30037
+  },
+  {
+   "out": "img/dry-river.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a cracked dry riverbed in a mountain valley during drought, low trickle of water.",
+   "seed": 30038
+  },
+  {
+   "out": "img/eocene-antarctica.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: a warm forested coast with palm trees and ferns under a hazy sky, ancient Antarctica fifty million years ago, prehistoric.",
+   "seed": 30039
+  },
+  {
+   "out": "img/ice-age.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: an ice age landscape twenty thousand years ago, a vast tundra steppe with woolly mammoths and a huge ice sheet wall in the distance.",
+   "seed": 30040
+  },
+  {
+   "out": "img/land-bridge.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: an ice age land bridge of grassy tundra connecting two coasts where today there is sea, low sun, ice sheets on the horizon.",
+   "seed": 30041
+  },
+  {
+   "out": "img/thwaites.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: the fractured front of a giant West Antarctic glacier meeting the ocean, huge cracks, aerial view.",
+   "seed": 30042
+  },
+  {
+   "out": "img/under-shelf.jpg",
+   "prompt": "Cinematic photorealistic illustration, dramatic but realistic lighting, high detail, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere. No people. Scene: underwater view beneath a floating Antarctic ice shelf, warm blue ocean water melting the ice from below, light rays.",
+   "seed": 30043
+  },
+  {
+   "out": "img/coastal-city.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: a big modern coastal city built right at the water's edge, beaches and skyscrapers, sunny day, aerial view.",
+   "seed": 30044
+  },
+  {
+   "out": "img/sunrise-sea.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: calm sea at sunrise, gentle waves, warm light, horizon.",
+   "seed": 30045
+  },
+  {
+   "out": "img/flood-farmland.jpg",
+   "prompt": "Documentary photograph, realistic natural colours, 35mm lens, high detail, National Geographic style, horizontal 16:9 composition. No text, letters, numbers, logos or watermarks anywhere, all signs blank. No people. Scene: salt water flooding green coastal farmland, puddles of seawater between crops, overcast.",
+   "seed": 30046
+  },
+  {
+   "out": "img/world-coast-night.jpg",
+   "prompt": "Cinematic space art, photorealistic, NASA satellite image style, horizontal 16:9 composition. No text, labels or watermarks. Scene: Earth at night from space showing glowing city lights concentrated along coastlines and rivers.",
+   "seed": 30047
+  }
+ ]
+}

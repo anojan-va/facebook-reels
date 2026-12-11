@@ -11,8 +11,8 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box" | "mono" | "pill", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
-          # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space
+  "look": {"captions": "box" | "mono" | "pill" | "line", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+          # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
     "v": {"img": "img/a.jpg", "focus": [x, y], "zoom": 1.1, "drift": 0.06,           # AI image / photo
@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push" | "warp",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -706,6 +706,30 @@ def caption_pill_layer(words, active, accent=(180, 108, 255)):
     return np.asarray(im)
 
 
+@lru_cache(maxsize=96)
+def caption_line_layer(words, active, frac_q, accent=(95, 200, 255)):
+    """Alternate caption look 'line': sentence-case white words with a soft shadow, the active word in the accent
+    colour, and a thin accent 'water line' under the phrase that fills from left to right as it is spoken."""
+    f = ImageFont.truetype(INTER, 60)
+    sp = f.getlength(" ")
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    im = Image.new("RGBA", (tw + 60, asc + desc + 44), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d, ds = ImageDraw.Draw(im), ImageDraw.Draw(sh)
+    x = 30
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        ds.text((x + 3, 8), w, font=f, fill=(0, 0, 0, 230), stroke_width=7, stroke_fill=(0, 0, 0, 230))
+        d.text((x, 4), w, font=f, fill=(*accent, 255) if k == active else (255, 255, 255, 255))
+        x += wl + sp
+    y = asc + desc + 22
+    d.rectangle([30, y, 30 + tw, y + 5], fill=(255, 255, 255, 70))
+    d.rectangle([30, y, 30 + int(tw * frac_q / 20), y + 5], fill=(*accent, 255))
+    sh = sh.filter(ImageFilter.GaussianBlur(7))
+    return np.asarray(Image.alpha_composite(sh, im))
+
+
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
 
 
@@ -743,7 +767,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1079,6 +1103,16 @@ def main():
                 elif kind == "push":
                     off = int(W * ease_io(p))
                     fr = np.hstack([A[:, off:], B[:, :off]]) if off > 0 else A
+                elif kind == "wave":
+                    # the next shot rises from the bottom behind a wavy water line with a bright foam edge
+                    e_ = ease_io(p)
+                    xs = np.arange(W, dtype=np.float32)
+                    edge_y = H * (1.08 - 1.16 * e_) + 28 * np.sin(xs / 95 + 9 * p) + 14 * np.sin(xs / 37 - 5 * p)
+                    yy = np.arange(H, dtype=np.float32)[:, None]
+                    m = np.clip((yy - edge_y[None, :]) / 6 + 0.5, 0, 1)[..., None]
+                    foam = np.clip(1 - np.abs(yy - edge_y[None, :]) / 7, 0, 1)[..., None]
+                    fr = A.astype(np.float32) * (1 - m) + B.astype(np.float32) * m
+                    fr = np.clip(fr + foam * np.array([200, 235, 255], np.float32) * 0.8, 0, 255).astype(np.uint8)
                 elif kind == "warp":
                     # hyperspace jump: A rushes forward with radial streaks and an RGB split, a violet-white flash,
                     # then B settles back from a zoom
@@ -1133,6 +1167,11 @@ def main():
                         k_in = ease_out((T - s) / 0.10)
                         lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
                         blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "line":
+                        k_in = ease_out((T - s) / 0.12)
+                        fq = int(round(20 * min(1.0, max(0.0, (T - s) / max(e - s, 0.05)))))
+                        blit(fr, caption_line_layer(wds, act, fq, tuple(look.get("accent", (95, 200, 255)))), W / 2,
+                             H * 0.86 - bar_h * 0.3 + 14 * (1 - k_in), alpha=k_in)
                     elif look.get("captions") == "pill":
                         k_in = ease_out((T - s) / 0.12)
                         blit(fr, caption_pill_layer(wds, act, tuple(look.get("accent", (180, 108, 255)))), W / 2,

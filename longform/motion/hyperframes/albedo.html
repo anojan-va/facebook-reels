@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: #050c13; }
+  .pan { position: absolute; top: 120px; width: 860px; height: 820px; border-radius: 26px; overflow: hidden; }
+  #p1 { left: 80px; background: linear-gradient(#6aa9d8, #dff3ff 62%, #ffffff 62%); }
+  #p2 { left: 980px; background: linear-gradient(#6aa9d8, #bfe0f5 62%, #0b2a44 62%); }
+  .sun { position: absolute; left: 60px; top: 40px; width: 110px; height: 110px; border-radius: 50%; background: #fff3c4; box-shadow: 0 0 60px #ffe08a; }
+  .ray { position: absolute; height: 10px; background: #ffd94a; border-radius: 5px; transform-origin: 0 50%; box-shadow: 0 0 12px #ffd94a; }
+  .big { position: absolute; left: 40px; top: 600px; font-family: Anton; font-size: 120px; color: #0b2233; }
+  #p2 .big { color: #ffffff; }
+  .lab { position: absolute; left: 44px; top: 745px; font: 800 28px Mont; letter-spacing: 5px; color: #0b2233; }
+  #p2 .lab { color: #b9dcf0; }
+  #cap { left: 0; width: 1920px; top: 40px; text-align: center; font: 800 30px Mont; letter-spacing: 10px; color: #b9dcf0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1920" data-height="1080">
+  <div id="cap" class="abs">HOW MUCH SUNLIGHT BOUNCES BACK</div>
+  <div class="pan" id="p1"><div class="sun"></div><div class="ray" id="a1"></div><div class="ray" id="b1"></div>
+    <div class="big">UP TO 90%</div><div class="lab">FRESH SNOW</div></div>
+  <div class="pan" id="p2"><div class="sun"></div><div class="ray" id="a2"></div><div class="ray" id="b2"></div>
+    <div class="big">~6%</div><div class="lab">DARK OCEAN</div></div>
+</div>
+<script>
+  // incoming ray from the sun to the surface, reflected ray back up (thick for snow, faint for ocean)
+  const set = (id, x, y, len, ang, op) => Object.assign(document.getElementById(id).style, { left: x + "px", top: y + "px", width: len + "px", transform: `rotate(${ang}deg)`, opacity: op });
+  set("a1", 150, 130, 420, 50, 1); set("b1", 420, 450, 380, -50, 1);
+  set("a2", 150, 130, 420, 50, 1); set("b2", 420, 450, 380, -50, 0.12);
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(".pan", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.2 }, 0)
+    .fromTo(["#a1", "#a2"], { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.in" }, 0.8)
+    .fromTo(["#b1", "#b2"], { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.out" }, 1.4)
+    .fromTo(".big", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.5 }, 2.0)
+    .fromTo(".lab", { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.5 }, 2.3)
+    .fromTo("#cap", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.2)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 9, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>
