@@ -157,7 +157,7 @@ CH3 = [
     ("In Florida, the water creeps into Miami and across the southern tip of the state.", MAP("fl7", 0.6), {"in": "wave"}),
     ("And in Bangladesh, the sea pushes deep into the delta,", MAP("bd7", 0.6), {"in": "wave"}),
     ("where tens of millions of people live and farm.", I("bangladesh-delta", (.5, .5), 1.0, tz=1.3), {}),
-    ("On our map, Shanghai, Ho Chi Minh City, Alexandria and Basra all have water in their streets.", K("SHANGHAI", "HO CHI MINH CITY", "ALEXANDRIA", ("BASRA", "accent"), times=["@shanghai", "@ho", "@alexandria", "@basra"], size=110),
+    ("On our map, Shanghai, Ho Chi Minh City, Alexandria and Basra all have water in their streets.", K("SHANGHAI", "HO CHI MINH CITY", "ALEXANDRIA", ("BASRA", "accent"), times=[0.0, "@ho", "@alexandria", "@basra"], size=110),
      {"sfx": [{"name": "pop", "at": "@shanghai"}, {"name": "pop", "at": "@ho"}, {"name": "pop", "at": "@alexandria"}, {"name": "pop", "at": "@basra"}]}),
     ("Seven metres would already redraw the coastlines of the world.", V("coast", 1.0, 1.12), {}),
     ("And we haven't even touched Antarctica yet.", I("antarctica-plateau", (.5, .5), 1.2, tz=1.5), {"music_fx": "muffle", "voice_fx": {"at": "@yet", "fx": "echo"}}),
