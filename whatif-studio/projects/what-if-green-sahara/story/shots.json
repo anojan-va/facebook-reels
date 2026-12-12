@@ -1,0 +1,901 @@
+{
+ "title": "What If The Sahara Turned Green",
+ "duration": 32.906,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.776,
+   "line": "What if the Sahara desert turned green?",
+   "scene": "Desert dunes flash green",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "palette": "desert",
+     "hills": 22,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         50,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -12
+       ],
+       "seed": 3,
+       "s": 1.5,
+       "show": "green",
+       "rnd": true
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -6
+     ],
+     "dist": 18,
+     "height": 4
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.2,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "green",
+      "at": 0.881,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#30ff60",
+      "at": 2.023,
+      "dur": 0.6,
+      "a": 0.18
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 2.023,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.776,
+   "end": 7.852,
+   "line": "It has happened before. Just six thousand years ago, the Sahara was full of lakes and grassland.",
+   "scene": "An ancient green Sahara with lakes and grassland",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 12,
+     "water": "#2a7aa8",
+     "waterY": -0.9,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 18,
+        "area": [
+         50,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -14
+       ],
+       "seed": 4,
+       "s": 1.5
+      },
+      {
+       "type": "box",
+       "rep": {
+        "n": 40,
+        "area": [
+         50,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "o": {
+        "size": [
+         0.8,
+         0.5,
+         0.8
+        ],
+        "color": "#5fa83a"
+       },
+       "seed": 7
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 14,
+     "height": 3
+    },
+    "cam": {
+     "type": "crane",
+     "from": 2,
+     "to": 8
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 6000,
+      "suffix": " YEARS AGO",
+      "at": 1.547,
+      "dur": 1.0,
+      "y": 0.2
+     },
+     {
+      "t": "chip",
+      "text": "LAKES \u2022 GRASSLAND",
+      "at": 3.696,
+      "align": "center",
+      "y": 0.32,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.419,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.547,
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": 3.696,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 7.852,
+   "end": 11.805,
+   "line": "Hippos, giraffes and crocodiles lived where there's only sand today.",
+   "scene": "Giraffes and hippos by a lake",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 12,
+     "water": "#2a7aa8",
+     "waterY": -0.9,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 18,
+        "area": [
+         50,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -14
+       ],
+       "seed": 4,
+       "s": 1.5
+      },
+      {
+       "type": "box",
+       "rep": {
+        "n": 40,
+        "area": [
+         50,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "o": {
+        "size": [
+         0.8,
+         0.5,
+         0.8
+        ],
+        "color": "#5fa83a"
+       },
+       "seed": 7
+      },
+      {
+       "type": "giraffe",
+       "at": [
+        -3,
+        -2
+       ],
+       "ry": 0.9,
+       "seed": 1
+      },
+      {
+       "type": "giraffe",
+       "at": [
+        -6,
+        -6
+       ],
+       "ry": 0.6,
+       "seed": 2,
+       "s": 0.9
+      },
+      {
+       "type": "hippo",
+       "at": [
+        3,
+        1
+       ],
+       "ry": -0.6
+      },
+      {
+       "type": "hippo",
+       "at": [
+        5.5,
+        -1
+       ],
+       "ry": -1.0,
+       "s": 0.8
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -2
+     ],
+     "dist": 13,
+     "height": 3
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4,
+     "h": 3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "HIPPOS"
+       },
+       {
+        "label": "2",
+        "text": "GIRAFFES"
+       },
+       {
+        "label": "3",
+        "text": "CROCODILES"
+       }
+      ],
+      "at": 0.15,
+      "every": 0.7,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 0.662,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.288,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s04",
+   "start": 11.805,
+   "end": 15.071,
+   "line": "Farms there could grow food for hundreds of millions of people.",
+   "scene": "Golden farm fields stretching across the old desert",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 12,
+     "props": [
+      {
+       "type": "box",
+       "rep": {
+        "n": 40,
+        "area": [
+         50,
+         40
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "o": {
+        "size": [
+         6,
+         0.6,
+         3
+        ],
+        "color": "#c8b23a"
+       },
+       "ry": 0,
+       "rj": 0.05,
+       "seed": 9
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 3,
+        "area": [
+         20,
+         6
+        ]
+       },
+       "at": [
+        4,
+        -6
+       ],
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      -4
+     ],
+     "dist": 22,
+     "height": 9
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 100,
+      "suffix": "S OF MILLIONS",
+      "label": "PEOPLE FED",
+      "at": 1.559,
+      "dur": 0.9,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.1,
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 15.071,
+   "end": 18.484,
+   "line": "Its plants would pull huge amounts of carbon dioxide from the air.",
+   "scene": "Earth from space with a green Africa",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 1.0,
+     "earthOpts": {
+      "atmoStrength": 2.6
+     }
+    },
+    "cam": {
+     "type": "push",
+     "d": 10,
+     "h": 0.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#30ff60",
+      "at": 0.312,
+      "a": 0.12
+     },
+     {
+      "t": "kin",
+      "text": "PULLING CO2 FROM THE AIR",
+      "sync": true,
+      "hi": [
+       "CO2"
+      ],
+      "y": 0.24,
+      "at": 0.907,
+      "hiColor": "#3fe07a",
+      "wt": [
+       0.907,
+       1.027,
+       2.528,
+       2.744,
+       2.906
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.825,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s06",
+   "start": 18.484,
+   "end": 20.575,
+   "line": "But the Amazon rainforest would suffer.",
+   "scene": "The Amazon rainforest from above, losing color",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "hills": 18,
+     "rain": true,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 60,
+        "area": [
+         50,
+         40
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 8,
+       "s": 1.8
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -6
+     ],
+     "dist": 20,
+     "height": 10
+    },
+    "cam": {
+     "type": "slide",
+     "h": 10
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#6a4a20",
+      "at": 1.5,
+      "dur": 1.0,
+      "a": 0.35
+     },
+     {
+      "t": "kin",
+      "text": "THE AMAZON SUFFERS",
+      "sync": true,
+      "hi": [
+       "AMAZON"
+      ],
+      "y": 0.24,
+      "at": 0.45,
+      "hiColor": "#ff7a2a",
+      "wt": [
+       0.3,
+       0.45,
+       1.5
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.45,
+     "name": "dun_dun",
+     "gain": -8
+    },
+    {
+     "at": 1.5,
+     "name": "slide_down",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s07",
+   "start": 20.575,
+   "end": 24.258,
+   "line": "Dust blown from the Sahara carries nutrients that feed the Amazon.",
+   "scene": "Dust clouds blow from the desert across the ocean",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "palette": "desert",
+     "hills": 14,
+     "water": "#2a6a88",
+     "waterY": -0.9,
+     "props": [
+      {
+       "type": "smoke",
+       "rep": {
+        "n": 6,
+        "area": [
+         40,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "o": {
+        "count": 80
+       },
+       "drive": [
+        3,
+        0
+       ],
+       "wrap": 60,
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -4
+     ],
+     "dist": 18,
+     "height": 4
+    },
+    "cam": {
+     "type": "slide",
+     "from": -0.6,
+     "to": 1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SAHARA DUST = AMAZON FERTILIZER",
+      "at": 0.15,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#c8862a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "wind",
+     "gain": -6,
+     "dur": 2.5
+    },
+    {
+     "at": 1.77,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -14
+   }
+  },
+  {
+   "id": "s08",
+   "start": 24.258,
+   "end": 28.606,
+   "line": "Today, African countries are planting a Great Green Wall of trees across the continent.",
+   "scene": "A long line of young trees planted across the desert",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "palette": "desert",
+     "hills": 10,
+     "props": [
+      {
+       "type": "tree",
+       "row": {
+        "n": 14,
+        "dx": 4
+       },
+       "at": [
+        0,
+        -4
+       ],
+       "s": 0.9,
+       "show": "plant",
+       "rnd": true,
+       "seed": 2
+      },
+      {
+       "type": "tree",
+       "row": {
+        "n": 14,
+        "dx": 4
+       },
+       "at": [
+        2,
+        -8
+       ],
+       "s": 0.8,
+       "show": "plant",
+       "rnd": true,
+       "seed": 5
+      },
+      {
+       "type": "person",
+       "at": [
+        -2,
+        0
+       ],
+       "ry": 0.5,
+       "anim": {
+        "walk": 0.4
+       },
+       "seed": 6
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      -4
+     ],
+     "dist": 16,
+     "height": 4
+    },
+    "cam": {
+     "type": "slide",
+     "h": 4
+    },
+    "events": [
+     {
+      "e": "plant",
+      "at": 1.527,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "THE GREAT GREEN WALL",
+      "at": 2.037,
+      "y": 0.2,
+      "size": 76,
+      "color": "#3fe07a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.527,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.548,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s09",
+   "start": 28.606,
+   "end": 32.906,
+   "line": "The desert might bloom again, one tree at a time.",
+   "scene": "A single tree in the dunes grows tall; pull back",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "palette": "desert",
+     "hills": 18,
+     "props": [
+      {
+       "type": "tree",
+       "at": [
+        0,
+        0
+       ],
+       "s": 1.4,
+       "grow": [
+        "grow",
+        1.8
+       ],
+       "name": "tree"
+      }
+     ],
+     "focus": [
+      0,
+      2.5,
+      0
+     ],
+     "dist": 10,
+     "height": 2
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.8,
+     "to": 1.3
+    },
+    "events": [
+     {
+      "e": "grow",
+      "at": 1.056,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "ONE TREE AT A TIME",
+      "sync": true,
+      "hi": [
+       "TREE"
+      ],
+      "y": 0.2,
+      "at": 1.896,
+      "wt": [
+       1.896,
+       2.09,
+       2.349,
+       2.478,
+       2.608
+      ]
+     },
+     {
+      "t": "check",
+      "at": 2.608,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.056,
+     "name": "powerup",
+     "gain": -10
+    },
+    {
+     "at": 2.608,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 7.852
+  },
+  {
+   "start": 7.852,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 18.484
+  },
+  {
+   "start": 18.484,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 24.258
+  },
+  {
+   "start": 24.258,
+   "mood": "hopeful",
+   "intensity": 0.65,
+   "end": 32.906
+  }
+ ]
+}

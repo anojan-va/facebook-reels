@@ -1,0 +1,891 @@
+{
+ "title": "What If You Lived Underground For A Year",
+ "duration": 31.567,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.508,
+   "line": "What if you lived underground for a whole year?",
+   "scene": "A dark underground bunker room, a man alone under a lamp",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        -2.6,
+        -2.5
+       ]
+      },
+      {
+       "type": "desk",
+       "at": [
+        2.6,
+        -2.6
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "anim": {
+        "think": 1
+       },
+       "seed": 8,
+       "name": "me"
+      },
+      {
+       "type": "calendar",
+       "at": [
+        0,
+        -6
+       ],
+       "y": 2.4,
+       "s": 0.7
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.3,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 1,
+      "to": 365,
+      "suffix": " DAYS",
+      "at": 2.0,
+      "dur": 0.8,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 0.98,
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.508,
+   "end": 5.774,
+   "line": "With no sunlight, your body clock would lose track of day and night.",
+   "scene": "Day and night flicker; the clock spins",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        -2.6,
+        -2.5
+       ]
+      },
+      {
+       "type": "desk",
+       "at": [
+        2.6,
+        -2.6
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "anim": {
+        "slump": 0.5
+       },
+       "seed": 8,
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "DAY? NIGHT?",
+      "at": 2.412,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "glitch",
+      "at": 1.871,
+      "dur": 0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.379,
+     "name": "clock",
+     "gain": -6
+    },
+    {
+     "at": 1.871,
+     "name": "glitch",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.774,
+   "end": 9.828,
+   "line": "In one cave experiment, a man's days stretched to almost forty eight hours.",
+   "scene": "Inside a cave, a lone explorer's tent and lamp",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "tent",
+       "at": [
+        0,
+        -1.5
+       ],
+       "o": {
+        "color": "#f2c21a"
+       }
+      },
+      {
+       "type": "glow",
+       "pos": [
+        1.4,
+        1.2,
+        0
+       ],
+       "o": {
+        "color": "#ffcf8a",
+        "size": 3,
+        "opacity": 0.8
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        1.4,
+        0.4
+       ],
+       "ry": -0.4,
+       "anim": {
+        "sleep": 0
+       },
+       "seed": 4
+      },
+      {
+       "type": "box",
+       "rep": {
+        "n": 14,
+        "area": [
+         14,
+         6
+        ]
+       },
+       "at": [
+        0,
+        -4
+       ],
+       "o": {
+        "size": [
+         1.4,
+         1.2,
+         1.2
+        ],
+        "color": "#4a4a52"
+       },
+       "rj": 3,
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "dist": 7
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 24,
+      "to": 48,
+      "suffix": " HOUR DAYS",
+      "at": 2.834,
+      "dur": 1.0,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.424,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 2.834,
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s04",
+   "start": 9.828,
+   "end": 13.084,
+   "line": "Without sunlight, your body would stop making vitamin D.",
+   "scene": "Skin with no sunlight: vitamin D meter drains",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        -2.6,
+        -2.5
+       ]
+      },
+      {
+       "type": "desk",
+       "at": [
+        2.6,
+        -2.6
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "anim": {
+        "think": 1
+       },
+       "seed": 8,
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 4.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "VITAMIN D",
+      "value": 0.12,
+      "vt": "RUNNING OUT",
+      "at": 2.378,
+      "color": "#ffd23f",
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.378,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.084,
+   "end": 17.147,
+   "line": "Your bones could weaken, and your immune system could suffer.",
+   "scene": "Blood cells with fewer defenders",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood",
+     "drainEv": "drain",
+     "dist": 10
+    },
+    "cam": {
+     "type": "slide",
+     "h": 0.3
+    },
+    "events": [
+     {
+      "e": "drain",
+      "at": 2.1,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "\u2193",
+        "text": "WEAKER BONES"
+       },
+       {
+        "label": "\u2193",
+        "text": "IMMUNE SYSTEM"
+       }
+      ],
+      "at": 0.41,
+      "every": 1.2,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.41,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 2.1,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "heartbeat",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s06",
+   "start": 17.147,
+   "end": 20.701,
+   "line": "Your mood would sink, and loneliness could creep in.",
+   "scene": "He sits alone on the bed, slumped, the room dimming",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        -2.6,
+        -2.5
+       ]
+      },
+      {
+       "type": "desk",
+       "at": [
+        2.6,
+        -2.6
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "anim": {
+        "slump": 1
+       },
+       "seed": 8,
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6.5,
+     "height": 1.8,
+     "dimEv": "dim"
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.4,
+     "h": 2.4
+    },
+    "events": [
+     {
+      "e": "dim",
+      "at": 1.645,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "LONELINESS CREEPS IN",
+      "sync": true,
+      "hi": [
+       "LONELINESS"
+      ],
+      "y": 0.24,
+      "at": 1.645,
+      "hiColor": "#7a9aff",
+      "wt": [
+       1.645,
+       2.62,
+       2.945
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.41,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 1.645,
+     "name": "sad_trombone",
+     "gain": -16
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s07",
+   "start": 20.701,
+   "end": 25.234,
+   "line": "One explorer spent fifty eight days underground, but thought it had only been thirty three.",
+   "scene": "A calendar: 58 real days vs 33 in his head",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        -2.6,
+        -2.5
+       ]
+      },
+      {
+       "type": "desk",
+       "at": [
+        2.6,
+        -2.6
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "anim": {
+        "think": 1
+       },
+       "seed": 8,
+       "name": "me"
+      },
+      {
+       "type": "calendar",
+       "at": [
+        0,
+        -6
+       ],
+       "y": 2.4,
+       "s": 0.8
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "h": 2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 58,
+      "suffix": " DAYS",
+      "label": "REALITY",
+      "at": 0.963,
+      "dur": 0.9,
+      "y": 0.18,
+      "out": 3.558
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 33,
+      "suffix": " DAYS?",
+      "label": "WHAT HE THOUGHT",
+      "at": 3.558,
+      "dur": 0.8,
+      "y": 0.18,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.963,
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": 3.558,
+     "name": "record_scratch",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 25.234,
+   "end": 28.487,
+   "line": "Coming back out, even daylight would hurt your eyes.",
+   "scene": "He steps out of a cave into blinding daylight",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "hills": 18,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "think": 1
+       },
+       "seed": 8
+      },
+      {
+       "type": "box",
+       "at": [
+        0,
+        -3
+       ],
+       "o": {
+        "size": [
+         6,
+         4,
+         2
+        ],
+        "color": "#5a5a62"
+       }
+      },
+      {
+       "type": "box",
+       "at": [
+        0,
+        -2
+       ],
+       "o": {
+        "size": [
+         2,
+         2.6,
+         0.4
+        ],
+        "color": "#111111"
+       }
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -14
+       ],
+       "seed": 2,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 7
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "flash",
+      "at": 1.337,
+      "dur": 0.5
+     },
+     {
+      "t": "kin",
+      "text": "EVEN DAYLIGHT HURTS",
+      "sync": true,
+      "hi": [
+       "HURTS"
+      ],
+      "y": 0.24,
+      "at": 1.1,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.1,
+       1.337,
+       2.109
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.337,
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": 2.109,
+     "name": "gasp_man",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.6
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s09",
+   "start": 28.487,
+   "end": 31.567,
+   "line": "Our bodies are built for sunlight.",
+   "scene": "Standing in the warm sun, arms open",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 16,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "anim": {
+        "armsUp": 1
+       },
+       "seed": 8
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         36,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -14
+       ],
+       "seed": 5,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 8,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "crane",
+     "from": 1,
+     "to": 3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "BUILT FOR SUNLIGHT",
+      "sync": true,
+      "hi": [
+       "SUNLIGHT"
+      ],
+      "y": 0.2,
+      "at": 0.804,
+      "wt": [
+       0.804,
+       1.077,
+       1.241
+      ]
+     },
+     {
+      "t": "check",
+      "at": 1.241,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.804,
+     "name": "angelic",
+     "gain": -10
+    },
+    {
+     "at": 1.241,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 5.774
+  },
+  {
+   "start": 5.774,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 17.147
+  },
+  {
+   "start": 17.147,
+   "mood": "sad",
+   "intensity": 0.55,
+   "end": 25.234
+  },
+  {
+   "start": 25.234,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 31.567
+  }
+ ]
+}

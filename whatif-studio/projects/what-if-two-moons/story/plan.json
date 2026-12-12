@@ -1,0 +1,960 @@
+{
+ "hook": {
+  "line": "EARTH HAD",
+  "hi": "TWO MOONS?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "brighter",
+  "tides",
+  "flooding",
+  "eclipses",
+  "unstable",
+  "collision",
+  "meteors",
+  "second",
+  "different"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 2,
+   "mood": "tension",
+   "intensity": 0.65
+  },
+  {
+   "at": 4,
+   "mood": "action",
+   "intensity": 0.8
+  },
+  {
+   "at": 7,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "wonder",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Earth with two moons in orbit",
+   "world": "space",
+   "w": {
+    "phase": 2.4,
+    "moon": true,
+    "moonR": 0.55,
+    "moonAt": [
+     2.4,
+     3.0,
+     1.0
+    ],
+    "props": [
+     {
+      "type": "moon",
+      "pos": [
+       -2.2,
+       -3.0,
+       0.5
+      ],
+      "o": {
+       "r": 0.42
+      },
+      "name": "moon2"
+     }
+    ]
+   },
+   "cam": {
+    "type": "pull",
+    "from": 1.2,
+    "to": 1.6,
+    "a": 0.2,
+    "h": 0.6
+   },
+   "gfx": [
+    {
+     "t": "ret",
+     "anchor": "moon2",
+     "r": 70,
+     "at": "two",
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "two",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "A night landscape lit by two moons in the sky",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 18,
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       -8,
+       22,
+       -90
+      ],
+      "o": {
+       "color": "#f4f8ff",
+       "size": 16,
+       "opacity": 1.0
+      }
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -8,
+       22,
+       -88
+      ],
+      "o": {
+       "color": "#dfe8ff",
+       "size": 34,
+       "opacity": 0.5
+      }
+     },
+     {
+      "type": "glow",
+      "pos": [
+       10,
+       14,
+       -110
+      ],
+      "o": {
+       "color": "#f4f8ff",
+       "size": 11,
+       "opacity": 1.0
+      }
+     },
+     {
+      "type": "glow",
+      "pos": [
+       10,
+       14,
+       -108
+      ],
+      "o": {
+       "color": "#dfe8ff",
+       "size": 24,
+       "opacity": 0.5
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 16,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -14
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 3.14,
+      "anim": {
+       "look": 0.3
+      }
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     -30
+    ],
+    "dist": 24,
+    "height": 1
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0.5,
+    "to": 2
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 1,
+     "to": 2,
+     "suffix": "X MOONLIGHT",
+     "at": "brighter",
+     "dur": 0.6,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "brighter",
+     "name": "angelic",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -20
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Huge tides surge into a coastal town",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "terrain": false,
+    "ground": "#5a6a4a",
+    "water": "#1d5a80",
+    "amp": 1.8,
+    "riseEv": "tide",
+    "riseBy": 4,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 8,
+       "area": [
+        30,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "seed": 4,
+      "o": {
+       "lit": true
+      }
+     },
+     {
+      "type": "boat",
+      "at": [
+       -4,
+       8
+      ],
+      "ry": 0.6,
+      "bob": 0.6
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "dist": 22,
+    "height": 6
+   },
+   "cam": {
+    "type": "low",
+    "h": 2,
+    "up": 3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "tide",
+     "at": "tides",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "STRONGER, WILDER TIDES",
+     "sync": true,
+     "hi": [
+      "TIDES"
+     ],
+     "y": 0.24,
+     "at": "tides",
+     "hiColor": "#3fe0ff"
+    },
+    {
+     "t": "banner",
+     "text": "FLOODING  •  ",
+     "at": "flooding",
+     "y": 0.34,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tides",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "flooding",
+     "name": "boom_real",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -16
+   }
+  },
+  {
+   "line": 3,
+   "scene": "A moon slides in front of the Sun: eclipse",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 16,
+    "props": [
+     {
+      "type": "sun",
+      "pos": [
+       0,
+       30,
+       -120
+      ],
+      "o": {
+       "r": 5
+      }
+     },
+     {
+      "type": "moon",
+      "pos": [
+       -14,
+       30,
+       -110
+      ],
+      "o": {
+       "r": 5.3
+      },
+      "move": [
+       "eclipse",
+       [
+        14,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 14,
+       "area": [
+        40,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -14
+      ],
+      "seed": 5,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     -40
+    ],
+    "dist": 30,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "eclipse",
+     "at": "solar",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#000010",
+     "at": "often",
+     "a": 0.45
+    },
+    {
+     "t": "kin",
+     "text": "ECLIPSES ALL THE TIME",
+     "sync": true,
+     "hi": [
+      "ECLIPSES"
+     ],
+     "y": 0.24,
+     "at": "eclipses"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "solar",
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": "often",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Two moons pulling on each other, orbits wobbling",
+   "world": "space",
+   "w": {
+    "phase": 2.4,
+    "moon": true,
+    "moonR": 0.55,
+    "moonAt": [
+     2.4,
+     3.0,
+     1.0
+    ],
+    "props": [
+     {
+      "type": "moon",
+      "pos": [
+       -2.2,
+       -3.0,
+       0.5
+      ],
+      "o": {
+       "r": 0.42
+      },
+      "name": "moon2"
+     }
+    ]
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 13,
+    "h": 3,
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "moon2",
+     "text": "TUG",
+     "at": "tugging",
+     "dx": 160,
+     "dy": -220
+    },
+    {
+     "t": "stamp",
+     "text": "UNSTABLE",
+     "at": "unstable",
+     "y": 0.22,
+     "size": 96,
+     "color": "#ff3b3b"
+    },
+    {
+     "t": "glitch",
+     "at": "unstable",
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tugging",
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": "unstable",
+     "name": "glitch",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "The two moons drift together and smash",
+   "world": "space",
+   "w": {
+    "phase": 2.0,
+    "dist": 14,
+    "height": 1.5,
+    "focus": [
+     0,
+     2,
+     0
+    ],
+    "props": [
+     {
+      "type": "moon",
+      "pos": [
+       -5,
+       2.4,
+       0
+      ],
+      "o": {
+       "r": 0.7
+      },
+      "move": [
+       "crash",
+       [
+        4.3,
+        0,
+        0
+       ]
+      ],
+      "name": "a"
+     },
+     {
+      "type": "moon",
+      "pos": [
+       5,
+       2.4,
+       0
+      ],
+      "o": {
+       "r": 0.6
+      },
+      "move": [
+       "crash",
+       [
+        -4.3,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       2.4,
+       0.4
+      ],
+      "o": {
+       "color": "#ffb04a",
+       "size": 8
+      },
+      "show": "boom",
+      "pop": true
+     },
+     {
+      "type": "fire",
+      "pos": [
+       0,
+       2.4,
+       0.3
+      ],
+      "o": {
+       "count": 80,
+       "size": 2
+      },
+      "show": "boom"
+     }
+    ]
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9,
+    "shake": [
+     {
+      "at": "collision",
+      "amp": 0.8,
+      "dur": 1.0
+     }
+    ]
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "crash",
+     "at": "gravity",
+     "dur": 1.6
+    },
+    {
+     "e": "boom",
+     "at": "collision",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "flash",
+     "at": "collision",
+     "dur": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "at": "gravity",
+     "name": "riser",
+     "gain": -8,
+     "dur": 1.4
+    },
+    {
+     "at": "collision",
+     "name": "boom_real",
+     "gain": -2
+    },
+    {
+     "at": "collision+0.1",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Glowing debris streaks down over a city at night",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "terrain": false,
+    "ground": "#3a3a44",
+    "city": {
+     "blocks": 9,
+     "spacing": 10,
+     "height": 40,
+     "lit": 0.7
+    },
+    "cityAt": [
+     0,
+     0,
+     -60
+    ],
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 12,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       0,
+       -50
+      ],
+      "y": 38,
+      "o": {
+       "color": "#ff7a2a",
+       "size": 10
+      },
+      "move": [
+       "fall",
+       [
+        8,
+        -34,
+        10
+       ]
+      ],
+      "seed": 5
+     },
+     {
+      "type": "fire",
+      "rep": {
+       "n": 4,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -50
+      ],
+      "o": {
+       "count": 60,
+       "size": 5
+      },
+      "show": "hit",
+      "rnd": true,
+      "seed": 3
+     }
+    ],
+    "focus": [
+     0,
+     20,
+     -40
+    ],
+    "dist": 50,
+    "height": 2
+   },
+   "cam": {
+    "type": "low",
+    "h": 2,
+    "up": 18
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "fall",
+     "at": "debris",
+     "dur": 2.0
+    },
+    {
+     "e": "hit",
+     "at": "giant",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "GIANT METEORS",
+     "sync": true,
+     "hi": [
+      "METEORS"
+     ],
+     "y": 0.24,
+     "at": "giant",
+     "hiColor": "#ff7a2a"
+    },
+    {
+     "t": "flash",
+     "at": "meteors",
+     "dur": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "at": "debris",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "meteors",
+     "name": "boom_real",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -22
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Billions of years ago: a small moon merges into ours",
+   "world": "space",
+   "w": {
+    "phase": 1.4,
+    "dist": 12,
+    "height": 1,
+    "focus": [
+     1.5,
+     1.5,
+     0
+    ],
+    "props": [
+     {
+      "type": "moon",
+      "pos": [
+       2.5,
+       1.6,
+       0
+      ],
+      "o": {
+       "r": 1.1
+      },
+      "name": "big"
+     },
+     {
+      "type": "moon",
+      "pos": [
+       6.5,
+       2.6,
+       1
+      ],
+      "o": {
+       "r": 0.4
+      },
+      "move": [
+       "merge",
+       [
+        -3.2,
+        -0.8,
+        -0.6
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "pos": [
+       3.3,
+       1.8,
+       0.4
+      ],
+      "o": {
+       "color": "#ffcf8a",
+       "size": 3
+      },
+      "show": "merged",
+      "pop": true
+     }
+    ]
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [
+    {
+     "e": "merge",
+     "at": "second",
+     "dur": 2.4
+    },
+    {
+     "e": "merged",
+     "at": "merged",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BILLIONS OF YEARS AGO",
+     "at": "billions",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#7a4aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "second",
+     "name": "riser",
+     "gain": -10,
+     "dur": 2
+    },
+    {
+     "at": "merged",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Our Moon turns to show its rugged far side",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "moon",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2.2
+      },
+      "spinY": 0.5,
+      "name": "moon"
+     }
+    ],
+    "dist": 9,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.85,
+    "to": 1.2
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "THE FAR SIDE LOOKS DIFFERENT",
+     "sync": true,
+     "hi": [
+      "DIFFERENT"
+     ],
+     "y": 0.2,
+     "size": 88,
+     "at": "far"
+    },
+    {
+     "t": "ret",
+     "anchor": "moon",
+     "r": 220,
+     "at": "different",
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "far",
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": "different",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

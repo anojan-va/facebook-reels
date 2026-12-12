@@ -1,0 +1,881 @@
+{
+ "title": "What If You Quit Sugar For A Month",
+ "duration": 28.714,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.198,
+   "line": "What if you quit sugar for a whole month?",
+   "scene": "Sugar cubes and a soda on the table get a big red X",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.6
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.9
+       ],
+       "ry": 0,
+       "anim": {
+        "think": 1
+       },
+       "seed": 9,
+       "name": "me"
+      },
+      {
+       "type": "box",
+       "rep": {
+        "n": 10,
+        "area": [
+         1.2,
+         0.8
+        ]
+       },
+       "at": [
+        -0.2,
+        0.2
+       ],
+       "y": 1.06,
+       "o": {
+        "size": [
+         0.18,
+         0.18,
+         0.18
+        ],
+        "color": "#ffffff"
+       },
+       "rj": 3,
+       "seed": 4
+      },
+      {
+       "type": "cup",
+       "at": [
+        0.8,
+        0.1
+       ],
+       "y": 1.06,
+       "o": {
+        "color": "#c0392b"
+       },
+       "name": "soda"
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.3,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "xmark",
+      "at": 0.856,
+      "y": 0.5,
+      "r": 110
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": 0.856,
+     "name": "record_scratch",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.198,
+   "end": 6.531,
+   "line": "The first few days could be tough, with cravings, headaches and mood swings.",
+   "scene": "Rough first days: cravings and headaches",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.6
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.9
+       ],
+       "ry": 0,
+       "anim": {
+        "slump": 1
+       },
+       "seed": 9,
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4,
+     "h": 1.8
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "CRAVINGS"
+       },
+       {
+        "label": "2",
+        "text": "HEADACHES"
+       },
+       {
+        "label": "3",
+        "text": "MOOD SWINGS"
+       }
+      ],
+      "at": 2.049,
+      "every": 0.6,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.049,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 2.664,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 3.557,
+     "name": "boing",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.531,
+   "end": 10.076,
+   "line": "Then your blood sugar would steady, and energy crashes would fade.",
+   "scene": "Blood flowing smoothly, sugar steady",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood",
+     "dist": 11
+    },
+    "cam": {
+     "type": "slide",
+     "h": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "BLOOD SUGAR",
+      "value": 0.5,
+      "vt": "STEADY",
+      "at": 1.377,
+      "color": "#3fe07a",
+      "y": 0.22
+     },
+     {
+      "t": "xmark",
+      "at": 2.337,
+      "y": 0.42,
+      "r": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.377,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 2.337,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "heartbeat",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s04",
+   "start": 10.076,
+   "end": 13.151,
+   "line": "You could cut hundreds of empty calories every day.",
+   "scene": "Calories counter dropping",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.6
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.9
+       ],
+       "ry": 0,
+       "anim": {
+        "talk": 1
+       },
+       "seed": 9,
+       "name": "me"
+      },
+      {
+       "type": "cup",
+       "at": [
+        0.8,
+        0.1
+       ],
+       "y": 1.06,
+       "o": {
+        "color": "#c0392b"
+       },
+       "name": "soda"
+      },
+      {
+       "type": "apple",
+       "at": [
+        -0.6,
+        0.3
+       ],
+       "y": 1.06
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 300,
+      "suffix": " KCAL",
+      "label": "CUT EVERY DAY",
+      "at": 0.824,
+      "dur": 1.0,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.64,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 0.824,
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.151,
+   "end": 16.124,
+   "line": "Many people lose weight, especially around the belly.",
+   "scene": "A slimmer man stands proud on the scale",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "box",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         1.2,
+         0.15,
+         1.2
+        ],
+        "color": "#dddddd"
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.15,
+       "ry": 0,
+       "anim": {
+        "cheer": 1
+       },
+       "seed": 9
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 5.5
+    },
+    "cam": {
+     "type": "low",
+     "h": 0.6,
+     "up": 1.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "LOSE WEIGHT \u2022 SLIMMER BELLY",
+      "sync": true,
+      "hi": [
+       "BELLY"
+      ],
+      "y": 0.24,
+      "size": 90,
+      "at": 0.664,
+      "wt": [
+       0.664,
+       0.87,
+       0.99,
+       2.309
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.87,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 2.309,
+     "name": "boing",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 16.124,
+   "end": 19.988,
+   "line": "Your taste buds would reset, and fruit would start to taste sweeter.",
+   "scene": "An apple looks brighter and sweeter",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.6
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.9
+       ],
+       "ry": 0,
+       "anim": {
+        "talk": 1
+       },
+       "seed": 9,
+       "name": "me"
+      },
+      {
+       "type": "apple",
+       "at": [
+        0,
+        0.2
+       ],
+       "y": 1.06,
+       "grow": [
+        "sweet",
+        1.8
+       ],
+       "name": "apple"
+      },
+      {
+       "type": "apple",
+       "at": [
+        0.6,
+        -0.1
+       ],
+       "y": 1.06,
+       "o": {
+        "color": "#7ac83a"
+       }
+      },
+      {
+       "type": "apple",
+       "at": [
+        -0.6,
+        0
+       ],
+       "y": 1.06,
+       "o": {
+        "color": "#f2c21a"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 3.6,
+     "height": 0.8
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.5,
+     "to": 0.5
+    },
+    "events": [
+     {
+      "e": "sweet",
+      "at": 1.786,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TASTE BUDS RESET",
+      "at": 0.376,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#3fa04a",
+      "out": 1.786
+     },
+     {
+      "t": "kin",
+      "text": "FRUIT TASTES SWEETER",
+      "sync": true,
+      "hi": [
+       "SWEETER"
+      ],
+      "y": 0.24,
+      "at": 1.786,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.786,
+       2.744,
+       3.026
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.165,
+     "name": "powerup",
+     "gain": -10
+    },
+    {
+     "at": 3.026,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s07",
+   "start": 19.988,
+   "end": 22.651,
+   "line": "Your teeth would thank you, with fewer cavities.",
+   "scene": "A big bright smile: healthier teeth",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "clinic",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "talk": 1
+       },
+       "seed": 9,
+       "s": 1.3
+      }
+     ],
+     "focus": [
+      0,
+      2.2,
+      0
+     ],
+     "dist": 3.4,
+     "height": 0.2
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "FEWER CAVITIES",
+      "sync": true,
+      "hi": [
+       "CAVITIES"
+      ],
+      "y": 0.24,
+      "at": 1.683,
+      "wt": [
+       1.683,
+       1.948
+      ]
+     },
+     {
+      "t": "check",
+      "at": 1.948,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.361,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 1.948,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 22.651,
+   "end": 24.414,
+   "line": "Your skin might look clearer too.",
+   "scene": "Glowing, clearer skin; he waves happily",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "anim": {
+        "wave": 1
+       },
+       "seed": 9
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        1.9,
+        0.3
+       ],
+       "o": {
+        "color": "#fff2c0",
+        "size": 2.0,
+        "opacity": 0.35
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 4.5
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "CLEARER SKIN",
+      "sync": true,
+      "hi": [
+       "CLEARER"
+      ],
+      "y": 0.24,
+      "at": 0.33,
+      "wt": [
+       0.915,
+       1.035
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.915,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s09",
+   "start": 24.414,
+   "end": 28.714,
+   "line": "After a month, that can of soda might taste way too sweet.",
+   "scene": "He sips a soda and winces: way too sweet",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.6
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.9
+       ],
+       "ry": 0,
+       "anim": {
+        "slump": 0.3
+       },
+       "seed": 9,
+       "name": "me"
+      },
+      {
+       "type": "cup",
+       "at": [
+        0.8,
+        0.1
+       ],
+       "y": 1.06,
+       "o": {
+        "color": "#c0392b"
+       },
+       "name": "soda"
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.85
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ret",
+      "anchor": "soda",
+      "r": 60,
+      "at": 1.493,
+      "color": "#ff3b3b"
+     },
+     {
+      "t": "kin",
+      "text": "WAY TOO SWEET!",
+      "sync": true,
+      "hi": [
+       "SWEET"
+      ],
+      "y": 0.2,
+      "at": 2.277,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       2.277,
+       2.445,
+       2.612
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.493,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.612,
+     "name": "gasp_man",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 2.198
+  },
+  {
+   "start": 2.198,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 6.531
+  },
+  {
+   "start": 6.531,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 16.124
+  },
+  {
+   "start": 16.124,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 24.414
+  },
+  {
+   "start": 24.414,
+   "mood": "triumph",
+   "intensity": 0.6,
+   "end": 28.714
+  }
+ ]
+}

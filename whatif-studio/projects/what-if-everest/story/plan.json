@@ -1,0 +1,927 @@
+{
+ "hook": {
+  "line": "YOU CLIMBED",
+  "hi": "MOUNT EVEREST?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "third",
+  "oxygen",
+  "death",
+  "adapt",
+  "brain",
+  "lungs",
+  "thirty",
+  "ten",
+  "three",
+  "price"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "epic",
+   "intensity": 0.65
+  },
+  {
+   "at": 2,
+   "mood": "tension",
+   "intensity": 0.8
+  },
+  {
+   "at": 5,
+   "mood": "dark",
+   "intensity": 0.65
+  },
+  {
+   "at": 8,
+   "mood": "epic",
+   "intensity": 0.7
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Everest towers over the camp",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "snow",
+    "hills": 30,
+    "snow": false,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 110,
+     "at": [
+      0,
+      53,
+      -200
+     ]
+    },
+    "props": [
+     {
+      "type": "tent",
+      "at": [
+       -3,
+       -4
+      ]
+     },
+     {
+      "type": "tent",
+      "at": [
+       2,
+       -6
+      ],
+      "o": {
+       "color": "#f2c21a"
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 3.14,
+      "anim": {
+       "look": 0.3
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     35,
+     -180
+    ],
+    "dist": 230,
+    "height": -10
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.92,
+    "h": 4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "everest",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A climber gasping for air in thin oxygen",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "snow",
+    "hills": 30,
+    "snow": false,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 110,
+     "at": [
+      0,
+      53,
+      -200
+     ]
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "walk": 0.4,
+       "heavy": 0.6
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 6,
+    "height": 1.4
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "OXYGEN PER BREATH",
+     "value": 0.33,
+     "vt": "ONLY 1/3",
+     "at": "third",
+     "color": "#3fe0ff",
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "breath",
+     "name": "gasp_man",
+     "gain": -10
+    },
+    {
+     "at": "third",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -12
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Climbing past the 8,000 m line into the death zone",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "palette": "snow",
+    "hills": 30,
+    "snow": false,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 110,
+     "at": [
+      0,
+      53,
+      -200
+     ]
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "walk": 0.4,
+       "heavy": 0.6
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       1.5,
+       -3
+      ],
+      "ry": 0.2,
+      "anim": {
+       "walk": 0.4,
+       "heavy": 0.6
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -1
+    ],
+    "dist": 9,
+    "height": 2
+   },
+   "cam": {
+    "type": "low",
+    "h": 0.8,
+    "up": 2
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 7000,
+     "to": 8000,
+     "suffix": " M",
+     "label": "ALTITUDE",
+     "at": "eight",
+     "dur": 0.8,
+     "y": 0.2,
+     "out": "death"
+    },
+    {
+     "t": "stamp",
+     "text": "DEATH ZONE",
+     "at": "death",
+     "y": 0.22,
+     "size": 110,
+     "color": "#ff3b3b"
+    },
+    {
+     "t": "tint",
+     "color": "#ff1010",
+     "at": "death",
+     "a": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "at": "eight",
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": "death",
+     "name": "dun_dun",
+     "gain": -4
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -10
+   }
+  },
+  {
+   "line": 3,
+   "scene": "The climber slows and slumps against the slope",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "snow",
+    "hills": 30,
+    "snow": true,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 110,
+     "at": [
+      0,
+      53,
+      -200
+     ]
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "slump": 1
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 5.5,
+    "height": 1.6
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "BODY",
+     "value": 0.25,
+     "vt": "SHUTTING DOWN",
+     "at": "shut",
+     "color": "#ff3b3b",
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "adapt",
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": "shut",
+     "name": "flatline",
+     "gain": -14,
+     "dur": 1
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -12
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Inside the body: a heart and blood straining",
+   "world": "body",
+   "w": {
+    "kind": "blood",
+    "dist": 10
+   },
+   "cam": {
+    "type": "push",
+    "h": 0.3
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "!",
+       "text": "BRAIN SWELLING"
+      },
+      {
+       "label": "!",
+       "text": "FLUID IN LUNGS"
+      }
+     ],
+     "at": "brain",
+     "every": 0.7,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "at": "brain",
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": "lungs",
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "heartbeat",
+    "gain": -16
+   }
+  },
+  {
+   "line": 5,
+   "scene": "A blizzard whips across the ridge",
+   "world": "land",
+   "w": {
+    "time": "storm",
+    "palette": "snow",
+    "hills": 30,
+    "snow": true,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 110,
+     "at": [
+      0,
+      53,
+      -200
+     ]
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "shiver": 1
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 6.5,
+    "height": 1.4
+   },
+   "cam": {
+    "type": "push",
+    "shake": [
+     {
+      "at": "winds",
+      "amp": 0.5,
+      "dur": 1.2
+     }
+    ]
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#2a80ff",
+     "at": "drop",
+     "a": 0.22
+    },
+    {
+     "t": "ct",
+     "from": 0,
+     "to": -30,
+     "suffix": "°C",
+     "label": "AND BELOW",
+     "at": "thirty",
+     "dur": 0.8,
+     "y": 0.2,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "drop",
+     "name": "freeze",
+     "gain": -8
+    },
+    {
+     "at": "winds",
+     "name": "wind",
+     "gain": -4,
+     "dur": 2.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -8
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Summit-day push at dawn, a long line of climbers",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "snow",
+    "hills": 30,
+    "snow": false,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 110,
+     "at": [
+      0,
+      53,
+      -200
+     ]
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "walk": 0.4,
+       "heavy": 0.6
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       1.2,
+       -3
+      ],
+      "ry": 0.3,
+      "anim": {
+       "walk": 0.4,
+       "heavy": 0.6
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       2.4,
+       -6
+      ],
+      "ry": 0.3,
+      "anim": {
+       "walk": 0.4,
+       "heavy": 0.6
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       3.6,
+       -9
+      ],
+      "ry": 0.3,
+      "anim": {
+       "walk": 0.4,
+       "heavy": 0.6
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     }
+    ],
+    "focus": [
+     1.5,
+     1.5,
+     -4
+    ],
+    "dist": 12,
+    "height": 3
+   },
+   "cam": {
+    "type": "slide",
+    "h": 3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 10000,
+     "suffix": " KCAL",
+     "label": "SUMMIT DAY",
+     "at": "ten",
+     "dur": 1.0,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "burn",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "ten",
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -14
+   }
+  },
+  {
+   "line": 7,
+   "scene": "A lonely ridge memorial under grey skies",
+   "world": "land",
+   "w": {
+    "time": "storm",
+    "palette": "snow",
+    "hills": 30,
+    "snow": true,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 110,
+     "at": [
+      0,
+      53,
+      -200
+     ]
+    },
+    "props": [
+     {
+      "type": "flag",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "color": "#ffd23f"
+      }
+     },
+     {
+      "type": "box",
+      "rep": {
+       "n": 8,
+       "area": [
+        6,
+        3
+       ]
+      },
+      "at": [
+       0,
+       -1
+      ],
+      "o": {
+       "size": [
+        0.5,
+        0.4,
+        0.5
+       ],
+       "color": "#8a8a90"
+      },
+      "rj": 3,
+      "seed": 3
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 6,
+    "height": 1.4
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 300,
+     "suffix": "+",
+     "label": "LIVES LOST",
+     "at": "three",
+     "dur": 1.0,
+     "y": 0.2,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "died",
+     "name": "sad_trombone",
+     "gain": -16
+    },
+    {
+     "at": "three",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -12
+   }
+  },
+  {
+   "line": 8,
+   "scene": "The climber stands on the summit, flag flying, arms raised",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "snow",
+    "hills": 40,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 40,
+     "h": 60,
+     "at": [
+      -80,
+      20,
+      -260
+     ]
+    },
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "cheer": 1
+      },
+      "seed": 3,
+      "o": {
+       "shirt": "#ff5a1a",
+       "coat": "#ff5a1a"
+      }
+     },
+     {
+      "type": "flag",
+      "at": [
+       1.2,
+       -0.5
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       0
+      ],
+      "y": -3,
+      "o": {
+       "size": [
+        6,
+        3,
+        6
+       ],
+       "color": "#f4f8ff"
+      },
+      "ry": 0.78
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 7,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.5,
+    "to": 0.5,
+    "h": 0.6
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "TOP OF THE WORLD",
+     "sync": true,
+     "hi": [
+      "WORLD"
+     ],
+     "y": 0.2,
+     "at": "top"
+    },
+    {
+     "t": "stamp",
+     "text": "AT A PRICE",
+     "at": "price",
+     "y": 0.32,
+     "size": 80,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "standing",
+     "name": "cheer",
+     "gain": -12
+    },
+    {
+     "at": "price",
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  }
+ ]
+}
