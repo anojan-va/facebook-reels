@@ -1,0 +1,51 @@
+{
+ "title": "What If You Meditated Every Day For A Year",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "cosmic",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 31.621,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.4,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -5
+ },
+ "loudness": -14,
+ "preset": "whatif",
+ "compositor": "hyperframes",
+ "hook": null,
+ "captionStyle": {
+  "y": 0.7,
+  "max": 3,
+  "size": 92
+ },
+ "compose": {
+  "hook": {
+   "top": "WHAT IF",
+   "line": "YOU MEDITATED",
+   "hi": "EVERY DAY?"
+  },
+  "highlight": [
+   "cortisol",
+   "amygdala",
+   "calmer",
+   "focus",
+   "memory",
+   "sleep",
+   "pressure",
+   "anxious",
+   "nothing",
+   "brain"
+  ],
+  "wordsPerPage": 3
+ }
+}

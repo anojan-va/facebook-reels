@@ -1,0 +1,721 @@
+{
+ "hook": {
+  "line": "THE SUN WAS",
+  "hi": "TWICE AS BIG?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "double",
+  "ten",
+  "boil",
+  "venus",
+  "three",
+  "ultraviolet",
+  "billion",
+  "complex",
+  "here"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 2,
+   "mood": "tension",
+   "intensity": 0.8
+  },
+  {
+   "at": 4,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 6,
+   "mood": "dark",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "epic",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "The Sun swells to twice its size beside a small Earth",
+   "world": "space",
+   "w": {
+    "phase": 2.4,
+    "r": 1.2,
+    "sun": true,
+    "sunR": 1.2,
+    "sunAt": [
+     -9,
+     5,
+     -30
+    ],
+    "sunGrowEv": "grow",
+    "sunGrowTo": 2,
+    "focus": [
+     -3,
+     1.5,
+     -8
+    ],
+    "dist": 22,
+    "height": 1
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.9,
+    "to": 1.2
+   },
+   "events": [
+    {
+     "e": "grow",
+     "at": "twice",
+     "dur": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.6
+    },
+    {
+     "at": "twice",
+     "name": "powerup",
+     "gain": -6
+    },
+    {
+     "at": "big",
+     "name": "boom_real",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "Close on the blazing Sun, glare flaring",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sun": true,
+    "sunR": 1.6,
+    "sunAt": [
+     0,
+     0,
+     0
+    ],
+    "sunGrowEv": "flare",
+    "sunGrowTo": 1.6,
+    "dist": 34,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "events": [
+    {
+     "e": "flare",
+     "at": "brighter",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 1,
+     "to": 10,
+     "suffix": "X BRIGHTER",
+     "at": "ten",
+     "dur": 0.9,
+     "y": 0.2
+    },
+    {
+     "t": "flash",
+     "at": "brighter",
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "at": "double",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "ten",
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": "brighter",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "A coast under a blazing sky as the ocean steams and drains",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 14,
+    "water": "#2a6a88",
+    "riseEv": "boil",
+    "riseBy": -1.2,
+    "fog": [
+     80,
+     600
+    ],
+    "props": [
+     {
+      "type": "smoke",
+      "rep": {
+       "n": 5,
+       "area": [
+        30,
+        6
+       ]
+      },
+      "at": [
+       0,
+       -14
+      ],
+      "o": {
+       "count": 50
+      },
+      "seed": 3
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "dist": 20,
+    "height": 7
+   },
+   "cam": {
+    "type": "slide",
+    "h": 4
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "boil",
+     "at": "boil",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff4010",
+     "at": "heat",
+     "a": 0.25
+    },
+    {
+     "t": "kin",
+     "text": "THE OCEANS BOIL AWAY",
+     "sync": true,
+     "hi": [
+      "BOIL"
+     ],
+     "y": 0.24,
+     "at": "oceans",
+     "hiColor": "#ff7a2a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "heat",
+     "name": "riser",
+     "gain": -10,
+     "dur": 1.2
+    },
+    {
+     "at": "boil",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Earth becomes a scorched, cracked lava world",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "planet",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "type": "lava",
+       "r": 2
+      },
+      "spinY": 0.1,
+      "name": "rock"
+     }
+    ],
+    "dist": 9,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "SCORCHED LIKE VENUS",
+     "at": "venus",
+     "y": 0.2,
+     "size": 76,
+     "color": "#ff7a2a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "scorched",
+     "name": "boom_real",
+     "gain": -10
+    },
+    {
+     "at": "venus",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Top-down solar system: Earth slides outward past Mars",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sun": true,
+    "sunR": 0.8,
+    "sunAt": [
+     0,
+     0,
+     0
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       5,
+       0,
+       0
+      ],
+      "o": {
+       "r": 0.9
+      },
+      "move": [
+       "out",
+       [
+        11,
+        0,
+        0
+       ]
+      ],
+      "name": "me"
+     },
+     {
+      "type": "planet",
+      "pos": [
+       9,
+       0,
+       -2
+      ],
+      "o": {
+       "type": "mars",
+       "r": 0.7
+      },
+      "name": "mars"
+     }
+    ],
+    "focus": [
+     9,
+     0,
+     0
+    ],
+    "dist": 26,
+    "height": 22
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.95
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "out",
+     "at": "farther",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "mars",
+     "text": "MARS",
+     "at": 0.3,
+     "dx": -140,
+     "dy": -200
+    },
+    {
+     "t": "ct",
+     "from": 1,
+     "to": 3,
+     "suffix": "X FARTHER",
+     "at": "three",
+     "dur": 0.8,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "farther",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "mars",
+     "name": "ding",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "A blue-white Sun glares down; a man shields his eyes under violet light",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "desert",
+    "hills": 12,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.2,
+      "anim": {
+       "think": 1
+      },
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 3,
+       "area": [
+        16,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -8
+      ],
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 7,
+    "height": 1.2
+   },
+   "cam": {
+    "type": "low",
+    "h": 0.8,
+    "up": 2
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#a040ff",
+     "at": "ultraviolet",
+     "a": 0.22
+    },
+    {
+     "t": "flash",
+     "at": "whiter",
+     "dur": 0.3
+    },
+    {
+     "t": "kin",
+     "text": "WHITER • MORE UV",
+     "sync": true,
+     "hi": [
+      "UV"
+     ],
+     "y": 0.24,
+     "at": "whiter",
+     "hiColor": "#c87aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "whiter",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "blasting",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "The giant Sun flickers toward the end of its life; years counting down",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sun": true,
+    "sunR": 1.6,
+    "sunAt": [
+     0,
+     0,
+     0
+    ],
+    "sunColor": "#ff7a3a",
+    "sunGrowEv": "end",
+    "sunGrowTo": 0.35,
+    "dist": 90,
+    "height": 3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.85
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [
+    {
+     "e": "end",
+     "at": "billion",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 10,
+     "to": 1,
+     "suffix": " BILLION YRS",
+     "label": "LIFESPAN",
+     "at": "billion",
+     "dur": 1.2,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "faster",
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": "billion",
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -22
+   }
+  },
+  {
+   "line": 7,
+   "scene": "A barren, empty desert planet with no life",
+   "world": "land",
+   "w": {
+    "time": "apocalypse",
+    "palette": "desert",
+    "hills": 22,
+    "props": [
+     {
+      "type": "box",
+      "rep": {
+       "n": 10,
+       "area": [
+        40,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "o": {
+       "size": [
+        1.4,
+        1.0,
+        1.2
+       ],
+       "color": "#8a5a3a"
+      },
+      "rj": 3,
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "dist": 16,
+    "height": 3
+   },
+   "cam": {
+    "type": "slide",
+    "h": 3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "NO TIME FOR LIFE",
+     "sync": true,
+     "hi": [
+      "LIFE"
+     ],
+     "y": 0.24,
+     "at": "complex",
+     "hiColor": "#ff3b3b"
+    },
+    {
+     "t": "xmark",
+     "at": "evolve",
+     "y": 0.45,
+     "r": 90
+    }
+   ],
+   "sfx": [
+    {
+     "at": "complex",
+     "name": "dun_dun",
+     "gain": -8
+    },
+    {
+     "at": "evolve",
+     "name": "record_scratch",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Our real Sun and a living blue Earth; slow pull back",
+   "world": "space",
+   "w": {
+    "phase": 2.2,
+    "sun": true,
+    "sunR": 1.6,
+    "sunAt": [
+     -30,
+     8,
+     -60
+    ],
+    "moon": true
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.3,
+    "a": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "THE REASON WE'RE HERE",
+     "sync": true,
+     "hi": [
+      "HERE"
+     ],
+     "y": 0.2,
+     "at": "reasons"
+    },
+    {
+     "t": "check",
+     "at": "here",
+     "y": 0.42,
+     "r": 80
+    }
+   ],
+   "sfx": [
+    {
+     "at": "size",
+     "name": "angelic",
+     "gain": -12
+    },
+    {
+     "at": "here",
+     "name": "ding",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

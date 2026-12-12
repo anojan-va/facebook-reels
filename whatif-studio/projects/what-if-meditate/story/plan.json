@@ -1,0 +1,743 @@
+{
+ "hook": {
+  "line": "YOU MEDITATED",
+  "hi": "EVERY DAY?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "cortisol",
+  "amygdala",
+  "calmer",
+  "focus",
+  "memory",
+  "sleep",
+  "pressure",
+  "anxious",
+  "nothing",
+  "brain"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "calm",
+   "intensity": 0.5
+  },
+  {
+   "at": 2,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 4,
+   "mood": "calm",
+   "intensity": 0.5
+  },
+  {
+   "at": 7,
+   "mood": "hopeful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "wonder",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A woman sits cross-legged on the floor, eyes closed, a soft glow around her",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.42,
+      "ry": 0,
+      "anim": {
+       "sit": 1
+      },
+      "seed": 4,
+      "name": "me"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       1.1,
+       -0.3
+      ],
+      "o": {
+       "color": "#8ad8ff",
+       "size": 3.2,
+       "opacity": 0.35
+      }
+     },
+     {
+      "type": "calendar",
+      "at": [
+       2.6,
+       -3
+      ],
+      "y": 2.2,
+      "s": 0.7
+     }
+    ],
+    "focus": [
+     0,
+     0.9,
+     0
+    ],
+    "dist": 5,
+    "height": 1.4
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.3,
+    "to": 0.9
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 1,
+     "to": 365,
+     "suffix": " DAYS",
+     "at": "year",
+     "dur": 0.8,
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "angelic",
+     "gain": -12
+    },
+    {
+     "at": "year",
+     "name": "clock",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Calm sitter; a cortisol meter sinks",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.42,
+      "ry": 0,
+      "anim": {
+       "sit": 1
+      },
+      "seed": 4,
+      "name": "me"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       1.1,
+       -0.3
+      ],
+      "o": {
+       "color": "#8ad8ff",
+       "size": 3.2,
+       "opacity": 0.35
+      }
+     }
+    ],
+    "focus": [
+     0,
+     0.9,
+     0
+    ],
+    "dist": 4,
+    "height": 1.4
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.5,
+    "to": 0.5,
+    "h": 1.4
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "CORTISOL",
+     "value": 0.35,
+     "vt": "DROPPING",
+     "at": "cortisol",
+     "color": "#3fe0ff",
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": "stress",
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": "drop",
+     "name": "slide_down",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Inside the brain: the fear center's frantic signals slow down",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "slowEv": "calm",
+    "focus": [
+     3,
+     0,
+     -1
+    ],
+    "dist": 11
+   },
+   "cam": {
+    "type": "push",
+    "h": 0.8
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "calm",
+     "at": "calmer",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "cell",
+     "text": "AMYGDALA",
+     "at": "amygdala",
+     "dx": 300,
+     "dy": 260
+    },
+    {
+     "t": "kin",
+     "text": "CALMER • LESS REACTIVE",
+     "sync": true,
+     "hi": [
+      "CALMER"
+     ],
+     "y": 0.24,
+     "at": "calmer",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fear",
+     "name": "dun_dun",
+     "gain": -12
+    },
+    {
+     "at": "calmer",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Brain cells glowing brighter, more connections",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     5,
+     0,
+     -2
+    ],
+    "dist": 13,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        16,
+        6
+       ]
+      },
+      "at": [
+       4,
+       -1
+      ],
+      "y": 0,
+      "o": {
+       "color": "#ffe14a",
+       "size": 2.0
+      },
+      "show": "grow",
+      "rnd": true,
+      "seed": 3
+     }
+    ]
+   },
+   "cam": {
+    "type": "orbit",
+    "from": 0.4,
+    "to": -0.3,
+    "h": 1.2
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "grow",
+     "at": "focus",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "FOCUS • MEMORY",
+     "sync": true,
+     "hi": [
+      "MEMORY"
+     ],
+     "y": 0.24,
+     "at": "focus"
+    },
+    {
+     "t": "stamp",
+     "text": "DENSER",
+     "at": "denser",
+     "y": 0.32,
+     "size": 90,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "focus",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "memory",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "denser",
+     "name": "powerup",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Asleep peacefully in a moonlit bedroom",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "night": true,
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       1.35
+      ],
+      "y": 0.5,
+      "anim": {
+       "sleep": 1
+      },
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 6,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.4,
+    "to": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "FASTER, DEEPER SLEEP",
+     "sync": true,
+     "hi": [
+      "DEEPER"
+     ],
+     "y": 0.24,
+     "at": "fall"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "asleep",
+     "name": "snore_real",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "line": 5,
+   "scene": "A calm, steady heartbeat",
+   "world": "body",
+   "w": {
+    "kind": "heart",
+    "weakEv": "calm"
+   },
+   "cam": {
+    "type": "push",
+    "d": 9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "calm",
+     "at": "pressure",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "BLOOD PRESSURE",
+     "value": 0.45,
+     "vt": "↓ A LITTLE",
+     "at": "pressure",
+     "y": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -8,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Worry bubbles pop up around her, then drift away",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 12,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.42,
+      "ry": 0,
+      "anim": {
+       "sit": 1
+      },
+      "seed": 4
+     },
+     {
+      "type": "bubble",
+      "rep": {
+       "n": 6,
+       "area": [
+        5,
+        2
+       ]
+      },
+      "y": 2.6,
+      "o": {
+       "text": "WORRY",
+       "w": 2.0
+      },
+      "show": "worry",
+      "hide": "swept",
+      "rnd": true,
+      "bob": 0.3,
+      "seed": 5,
+      "jitter": false
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 6,
+       "area": [
+        30,
+        6
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "seed": 4,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 7
+   },
+   "cam": {
+    "type": "push"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "worry",
+     "at": "anxious",
+     "dur": 0.8
+    },
+    {
+     "e": "swept",
+     "at": "swept",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "NOTICE IT • LET IT GO",
+     "sync": true,
+     "hi": [
+      "GO"
+     ],
+     "y": 0.13,
+     "size": 80,
+     "at": "noticing"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "anxious",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "anxious+0.3",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "swept",
+     "name": "zip_away",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Sitting quietly in a sunny park",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 14,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.42,
+      "ry": 0.3,
+      "anim": {
+       "sit": 1
+      },
+      "seed": 4
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "seed": 8,
+      "s": 1.5
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 7,
+    "height": 2
+   },
+   "cam": {
+    "type": "crane",
+    "from": 1.2,
+    "to": 3
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "COST: $0",
+     "at": "nothing",
+     "y": 0.2,
+     "size": 100,
+     "color": "#3fe07a"
+    },
+    {
+     "t": "kin",
+     "text": "A QUIET PLACE TO SIT",
+     "sync": true,
+     "hi": [
+      "QUIET"
+     ],
+     "y": 0.32,
+     "size": 80,
+     "at": "all"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "nothing",
+     "name": "cash",
+     "gain": -8
+    },
+    {
+     "at": "sit",
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 8,
+   "scene": "A glowing brain network; slow pull back",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     5,
+     0,
+     -2
+    ],
+    "dist": 14
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.3,
+    "h": 1
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "10 MINUTES CAN CHANGE YOUR BRAIN",
+     "sync": true,
+     "hi": [
+      "BRAIN"
+     ],
+     "y": 0.2,
+     "size": 88,
+     "at": "ten"
+    },
+    {
+     "t": "check",
+     "at": "works",
+     "y": 0.42,
+     "r": 80
+    }
+   ],
+   "sfx": [
+    {
+     "at": "change",
+     "name": "angelic",
+     "gain": -10
+    },
+    {
+     "at": "works",
+     "name": "ding",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

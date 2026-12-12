@@ -17,6 +17,14 @@ const BUILD = {
   box: (o) => { const m = new THREE.Mesh(new THREE.BoxGeometry(...(o.size || [1, 1, 1])), new THREE.MeshStandardMaterial({ color: o.color || '#888', roughness: 0.8, emissive: o.emissive || '#000', emissiveIntensity: o.ei ?? 0.6 })); m.position.y = (o.size || [1, 1, 1])[1] / 2; m.castShadow = m.receiveShadow = true; return m; },
   glow: (o) => W.glow(o.color || '#ffcf8a', o.size || 2, o.opacity ?? 0.8),
   fire: (o) => W.fire(o), smoke: (o) => W.smoke(o),
+  sun: (o) => W.sun({ r: o.r || 3, color: o.color }),
+  shower: (o) => { const m = W.precip({ type: 'rain', count: o.count || 700, area: o.area || 1.1, height: o.h || 2.3, wind: 0, seed: 4 }); m.material.size = 0.09; m.material.color.set('#9fd8ff'); m.material.opacity = 0.95; return m; },
+  burger: (o) => { const g = new THREE.Group(); const S = (c) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.7 }); const cy = (r, h, c, y) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 28), S(c)); m.position.y = y; m.castShadow = true; g.add(m); };
+    cy(0.5, 0.16, '#d99a52', 0.08); cy(0.53, 0.14, '#4a2a14', 0.23); const ch = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.04, 0.95), S('#ffc23a')); ch.position.y = 0.32; ch.rotation.y = 0.6; g.add(ch); cy(0.56, 0.05, '#5fbf3a', 0.36);
+    const top = new THREE.Mesh(new THREE.SphereGeometry(0.52, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2), S('#e0a458')); top.position.y = 0.38; top.scale.y = 0.75; top.castShadow = true; g.add(top); return g; },
+  fries: (o) => { const g = new THREE.Group(); const box = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.24, 0.55, 4), new THREE.MeshStandardMaterial({ color: '#d62828' })); box.rotation.y = Math.PI / 4; box.position.y = 0.27; g.add(box); const fm = new THREE.MeshStandardMaterial({ color: '#ffd24a' }); const r = rng(3);
+    for (let k = 0; k < 14; k++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.45, 0.06), fm); f.position.set((r() - 0.5) * 0.3, 0.6, (r() - 0.5) * 0.3); f.rotation.z = (r() - 0.5) * 0.4; g.add(f); } return g; },
+  cup: (o) => { const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.22, 0.8, 20), new THREE.MeshStandardMaterial({ color: o.color || '#c0392b' })); c.position.y = 0.4; g.add(c); const lid = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.05, 20), new THREE.MeshStandardMaterial({ color: '#eeeeee' })); lid.position.y = 0.82; g.add(lid); const st = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.5, 8), new THREE.MeshStandardMaterial({ color: '#ffffff' })); st.position.set(0.08, 1.05, 0); st.rotation.z = 0.2; g.add(st); return g; },
   chair: (o) => { const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: o.color || '#2a2e36', roughness: 0.7 }); const seat = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.1, 0.7), m); seat.position.y = 0.45; const back = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.8, 0.08), m); back.position.set(0, 0.85, -0.33); const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.45, 8), m); leg.position.y = 0.22; g.add(seat, back, leg); g.traverse(c => { if (c.isMesh) c.castShadow = true; }); return g; },
 };
 function placeProps(st, list = [], anchors) {
@@ -80,7 +88,7 @@ export const WORLDS = {
     const st = W.spaceStage({ sunDir: o.sunDir || [-1, 0.25, 0.55] }); const anchors = {}; const R = o.r || 2;
     let earth = null, field = null, wind = null, aur = null, sats = null, mars = null, moon = null, ghost = null, sun = null, shp = null;
     if (o.earth !== false) { earth = st.add(W.earth({ r: R, sunDir: st.sunDir, phase: o.phase ?? 2.0, ...(o.earthOpts || {}) })); anchors.earth = earth; }
-    if (o.sun) { sun = st.add(W.sun({ r: 6 })); sun.position.copy(st.sunDir.clone().multiplyScalar(300)); }
+    if (o.sun) { sun = st.add(W.sun({ r: o.sunR || 6, color: o.sunColor })); sun.core.material.color.set('#fff2d0'); sun.children.slice(1).forEach((h, i) => { h.material.opacity *= [0.45, 0.35, 0.0][i] ?? 0; h.visible = i < 2; }); if (o.sunAt) sun.position.set(...o.sunAt); else sun.position.copy(st.sunDir.clone().multiplyScalar(300)); anchors.sun = sun; }
     if (o.field) { field = st.add(fieldLines(R, o.fieldColor)); anchors.field = field; }
     if (o.wind) { wind = st.add(solarWind({ r: R, ...(o.windOpts || {}) })); wind.rotation.y = Math.atan2(st.sunDir.z, -st.sunDir.x) * 0; wind.lookAt?.(0, 0, 0); }
     if (o.aurora) { aur = st.add(auroraRing(R)); if (earth) aur.rotation.z = earth.rotation.z; }
@@ -88,17 +96,18 @@ export const WORLDS = {
     if (o.mars) { mars = st.add(W.planet({ type: 'mars', r: o.marsR || R, atmosphere: '#d88a5a', sunDir: st.sunDir })); mars.position.set(...(o.marsAt || [0, 0, 0])); anchors.mars = mars; }
     if (o.moon) { moon = st.add(W.moon({ r: o.moonR || R * 0.27 })); moon.position.set(...(o.moonAt || [R * 2.2, R * 0.6, R * 1.2])); anchors.moon = moon; }
     if (o.ghost && earth) { ghost = st.add(W.earth({ r: R, sunDir: st.sunDir, phase: 2.6, clouds: false, atmosphere: false })); ghost.position.set(...(o.ghostAt || [R * 2.6, -R * 0.6, 0])); anchors.small = ghost; }
+    let ice = null; if (o.iceEv && earth) { ice = st.add(new THREE.Mesh(new THREE.SphereGeometry(R * 1.008, 64, 32), new THREE.MeshStandardMaterial({ color: '#c8dcea', roughness: 0.7, metalness: 0.0, transparent: true, opacity: 0, emissive: '#000000' }))); }
     if (o.ship) { shp = st.add(ship()); shp.position.set(...(o.shipAt || [0, 0, 0])); shp.scale.setScalar(o.shipS || 1); anchors.ship = shp; }
     const items = placeProps(st, o.props, anchors);
     return { stage: st, anchors, focus: o.focus || [0, 0, 0], dist: o.dist || R * 5.2, height: o.height ?? R * 0.5,
       update(t, ev) {
         if (earth) { earth.update(t, 0.05 * (o.spin || 1)); const g = o.growEv ? lerp(1, o.growTo || 2, ease.inOut(ev(o.growEv))) : 1; const q = o.squashEv ? ease.inOut(ev(o.squashEv)) * (o.squash || 0.12) : 0; earth.scale.set(g * (1 + q), g * (1 - q), g * (1 + q)); if (o.stripEv) { const k = ev(o.stripEv); if (earth.atmo) earth.atmo.material.uniforms.strength.value = lerp(1.3, 0.05, k); if (earth.cloudLayer) earth.cloudLayer.material.opacity = lerp(0.9, 0.0, k); earth.uniforms.tint.value.set(new THREE.Color('#ffffff').lerp(new THREE.Color('#d8906a'), k)); }
-          if (o.lightsEv) earth.uniforms.nightK.value = lerp(1, 0, ev(o.lightsEv)); if (o.lightsUpEv) earth.uniforms.nightK.value = lerp(1, 2.6, ev(o.lightsUpEv)); }
+          if (o.tintEv) earth.uniforms.tint.value.set(new THREE.Color('#ffffff').lerp(new THREE.Color(o.tintTo || '#f4fbff'), ev(o.tintEv))); if (ice) { const k = ev(o.iceEv) * (1 - (o.thawEv ? ev(o.thawEv) : 0)); ice.material.opacity = 0.92 * k; ice.visible = k > 0.01; ice.scale.copy(earth.scale); } if (o.lightsEv) earth.uniforms.nightK.value = lerp(1, 0, ev(o.lightsEv)); if (o.lightsUpEv) earth.uniforms.nightK.value = lerp(1, 2.6, ev(o.lightsUpEv)); }
         if (ghost) ghost.update(t);
         if (field) { const off = o.fieldEv ? ev(o.fieldEv) : 0; field.mat.opacity = 0.55 * (1 - off) * (0.85 + 0.15 * Math.sin(t * 3)); field.visible = off < 0.99; field.rotation.y = t * 0.05; if (earth) field.scale.setScalar(earth.scale.x); }
         if (wind) wind.update(t, { shield: field ? 1 - (o.fieldEv ? ev(o.fieldEv) : 0) : 0 });
         if (aur) { const k = o.auroraEv ? ev(o.auroraEv) : 0; aur.children.forEach((m, i) => { m.material.opacity = (0.22 + 0.08 * Math.sin(t * 4 + i)) * (1 + k * 1.5); m.material.map.offset.x = t * 0.05; m.scale.set(1 + k * 0.9, 1 + k * 0.8, 1 + k * 0.9); }); }
-        if (sats) sats.update(t, { hit: o.hitEv ? ev(o.hitEv) : 0 }); if (mars) mars.update(t); if (moon) moon.update(t); if (sun) sun.update(t);
+        if (sats) sats.update(t, { hit: o.hitEv ? ev(o.hitEv) : 0 }); if (mars) mars.update(t); if (moon) moon.update(t); if (sun) { sun.update(t); if (o.sunGrowEv) sun.scale.setScalar(lerp(1, o.sunGrowTo || 2, ease.inOut(ev(o.sunGrowEv)))); }
         if (shp && o.shipDrive) shp.position.x = (o.shipAt?.[0] || 0) + t * o.shipDrive;
         animProps(items, t, ev);
       } };
@@ -133,11 +142,11 @@ export const WORLDS = {
 
   // ROOM: interior (office, bedroom, kitchen, lab, store, factory, clinic, home) with props
   room(T, o = {}) {
-    const K = { office: ['#d9dde6', '#9aa3b5', '#5a6274'], bedroom: ['#c9b8e6', '#8a6a5a', '#3a3050'], kitchen: ['#f2e6c8', '#c8a878', '#6a5a4a'], lab: ['#e6f0f4', '#b8c8d0', '#4a6070'], store: ['#f4f4f0', '#d0d0c8', '#8a8a80'], factory: ['#3a3f4a', '#2a2e36', '#1a1d22'], clinic: ['#e8f4f2', '#c8dedb', '#5a7a76'], home: ['#f2dcc0', '#b8865a', '#6a4a32'], dark: ['#1a1e2a', '#141820', '#0a0c12'] }[o.kind || 'office'];
+    const K = { office: ['#d9dde6', '#9aa3b5', '#5a6274'], bedroom: ['#c9b8e6', '#8a6a5a', '#3a3050'], kitchen: ['#f2e6c8', '#c8a878', '#6a5a4a'], lab: ['#e6f0f4', '#b8c8d0', '#4a6070'], store: ['#f4f4f0', '#d0d0c8', '#8a8a80'], factory: ['#3a3f4a', '#2a2e36', '#1a1d22'], clinic: ['#e8f4f2', '#c8dedb', '#5a7a76'], home: ['#f2dcc0', '#b8865a', '#6a4a32'], bathroom: ['#e6f2f6', '#bcd4dc', '#5a7a86'], dark: ['#1a1e2a', '#141820', '#0a0c12'] }[o.kind || 'office'];
     const night = o.kind === 'factory' || o.kind === 'dark' || o.night;
     const st = T.stage({ fov: o.fov || 50, sky: night ? '#0a0c12' : '#20242e', fog: [30, 90], fogColor: night ? '#0a0c12' : K[0], ambient: night ? 0.9 : 1.05, ambientSky: night ? '#8a9aba' : '#ffffff', keyIntensity: night ? 1.8 : 2.0, mood: 'day', keyPos: o.key || [-6, 12, 8], keyColor: o.keyColor || (night ? '#bcd0ff' : '#fff2dc'), shadowSize: 16, bloom: o.bloom ?? 0.45 });
     const anchors = {}; const Wd = o.w || 18, D = o.d || 14, H = o.h || 6;
-    const floor = T.ground(Wd * 2, D * 2, K[1], o.kind === 'factory' ? T.tiles('#2a2e36', 10, [8, 8]) : o.kind === 'office' || o.kind === 'store' || o.kind === 'lab' || o.kind === 'clinic' ? T.tiles(K[1], 10, [8, 8]) : T.planks(K[1], 16, [6, 6])); st.add(floor);
+    const floor = T.ground(Wd * 2, D * 2, K[1], o.kind === 'factory' ? T.tiles('#2a2e36', 10, [8, 8]) : o.kind === 'office' || o.kind === 'store' || o.kind === 'lab' || o.kind === 'clinic' || o.kind === 'bathroom' ? T.tiles(K[1], 10, [8, 8]) : T.planks(K[1], 16, [6, 6])); st.add(floor);
     const wall = T.mat(K[0]); const back = T.box(Wd * 2, H, 0.3, wall, 0, H / 2, -D / 2); st.add(back); const l = T.box(0.3, H, D * 2, wall, -Wd / 2, H / 2, 0), r = T.box(0.3, H, D * 2, wall, Wd / 2, H / 2, 0); st.add(l, r);
     if (o.window !== false && !night) { const win = T.box(5, 2.6, 0.1, T.mat('#bfe6ff', { emissive: '#9fd8ff', emissiveIntensity: 0.9 }), o.windowX ?? 4, H * 0.58, -D / 2 + 0.2); st.add(win); }
     if (night) for (let k = -2; k <= 2; k++) { const lamp = T.box(3, 0.15, 0.6, T.basic('#fff2d0'), k * 5, H - 0.2, -2); st.add(lamp); }

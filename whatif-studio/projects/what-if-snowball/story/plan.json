@@ -1,0 +1,807 @@
+{
+ "hook": {
+  "line": "THE WHOLE EARTH",
+  "hi": "FROZE OVER?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "before",
+  "snowball",
+  "kilometre",
+  "fifty",
+  "reflects",
+  "fail",
+  "buried",
+  "volcanoes",
+  "melt",
+  "millions"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 2,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "at": 5,
+   "mood": "dark",
+   "intensity": 0.6
+  },
+  {
+   "at": 6,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 7,
+   "mood": "epic",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Earth freezes white from pole to pole",
+   "world": "space",
+   "w": {
+    "phase": 2.2,
+    "iceEv": "freeze",
+    "lightsEv": "freeze"
+   },
+   "cam": {
+    "type": "push",
+    "d": 10,
+    "h": 0.6,
+    "a": 0.2
+   },
+   "events": [
+    {
+     "e": "freeze",
+     "at": "froze",
+     "dur": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "froze",
+     "name": "freeze",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "A frozen white planet turning slowly",
+   "world": "space",
+   "w": {
+    "phase": 3.0,
+    "iceEv": "on",
+    "lightsEv": "on",
+    "moon": true
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 10,
+    "h": 0.4,
+    "from": 0.3,
+    "to": -0.3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "on",
+     "at": 0,
+     "dur": 0.1
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "IT HAPPENED BEFORE",
+     "at": "happened",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#3a7aff",
+     "out": "snowball"
+    },
+    {
+     "t": "stamp",
+     "text": "SNOWBALL EARTH",
+     "at": "snowball",
+     "y": 0.22,
+     "size": 96,
+     "color": "#bfefff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "happened",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "snowball",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "A ship stuck in an endless frozen ocean",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "snow",
+    "hills": 4,
+    "snow": true,
+    "props": [
+     {
+      "type": "boat",
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.3,
+      "ry": 0.6,
+      "name": "ship"
+     },
+     {
+      "type": "box",
+      "rep": {
+       "n": 14,
+       "area": [
+        40,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "o": {
+       "size": [
+        3,
+        0.6,
+        2
+       ],
+       "color": "#e8f4ff"
+      },
+      "rj": 3,
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 14,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.4,
+    "to": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 1,
+     "suffix": " KM",
+     "label": "THICK ICE",
+     "at": "kilometre",
+     "dur": 0.8,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ice",
+     "name": "glass_break",
+     "gain": -12
+    },
+    {
+     "at": "kilometre",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -14
+   }
+  },
+  {
+   "line": 3,
+   "scene": "A man shivering in a blizzard",
+   "world": "land",
+   "w": {
+    "time": "storm",
+    "palette": "snow",
+    "hills": 14,
+    "snow": true,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.2,
+      "anim": {
+       "shiver": 1
+      },
+      "seed": 2,
+      "o": {
+       "coat": "#3a4a6a"
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 14,
+       "area": [
+        40,
+        16
+       ]
+      },
+      "at": [
+       0,
+       -12
+      ],
+      "o": {
+       "snow": true
+      },
+      "seed": 3,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 6.5
+   },
+   "cam": {
+    "type": "push",
+    "h": 1.6
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#2a80ff",
+     "at": "plunge",
+     "a": 0.25
+    },
+    {
+     "t": "ct",
+     "from": 0,
+     "to": -50,
+     "suffix": "°C",
+     "label": "AVERAGE TEMPERATURE",
+     "at": "fifty",
+     "dur": 1.0,
+     "y": 0.2,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "plunge",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "fifty",
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -10
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Sunlight bounces off the white planet back into space",
+   "world": "space",
+   "w": {
+    "phase": 2.0,
+    "iceEv": "on",
+    "lightsEv": "on",
+    "sun": true,
+    "sunR": 4,
+    "sunAt": [
+     -40,
+     10,
+     -30
+    ]
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 11,
+    "h": 0.6,
+    "from": -0.2,
+    "to": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [
+    {
+     "e": "on",
+     "at": 0,
+     "dur": 0.1
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "ICE REFLECTS SUNLIGHT",
+     "sync": true,
+     "hi": [
+      "REFLECTS"
+     ],
+     "y": 0.24,
+     "at": "white"
+    },
+    {
+     "t": "flash",
+     "at": "reflects",
+     "dur": 0.25
+    },
+    {
+     "t": "stamp",
+     "text": "EVEN COLDER",
+     "at": "colder",
+     "y": 0.34,
+     "size": 76,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "reflects",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "colder",
+     "name": "freeze",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "A city half-buried in snow, frozen fields",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "palette": "snow",
+    "hills": 8,
+    "snow": true,
+    "city": {
+     "blocks": 8,
+     "spacing": 10,
+     "height": 36,
+     "lit": 0.4
+    },
+    "cityAt": [
+     0,
+     -4,
+     -50
+    ],
+    "props": [
+     {
+      "type": "box",
+      "rep": {
+       "n": 16,
+       "area": [
+        40,
+        16
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "o": {
+       "size": [
+        5,
+        0.5,
+        3
+       ],
+       "color": "#eef6ff"
+      },
+      "ry": 0,
+      "rj": 0.05,
+      "seed": 9
+     },
+     {
+      "type": "car",
+      "rep": {
+       "n": 4,
+       "area": [
+        12,
+        4
+       ]
+      },
+      "at": [
+       0,
+       2
+      ],
+      "y": -0.5,
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     -10
+    ],
+    "dist": 22,
+    "height": 6
+   },
+   "cam": {
+    "type": "slide",
+    "h": 5
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "✕",
+       "text": "CROPS FAIL"
+      },
+      {
+       "label": "✕",
+       "text": "CITIES BURIED"
+      }
+     ],
+     "at": "crops",
+     "every": 1.2,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "at": "crops",
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": "buried",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -14
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Deep ocean vent: dark smoke, warm glow, life clinging on",
+   "world": "sea",
+   "w": {
+    "fishCount": 60,
+    "coralCount": 40,
+    "jelly": 3,
+    "props": [
+     {
+      "type": "smoke",
+      "rep": {
+       "n": 3,
+       "area": [
+        8,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -2
+      ],
+      "o": {
+       "count": 80,
+       "color": "#202020"
+      },
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 3,
+       "area": [
+        8,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -2
+      ],
+      "y": 0.6,
+      "o": {
+       "color": "#ff7a2a",
+       "size": 3,
+       "opacity": 0.8
+      },
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 12
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.4,
+    "to": 0.3,
+    "h": 3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "LIFE CLINGS ON",
+     "sync": true,
+     "hi": [
+      "LIFE"
+     ],
+     "y": 0.24,
+     "at": "life",
+     "hiColor": "#3fe07a"
+    },
+    {
+     "t": "chip",
+     "text": "VOLCANOES • DEEP SEA VENTS",
+     "at": "volcanoes",
+     "align": "center",
+     "y": 0.32,
+     "bg": "#ff7a2a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "life",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "vents",
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -20
+   }
+  },
+  {
+   "line": 7,
+   "scene": "A volcano erupts through the ice, pumping out gas",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "palette": "snow",
+    "hills": 10,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 60,
+     "h": 80,
+     "at": [
+      0,
+      38,
+      -160
+     ]
+    },
+    "props": [
+     {
+      "type": "fire",
+      "pos": [
+       0,
+       78,
+       -160
+      ],
+      "o": {
+       "count": 160,
+       "size": 10
+      },
+      "show": "erupt"
+     },
+     {
+      "type": "smoke",
+      "pos": [
+       0,
+       80,
+       -160
+      ],
+      "o": {
+       "count": 160
+      },
+      "show": "erupt"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       80,
+       -158
+      ],
+      "o": {
+       "color": "#ff7a2a",
+       "size": 40
+      },
+      "show": "erupt",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     30,
+     -150
+    ],
+    "dist": 160,
+    "height": -12
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.95,
+    "shake": [
+     {
+      "at": "volcanoes",
+      "amp": 0.6,
+      "dur": 1.0
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "erupt",
+     "at": "volcanoes",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "CARBON DIOXIDE",
+     "at": "carbon",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#555555"
+    },
+    {
+     "t": "kin",
+     "text": "THE ICE MELTS",
+     "sync": true,
+     "hi": [
+      "MELTS"
+     ],
+     "y": 0.3,
+     "at": "melt",
+     "hiColor": "#ff7a2a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "volcanoes",
+     "name": "boom_real",
+     "gain": -4
+    },
+    {
+     "at": "melt",
+     "name": "riser",
+     "gain": -10,
+     "dur": 1.2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "line": 8,
+   "scene": "The ice slowly peels away and blue Earth returns",
+   "world": "space",
+   "w": {
+    "phase": 2.6,
+    "iceEv": "on",
+    "thawEv": "thaw",
+    "moon": true
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.8,
+    "to": 1.3,
+    "a": 0.4
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [
+    {
+     "e": "on",
+     "at": 0,
+     "dur": 0.1
+    },
+    {
+     "e": "thaw",
+     "at": "millions",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "MILLIONS OF YEARS TO THAW",
+     "at": "millions",
+     "y": 0.2,
+     "size": 64,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "millions",
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": "thaw",
+     "name": "angelic",
+     "gain": -10
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,819 @@
+{
+ "title": "What If You Meditated Every Day For A Year",
+ "duration": 31.621,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.203,
+   "line": "What if you meditated for ten minutes every day for a year?",
+   "scene": "A woman sits cross-legged on the floor, eyes closed, a soft glow around her",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "y": -0.42,
+       "ry": 0,
+       "anim": {
+        "sit": 1
+       },
+       "seed": 4,
+       "name": "me"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        1.1,
+        -0.3
+       ],
+       "o": {
+        "color": "#8ad8ff",
+        "size": 3.2,
+        "opacity": 0.35
+       }
+      },
+      {
+       "type": "calendar",
+       "at": [
+        2.6,
+        -3
+       ],
+       "y": 2.2,
+       "s": 0.7
+      }
+     ],
+     "focus": [
+      0,
+      0.9,
+      0
+     ],
+     "dist": 5,
+     "height": 1.4
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.3,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 1,
+      "to": 365,
+      "suffix": " DAYS",
+      "at": 2.583,
+      "dur": 0.8,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "angelic",
+     "gain": -12
+    },
+    {
+     "at": 2.583,
+     "name": "clock",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 3.203,
+   "end": 7.584,
+   "line": "Within weeks, your stress hormone, cortisol, could start to drop.",
+   "scene": "Calm sitter; a cortisol meter sinks",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "y": -0.42,
+       "ry": 0,
+       "anim": {
+        "sit": 1
+       },
+       "seed": 4,
+       "name": "me"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        1.1,
+        -0.3
+       ],
+       "o": {
+        "color": "#8ad8ff",
+        "size": 3.2,
+        "opacity": 0.35
+       }
+      }
+     ],
+     "focus": [
+      0,
+      0.9,
+      0
+     ],
+     "dist": 4,
+     "height": 1.4
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.5,
+     "to": 0.5,
+     "h": 1.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "CORTISOL",
+      "value": 0.35,
+      "vt": "DROPPING",
+      "at": 2.121,
+      "color": "#3fe0ff",
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.194,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 3.455,
+     "name": "slide_down",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s03",
+   "start": 7.584,
+   "end": 11.887,
+   "line": "Your brain's fear center, the amygdala, would become calmer and less reactive.",
+   "scene": "Inside the brain: the fear center's frantic signals slow down",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "slowEv": "calm",
+     "focus": [
+      3,
+      0,
+      -1
+     ],
+     "dist": 11
+    },
+    "cam": {
+     "type": "push",
+     "h": 0.8
+    },
+    "events": [
+     {
+      "e": "calm",
+      "at": 2.75,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "cell",
+      "text": "AMYGDALA",
+      "at": 1.558,
+      "dx": 300,
+      "dy": 260
+     },
+     {
+      "t": "kin",
+      "text": "CALMER \u2022 LESS REACTIVE",
+      "sync": true,
+      "hi": [
+       "CALMER"
+      ],
+      "y": 0.24,
+      "at": 2.75,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.75,
+       3.237,
+       3.454
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.691,
+     "name": "dun_dun",
+     "gain": -12
+    },
+    {
+     "at": 2.75,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s04",
+   "start": 11.887,
+   "end": 15.29,
+   "line": "Areas linked to focus and memory could actually grow denser.",
+   "scene": "Brain cells glowing brighter, more connections",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      5,
+      0,
+      -2
+     ],
+     "dist": 13,
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 10,
+        "area": [
+         16,
+         6
+        ]
+       },
+       "at": [
+        4,
+        -1
+       ],
+       "y": 0,
+       "o": {
+        "color": "#ffe14a",
+        "size": 2.0
+       },
+       "show": "grow",
+       "rnd": true,
+       "seed": 3
+      }
+     ]
+    },
+    "cam": {
+     "type": "orbit",
+     "from": 0.4,
+     "to": -0.3,
+     "h": 1.2
+    },
+    "events": [
+     {
+      "e": "grow",
+      "at": 0.874,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "FOCUS \u2022 MEMORY",
+      "sync": true,
+      "hi": [
+       "MEMORY"
+      ],
+      "y": 0.24,
+      "at": 0.874,
+      "wt": [
+       0.874,
+       1.319
+      ]
+     },
+     {
+      "t": "stamp",
+      "text": "DENSER",
+      "at": 2.599,
+      "y": 0.32,
+      "size": 90,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.874,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 1.319,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.599,
+     "name": "powerup",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s05",
+   "start": 15.29,
+   "end": 18.336,
+   "line": "You'd fall asleep faster and sleep more deeply.",
+   "scene": "Asleep peacefully in a moonlit bedroom",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "night": true,
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        1.35
+       ],
+       "y": 0.5,
+       "anim": {
+        "sleep": 1
+       },
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "dist": 6,
+     "height": 3
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "FASTER, DEEPER SLEEP",
+      "sync": true,
+      "hi": [
+       "DEEPER"
+      ],
+      "y": 0.24,
+      "at": 0.419,
+      "wt": [
+       1.089,
+       1.209,
+       1.693
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.687,
+     "name": "snore_real",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s06",
+   "start": 18.336,
+   "end": 20.349,
+   "line": "Your blood pressure could drop a little too.",
+   "scene": "A calm, steady heartbeat",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "heart",
+     "weakEv": "calm"
+    },
+    "cam": {
+     "type": "push",
+     "d": 9
+    },
+    "events": [
+     {
+      "e": "calm",
+      "at": 0.512,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "BLOOD PRESSURE",
+      "value": 0.45,
+      "vt": "\u2193 A LITTLE",
+      "at": 0.512,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -8,
+     "dur": 1.6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 20.349,
+   "end": 23.759,
+   "line": "You'd get better at noticing anxious thoughts without getting swept away.",
+   "scene": "Worry bubbles pop up around her, then drift away",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 12,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "y": -0.42,
+       "ry": 0,
+       "anim": {
+        "sit": 1
+       },
+       "seed": 4
+      },
+      {
+       "type": "bubble",
+       "rep": {
+        "n": 6,
+        "area": [
+         5,
+         2
+        ]
+       },
+       "y": 2.6,
+       "o": {
+        "text": "WORRY",
+        "w": 2.0
+       },
+       "show": "worry",
+       "hide": "swept",
+       "rnd": true,
+       "bob": 0.3,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 6,
+        "area": [
+         30,
+         6
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 4,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 7
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [
+     {
+      "e": "worry",
+      "at": 1.268,
+      "dur": 0.8
+     },
+     {
+      "e": "swept",
+      "at": 2.677,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "NOTICE IT \u2022 LET IT GO",
+      "sync": true,
+      "hi": [
+       "GO"
+      ],
+      "y": 0.13,
+      "size": 80,
+      "at": 0.879,
+      "wt": [
+       0.879,
+       0.999,
+       1.119,
+       1.239,
+       1.359
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.268,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.568,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.677,
+     "name": "zip_away",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "start": 23.759,
+   "end": 27.831,
+   "line": "And it costs nothing. All you need is a quiet place to sit.",
+   "scene": "Sitting quietly in a sunny park",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 14,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "y": -0.42,
+       "ry": 0.3,
+       "anim": {
+        "sit": 1
+       },
+       "seed": 4
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 8,
+       "s": 1.5
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "dist": 7,
+     "height": 2
+    },
+    "cam": {
+     "type": "crane",
+     "from": 1.2,
+     "to": 3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "COST: $0",
+      "at": 0.875,
+      "y": 0.2,
+      "size": 100,
+      "color": "#3fe07a"
+     },
+     {
+      "t": "kin",
+      "text": "A QUIET PLACE TO SIT",
+      "sync": true,
+      "hi": [
+       "QUIET"
+      ],
+      "y": 0.32,
+      "size": 80,
+      "at": 1.6,
+      "wt": [
+       0.15,
+       2.615,
+       2.978,
+       3.34,
+       3.485
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.875,
+     "name": "cash",
+     "gain": -8
+    },
+    {
+     "at": 3.485,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 27.831,
+   "end": 31.621,
+   "line": "Ten minutes a day could change the way your brain works.",
+   "scene": "A glowing brain network; slow pull back",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      5,
+      0,
+      -2
+     ],
+     "dist": 14
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.8,
+     "to": 1.3,
+     "h": 1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "10 MINUTES CAN CHANGE YOUR BRAIN",
+      "sync": true,
+      "hi": [
+       "BRAIN"
+      ],
+      "y": 0.2,
+      "size": 88,
+      "at": 0.15,
+      "wt": [
+       0.15,
+       0.297,
+       0.417,
+       1.13,
+       1.718,
+       1.914
+      ]
+     },
+     {
+      "t": "check",
+      "at": 2.159,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.13,
+     "name": "angelic",
+     "gain": -10
+    },
+    {
+     "at": 2.159,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "calm",
+   "intensity": 0.5,
+   "end": 7.584
+  },
+  {
+   "start": 7.584,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 15.29
+  },
+  {
+   "start": 15.29,
+   "mood": "calm",
+   "intensity": 0.5,
+   "end": 23.759
+  },
+  {
+   "start": 23.759,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 27.831
+  },
+  {
+   "start": 27.831,
+   "mood": "wonder",
+   "intensity": 0.65,
+   "end": 31.621
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "title": "What If You Ate Fast Food Every Day For A Month",
+ "duration": 35.564,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.783,
+   "line": "What if you ate fast food every day for a month?",
+   "scene": "A man at a table loaded with burger, fries and soda",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.6
+       }
+      },
+      {
+       "type": "burger",
+       "at": [
+        0,
+        0.3
+       ],
+       "y": 1.06,
+       "name": "burger"
+      },
+      {
+       "type": "fries",
+       "at": [
+        0.75,
+        0.1
+       ],
+       "y": 1.06
+      },
+      {
+       "type": "cup",
+       "at": [
+        -0.75,
+        0.0
+       ],
+       "y": 1.06
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.9
+       ],
+       "ry": 0,
+       "anim": {
+        "talk": 1
+       },
+       "seed": 5,
+       "name": "me"
+      },
+      {
+       "type": "calendar",
+       "at": [
+        2.8,
+        -3.2
+       ],
+       "y": 2.2,
+       "s": 0.7
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.3,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 1,
+      "to": 30,
+      "suffix": " DAYS",
+      "at": 2.127,
+      "dur": 0.6,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 0.99,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.127,
+     "name": "clock",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.783,
+   "end": 7.057,
+   "line": "A single meal can pack over a thousand calories, and loads of salt.",
+   "scene": "Close-up of the burger meal, calories counting up",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.6
+       }
+      },
+      {
+       "type": "burger",
+       "at": [
+        0,
+        0.3
+       ],
+       "y": 1.06,
+       "name": "burger"
+      },
+      {
+       "type": "fries",
+       "at": [
+        0.75,
+        0.1
+       ],
+       "y": 1.06
+      },
+      {
+       "type": "cup",
+       "at": [
+        -0.75,
+        0.0
+       ],
+       "y": 1.06
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.9
+       ],
+       "ry": 0,
+       "anim": {
+        "talk": 1
+       },
+       "seed": 5,
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0.2
+     ],
+     "dist": 3.4,
+     "height": 1.0
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 1000,
+      "suffix": "+ KCAL",
+      "label": "ONE MEAL",
+      "at": 1.712,
+      "dur": 1.0,
+      "y": 0.2
+     },
+     {
+      "t": "chip",
+      "text": "LOADS OF SALT",
+      "at": 3.523,
+      "align": "center",
+      "y": 0.32,
+      "bg": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.712,
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": 3.523,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 7.057,
+   "end": 11.395,
+   "line": "Your blood sugar would spike and crash, leaving you tired and hungry again.",
+   "scene": "Blood sugar spikes then crashes; he slumps at the table",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.6
+       }
+      },
+      {
+       "type": "burger",
+       "at": [
+        0,
+        0.3
+       ],
+       "y": 1.06,
+       "name": "burger"
+      },
+      {
+       "type": "fries",
+       "at": [
+        0.75,
+        0.1
+       ],
+       "y": 1.06
+      },
+      {
+       "type": "cup",
+       "at": [
+        -0.75,
+        0.0
+       ],
+       "y": 1.06
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -1.9
+       ],
+       "ry": 0,
+       "anim": {
+        "slump": 1
+       },
+       "seed": 5,
+       "name": "me"
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 5.5,
+     "height": 1.8
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "\u2191",
+        "text": "SUGAR SPIKE"
+       },
+       {
+        "label": "\u2193",
+        "text": "CRASH"
+       },
+       {
+        "label": "!",
+        "text": "HUNGRY AGAIN"
+       }
+      ],
+      "at": 1.29,
+      "every": 0.8,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.29,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 1.77,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 3.33,
+     "name": "gulp",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 11.395,
+   "end": 13.948,
+   "line": "Your blood pressure and cholesterol could start to climb.",
+   "scene": "Inside an artery: blood flow, pressure building",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood",
+     "dist": 10
+    },
+    "cam": {
+     "type": "slide",
+     "h": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "\u2191",
+        "text": "BLOOD PRESSURE"
+       },
+       {
+        "label": "\u2191",
+        "text": "CHOLESTEROL"
+       }
+      ],
+      "at": 0.51,
+      "every": 0.7,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.51,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 1.87,
+     "name": "riser",
+     "gain": -10,
+     "dur": 1
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "heartbeat",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.948,
+   "end": 17.107,
+   "line": "With so little fiber, your gut bacteria would suffer.",
+   "scene": "Inside the gut: bacteria fading away",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "drainEv": "drain",
+     "slowEv": "drain",
+     "focus": [
+      3,
+      0,
+      -1
+     ],
+     "dist": 11
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "drain",
+      "at": 1.555,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#30ff70",
+      "at": 0.0,
+      "a": 0.18
+     },
+     {
+      "t": "kin",
+      "text": "GUT BACTERIA SUFFER",
+      "sync": true,
+      "hi": [
+       "SUFFER"
+      ],
+      "y": 0.24,
+      "at": 1.399,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       1.399,
+       1.555,
+       2.232
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.775,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 2.232,
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s06",
+   "start": 17.107,
+   "end": 23.21,
+   "line": "In one experiment, a student lost about forty percent of his gut bacteria species in just ten days.",
+   "scene": "A student in a lab; the bacteria count drops 40% in ten days",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "lab",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -0.9
+       ],
+       "ry": 0,
+       "anim": {
+        "think": 1
+       },
+       "seed": 7
+      },
+      {
+       "type": "person",
+       "at": [
+        2.0,
+        0.6
+       ],
+       "ry": -0.7,
+       "o": {
+        "shirt": "#ffffff"
+       },
+       "seed": 2,
+       "anim": {
+        "talk": 1
+       }
+      }
+     ],
+     "focus": [
+      0.6,
+      1.5,
+      0
+     ],
+     "dist": 7
+    },
+    "cam": {
+     "type": "push"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 40,
+      "suffix": "%",
+      "label": "GUT SPECIES LOST",
+      "at": 2.479,
+      "dur": 1.0,
+      "y": 0.2
+     },
+     {
+      "t": "chip",
+      "text": "IN 10 DAYS",
+      "at": 5.132,
+      "align": "center",
+      "y": 0.32,
+      "bg": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.473,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 2.479,
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": 5.327,
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s07",
+   "start": 23.21,
+   "end": 26.141,
+   "line": "Your skin might break out, and your mood could drop.",
+   "scene": "He sits slumped and gloomy, skin breaking out",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.3,
+       "anim": {
+        "slump": 1
+       },
+       "seed": 5
+      },
+      {
+       "type": "bed",
+       "at": [
+        -2.6,
+        -2.5
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 5.5
+    },
+    "cam": {
+     "type": "push",
+     "h": 1.6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "!",
+        "text": "SKIN BREAKOUTS"
+       },
+       {
+        "label": "\u2193",
+        "text": "MOOD DROPS"
+       }
+      ],
+      "at": 0.375,
+      "every": 0.9,
+      "y": 0.16
+     },
+     {
+      "t": "tint",
+      "color": "#203050",
+      "at": 1.898,
+      "a": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.375,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 1.898,
+     "name": "slide_down",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 26.141,
+   "end": 30.814,
+   "line": "In a famous documentary, one man gained eleven kilos in thirty days.",
+   "scene": "Heavier man stands on a scale; kilos climbing",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "box",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         1.2,
+         0.15,
+         1.2
+        ],
+        "color": "#dddddd"
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.15,
+       "ry": 0,
+       "anim": {
+        "heavy": 0.8
+       },
+       "seed": 5
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 5.5
+    },
+    "cam": {
+     "type": "low",
+     "h": 0.6,
+     "up": 1.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 11,
+      "suffix": " KG",
+      "label": "GAINED IN 30 DAYS",
+      "at": 2.624,
+      "dur": 1.0,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.837,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.624,
+     "name": "boing",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 30.814,
+   "end": 35.564,
+   "line": "Fast food is fine as a treat, just not as a daily habit.",
+   "scene": "One burger on a plate as an occasional treat",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "color": "#c8a878",
+        "r": 1.4
+       }
+      },
+      {
+       "type": "burger",
+       "at": [
+        0,
+        0
+       ],
+       "y": 1.06,
+       "name": "burger"
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 4,
+     "height": 1.0
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.5,
+     "to": 0.5
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "A TREAT, NOT A HABIT",
+      "sync": true,
+      "hi": [
+       "TREAT"
+      ],
+      "y": 0.2,
+      "at": 1.36,
+      "wt": [
+       1.091,
+       1.36,
+       2.166,
+       2.368,
+       2.973
+      ]
+     },
+     {
+      "t": "check",
+      "at": 2.973,
+      "y": 0.42,
+      "r": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.36,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.973,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 7.057
+  },
+  {
+   "start": 7.057,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 11.395
+  },
+  {
+   "start": 11.395,
+   "mood": "tension",
+   "intensity": 0.7,
+   "end": 26.141
+  },
+  {
+   "start": 26.141,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 30.814
+  },
+  {
+   "start": 30.814,
+   "mood": "hopeful",
+   "intensity": 0.55,
+   "end": 35.564
+  }
+ ]
+}
