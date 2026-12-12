@@ -1,0 +1,362 @@
+{
+ "out": "../../output/replay/part7.mp4",
+ "audio": "p7.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/silent-descent.mp3",
+   "start": 50.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Here's what the evidence says.",
+   "v": {
+    "img": "../img/r-case-board.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   }
+  },
+  {
+   "text": "Your mind found an unfinished conversation.",
+   "v": {
+    "img": "../img/r-open-tab.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It treated it as a threat and went to work trying to solve it.",
+   "v": {
+    "img": "../img/r-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "But the problem can't be solved, because the conversation is over,",
+   "v": {
+    "img": "../img/r-empty-circle.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and the person isn't in the room.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-empty-circle.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.6
+   }
+  },
+  {
+   "text": "So the search never finds an answer. It just runs again.",
+   "v": {
+    "mg": "loop",
+    "text": "RUN AGAIN",
+    "labels": [
+     "NO ANSWER",
+     "NO NEW INFO"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The suspect, then, isn't a broken mind.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT A",
+      "white"
+     ],
+     [
+      "BROKEN MIND.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@broken"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "It's a helpful one, stuck in a loop.",
+   "v": {
+    "img": "../img/r-tape-loop.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It wants an ending, and it doesn't know how to get one.",
+   "v": {
+    "img": "../img/r-half-sentence.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And that's an important difference, because it changes what we should do.",
+   "v": {
+    "video": "../stock/rain-traffic.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Fighting the thoughts doesn't work.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "FIGHTING THE THOUGHTS",
+      "white"
+     ],
+     [
+      "DOESN'T WORK.",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@doesn't"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Anyone who has tried not to think about something knows it only makes the thing louder.",
+   "v": {
+    "img": "../img/r-spiral-stairs.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Beating yourself up for replaying it adds a second problem on top of the first.",
+   "v": {
+    "img": "../img/r-worse-after.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "What works is giving the mind what it was looking for.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "GIVE THE MIND",
+      "white"
+     ],
+     [
+      "WHAT IT WANTED.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@looking"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Psychologists draw a useful line here.",
+   "v": {
+    "video": "../stock/write-man.mp4",
+    "start": 6.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Reflection asks a question that has an answer: what did I learn, and what will I do differently?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT DID I LEARN?",
+      "white"
+     ],
+     [
+      "WHAT WILL I CHANGE?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     1.8
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Rumination asks a question that has none: why did they say that, why am I like this, what if I'd answered differently?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHY DID THEY SAY THAT?",
+      "white"
+     ],
+     [
+      "WHY AM I LIKE THIS?",
+      "white"
+     ],
+     [
+      "WHAT IF I'D ANSWERED?",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     1.9,
+     3.4
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "One of them moves you forward. The other just keeps the tape rolling.",
+   "v": {
+    "img": "../img/r-fork-road.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  }
+ ]
+}

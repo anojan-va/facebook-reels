@@ -1,0 +1,543 @@
+{
+ "out": "../../output/replay/part2.mp4",
+ "audio": "p2.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Let's open the case file and",
+   "v": {
+    "img": "../img/r-case-file.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   }
+  },
+  {
+   "text": "look at what we actually know.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-case-file.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "First, the replay is never random.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "FIRST:",
+      "white"
+     ],
+     [
+      "NEVER RANDOM.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@random"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It's always about a conversation that ended badly,",
+   "v": {
+    "img": "../img/r-old-fight.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "or ended in a way you didn't choose.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-old-fight.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "A fight. A goodbye. A moment when you froze and said nothing.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A FIGHT.",
+      "white"
+     ],
+     [
+      "A GOODBYE.",
+      "white"
+     ],
+     [
+      "YOU FROZE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@goodbye",
+     "@moment"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "You never replay the ordinary ones.",
+   "v": {
+    "video": "../stock/night-walk.mp4",
+    "start": 6.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Second, the replay isn't a recording.",
+   "v": {
+    "img": "../img/r-edit-film.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "If you pay attention, you'll notice you keep editing it.",
+   "v": {
+    "img": "../img/r-edit-film.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The words change. Your answer gets sharper. Their reaction gets kinder, or worse.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE WORDS CHANGE.",
+      "white"
+     ],
+     [
+      "YOUR ANSWER GETS SHARPER.",
+      "white"
+     ],
+     [
+      "THEIR REACTION CHANGES.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@your",
+     "@their"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Third, it usually comes when your mind has nothing else to hold.",
+   "v": {
+    "img": "../img/r-bed-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "In the shower, on the commute, in bed with the lights off.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IN THE SHOWER.",
+      "white"
+     ],
+     [
+      "ON THE COMMUTE.",
+      "white"
+     ],
+     [
+      "IN BED, LIGHTS OFF.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@commute",
+     "@bed"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "And fourth, it comes in three different disguises.",
+   "v": {
+    "mg": "list",
+    "headline": "3 DISGUISES",
+    "n": 3
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Sometimes it's a trial, where you argue the case again and again.",
+   "v": {
+    "img": "../img/r-trial.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Sometimes it's a rehearsal, where you practise what you'll say next time.",
+   "v": {
+    "img": "../img/r-rehearsal.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And sometimes it's an investigation,",
+   "v": {
+    "img": "../img/r-magnify-phone.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "where you read the same words over and over, asking what they really meant.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-magnify-phone.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Three disguises, one habit.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THREE DISGUISES.",
+      "white"
+     ],
+     [
+      "ONE HABIT.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@one"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "So the question is: what is the mind trying to get out of it?",
+   "v": {
+    "img": "../img/r-question-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And there's one more thing worth noticing.",
+   "v": {
+    "video": "../stock/moon.mp4",
+    "start": 5.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The replay doesn't care how old the conversation is.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "DOESN'T CARE",
+      "white"
+     ],
+     [
+      "HOW OLD IT IS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@old"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "A fight from last week and an awkward goodbye from ten years ago can sit in the same file,",
+   "v": {
+    "video": "../stock/tape-player.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and both can come back on an ordinary Wednesday night, as sharp as the day they happened.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/tape-player.mp4",
+    "start": 6.78,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Here's the prime suspect.",
+   "v": {
+    "img": "../img/r-case-board.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "to_zoom": 1.7,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Your mind is trying to help you.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOUR MIND IS",
+      "white"
+     ],
+     [
+      "TRYING TO HELP YOU.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@trying"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "That's what makes this case strange.",
+   "v": {
+    "video": "../stock/rain-glass.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  }
+ ]
+}

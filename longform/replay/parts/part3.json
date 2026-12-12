@@ -1,0 +1,391 @@
+{
+ "out": "../../output/replay/part3.mp4",
+ "audio": "p3.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Clue number one.",
+   "v": {
+    "mg": "chapter",
+    "label": "CLUE",
+    "text": "1",
+    "sub": "UNFINISHED BUSINESS",
+    "sub_at": 0.5
+   },
+   "captions": false
+  },
+  {
+   "text": "Your mind hates unfinished business.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOUR MIND HATES",
+      "white"
+     ],
+     [
+      "UNFINISHED BUSINESS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@unfinished"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "There's a classic idea in psychology, from the 1920s,",
+   "v": {
+    "img": "../img/r-blank-page.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "overlays": [],
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "named after a researcher called Bluma Zeigarnik.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    },
+    {
+     "name": "swoosh-fast",
+     "at": "@called",
+     "gain": 0.5
+    }
+   ],
+   "overlays": [
+    {
+     "mg": "lower_third",
+     "title": "BLUMA ZEIGARNIK (1927)",
+     "sub": "Unfinished tasks and memory",
+     "at": "@called"
+    }
+   ],
+   "v": {
+    "img": "../img/r-blank-page.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "She noticed that waiters seemed to remember orders that hadn't been paid for yet, and forget them the moment the bill was settled.",
+   "v": {
+    "mg": "receipt",
+    "title": "TABLE 4",
+    "items": [
+     [
+      "Soup",
+      "8"
+     ],
+     [
+      "Pasta",
+      "12"
+     ],
+     [
+      "Coffee",
+      "3"
+     ]
+    ],
+    "status": "UNPAID",
+    "paid_at": "@settled"
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The idea became known as the Zeigarnik effect: unfinished things stay active in the mind.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE ZEIGARNIK EFFECT",
+      "white"
+     ],
+     [
+      "UNFINISHED THINGS",
+      "yellow"
+     ],
+     [
+      "STAY ACTIVE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@unfinished",
+     "@stay"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "I should be honest, later studies have found the effect to be less reliable than the story suggests.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "LATER STUDIES:",
+     "LESS RELIABLE THAN THE STORY."
+    ],
+    "mark": [
+     "LESS RELIABLE THAN THE STORY."
+    ],
+    "times": [
+     0.0,
+     "@less"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "But as a description of what it feels like, it's hard to beat.",
+   "v": {
+    "img": "../img/r-threshold.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Think about the conversations you replay.",
+   "v": {
+    "video": "../stock/laptop-night.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "None of them have an ending.",
+   "v": {
+    "img": "../img/r-blank-page.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.4,
+    "to_zoom": 1.75,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The argument never got resolved. The apology never came.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NEVER RESOLVED.",
+      "white"
+     ],
+     [
+      "THE APOLOGY NEVER CAME.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@apology"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The sentence you needed to say stayed in your throat.",
+   "v": {
+    "img": "../img/r-throat-words.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "To your mind, that isn't a memory. It's an open tab.",
+   "v": {
+    "img": "../img/r-open-tab.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "And an open tab keeps pulling at your attention,",
+   "v": {
+    "img": "../img/r-tab-pull.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "the way a half-finished sentence pulls at you when someone cuts off mid-word.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-tab-pull.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Your mind keeps going back to it, trying to close it.",
+   "v": {
+    "img": "../img/r-tab-pull.jpg",
+    "focus": [
+     0.72,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So the replay isn't a malfunction.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT A",
+      "white"
+     ],
+     [
+      "MALFUNCTION.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@malfunction"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It's an attempt to finish something. That's the first clue.",
+   "v": {
+    "img": "../img/r-half-sentence.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  }
+ ]
+}

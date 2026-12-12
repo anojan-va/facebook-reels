@@ -1,0 +1,465 @@
+{
+ "out": "../../output/replay/part6.mp4",
+ "audio": "p6.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Clue number four is the strangest one.",
+   "v": {
+    "mg": "chapter",
+    "label": "CLUE",
+    "text": "4",
+    "sub": "MEMORY IS NOT A RECORDING",
+    "sub_at": 0.5
+   },
+   "captions": false
+  },
+  {
+   "text": "Your memory is not a recording.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOUR MEMORY IS",
+      "white"
+     ],
+     [
+      "NOT A RECORDING.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@not"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Every time you recall something, your brain doesn't play it back from a file.",
+   "v": {
+    "video": "../stock/tape-reel.mp4",
+    "start": 6.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It rebuilds it, from pieces.",
+   "v": {
+    "img": "../img/r-puzzle-rebuild.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Details fade, new feelings get mixed in,",
+   "v": {
+    "img": "../img/r-puzzle-rebuild.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and the memory is stored again, slightly changed.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-puzzle-rebuild.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.23
+   }
+  },
+  {
+   "text": "This is one of the best-established ideas in memory science,",
+   "v": {
+    "video": "../stock/tape-player.mp4",
+    "start": 5.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "and it has a strange consequence.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/tape-player.mp4",
+    "start": 7.97,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Each replay edits the original.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "EACH REPLAY",
+      "white"
+     ],
+     [
+      "EDITS THE ORIGINAL.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@edits"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "The version where you finally say the perfect thing feels so satisfying that it gets rehearsed,",
+   "v": {
+    "img": "../img/r-film-rewrite.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and the more it's rehearsed, the more real it starts to feel.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-film-rewrite.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Meanwhile, the version where they were cruel gets sharper, too.",
+   "v": {
+    "img": "../img/r-old-fight.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Your mind doesn't just remember the conversation.",
+   "v": {
+    "img": "../img/r-typewriter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It slowly writes a new one.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-typewriter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "So after a few hundred replays, you may be arguing with a version of that person who never existed,",
+   "v": {
+    "img": "../img/r-empty-chair-script.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "saying words they never said, in a tone they never used.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-empty-chair-script.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "That's why it never ends.",
+   "v": {
+    "video": "../stock/rain-glass.mp4",
+    "start": 7.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You can't win an argument against a character your own mind keeps rewriting.",
+   "v": {
+    "mg": "marker",
+    "lines": [
+     "YOU CAN'T WIN AGAINST",
+     "A CHARACTER",
+     "YOUR MIND KEEPS REWRITING."
+    ],
+    "mark": [
+     "YOUR MIND KEEPS REWRITING."
+    ],
+    "times": [
+     0.0,
+     "@character",
+     "@your"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "You can test this yourself.",
+   "v": {
+    "video": "../stock/laptop-night.mp4",
+    "start": 14.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Try to recall that conversation now,",
+   "v": {
+    "img": "../img/r-details-quiz.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and notice how many details you're certain about.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-details-quiz.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "The colour of the room. What they were wearing. Whether you were sitting or standing.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE COLOUR OF THE ROOM?",
+      "white"
+     ],
+     [
+      "WHAT THEY WERE WEARING?",
+      "white"
+     ],
+     [
+      "SITTING OR STANDING?",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@what",
+     "@whether"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Most people find that the certainty fades quickly once they start checking.",
+   "v": {
+    "img": "../img/r-details-quiz.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Four clues. Let's put them together.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "1. UNFINISHED",
+      "white"
+     ],
+     [
+      "2. SEARCHING",
+      "white"
+     ],
+     [
+      "3. FEEDING THE WOUND",
+      "white"
+     ],
+     [
+      "4. REWRITING",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.6,
+     1.2,
+     1.8
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

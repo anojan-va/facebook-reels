@@ -1,0 +1,442 @@
+{
+ "out": "../../output/replay/part1.mp4",
+ "audio": "p1.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/echoes.mp3",
+   "start": 140.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Here's a question I can't stop thinking about.",
+   "v": {
+    "video": "../stock/tape-reel.mp4",
+    "start": 1.0,
+    "zoom": 1.1
+   },
+   "sfx": [
+    "hook"
+   ],
+   "punch": true
+  },
+  {
+   "text": "Why can you remember exactly what you said in a conversation from three years ago,",
+   "v": {
+    "img": "../img/r-threshold.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "the words, the pause, the tone of your voice,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-threshold.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "and yet you can't remember what you had for lunch on Tuesday?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THREE YEARS AGO: PERFECT.",
+      "white"
+     ],
+     [
+      "TUESDAY'S LUNCH: ???",
+      "red"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@lunch"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "You're in the shower.",
+   "v": {
+    "video": "../stock/shower.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Nothing is happening.",
+   "v": {
+    "img": "../img/r-shower.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And suddenly you're back in that room,",
+   "v": {
+    "img": "../img/r-threshold.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "with that person, at that exact moment.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-threshold.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.15
+   }
+  },
+  {
+   "text": "They say the thing. You answer.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THEY SAY THE THING.",
+      "white"
+     ],
+     [
+      "YOU ANSWER.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@you"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Only this time you answer better.",
+   "v": {
+    "img": "../img/r-win-argument.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "You find the perfect sentence you didn't have then.",
+   "v": {
+    "img": "../img/r-win-argument.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.6,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You win the argument you lost years ago.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOU WIN THE ARGUMENT",
+      "white"
+     ],
+     [
+      "YOU LOST YEARS AGO.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@lost"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Then it ends, you turn off the water,",
+   "v": {
+    "img": "../img/r-worse-after.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and you feel worse than before you started.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-worse-after.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "This happens to almost everyone.",
+   "v": {
+    "video": "../stock/night-walk.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It's one of the most common experiences after a breakup, a fight,",
+   "v": {
+    "img": "../img/r-empty-circle.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "or an awkward moment, and almost nobody talks about it, because it feels a little embarrassing.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-empty-circle.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "As if you're the only one whose mind refuses to let go.",
+   "v": {
+    "img": "../img/r-zoom-out.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So I want to treat this like a case.",
+   "v": {
+    "img": "../img/r-case-board.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "We have a strange behaviour, a suspect, and four clues.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A STRANGE BEHAVIOUR.",
+      "white"
+     ],
+     [
+      "A SUSPECT.",
+      "white"
+     ],
+     [
+      "FOUR CLUES.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@suspect",
+     "@four"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "By the end, you'll know why your mind does it,",
+   "v": {
+    "img": "../img/r-pause-button.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and how to switch it off.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-pause-button.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  }
+ ]
+}

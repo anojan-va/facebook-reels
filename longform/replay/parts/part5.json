@@ -1,0 +1,386 @@
+{
+ "out": "../../output/replay/part5.mp4",
+ "audio": "p5.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Clue number three, and this is where the case gets serious.",
+   "v": {
+    "mg": "chapter",
+    "label": "CLUE",
+    "text": "3",
+    "sub": "THE COST",
+    "sub_at": 0.5
+   },
+   "captions": false
+  },
+  {
+   "text": "In 1989, a powerful earthquake struck the San Francisco Bay Area,",
+   "v": {
+    "img": "../img/r-earthquake.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "known as the Loma Prieta earthquake.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-earthquake.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "A psychologist named Susan Nolen-Hoeksema and her colleague Jannay Morrow",
+   "v": {
+    "video": "../stock/write-man.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "overlays": [
+    {
+     "mg": "lower_third",
+     "title": "NOLEN-HOEKSEMA & MORROW (1991)",
+     "sub": "Students' moods after the Loma Prieta earthquake",
+     "at": "@morrow"
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "at": "@morrow",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "happened to have been studying students' moods just before it hit.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/write-man.mp4",
+    "start": 4.99,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "So they were able to follow up.",
+   "v": {
+    "img": "../img/r-case-file.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "In a study published in 1991, they found that the students who responded to their low mood by repeatedly thinking about it,",
+   "v": {
+    "img": "../img/r-spiral-stairs.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "going over it again and again, were still more depressed weeks later than the students who didn't.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-spiral-stairs.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "That's the part that matters.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THAT'S THE PART",
+      "white"
+     ],
+     [
+      "THAT MATTERS.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@matters"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It wasn't how bad the mood was at the start. It was what people did with it.",
+   "v": {
+    "mg": "versus",
+    "left": [
+     "AT THE START",
+     "HOW BAD"
+    ],
+    "right": [
+     "WHAT MATTERED",
+     "WHAT THEY DID"
+    ],
+    "left_at": 0.2,
+    "at": 2.6
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Nolen-Hoeksema called this style rumination.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "RUMINATION.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Going over and over your distress,",
+   "v": {
+    "img": "../img/r-hamster-wheel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and the reasons for it, without moving forward.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-hamster-wheel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Notice the cruel part.",
+   "v": {
+    "video": "../stock/moon.mp4",
+    "start": 9.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Rumination feels like trying to understand yourself.",
+   "v": {
+    "img": "../img/r-write-desk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It feels productive.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-write-desk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "But the research suggests it works the other way,",
+   "v": {
+    "img": "../img/r-wound-heart.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "it keeps the mood going.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-wound-heart.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "The replay isn't helping you heal.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT HELPING",
+      "white"
+     ],
+     [
+      "YOU HEAL.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@heal"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "It's feeding the wound. That's clue three.",
+   "v": {
+    "img": "../img/r-wound-heart.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0.03
+   },
+   "in": "cut"
+  }
+ ]
+}

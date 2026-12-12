@@ -1,0 +1,440 @@
+{
+ "out": "../../output/replay/part4.mp4",
+ "audio": "p4.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/out-of-this-world.mp3",
+   "start": 80.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Clue number two.",
+   "v": {
+    "mg": "chapter",
+    "label": "CLUE",
+    "text": "2",
+    "sub": "IT FEELS LIKE SOLVING",
+    "sub_at": 0.5
+   },
+   "captions": false
+  },
+  {
+   "text": "Replaying feels like problem solving.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "REPLAYING FEELS LIKE",
+      "white"
+     ],
+     [
+      "PROBLEM SOLVING.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@problem"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Humans are social animals.",
+   "v": {
+    "video": "../stock/night-walk.mp4",
+    "start": 11.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "For most of history, being rejected by the group was dangerous,",
+   "v": {
+    "img": "../img/r-empty-circle.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "so the brain learned to treat social mistakes as something serious.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-empty-circle.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "When you say the wrong thing,",
+   "v": {
+    "img": "../img/r-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "or the wrong thing is said to you, an old alarm goes off,",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-alarm-bell.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "and the alarm asks one question: how do I make sure this never happens again?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HOW DO I MAKE SURE",
+      "white"
+     ],
+     [
+      "THIS NEVER HAPPENS AGAIN?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@never"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "So your mind starts to work.",
+   "v": {
+    "video": "../stock/laptop-night.mp4",
+    "start": 8.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It goes back to the scene,",
+   "v": {
+    "img": "../img/r-trial.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "looks for the mistake, tries other words, tests other outcomes.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-trial.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5
+   }
+  },
+  {
+   "text": "From the inside, this feels useful. It feels like preparation.",
+   "v": {
+    "img": "../img/r-win-argument.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It even gives you small rewards.",
+   "v": {
+    "img": "../img/r-relief-bulb.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "The moment you find the perfect comeback, you feel a flash of relief.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-relief-bulb.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "But look at what's actually happening.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "BUT LOOK AT WHAT'S",
+      "white"
+     ],
+     [
+      "ACTUALLY HAPPENING.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@actually"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Your mind is searching for a",
+   "v": {
+    "img": "../img/r-search-bar.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "solution to a conversation that's already over.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-search-bar.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "There's no new information.",
+   "v": {
+    "video": "../stock/shower.mp4",
+    "start": 5.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Nothing you say in the shower will reach the person.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/shower.mp4",
+    "start": 6.38,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "You're running the same search again and again,",
+   "v": {
+    "img": "../img/r-refresh-loop.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "hoping a different result will appear.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-refresh-loop.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "It's a search engine that keeps refreshing the same page.",
+   "v": {
+    "mg": "loop",
+    "text": "SAME SEARCH",
+    "labels": [
+     "SAME PAGE",
+     "SAME RESULT",
+     "SAME PAGE"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "That's clue two.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "CLUE TWO:",
+      "yellow"
+     ],
+     [
+      "THE SEARCH NEVER ENDS.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@two"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  }
+ ]
+}

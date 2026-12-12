@@ -1,0 +1,365 @@
+{
+ "out": "../../output/replay/part10.mp4",
+ "audio": "p10.wav",
+ "speed": 1.0,
+ "tail": 2.0,
+ "music_fade": 2.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/fifth-of-february.mp3",
+   "start": 20.0
+  }
+ ],
+ "music_volume": 0.3,
+ "fade_out": 2.0,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Let's go back to the question we started with.",
+   "v": {
+    "video": "../stock/tape-reel.mp4",
+    "start": 11.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "Why do you remember a three-year-old conversation word for word?",
+   "v": {
+    "img": "../img/r-threshold.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Now we know.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOW WE KNOW.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Because your mind isn't storing it as a memory.",
+   "v": {
+    "img": "../img/r-question-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It's holding it as a question.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-question-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "An unfinished one, still waiting for an answer.",
+   "v": {
+    "img": "../img/r-half-sentence.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "That's not a flaw. It's care, pointed in the wrong direction.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT A FLAW.",
+      "white"
+     ],
+     [
+      "CARE, AIMED WRONG.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@care"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Part of you is still trying to protect the person you were in that moment,",
+   "v": {
+    "img": "../img/r-care-heart.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "and it keeps going back to make sure they're okay.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-care-heart.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "You can tell that part something kind.",
+   "v": {
+    "img": "../img/r-talk-mirror.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You can tell it: that happened, it was hard, and I'm not in that room anymore.",
+   "v": {
+    "mg": "quote",
+    "text": "That happened, it was hard, and I'm not in that room anymore.",
+    "end": "@anymore",
+    "width": 24
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "If the replays are taking over your days, if you can't sleep,",
+   "v": {
+    "video": "../stock/mug-sip.mp4",
+    "start": 3.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "or you can't stop for weeks, it's worth talking to a therapist or a doctor.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/mug-sip.mp4",
+    "start": 6.93,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "That isn't giving up.",
+   "v": {
+    "img": "../img/r-still-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "That's getting the right help for a mind that's been carrying a lot.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-still-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "The next time the tape starts playing, you'll recognise it.",
+   "v": {
+    "video": "../stock/tape-player.mp4",
+    "start": 9.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You'll know what it's really asking for.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOU'LL KNOW WHAT",
+      "white"
+     ],
+     [
+      "IT'S REALLY ASKING FOR.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@really"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "So give it an answer.",
+   "v": {
+    "img": "../img/r-decision-check.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And let the tape run out.",
+   "v": {
+    "img": "../img/r-tape-end.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  }
+ ]
+}

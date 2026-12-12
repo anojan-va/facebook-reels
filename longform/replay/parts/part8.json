@@ -1,0 +1,377 @@
+{
+ "out": "../../output/replay/part8.mp4",
+ "audio": "p8.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/unforgiven.mp3",
+   "start": 90.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "So how do we stop the tape?",
+   "v": {
+    "video": "../stock/tape-rec.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "There are two moves. Here's the first.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "video": "../stock/tape-rec.mp4",
+    "start": 4.26,
+    "zoom": 1.24
+   }
+  },
+  {
+   "text": "Catch it at the start, and change the voice.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "MOVE ONE:",
+      "white"
+     ],
+     [
+      "CATCH IT. CHANGE THE VOICE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@change"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "When the replay begins,",
+   "v": {
+    "img": "../img/r-pause-button.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "say to yourself: this is the replay.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-pause-button.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Just naming it creates a little space between you and the scene.",
+   "v": {
+    "img": "../img/r-zoom-out.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "You're no longer inside the room. You're watching yourself watch it.",
+   "v": {
+    "img": "../img/r-zoom-out.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Then, change how you talk to yourself.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "CHANGE HOW YOU",
+      "white"
+     ],
+     [
+      "TALK TO YOURSELF.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@talk"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "In 2014,",
+   "v": {
+    "img": "../img/r-talk-mirror.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "overlays": [],
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "a psychologist named Ethan Kross and his colleagues published a set of studies on what they called distanced self-talk.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    },
+    {
+     "name": "swoosh-fast",
+     "at": "@kross",
+     "gain": 0.5
+    }
+   ],
+   "overlays": [
+    {
+     "mg": "lower_third",
+     "title": "KROSS ET AL. (2014)",
+     "sub": "Distanced self-talk",
+     "at": "@kross"
+    }
+   ],
+   "v": {
+    "img": "../img/r-talk-mirror.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "People who thought about a stressful moment using their own name, or the word \"he\" or \"she\", instead of \"I\", felt less distressed and handled the pressure better than people who used \"I\".",
+   "v": {
+    "mg": "versus",
+    "left": [
+     "USING \"I\"",
+     "MORE DISTRESS"
+    ],
+    "right": [
+     "USING YOUR NAME",
+     "LESS DISTRESS"
+    ],
+    "left_at": 0.3,
+    "at": 4.0
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "So instead of: why did I say that?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHY DID I SAY THAT?",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "Try: why did Sam say that? What does Sam need right now?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHY DID SAM SAY THAT?",
+      "yellow"
+     ],
+     [
+      "WHAT DOES SAM NEED?",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@what"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "It sounds almost silly.",
+   "v": {
+    "img": "../img/r-talk-mirror.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0.03
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "But talking to yourself the way you'd talk to a friend,",
+   "v": {
+    "img": "../img/r-care-heart.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "from the outside, helps.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-care-heart.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "It turns the scene from something you're drowning in into something you can look at.",
+   "v": {
+    "img": "../img/r-zoom-out.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "to_zoom": 1.62,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "That's move one. Next, the harder one.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "MOVE ONE: DONE.",
+      "white"
+     ],
+     [
+      "NEXT: THE HARDER ONE.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@next"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

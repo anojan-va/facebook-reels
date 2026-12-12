@@ -1,0 +1,438 @@
+{
+ "out": "../../output/replay/part9.mp4",
+ "audio": "p9.wav",
+ "speed": 1.0,
+ "tail": 0.45,
+ "music_fade": 0.5,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../../reels/audio/music/unforgiven.mp3",
+   "start": 90.0
+  }
+ ],
+ "music_volume": 0.3,
+ "progress": true,
+ "style": {
+  "grade": "bw",
+  "captions": "highlight",
+  "caption_y": 0.86,
+  "vignette": 0.42,
+  "grain": 6
+ },
+ "shots": [
+  {
+   "text": "Move two. Give the loop an ending.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "MOVE TWO:",
+      "white"
+     ],
+     [
+      "GIVE THE LOOP AN ENDING.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@give"
+    ]
+   },
+   "captions": false
+  },
+  {
+   "text": "Remember, the mind is replaying",
+   "v": {
+    "img": "../img/r-half-sentence.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "to_zoom": 1.5,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "because the conversation is unfinished.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-half-sentence.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5
+   }
+  },
+  {
+   "text": "So finish it, on purpose,",
+   "v": {
+    "img": "../img/r-write-desk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "in a way that doesn't need the other person.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-write-desk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "Take a piece of paper.",
+   "v": {
+    "video": "../stock/write-man.mp4",
+    "start": 10.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Write down what you wish you'd said,",
+   "v": {
+    "img": "../img/r-write-desk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "all of it, as plainly and unfairly as you like.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-write-desk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.15
+   }
+  },
+  {
+   "text": "Then, underneath, write one sentence that starts with: what I've decided is.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT I'VE",
+      "white"
+     ],
+     [
+      "DECIDED IS...",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@decided"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "What I've decided is that I'm not going to reopen this.",
+   "v": {
+    "mg": "quote",
+    "text": "What I've decided is that I'm not going to reopen this.",
+    "end": "@reopen",
+    "width": 26
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "What I've decided is that I forgive myself for freezing.",
+   "v": {
+    "mg": "quote",
+    "text": "What I've decided is that I forgive myself for freezing.",
+    "end": "@freezing",
+    "width": 26
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "What I've decided is that I don't need their answer.",
+   "v": {
+    "mg": "quote",
+    "text": "What I've decided is that I don't need their answer.",
+    "end": "@answer",
+    "width": 26
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "It doesn't have to be wise. It only has to be a decision.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT DOESN'T HAVE TO BE WISE.",
+      "white"
+     ],
+     [
+      "IT HAS TO BE A DECISION.",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@only"
+    ]
+   },
+   "in": "cut",
+   "captions": false
+  },
+  {
+   "text": "A decision is what closes the tab.",
+   "v": {
+    "img": "../img/r-close-tab.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "If the paper feels like too much, say it out loud,",
+   "v": {
+    "img": "../img/r-voice-note.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "to an empty room or into a voice note you'll never send.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-voice-note.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25
+   }
+  },
+  {
+   "text": "The point is the same:",
+   "v": {
+    "img": "../img/r-voice-note.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.6,
+    "drift": 0.03
+   },
+   "in": "cut"
+  },
+  {
+   "text": "the words leave your head and land somewhere outside it.",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.3
+    }
+   ],
+   "v": {
+    "img": "../img/r-voice-note.jpg",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "zoom": 1.23
+   }
+  },
+  {
+   "text": "And if the replay shows up again, which it probably will, don't fight it.",
+   "v": {
+    "img": "../img/r-tape-loop.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Say: I already finished this one.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "\"I ALREADY FINISHED",
+      "yellow"
+     ],
+     [
+      "THIS ONE.\"",
+      "yellow"
+     ]
+    ],
+    "times": [
+     0.0,
+     "@finished"
+    ]
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  },
+  {
+   "text": "Then put your attention on something physical.",
+   "v": {
+    "video": "../stock/dishes.mp4",
+    "start": 1.0,
+    "zoom": 1.08
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Wash a cup.",
+   "v": {
+    "img": "../img/r-wash-cup.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "rgb",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Walk to the end of the street.",
+   "v": {
+    "img": "../img/r-walk-street.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "to_zoom": 1.25,
+    "drift": 0
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Your mind needs a new job, and your body is the best place to find one.",
+   "v": {
+    "video": "../stock/night-walk.mp4",
+    "start": 16.0,
+    "zoom": 1.08
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Over a few weeks, the loops get shorter, and they come less often.",
+   "v": {
+    "mg": "wave",
+    "label": "THE LOOPS GET SHORTER",
+    "run": 3.2
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "impact",
+     "gain": 0.45
+    }
+   ],
+   "captions": false
+  }
+ ]
+}

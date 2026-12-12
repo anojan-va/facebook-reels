@@ -1,0 +1,39 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 4,
+ "jobs": [
+  {
+   "out": "img/r-old-fight.jpg",
+   "prompt": "Use the reference image ONLY for how the yellow man looks and the drawing style. Draw a NEW composition and camera angle as described. Completely replace the background. Only ONE yellow figure in the image. Minimalist illustration on a pure black background, clean thin white line art with no shading. No colour anywhere except the glowing yellow man. No text, letters or captions in the image unless described. Horizontal 16:9 widescreen composition, cinematic framing. Correct anatomy: every person has exactly one head, two arms, two hands and two legs; no extra or duplicated limbs. The main character is a faceless glowing neon-yellow mannequin man: round bald head, simple cartoon face with two black dot eyes, thin black eyebrows and a small black mouth, smooth solid yellow body with a soft yellow neon glow, no clothes, no hair.  No logos or brand marks. Any screen shows only simple white line shapes, never photos or coloured content. All objects are white line art on black, nothing else is yellow. No logos or brand marks. Any screen shows only simple white line shapes, never photos or coloured content. All objects are white line art on black, nothing else is yellow. Setting: a dim apartment room. Scene: only ONE yellow man, sitting on a chair facing an empty white outline chair; two thin white speech-bubble outlines filled with jagged lines float in the air between the chairs; no second person at all.",
+   "refs": [
+    "../../reels/refs/man.jpg"
+   ],
+   "seed": 41012
+  },
+  {
+   "out": "img/r-puzzle-rebuild.jpg",
+   "prompt": "Use the reference image ONLY for how the yellow man looks and the drawing style. Draw a NEW composition and camera angle as described. Completely replace the background. Only ONE yellow figure in the image. Minimalist illustration on a pure black background, clean thin white line art with no shading. No colour anywhere except the glowing yellow man. No text, letters or captions in the image unless described. Horizontal 16:9 widescreen composition, cinematic framing. Correct anatomy: every person has exactly one head, two arms, two hands and two legs; no extra or duplicated limbs. The main character is a faceless glowing neon-yellow mannequin man: round bald head, simple cartoon face with two black dot eyes, thin black eyebrows and a small black mouth, smooth solid yellow body with a soft yellow neon glow, no clothes, no hair.  No logos or brand marks. Any screen shows only simple white line shapes, never photos or coloured content. All objects are white line art on black, nothing else is yellow. No logos or brand marks. Any screen shows only simple white line shapes, never photos or coloured content. All objects are white line art on black, nothing else is yellow. Setting: a plain black field. Scene: ONE solid glowing yellow man standing and holding a single white jigsaw puzzle piece up to examine it; behind him, white outline jigsaw pieces are assembling into a simple picture of a window; his whole body is solid yellow, no clothes, no other figures or shadows.",
+   "refs": [
+    "../../reels/refs/man.jpg"
+   ],
+   "seed": 41026
+  },
+  {
+   "out": "img/r-fork-road.jpg",
+   "prompt": "Use the reference image ONLY for how the yellow man looks and the drawing style. Draw a NEW composition and camera angle as described. Completely replace the background. Only ONE yellow figure in the image. Minimalist illustration on a pure black background, clean thin white line art with no shading. No colour anywhere except the glowing yellow man. No text, letters or captions in the image unless described. Horizontal 16:9 widescreen composition, cinematic framing. Correct anatomy: every person has exactly one head, two arms, two hands and two legs; no extra or duplicated limbs. The main character is a faceless glowing neon-yellow mannequin man: round bald head, simple cartoon face with two black dot eyes, thin black eyebrows and a small black mouth, smooth solid yellow body with a soft yellow neon glow, no clothes, no hair.  No logos or brand marks. Any screen shows only simple white line shapes, never photos or coloured content. All objects are white line art on black, nothing else is yellow. No logos or brand marks. Any screen shows only simple white line shapes, never photos or coloured content. All objects are white line art on black, nothing else is yellow. Setting: a plain pure black field with no sky colour. Scene: pure black background, a white outline road splitting into two paths, one going straight ahead and one curving back in a circle; the glowing yellow man stands at the fork; strictly black, white and yellow only, no colour in the sky, no signs or text.",
+   "refs": [
+    "../../reels/refs/man.jpg"
+   ],
+   "seed": 41033
+  },
+  {
+   "out": "img/r-walk-street.jpg",
+   "prompt": "Use the reference image ONLY for how the yellow man looks and the drawing style. Draw a NEW composition and camera angle as described. Completely replace the background. Only ONE yellow figure in the image. Minimalist illustration on a pure black background, clean thin white line art with no shading. No colour anywhere except the glowing yellow man. No text, letters or captions in the image unless described. Horizontal 16:9 widescreen composition, cinematic framing. Correct anatomy: every person has exactly one head, two arms, two hands and two legs; no extra or duplicated limbs. The main character is a faceless glowing neon-yellow mannequin man: round bald head, simple cartoon face with two black dot eyes, thin black eyebrows and a small black mouth, smooth solid yellow body with a soft yellow neon glow, no clothes, no hair.  No logos or brand marks. Any screen shows only simple white line shapes, never photos or coloured content. All objects are white line art on black, nothing else is yellow. No logos or brand marks. Any screen shows only simple white line shapes, never photos or coloured content. All objects are white line art on black, nothing else is yellow. Setting: a quiet street at night drawn only with white outlines on a pure black background. Scene: the yellow man walks calmly along the pavement, hands relaxed, a few white outline streetlights; the sky is pure black, strictly black, white and yellow only, no blue or orange glow.",
+   "refs": [
+    "../../reels/refs/man.jpg"
+   ],
+   "seed": 41041
+  }
+ ]
+}
