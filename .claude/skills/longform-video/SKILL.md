@@ -49,8 +49,8 @@ Before writing a script, read `longform/variety-log.md` (one row per video) and 
    comment. Mark it in the script (`[HOST TAKE]`) and tell the user it is there; offer that they record it themselves
    (their own voice is the strongest authenticity signal). Never present an AI persona as a real expert.
 3. **Look.** Rotate visual looks; never reuse the previous video's combination of caption style, accent colour,
-   chapter-card design, transition mix and colour grade. Building blocks in `make_long.py` "look" (box / mono / pill / line captions,
-   letterbox bars, sticky HUD, per-shot grade incl. doc / lava / space / ice, iris/slide/leak/blur/push/warp/wave transitions) and the classic look; new cards are
+   chapter-card design, transition mix and colour grade. Building blocks in `make_long.py` "look" (box / mono / pill / line / serif captions,
+   letterbox bars, sticky HUD, per-shot grade incl. doc / lava / space / ice / archive (sepia), iris/slide/leak/blur/push/warp/wave/burn transitions) and the classic look; new cards are
    welcome (each video should add at least one topic-specific graphic nobody has seen on the channel).
 4. **Voice delivery.** Same narrator is fine (series identity), but change the delivery brief per video
    (urgent / awe-struck / playful / calm investigative) and the pace; consider the user's own voice for the host take.
@@ -73,6 +73,11 @@ Before writing a script, read `longform/variety-log.md` (one row per video) and 
   - **HyperFrames** (`motion/hyperframes/*.html`, GSAP, fonts in `assets/`): full-screen cards — size comparison,
     chapter card, map/route with timer. Render `npx hyperframes render . -c card.html -o ...mp4 -q delivery`, use as a
     shot with `{"video": "motion/card.mp4", "grade": false}`; make each card longer than its shot (clips loop).
+    Big text must never wrap into the subtitle: `bignum.html` auto-shrinks each number to one line; keep sub-labels
+    under ~28 characters and bar labels short enough that the value fits right of the bar (check a frame of every card).
+  - **Real footage of real events:** NASA media (images-api.nasa.gov, `https://images-assets.nasa.gov/video/{id}/{id}~large.mp4`)
+    is public domain — SDO sun footage beat every AI sun still. Grade it off (`"grade": false`) so the colours stay true.
+    For stock clips, clamp `start`/`rate` so no clip runs past its end (`carrington/build.py` `fit_clips`).
   - **Remotion** (`motion/remotion/src/Layers.tsx`): transparent overlays — TitleSlam, BigNumber (+ speed dial),
     Countdown (T-MINUS HUD), Stamp, Reticle, Callout. Render as PNG sequences
     (`--sequence --image-format=png --browser-executable=<hyperframes chrome-headless-shell> --public-dir=$PWD/public`)

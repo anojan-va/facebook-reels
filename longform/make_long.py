@@ -11,8 +11,8 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box" | "mono" | "pill" | "line", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
-          # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice
+  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+          # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice | archive
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
     "v": {"img": "img/a.jpg", "focus": [x, y], "zoom": 1.1, "drift": 0.06,           # AI image / photo
@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -730,6 +730,34 @@ def caption_line_layer(words, active, frac_q, accent=(95, 200, 255)):
     return np.asarray(Image.alpha_composite(sh, im))
 
 
+SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
+
+
+@lru_cache(maxsize=96)
+def caption_serif_layer(words, active, accent=(235, 80, 95)):
+    """Alternate caption look 'serif': Victorian-style bold serif words in warm ivory with a soft dark shadow, the active
+    word in the accent colour, framed by two thin ornamental rules."""
+    f = ImageFont.truetype(SERIF if Path(SERIF).exists() else INTER, 64)
+    sp = f.getlength(" ")
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    im = Image.new("RGBA", (tw + 80, asc + desc + 40), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d, ds = ImageDraw.Draw(im), ImageDraw.Draw(sh)
+    x = 40
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        ds.text((x + 3, 14), w, font=f, fill=(0, 0, 0, 235), stroke_width=8, stroke_fill=(0, 0, 0, 235))
+        d.text((x, 10), w, font=f, fill=(*accent, 255) if k == active else (246, 238, 222, 255))
+        x += wl + sp
+    y = asc + desc + 22
+    for x0, x1 in ((40, 40 + tw * 0.42), (40 + tw * 0.58, 40 + tw)):
+        d.line([x0, y, x1, y], fill=(246, 238, 222, 150), width=2)
+    d.polygon([(40 + tw / 2, y - 6), (46 + tw / 2, y), (40 + tw / 2, y + 6), (34 + tw / 2, y)], fill=(*accent, 255))
+    sh = sh.filter(ImageFilter.GaussianBlur(7))
+    return np.asarray(Image.alpha_composite(sh, im))
+
+
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
 
 
@@ -767,7 +795,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1103,6 +1131,15 @@ def main():
                 elif kind == "push":
                     off = int(W * ease_io(p))
                     fr = np.hstack([A[:, off:], B[:, :off]]) if off > 0 else A
+                elif kind == "burn":
+                    # old-film burn: a hot amber bloom sweeps in from one edge while the shots cross-fade underneath
+                    w = math.sin(math.pi * p)
+                    mix = A.astype(np.float32) * (1 - ease_io(p)) + B.astype(np.float32) * ease_io(p)
+                    xs = np.linspace(0, 1, W, dtype=np.float32)[None, :]
+                    ys = np.linspace(0, 1, H, dtype=np.float32)[:, None]
+                    cx = 1.15 - 1.3 * p
+                    glow = np.exp(-(((xs - cx) * 1.6) ** 2 + ((ys - 0.45) * 1.1) ** 2) / (0.08 + 0.25 * w))[..., None]
+                    fr = np.clip(mix * (1 - 0.25 * w) + glow * np.array([255, 170, 80], np.float32) * (1.4 * w), 0, 255).astype(np.uint8)
                 elif kind == "wave":
                     # the next shot rises from the bottom behind a wavy water line with a bright foam edge
                     e_ = ease_io(p)
@@ -1167,6 +1204,10 @@ def main():
                         k_in = ease_out((T - s) / 0.10)
                         lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
                         blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "serif":
+                        k_in = ease_out((T - s) / 0.16)
+                        blit(fr, caption_serif_layer(wds, act, tuple(look.get("accent", (235, 80, 95)))), W / 2,
+                             H * 0.855 - bar_h * 0.3, alpha=k_in)
                     elif look.get("captions") == "line":
                         k_in = ease_out((T - s) / 0.12)
                         fq = int(round(20 * min(1.0, max(0.0, (T - s) / max(e - s, 0.05)))))

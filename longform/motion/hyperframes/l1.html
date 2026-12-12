@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: radial-gradient(ellipse at 15% 50%, #3a1a08 0%, #0b0705 55%, #030303 100%); }
+  #sun { left: -300px; top: 240px; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, #fff6d8 0%, #ffc64a 45%, #ff7a1a 80%, #c2410c 100%); }
+  #earth { left: 1560px; top: 470px; width: 140px; height: 140px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #9fd3ff, #1e64b0 60%, #0a2240); box-shadow: 0 0 40px #5fb0ff; }
+  #sat { left: 1250px; top: 515px; width: 50px; height: 50px; background: #e9d7b0; transform: rotate(45deg); box-shadow: 0 0 25px #ffd28a; }
+  .pan { position: absolute; top: 532px; width: 60px; height: 16px; background: #5f8fd0; }
+  #p1 { left: 1185px; } #p2 { left: 1310px; }
+  #wind { left: 300px; top: 420px; width: 1300px; height: 240px; opacity: .5;
+          background: repeating-linear-gradient(90deg, #ffb14a00 0 60px, #ffb14a55 60px 64px); }
+  #lab { left: 1130px; top: 360px; font: 800 30px Mont; letter-spacing: 6px; color: #ffc27a; width: 300px; text-align: center; }
+  #d { left: 1260px; top: 690px; width: 380px; border-top: 3px solid #ffffff55; }
+  #dl { left: 1245px; top: 710px; font: 800 26px Mont; letter-spacing: 4px; color: #e9d7b0; width: 420px; text-align: center; }
+  #big { left: 300px; top: 140px; font-size: 130px; color: #fff; }
+  #bl { left: 306px; top: 290px; font: 800 30px Mont; letter-spacing: 6px; color: #ff9a7a; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+  <div class="stars"></div>
+  <div id="sun" class="abs"></div><div id="wind" class="abs"></div>
+  <div id="earth" class="abs"></div>
+  <div id="p1" class="pan"></div><div id="p2" class="pan"></div><div id="sat" class="abs"></div>
+  <div id="lab" class="abs">EARLY-WARNING SATELLITES</div>
+  <div id="d" class="abs"></div><div id="dl" class="abs">~1.5 MILLION KM FROM EARTH</div>
+  <div id="big" class="abs anton">15–60 MINUTES</div><div id="bl" class="abs">OF WARNING BEFORE THE STORM HITS</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(["#sun", "#earth"], { opacity: 0 }, { opacity: 1, duration: 0.5 }, 0)
+    .fromTo("#wind", { x: -300 }, { x: 120, duration: 10, ease: "none" }, 0)
+    .fromTo(["#sat", ".pan", "#lab"], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 }, 0.8)
+    .fromTo(["#d", "#dl"], { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.4)
+    .fromTo(["#big", "#bl"], { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, stagger: 0.2 }, 2.2)
+    .fromTo("#sat", { boxShadow: "0 0 25px #ffd28a" }, { boxShadow: "0 0 60px #ff8a3a", duration: 0.5, yoyo: true, repeat: 9 }, 1.0)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 10, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

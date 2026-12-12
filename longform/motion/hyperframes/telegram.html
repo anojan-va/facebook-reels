@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"date","type":"string","label":"Date line","default":"SEPT 1 1859"},{"id":"title","type":"string","label":"Message","default":"THE FLASH"},{"id":"note","type":"string","label":"Note","default":"REDHILL · SURREY"},{"id":"num","type":"string","label":"Part","default":"PART ONE"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  @font-face { font-family: Serif; src: url(/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf); }
+  @font-face { font-family: Type; src: url(/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf); }
+  #root { background: radial-gradient(ellipse at 50% 45%, #3a2415 0%, #140c07 70%, #070403 100%); }
+  #paper { left: 310px; top: 130px; width: 1300px; height: 820px; background: linear-gradient(175deg, #efe2c2, #e2cfa4);
+           box-shadow: 0 40px 100px #000d; border-radius: 4px; }
+  #paper:after { content: ""; position: absolute; inset: 22px; border: 3px double #8a5a2b88; }
+  #head { left: 310px; width: 1300px; top: 185px; text-align: center; font: 700 60px Serif; letter-spacing: 12px; color: #5a3416; }
+  #rule { left: 420px; top: 275px; width: 1080px; border-top: 3px solid #8a5a2b; }
+  #num { left: 420px; top: 300px; font: 700 30px Type; letter-spacing: 8px; color: #7a2a1a; }
+  #date { left: 1500px; top: 300px; font: 700 30px Type; letter-spacing: 6px; color: #5a3416; transform: translateX(-100%); }
+  #title { left: 420px; top: 400px; width: 1080px; font: 700 110px Type; line-height: 1.05; color: #1f140c; }
+  #note { left: 420px; top: 800px; font: 700 30px Type; letter-spacing: 6px; color: #5a3416; }
+  #stamp { left: 1240px; top: 700px; padding: 10px 26px; border: 7px solid #a3241c; color: #a3241c; font: 700 52px Serif;
+           letter-spacing: 6px; transform: rotate(-10deg); opacity: .85; border-radius: 10px; }
+  #spark { left: 0; top: 0; width: 1920px; height: 1080px; background: radial-gradient(circle at 80% 20%, #ffd28a55 0%, transparent 40%); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="11" data-width="1920" data-height="1080">
+  <div id="paper" class="abs"></div>
+  <div id="head" class="abs">ELECTRIC TELEGRAPH</div><div id="rule" class="abs"></div>
+  <div id="num" class="abs"></div><div id="date" class="abs"></div>
+  <div id="title" class="abs"></div><div id="note" class="abs"></div>
+  <div id="stamp" class="abs">RECEIVED</div>
+  <div id="spark" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  ["date", "note", "num"].forEach(k => document.getElementById(k).textContent = V[k]);
+  const t = document.getElementById("title"), full = V.title, o = { n: 0 };
+  const type = () => { t.textContent = full.slice(0, Math.round(o.n)) + (o.n < full.length ? "▌" : ""); };
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(["#paper", "#head", "#rule", "#num", "#date"], { y: 80, opacity: 0, rotation: 2 }, { y: 0, opacity: 1, rotation: 0, duration: 0.6, ease: "power3.out" }, 0)
+    .fromTo(o, { n: 0 }, { n: full.length, duration: Math.min(2.0, 0.08 * full.length), ease: "none", onUpdate: type }, 0.7)
+    .fromTo("#note", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.6)
+    .fromTo("#stamp", { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 0.85, duration: 0.16, ease: "power4.in" }, 2.9)
+    .fromTo("#root", { x: 0 }, { x: 7, duration: 0.04, yoyo: true, repeat: 3 }, 3.06)
+    .fromTo("#spark", { opacity: 0 }, { opacity: 1, duration: 0.08, yoyo: true, repeat: 5 }, 0.9)
+    .fromTo("#root", { scale: 1 }, { scale: 1.035, duration: 11, ease: "none" }, 0);
+  window.__timelines["main"] = tl; type();
+  tl.seek(0);
+</script>
+</body>
+</html>

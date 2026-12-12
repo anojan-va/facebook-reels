@@ -1,0 +1,217 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/rockies-aurora.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a 1859 gold miners' camp of canvas tents in the Rocky Mountains at night, the whole sky blazing with deep red and green aurora, campfire glowing.",
+   "seed": 40000
+  },
+  {
+   "out": "img/miners-fire.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a coffee pot and frying pan on a campfire at a gold miners' camp at night, a miner seen from behind looking up at a blood red aurora sky.",
+   "seed": 40001
+  },
+  {
+   "out": "img/caribbean-aurora.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a tropical Caribbean beach with palm trees at night in 1859, a wooden sailing ship at anchor, the sky glowing with a red aurora.",
+   "seed": 40002
+  },
+  {
+   "out": "img/hawaii-aurora.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a black volcanic coastline in Hawaii at night in 1859, thatched huts, a red and green aurora over the ocean.",
+   "seed": 40003
+  },
+  {
+   "out": "img/telegraph-office.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: an 1859 telegraph office interior, brass telegraph keys and paper tape machines on wooden desks, oil lamps, blue electric sparks jumping from the equipment.",
+   "seed": 40004
+  },
+  {
+   "out": "img/telegraph-sparks.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: extreme close-up of a brass 1850s telegraph key arcing with bright electric sparks and a wisp of smoke, dark background.",
+   "seed": 40005
+  },
+  {
+   "out": "img/paper-fire.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: close-up of a narrow strip of telegraph paper tape smouldering and catching fire on a wooden desk next to brass equipment.",
+   "seed": 40006
+  },
+  {
+   "out": "img/telegraph-poles.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a line of 1850s wooden telegraph poles and wires along a dirt road at night, the sky above glowing red and green with aurora.",
+   "seed": 40007
+  },
+  {
+   "out": "img/boston-street.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a Victorian street in Boston in 1859 at night, gas lamps, brick buildings, horse carriage, the sky overhead glowing red with aurora, people seen from behind looking up.",
+   "seed": 40008
+  },
+  {
+   "out": "img/newspaper-aurora.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: hands holding an old 1850s newspaper outdoors at night, lit by the red glow of an aurora, print blurred and unreadable.",
+   "seed": 40009
+  },
+  {
+   "out": "img/observatory-garden.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a small Victorian private observatory with a white dome in an English country garden, sunny summer morning, roses, brick house.",
+   "seed": 40010
+  },
+  {
+   "out": "img/astronomer-telescope.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a Victorian astronomer in a frock coat seen from behind, standing at a long brass refracting telescope in a dim observatory, the telescope projecting a bright white image of the Sun onto a white screen.",
+   "seed": 40011
+  },
+  {
+   "out": "img/sun-projection.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: close-up of a bright white projected image of the Sun on a sheet of paper, with a dark group of sunspots, a hand holding a pencil sketching them.",
+   "seed": 40012
+  },
+  {
+   "out": "img/sunspot-sketch.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: an old 19th-century pencil sketch of a large group of sunspots on yellowed paper, scientific drawing, lit by daylight on a wooden desk.",
+   "seed": 40013
+  },
+  {
+   "out": "img/magnetometer.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a Victorian brass magnetometer instrument in a dim observatory room, a magnet hanging on a silk thread inside a glass case, a thin beam of lamplight on photographic paper.",
+   "seed": 40014
+  },
+  {
+   "out": "img/london-dawn.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: London at dawn in 1859 seen from across the Thames, misty, church spires, sailing barges on the river, soft golden light.",
+   "seed": 40015
+  },
+  {
+   "out": "img/railway-1921.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1920s, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a small American railway station of the 1920s burning at night, flames from the telegraph room, steam locomotive nearby, aurora in the sky.",
+   "seed": 40016
+  },
+  {
+   "out": "img/grid-towers.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: rows of high-voltage power transmission towers and lines stretching across the countryside at dusk.",
+   "seed": 40017
+  },
+  {
+   "out": "img/transformer.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a huge high-voltage power transformer at an electrical substation, cooling fins, insulators, overcast sky.",
+   "seed": 40018
+  },
+  {
+   "out": "img/transformer-fire.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a large power transformer at a substation at night, sparks and a fire erupting from it, smoke, dramatic.",
+   "seed": 40019
+  },
+  {
+   "out": "img/quebec-blackout.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a snowy Canadian city at night during a total power blackout, dark buildings, only car headlights in the snowy streets, winter 1989.",
+   "seed": 40020
+  },
+  {
+   "out": "img/blackout-city.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a modern city skyline at night with every light out, completely dark buildings, a faint red aurora glowing in the sky above.",
+   "seed": 40021
+  },
+  {
+   "out": "img/satellites-aurora.jpg",
+   "prompt": "Cinematic space art, photorealistic NASA style illustration, horizontal 16:9. No text, labels or watermarks. Scene: satellites orbiting above Earth at night, a glowing green aurora below them over the dark planet.",
+   "seed": 40022
+  },
+  {
+   "out": "img/reentry.jpg",
+   "prompt": "Cinematic space art, photorealistic NASA style illustration, horizontal 16:9. No text, labels or watermarks. Scene: several small satellites burning up as bright streaks while re-entering Earth's atmosphere, seen from orbit.",
+   "seed": 40023
+  },
+  {
+   "out": "img/tractor-aurora.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a modern farm tractor in a large field at dusk, the sky above glowing pink and purple with an aurora.",
+   "seed": 40024
+  },
+  {
+   "out": "img/florida-aurora.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: palm trees on a beach in Florida at night, the sky glowing pink and red with a rare aurora, stars.",
+   "seed": 40025
+  },
+  {
+   "out": "img/phones-aurora.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a few people seen from behind on a hill holding up their phones to photograph a bright pink and green aurora over a town.",
+   "seed": 40026
+  },
+  {
+   "out": "img/plane-polar.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a passenger airliner flying high over snowy Arctic mountains and ice, polar region.",
+   "seed": 40027
+  },
+  {
+   "out": "img/radio-mast.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a tall radio transmission mast at night with red warning lights, starry sky.",
+   "seed": 40028
+  },
+  {
+   "out": "img/generator.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a hospital backup diesel generator room, large industrial generator, emergency lighting.",
+   "seed": 40029
+  },
+  {
+   "out": "img/fuel-dark.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a petrol station at night during a power blackout, all lights off, dark pumps, empty forecourt.",
+   "seed": 40030
+  },
+  {
+   "out": "img/water-pumps.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a municipal water pumping station interior with large pumps and pipes, industrial.",
+   "seed": 40031
+  },
+  {
+   "out": "img/control-room.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a power grid control room with large wall screens showing abstract network diagrams, operators seen from behind, night shift.",
+   "seed": 40032
+  },
+  {
+   "out": "img/stereo-sun.jpg",
+   "prompt": "Cinematic space art, photorealistic NASA style illustration, horizontal 16:9. No text, labels or watermarks. Scene: a small NASA spacecraft with solar panels in deep space, the bright Sun in the distance, a huge cloud of plasma rushing past it.",
+   "seed": 40033
+  },
+  {
+   "out": "img/l1-satellite.jpg",
+   "prompt": "Cinematic space art, photorealistic NASA style illustration, horizontal 16:9. No text, labels or watermarks. Scene: a small space weather satellite floating between the Earth and the Sun, Earth small in the background, the bright Sun ahead.",
+   "seed": 40034
+  },
+  {
+   "out": "img/earth-field.jpg",
+   "prompt": "Cinematic space art, photorealistic NASA style illustration, horizontal 16:9. No text, labels or watermarks. Scene: Earth's magnetic field lines glowing as a protective bubble around the planet, being hit by streams of charged particles from the Sun.",
+   "seed": 40035
+  },
+  {
+   "out": "img/cme-earth.jpg",
+   "prompt": "Cinematic space art, photorealistic NASA style illustration, horizontal 16:9. No text, labels or watermarks. Scene: a gigantic cloud of glowing plasma erupting from the Sun and expanding through space toward a tiny distant Earth.",
+   "seed": 40036
+  },
+  {
+   "out": "img/emergency-kit.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a simple home emergency kit on a kitchen table: bottled water, a torch, batteries, a battery radio, some cash, candles.",
+   "seed": 40037
+  },
+  {
+   "out": "img/sky-watcher.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a single person seen from behind standing on a hill at night, looking up at a spectacular red and green aurora filling the sky.",
+   "seed": 40038
+  },
+  {
+   "out": "img/globe-aurora.jpg",
+   "prompt": "Cinematic space art, photorealistic NASA style illustration, horizontal 16:9. No text, labels or watermarks. Scene: planet Earth from space at night with an enormous aurora ring glowing red and green far beyond the poles, reaching toward the tropics.",
+   "seed": 40039
+  },
+  {
+   "out": "img/banking.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a row of card payment terminals and an ATM with blank dark screens in a dim shop during a power cut.",
+   "seed": 40040
+  },
+  {
+   "out": "img/fridge-dark.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: an open refrigerator in a dark kitchen during a power cut, interior light off, lit only by a candle.",
+   "seed": 40041
+  }
+ ]
+}

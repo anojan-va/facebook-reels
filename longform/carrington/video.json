@@ -1,0 +1,5122 @@
+{
+ "out": "../output/carrington-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav",
+  "chapters/take9a.wav",
+  "chapters/take9b.wav",
+  "chapters/take10.wav",
+  "chapters/take11.wav",
+  "chapters/take12.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "start": 117.26,
+   "volume": 1.0
+  },
+  {
+   "shot": 25,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 31,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 67,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 74,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 114,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 139,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 152,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 195,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 214,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62,
+   "start": 0.0
+  },
+  {
+   "shot": 219,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  },
+  {
+   "shot": 227,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15
+  }
+ ],
+ "music_volume": 0.36,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "serif",
+  "accent": [
+   235,
+   80,
+   95
+  ],
+  "grade": "archive"
+ },
+ "shots": [
+  {
+   "text": "In the early hours of the",
+   "v": {
+    "img": "img/rockies-aurora.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "punch": true,
+   "sfx": [
+    "hook"
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "second of September, eighteen fifty nine,",
+   "v": {
+    "img": "img/rockies-aurora.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "gold miners in the Rocky Mountains",
+   "v": {
+    "img": "img/miners-fire.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "ROCKY MOUNTAINS · 2 SEPT 1859",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "woke up and started cooking breakfast.",
+   "v": {
+    "img": "img/miners-fire.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "The sky was so bright,",
+   "v": {
+    "img": "img/rockies-aurora.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.2
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "they thought the sun had risen.",
+   "v": {
+    "img": "img/rockies-aurora.jpg",
+    "focus": [
+     0.62,
+     0.2
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.2
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "It hadn't. It was",
+   "v": {
+    "video": "stock/fire-close.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "the middle of the night.",
+   "v": {
+    "video": "stock/fire-close.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "Above them, the sky",
+   "v": {
+    "video": "stock/aurora-valley.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "was glowing red and green,",
+   "v": {
+    "video": "stock/aurora-valley.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "from horizon to horizon.",
+   "v": {
+    "video": "stock/aurora-valley.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "And it wasn't just the Rockies.",
+   "v": {
+    "img": "img/telegraph-poles.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "The lights were seen as far",
+   "v": {
+    "img": "img/caribbean-aurora.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "south as the Caribbean and Hawaii.",
+   "v": {
+    "img": "img/caribbean-aurora.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "At the same time,",
+   "v": {
+    "img": "img/telegraph-office2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "in telegraph offices across America and Europe,",
+   "v": {
+    "img": "img/telegraph-office2.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "the wires started to spark.",
+   "v": {
+    "img": "img/telegraph-office2.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "@spark"
+    }
+   ],
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "Operators got electric shocks.",
+   "v": {
+    "img": "img/telegraph-sparks.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "flash",
+   "shake": [
+    "@shocks"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "zap",
+     "at": "@shocks"
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "Paper caught fire.",
+   "v": {
+    "img": "img/paper-fire.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "at": "@fire",
+     "gain": 0.4
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "And some of them discovered",
+   "v": {
+    "img": "img/telegraph-sparks.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "they could unplug their batteries,",
+   "v": {
+    "img": "img/telegraph-sparks.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.65,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "and keep sending messages anyway.",
+   "v": {
+    "img": "img/telegraph-sparks.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.65,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "The world had just been hit by",
+   "v": {
+    "video": "stock/sdo-eruption.mp4",
+    "start": 2.0,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "grade": false
+   },
+   "in": "burn",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the biggest solar storm in recorded history.",
+   "v": {
+    "video": "stock/sdo-eruption.mp4",
+    "start": 5.0,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@biggest",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "Today, we call it the Carrington Event.",
+   "v": {
+    "video": "stock/sdo-flare-closeup.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.2
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "This is the true story",
+   "v": {
+    "img": "img/newspaper-aurora.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "of what happened that night.",
+   "v": {
+    "img": "img/newspaper-aurora.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "And of what would happen if",
+   "v": {
+    "video": "stock/city-lights.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the same storm hit us tomorrow,",
+   "v": {
+    "video": "stock/city-lights.mp4",
+    "start": 3.17,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "in a world that runs on electricity.",
+   "v": {
+    "video": "stock/city-lights.mp4",
+    "start": 1.19,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Because in twenty twelve, it almost did.",
+   "v": {
+    "video": "stock/sdo-arch.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "music_fx": "muffle",
+   "voice_fx": {
+    "at": "@did",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "It all started the day before, with one man in a quiet garden south of London.",
+   "v": {
+    "video": "motion/tg1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "typing",
+     "at": 0.7,
+     "gain": 0.6
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 2.95,
+     "gain": 0.7
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "His name was Richard Carrington.",
+   "v": {
+    "img": "img/observatory-garden.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "REDHILL · SURREY",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "He was thirty three years old,",
+   "v": {
+    "img": "img/observatory-garden.jpg",
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.4
+    ],
+    "to_zoom": 1.55
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "and he had built his own observatory.",
+   "v": {
+    "img": "img/observatory-garden.jpg",
+    "focus": [
+     0.5700000000000001,
+     0.4
+    ],
+    "zoom": 1.75,
+    "drift": 0,
+    "to": [
+     0.5700000000000001,
+     0.4
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "Every clear day,",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "he did the same careful job.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "He pointed his telescope at the sun,",
+   "v": {
+    "img": "img/astronomer-telescope.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "and projected its image onto a screen,",
+   "v": {
+    "img": "img/sun-projection.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "so he could draw the",
+   "v": {
+    "img": "img/sun-projection.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "dark spots on its surface.",
+   "v": {
+    "img": "img/sun-projection.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "On the morning of the first of September,",
+   "v": {
+    "video": "stock/sdo-whitelight.mp4",
+    "start": 1.8,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "grade": false,
+    "to": [
+     0.4,
+     0.6
+    ]
+   },
+   "grade": "none",
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "A GIANT SUNSPOT GROUP · NASA SDO, 2014",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "text": "eighteen fifty nine,",
+   "v": {
+    "video": "stock/sdo-whitelight.mp4",
+    "start": 4.8,
+    "zoom": 1.25,
+    "drift": 0.05,
+    "grade": false,
+    "to": [
+     0.4,
+     0.6
+    ]
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "there was a huge group of sunspots.",
+   "v": {
+    "video": "stock/sdo-whitelight.mp4",
+    "start": 7.8,
+    "zoom": 1.4,
+    "drift": 0.05,
+    "grade": false,
+    "to": [
+     0.4,
+     0.6
+    ]
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Carrington was sketching them, when something impossible happened.",
+   "v": {
+    "img": "img/sunspot-sketch.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "Two points of brilliant white light",
+   "v": {
+    "video": "stock/sdo-flare-closeup.mp4",
+    "start": 14.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "grade": false
+   },
+   "in": "flash",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "suddenly burst out of the sunspots.",
+   "v": {
+    "video": "stock/sdo-flare-closeup.mp4",
+    "start": 17.0,
+    "zoom": 1.3,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "reveal",
+     "at": "@burst"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "They were so bright,",
+   "v": {
+    "video": "stock/sdo-red-close.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "they outshone the surface of the sun itself.",
+   "v": {
+    "video": "stock/sdo-red-close.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Carrington later wrote that he hurried",
+   "v": {
+    "img": "img/astronomer-telescope.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "off to find someone to witness it.",
+   "v": {
+    "img": "img/astronomer-telescope.jpg",
+    "focus": [
+     0.28,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.28,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "When he came back,",
+   "v": {
+    "img": "img/sun-projection.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "less than a minute later,",
+   "v": {
+    "img": "img/sun-projection.jpg",
+    "focus": [
+     0.38,
+     0.45
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.45
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "he was, in his own words,",
+   "v": {
+    "img": "img/sunspot-sketch.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "mortified to find that it",
+   "v": {
+    "img": "img/sunspot-sketch.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/quote",
+     "at": "@mortified-0.2"
+    }
+   ],
+   "captions": false,
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "was already much changed and enfeebled.",
+   "v": {
+    "img": "img/sunspot-sketch.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 2.15,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.4
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "The whole thing lasted about five minutes.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ABOUT",
+      "white"
+     ],
+     [
+      "5 MINUTES",
+      [
+       235,
+       80,
+       95
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@five"
+    ],
+    "size": 180
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": "@five"
+    }
+   ],
+   "in": "burn",
+   "captions": false,
+   "grade": "archive"
+  },
+  {
+   "text": "Another astronomer, Richard Hodgson,",
+   "v": {
+    "img": "img/london-dawn.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "saw the same flash from his own telescope.",
+   "v": {
+    "img": "img/london-dawn.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "Without knowing it,",
+   "v": {
+    "video": "stock/sdo-teal-flare.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the two men had just seen",
+   "v": {
+    "video": "stock/sdo-teal-flare.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "the first solar flare ever recorded.",
+   "v": {
+    "video": "stock/sdo-teal-flare.mp4",
+    "start": 10.0,
+    "zoom": 1.4,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/carrington",
+     "at": "@first-0.2"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "And at the same moment,",
+   "v": {
+    "img": "img/magnetometer.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "at Kew Observatory near London,",
+   "v": {
+    "img": "img/magnetometer.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/kew",
+     "at": "@kew"
+    }
+   ],
+   "captions": false,
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "the needles of the magnetic instruments twitched.",
+   "v": {
+    "img": "img/magnetometer.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "captions": false,
+   "sfx": [
+    {
+     "name": "tick",
+     "at": "@twitched"
+    }
+   ],
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "Something had happened on the sun,",
+   "v": {
+    "video": "stock/star-trails.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "and the Earth had felt it.",
+   "v": {
+    "video": "stock/star-trails.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "But the flash was only the start.",
+   "v": {
+    "video": "stock/sdo-arch.mp4",
+    "start": 0.5,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "grade": false
+   },
+   "in": "burn",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Behind it, the sun had thrown off a",
+   "v": {
+    "img": "img/cme-earth.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "giant cloud of charged gas and magnetic field,",
+   "v": {
+    "img": "img/cme-earth.jpg",
+    "focus": [
+     0.43000000000000005,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.43000000000000005,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "billions of tonnes of it,",
+   "v": {
+    "video": "stock/sdo-eruption.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "riser",
+     "at": 0.0,
+     "gain": 0.4
+    }
+   ],
+   "in": "zoom"
+  },
+  {
+   "text": "heading straight for us.",
+   "v": {
+    "video": "stock/sdo-eruption.mp4",
+    "start": 11.0,
+    "zoom": 1.3,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Clouds like this usually take a few days to cross the gap between the sun and the Earth.",
+   "v": {
+    "video": "motion/transit.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "This one did it in about seventeen and a half hours.",
+   "v": {
+    "video": "motion/transit.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@seventeen"
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "Seventeen and a half hours after the flash, it arrived.",
+   "v": {
+    "video": "motion/tg2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "typing",
+     "at": 0.7,
+     "gain": 0.6
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 2.95,
+     "gain": 0.7
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "When that cloud hit the Earth's magnetic field,",
+   "v": {
+    "img": "img/earth-field.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@hit",
+     "gain": 0.5
+    }
+   ],
+   "in": "zoom"
+  },
+  {
+   "text": "the whole field shook.",
+   "v": {
+    "img": "img/earth-field.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "grade": "none",
+   "shake": [
+    "@shook"
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "And the sky lit up.",
+   "v": {
+    "video": "stock/aurora-green.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "flash",
+   "grade": "none",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Normally, the northern lights",
+   "v": {
+    "video": "stock/aurora-lake.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "stay close to the Arctic.",
+   "v": {
+    "video": "stock/aurora-lake.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "That night, they spread across almost the whole planet.",
+   "v": {
+    "video": "motion/aurmap.mp4",
+    "start": 0.3,
+    "zoom": 1.0,
+    "drift": 0,
+    "grade": false
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "People saw them in Cuba, in Hawaii, in southern Japan and China.",
+   "v": {
+    "video": "motion/aurmap.mp4",
+    "start": 3.5,
+    "zoom": 1.0,
+    "drift": 0,
+    "grade": false
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "In the northeastern United States,",
+   "v": {
+    "img": "img/newspaper-aurora.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "there were reports that the light",
+   "v": {
+    "img": "img/newspaper-aurora.jpg",
+    "focus": [
+     0.38,
+     0.55
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.55
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "was bright enough to read a newspaper.",
+   "v": {
+    "img": "img/newspaper-aurora.jpg",
+    "focus": [
+     0.26,
+     0.55
+    ],
+    "zoom": 2.15,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.55
+    ],
+    "to_zoom": 2.4
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "But the strangest stories",
+   "v": {
+    "img": "img/telegraph-office2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "music_fx": "muffle",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "came from the telegraph offices.",
+   "v": {
+    "img": "img/telegraph-office2.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.65,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "In eighteen fifty nine, the telegraph was the internet of its day.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE TELEGRAPH",
+      "white"
+     ],
+     [
+      "= THE INTERNET OF 1859",
+      [
+       235,
+       80,
+       95
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@internet"
+    ],
+    "size": 120
+   },
+   "in": "burn",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "captions": false,
+   "grade": "archive"
+  },
+  {
+   "text": "Thousands of kilometres of wire,",
+   "v": {
+    "img": "img/telegraph-poles.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.7,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "carrying messages across continents.",
+   "v": {
+    "img": "img/telegraph-poles.jpg",
+    "focus": [
+     0.58,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.58,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "And all that wire was now",
+   "v": {
+    "video": "stock/aurora-trees.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "soaking up electricity from the storm.",
+   "v": {
+    "video": "stock/aurora-trees.mp4",
+    "start": 2.95,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Sparks jumped from the equipment. Operators were shocked.",
+   "v": {
+    "img": "img/telegraph-sparks.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "SPARKS.",
+       "white"
+      ],
+      [
+       "SHOCKS.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@sparks",
+      "@shocked"
+     ],
+     "size": 110,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "@sparks"
+    },
+    {
+     "name": "zap",
+     "at": "@shocked"
+    }
+   ],
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "In some offices, the paper tape caught fire.",
+   "v": {
+    "img": "img/telegraph-sparks.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "captions": false,
+   "sfx": [
+    {
+     "name": "glitch-hit",
+     "at": "@fire",
+     "gain": 0.4
+    }
+   ],
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "FIRE.",
+       [
+        235,
+        80,
+        95
+       ]
+      ]
+     ],
+     "times": [
+      "@fire"
+     ],
+     "size": 110,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "Then, on the morning",
+   "v": {
+    "img": "img/boston-street.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "BOSTON · 2 SEPT 1859",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "of the second of September,",
+   "v": {
+    "img": "img/boston-street.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "an operator in Boston tried something new.",
+   "v": {
+    "img": "img/boston-street.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "He and a colleague in Portland,",
+   "v": {
+    "img": "img/telegraph-office.jpg",
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.55
+    ],
+    "to_zoom": 1.55
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "Maine, disconnected their batteries completely.",
+   "v": {
+    "img": "img/telegraph-office.jpg",
+    "focus": [
+     0.48,
+     0.55
+    ],
+    "zoom": 1.75,
+    "drift": 0,
+    "to": [
+     0.48,
+     0.55
+    ],
+    "to_zoom": 2.0
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": "@disconnected"
+    }
+   ],
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "And for about two hours,",
+   "v": {
+    "video": "stock/aurora-blue.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "they kept sending messages,",
+   "v": {
+    "video": "stock/aurora-blue.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "powered only by the electricity of the aurora.",
+   "v": {
+    "video": "stock/aurora-blue.mp4",
+    "start": 1.48,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "voice_fx": {
+    "at": "@aurora",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Carrington had seen the flash on the sun.",
+   "v": {
+    "video": "stock/sdo-red-flare.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The world had felt the storm that followed.",
+   "v": {
+    "video": "stock/sdo-red-flare.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "And for the first time,",
+   "v": {
+    "img": "img/magnetometer.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "scientists began to suspect",
+   "v": {
+    "img": "img/magnetometer.jpg",
+    "focus": [
+     0.67,
+     0.45
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.67,
+     0.45
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "that the two were connected.",
+   "v": {
+    "img": "img/magnetometer.jpg",
+    "focus": [
+     0.79,
+     0.45
+    ],
+    "zoom": 2.25,
+    "drift": 0,
+    "to": [
+     0.79,
+     0.45
+    ],
+    "to_zoom": 2.5
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "But here's the thing. In eighteen fifty nine,",
+   "v": {
+    "video": "stock/candles.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "archive"
+  },
+  {
+   "text": "almost nobody depended on electricity.",
+   "v": {
+    "video": "stock/candles.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "archive"
+  },
+  {
+   "text": "There were no power grids. No satellites. No phones.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NO POWER GRIDS.",
+      "white"
+     ],
+     [
+      "NO SATELLITES.",
+      "white"
+     ],
+     [
+      "NO PHONES.",
+      [
+       235,
+       80,
+       95
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@satellites",
+     "@phones"
+    ],
+    "size": 130
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "pop",
+     "at": "@satellites"
+    },
+    {
+     "name": "pop",
+     "at": "@phones"
+    }
+   ],
+   "in": "burn",
+   "captions": false,
+   "grade": "archive"
+  },
+  {
+   "text": "The storm was a spectacle,",
+   "v": {
+    "video": "stock/aurora-purple.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "and a scientific mystery.",
+   "v": {
+    "video": "stock/aurora-purple.mp4",
+    "start": 0.33,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "But it wasn't a disaster.",
+   "v": {
+    "video": "stock/aurora-purple.mp4",
+    "start": 0.0,
+    "zoom": 1.4,
+    "drift": 0.06,
+    "rate": 0.769
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Today, it would be a very different story.",
+   "v": {
+    "video": "stock/city-lights.mp4",
+    "start": 0.38,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "burn",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Storms like this have hit us again. Smaller ones, and some almost as big.",
+   "v": {
+    "video": "motion/tg3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "burn",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "typing",
+     "at": 0.7,
+     "gain": 0.6
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 2.95,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "In May nineteen twenty one, another huge storm struck.",
+   "v": {
+    "video": "motion/eras1.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "Telegraph and railway signals",
+   "v": {
+    "img": "img/railway-1921.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "archive",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "failed across the United States.",
+   "v": {
+    "img": "img/railway-1921.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "archive",
+   "in": "cut"
+  },
+  {
+   "text": "In Brewster, New York,",
+   "v": {
+    "img": "img/railway-1921.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "grade": "archive",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/brewster",
+     "at": "@brewster"
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "a fire started in the telegraph equipment,",
+   "v": {
+    "img": "img/railway-1921.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 2.05
+   },
+   "grade": "archive",
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "and the station burned down.",
+   "v": {
+    "img": "img/railway-1921.jpg",
+    "focus": [
+     0.62,
+     0.4
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.4
+    ],
+    "to_zoom": 2.05
+   },
+   "grade": "archive",
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "Some scientists think that storm was nearly as strong as Carrington.",
+   "v": {
+    "video": "motion/storm.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "Then, in March nineteen eighty nine, a much weaker storm hit Canada.",
+   "v": {
+    "video": "motion/eras2.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "The province of Quebec had",
+   "v": {
+    "video": "stock/lines-storm.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "built a huge power grid,",
+   "v": {
+    "video": "stock/lines-storm.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "with very long transmission lines.",
+   "v": {
+    "video": "stock/lines-storm.mp4",
+    "start": 3.89,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "The storm pushed extra currents into those lines.",
+   "v": {
+    "video": "stock/lines-sunset.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "zap",
+     "at": "@currents",
+     "gain": 0.4
+    }
+   ],
+   "in": "dip",
+   "grade": "none"
+  },
+  {
+   "text": "In about ninety seconds, the whole grid collapsed.",
+   "v": {
+    "video": "motion/quebec.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "flash",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": "@collapsed"
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "Around six million people were left without power,",
+   "v": {
+    "img": "img/quebec-blackout.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "in the middle of a Canadian winter,",
+   "v": {
+    "img": "img/quebec-blackout.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "for about nine hours.",
+   "v": {
+    "img": "img/quebec-blackout.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "In October two thousand and three,",
+   "v": {
+    "img": "img/plane-polar.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "a series of storms caused a blackout in the Swedish city of Malmö,",
+   "v": {
+    "img": "img/plane-polar.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "and airlines rerouted flights away from the poles.",
+   "v": {
+    "img": "img/plane-polar.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "In February twenty twenty two, a minor storm made the upper atmosphere swell.",
+   "v": {
+    "video": "motion/eras5.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "SpaceX had just launched forty nine Starlink satellites.",
+   "v": {
+    "video": "motion/starlink.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "The extra drag pulled thirty",
+   "v": {
+    "img": "img/reentry.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "eight of them back down,",
+   "v": {
+    "img": "img/reentry.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "where they burned up.",
+   "v": {
+    "img": "img/reentry.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "And in May twenty twenty four,",
+   "v": {
+    "img": "img/phones-aurora.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "millions of people saw it for themselves.",
+   "v": {
+    "img": "img/phones-aurora.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "It was the strongest geomagnetic storm in over twenty years.",
+   "v": {
+    "video": "motion/eras6.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "The northern lights were photographed as",
+   "v": {
+    "img": "img/florida-aurora.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "far south as Florida and Mexico.",
+   "v": {
+    "img": "img/florida-aurora.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Nearly half of all the active satellites in",
+   "v": {
+    "img": "img/satellites-aurora.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "low orbit had to",
+   "v": {
+    "img": "img/satellites-aurora.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "adjust their paths at once.",
+   "v": {
+    "img": "img/satellites-aurora.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Some farmers in North",
+   "v": {
+    "img": "img/tractor-aurora.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "America reported their GPS guided",
+   "v": {
+    "img": "img/tractor-aurora.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "tractors drifting off course in",
+   "v": {
+    "img": "img/tractor-aurora.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "the middle of planting season.",
+   "v": {
+    "img": "img/tractor-aurora.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "And yet, compared to the Carrington Event, all of these were small.",
+   "v": {
+    "video": "motion/storm.mp4",
+    "start": 4.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "So what would happen if a storm as big as eighteen fifty nine hit us tomorrow?",
+   "v": {
+    "video": "motion/tg4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "burn",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "typing",
+     "at": 0.7,
+     "gain": 0.6
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 2.95,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "First, you'd get a warning.",
+   "v": {
+    "img": "img/control-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "Satellites watch the sun every day,",
+   "v": {
+    "video": "stock/sdo-limb2.mp4",
+    "start": 2.0,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "and they'd see the eruption leave the sun,",
+   "v": {
+    "video": "stock/sdo-limb2.mp4",
+    "start": 5.0,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "hours or days before it arrived.",
+   "v": {
+    "video": "stock/sdo-limb2.mp4",
+    "start": 8.0,
+    "zoom": 1.35,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Then the cloud hits.",
+   "v": {
+    "img": "img/cme-earth.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "flash",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@hits"
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "And just like the telegraph",
+   "v": {
+    "video": "stock/pylon-sun.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "wires in eighteen fifty nine,",
+   "v": {
+    "video": "stock/pylon-sun.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "our power lines would start",
+   "v": {
+    "video": "stock/pylon-sun.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "to soak up extra electricity.",
+   "v": {
+    "video": "stock/pylon-sun.mp4",
+    "start": 7.0,
+    "zoom": 1.4,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Long power lines act like giant antennas.",
+   "v": {
+    "img": "img/grid-towers.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "The extra current flows into the",
+   "v": {
+    "img": "img/transformer.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "huge transformers that keep the grid running.",
+   "v": {
+    "img": "img/transformer.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "They overheat. Some could be damaged beyond repair.",
+   "v": {
+    "img": "img/transformer-fire.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "shake": [
+    "@damaged"
+   ],
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@damaged",
+     "gain": 0.5
+    }
+   ],
+   "in": "zoom",
+   "grade": "none"
+  },
+  {
+   "text": "And these aren't the kind of",
+   "v": {
+    "img": "img/transformer.jpg",
+    "focus": [
+     0.4,
+     0.55
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.55
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "machines you keep spare in a warehouse.",
+   "v": {
+    "img": "img/transformer.jpg",
+    "focus": [
+     0.28,
+     0.55
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.28,
+     0.55
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "They're built to order,",
+   "v": {
+    "img": "img/transformer.jpg",
+    "focus": [
+     0.28,
+     0.55
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.28,
+     0.55
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "and replacing one can take a year or more.",
+   "v": {
+    "img": "img/transformer.jpg",
+    "focus": [
+     0.4,
+     0.55
+    ],
+    "zoom": 2.25,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.55
+    ],
+    "to_zoom": 2.5
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "A YEAR OR MORE",
+       [
+        235,
+        80,
+        95
+       ]
+      ]
+     ],
+     "times": [
+      "@year"
+     ],
+     "size": 110,
+     "dy": 320,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "In space, satellites would be hit by radiation,",
+   "v": {
+    "img": "img/satellites-aurora.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "and dragged by a swollen atmosphere.",
+   "v": {
+    "img": "img/satellites-aurora.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "GPS could become unreliable.",
+   "v": {
+    "video": "stock/city-grid.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "And GPS doesn't just guide your phone.",
+   "v": {
+    "video": "stock/city-grid.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Its time signals help synchronise mobile networks,",
+   "v": {
+    "video": "stock/network.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "power grids and banking systems.",
+   "v": {
+    "video": "stock/network.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Radio communications on the sunlit side",
+   "v": {
+    "img": "img/radio-mast.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "of the Earth could black out.",
+   "v": {
+    "img": "img/radio-mast.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Flights near the poles would be rerouted.",
+   "v": {
+    "img": "img/radio-mast.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "And if the grid",
+   "v": {
+    "img": "img/blackout-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "muffle",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "goes down in some regions,",
+   "v": {
+    "img": "img/blackout-city.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "everything that runs on electricity goes with it.",
+   "v": {
+    "img": "img/blackout-city.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Water pumps. Fuel pumps. Refrigerators.",
+   "v": {
+    "img": "img/fuel-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "WATER PUMPS.",
+       "white"
+      ],
+      [
+       "FUEL PUMPS.",
+       "white"
+      ],
+      [
+       "FRIDGES.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@water",
+      "@fuel",
+      "@refrigerators"
+     ],
+     "size": 84,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "sfx": [
+    {
+     "name": "click",
+     "at": "@water"
+    },
+    {
+     "name": "click",
+     "at": "@fuel"
+    },
+    {
+     "name": "click",
+     "at": "@refrigerators"
+    }
+   ],
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Card payments. Hospitals running on backup generators.",
+   "v": {
+    "img": "img/fuel-dark.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "captions": false,
+   "sfx": [
+    {
+     "name": "click",
+     "at": "@card"
+    },
+    {
+     "name": "click",
+     "at": "@hospitals"
+    }
+   ],
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "CARD PAYMENTS.",
+       "white"
+      ],
+      [
+       "HOSPITALS.",
+       [
+        235,
+        80,
+        95
+       ]
+      ]
+     ],
+     "times": [
+      "@card",
+      "@hospitals"
+     ],
+     "size": 84,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "In two thousand and eight,",
+   "v": {
+    "img": "img/control-room.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "a report for the United States National Academy",
+   "v": {
+    "img": "img/control-room.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "of Sciences tried to put a price on it.",
+   "v": {
+    "img": "img/control-room.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 2.15,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 2.4
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Their estimate for a worst case storm was one to two trillion dollars in the first year, in the United States alone.",
+   "v": {
+    "video": "motion/cost.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "And a full recovery could take four to ten years.",
+   "v": {
+    "video": "motion/cost.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@four"
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "Other studies are more optimistic.",
+   "v": {
+    "video": "stock/lines-city.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "Power companies have learned a",
+   "v": {
+    "video": "stock/lines-city.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "lot since nineteen eighty nine.",
+   "v": {
+    "video": "stock/lines-city.mp4",
+    "start": 7.0,
+    "zoom": 1.4,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "But nobody knows exactly how",
+   "v": {
+    "video": "stock/city-snow.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "our modern world would cope,",
+   "v": {
+    "video": "stock/city-snow.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "because it has never been tested.",
+   "v": {
+    "video": "stock/city-snow.mp4",
+    "start": 2.69,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "voice_fx": {
+    "at": "@tested",
+    "fx": "echo"
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "Which brings us to July twenty twelve.",
+   "v": {
+    "video": "motion/tg5.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "burn",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "typing",
+     "at": 0.7,
+     "gain": 0.6
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 2.95,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "On the twenty third of July,",
+   "v": {
+    "video": "stock/sdo-red-limb.mp4",
+    "start": 4.0,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "the sun launched one of the",
+   "v": {
+    "video": "stock/sdo-red-limb.mp4",
+    "start": 7.0,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "fastest clouds of plasma ever recorded.",
+   "v": {
+    "video": "stock/sdo-red-limb.mp4",
+    "start": 10.0,
+    "zoom": 1.35,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "It was pointed at the part of space",
+   "v": {
+    "img": "img/cme-earth.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "that Earth had passed",
+   "v": {
+    "img": "img/cme-earth.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "through about a week earlier.",
+   "v": {
+    "img": "img/cme-earth.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "A NASA spacecraft called STEREO A",
+   "v": {
+    "img": "img/stereo-sun.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "happened to be in its path,",
+   "v": {
+    "img": "img/stereo-sun.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "and measured it as it went by.",
+   "v": {
+    "img": "img/stereo-sun.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "When scientists studied the data, they were shocked.",
+   "v": {
+    "img": "img/control-room.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "music_fx": "muffle",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "One of them, Daniel Baker,",
+   "v": {
+    "video": "stock/sdo-arch.mp4",
+    "start": 14.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/baker",
+     "at": "@daniel-0.2"
+    }
+   ],
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "said the twenty twelve storm was in all",
+   "v": {
+    "video": "stock/sdo-arch.mp4",
+    "start": 17.0,
+    "zoom": 1.25,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "respects at least as strong as the Carrington Event.",
+   "v": {
+    "video": "stock/sdo-arch.mp4",
+    "start": 20.0,
+    "zoom": 1.4,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "captions": false,
+   "in": "cut"
+  },
+  {
+   "text": "The only difference was, it missed.",
+   "v": {
+    "img": "img/cme-earth.jpg",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.75,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/missed",
+     "at": "@missed-0.1"
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "If that eruption had",
+   "v": {
+    "video": "stock/sdo-eruption.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "happened about a week earlier,",
+   "v": {
+    "video": "stock/sdo-eruption.mp4",
+    "start": 15.0,
+    "zoom": 1.3,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Earth would have been",
+   "v": {
+    "video": "stock/sdo-eruption.mp4",
+    "start": 15.0,
+    "zoom": 1.3,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "in the line of fire.",
+   "v": {
+    "video": "stock/sdo-eruption.mp4",
+    "start": 17.53,
+    "zoom": 1.45,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "So how likely is it to happen again?",
+   "v": {
+    "video": "stock/star-trails.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "In twenty twelve, one scientist estimated the chance of a Carrington sized storm hitting Earth at about twelve percent per decade.",
+   "v": {
+    "video": "motion/odds.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "burn",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "Other estimates are lower.",
+   "v": {
+    "video": "stock/aurora-purple.mp4",
+    "start": 0.61,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "But almost everyone agrees on one thing.",
+   "v": {
+    "video": "stock/aurora-purple.mp4",
+    "start": 0.0,
+    "zoom": 1.27,
+    "drift": 0.06,
+    "rate": 0.636
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "It's not a question of if. It's a question of when.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT IF.",
+      "white"
+     ],
+     [
+      "WHEN.",
+      [
+       235,
+       80,
+       95
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@when"
+    ],
+    "size": 200
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@when"
+    }
+   ],
+   "in": "burn",
+   "captions": false,
+   "grade": "none"
+  },
+  {
+   "text": "The good news is, we're watching.",
+   "v": {
+    "img": "img/l1-satellite.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "Spacecraft sit about one and a half million kilometres from Earth, in the direct path of the solar wind.",
+   "v": {
+    "video": "motion/l1.mp4",
+    "start": 0.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "zoom",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "none"
+  },
+  {
+   "text": "When a storm passes them, they give us between fifteen and sixty minutes of warning.",
+   "v": {
+    "video": "motion/l1.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "none"
+  },
+  {
+   "text": "That's enough time for power companies",
+   "v": {
+    "img": "img/control-room.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "to reduce the load on their lines,",
+   "v": {
+    "img": "img/control-room.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "and protect their most important equipment.",
+   "v": {
+    "img": "img/control-room.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "none"
+  },
+  {
+   "text": "In eighteen fifty nine,",
+   "v": {
+    "video": "stock/sdo-yellow.mp4",
+    "start": 2.0,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "nobody saw it coming. Next time, we will.",
+   "v": {
+    "video": "stock/sdo-yellow.mp4",
+    "start": 5.0,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "voice_fx": {
+    "at": "@will",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "So, should we be worried?",
+   "v": {
+    "video": "motion/tghost.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "burn",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "typing",
+     "at": 0.7,
+     "gain": 0.6
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 2.95,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Honestly, after making this video,",
+   "v": {
+    "video": "stock/aurora-valley.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "I'm less scared and more amazed.",
+   "v": {
+    "video": "stock/aurora-valley.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Amazed that a man drawing sunspots",
+   "v": {
+    "img": "img/sun-projection.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "grade": "archive",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "in his garden saw it happen.",
+   "v": {
+    "img": "img/sun-projection.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "grade": "archive",
+   "in": "cut"
+  },
+  {
+   "text": "And that two telegraph operators had",
+   "v": {
+    "img": "img/telegraph-office.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "grade": "archive",
+   "in": "cut"
+  },
+  {
+   "text": "a conversation powered by the northern lights.",
+   "v": {
+    "img": "img/telegraph-office.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "grade": "archive",
+   "in": "cut"
+  },
+  {
+   "text": "I don't think a solar storm will",
+   "v": {
+    "video": "stock/city-lights.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "send us back to the stone age.",
+   "v": {
+    "video": "stock/city-lights.mp4",
+    "start": 3.23,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "But I do think it's worth being",
+   "v": {
+    "img": "img/blackout-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "ready for a long blackout, whatever causes it.",
+   "v": {
+    "img": "img/blackout-city.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "A bit of water, a torch,",
+   "v": {
+    "img": "img/emergency-kit.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "grade": "none",
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "WATER.",
+       "white"
+      ],
+      [
+       "TORCH.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@water",
+      "@torch"
+     ],
+     "size": 96,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "captions": false,
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "some batteries, and a little cash at home.",
+   "v": {
+    "img": "img/emergency-kit.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "grade": "none",
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "BATTERIES.",
+       "white"
+      ],
+      [
+       "CASH.",
+       [
+        235,
+        80,
+        95
+       ]
+      ]
+     ],
+     "times": [
+      "@batteries",
+      "@cash"
+     ],
+     "size": 96,
+     "dy": -60,
+     "at": 0.0
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "text": "The same things you'd want after",
+   "v": {
+    "video": "stock/candles.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "a big storm or an earthquake.",
+   "v": {
+    "video": "stock/candles.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "And the next time the sun gets angry,",
+   "v": {
+    "video": "stock/sdo-lights.mp4",
+    "start": 4.0,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "I'm not going to hide.",
+   "v": {
+    "video": "stock/sdo-lights.mp4",
+    "start": 7.0,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "grade": false
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "I'm going outside to look at the sky.",
+   "v": {
+    "img": "img/sky-watcher.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Now I want to hear from you.",
+   "v": {
+    "video": "stock/aurora-green.mp4",
+    "start": 5.22,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "grade": "none",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Did you see the northern lights in",
+   "v": {
+    "img": "img/phones-aurora.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.45
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "May twenty twenty four? Where were you?",
+   "v": {
+    "img": "img/phones-aurora.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.65,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.9
+   },
+   "grade": "none",
+   "in": "cut"
+  },
+  {
+   "text": "Tell me in the comments.",
+   "v": {
+    "img": "img/globe-aurora.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "grade": "none",
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": 0.2
+    }
+   ],
+   "in": "dip"
+  }
+ ]
+}

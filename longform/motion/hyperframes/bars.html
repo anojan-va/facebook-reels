@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"title","type":"string","label":"Title","default":"HOW MUCH LIGHT IT REFLECTS"},{"id":"items","type":"string","label":"LABEL|fraction 0-1|value text;... (* = highlight)","default":"TRES-2b*|0.01|LESS THAN 1%;JUPITER|0.34|ABOUT A THIRD"},{"id":"note","type":"string","label":"Note","default":"KIPPING & SPIEGEL · 2011"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  #root { background: radial-gradient(ellipse at 50% 40%, #2a160c 0%, #0a0604 70%); }
+  #title { left: 140px; top: 110px; font-size: 96px; color: #fff; }
+  #note { left: 144px; top: 960px; font: 800 24px Mont; letter-spacing: 6px; color: #ffffff70; }
+  .lab { position: absolute; left: 140px; width: 440px; font: 800 40px Mont; letter-spacing: 3px; color: #ddd; text-transform: uppercase; }
+  .track { position: absolute; left: 600px; width: 800px; height: 70px; border-radius: 35px; background: #ffffff10; }
+  .bar { position: absolute; left: 0; top: 0; height: 70px; border-radius: 35px; background: #8a7a66; min-width: 18px; }
+  .val { position: absolute; font-family: Anton; font-size: 54px; color: #fff; white-space: nowrap; }
+  .hi .bar { background: linear-gradient(90deg, #b8241c, #ff8a5a); box-shadow: 0 0 30px #ff5a3aaa; }
+  .hi.lab { color: #ff9a7a; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <div class="stars"></div>
+  <div id="title" class="abs anton"></div><div id="note" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("title").textContent = V.title;
+  document.getElementById("note").textContent = V.note;
+  const root = document.getElementById("root"), items = V.items.split(";"), n = items.length;
+  const gap = Math.min(180, 640 / n);
+  items.forEach((it, i) => {
+    let [l, f, v] = it.split("|"); const hi = l.endsWith("*"); l = l.replace("*", "");
+    const y = 300 + i * gap;
+    root.insertAdjacentHTML("beforeend",
+      `<div class="lab ${hi ? "hi" : ""}" style="top:${y + 10}px">${l}</div>
+       <div class="track ${hi ? "hi" : ""}" style="top:${y}px"><div class="bar" id="b${i}" data-f="${f}"></div></div>
+       <div class="val" id="v${i}" style="top:${y + 2}px; left:${600 + Math.max(0.02, parseFloat(f)) * 800 + 30}px">${v}</div>`);
+  });
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#title", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4 }, 0)
+    .fromTo([".lab", ".track"], { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.08 }, 0.3);
+  items.forEach((it, i) => {
+    const f = parseFloat(it.split("|")[1]);
+    tl.fromTo("#b" + i, { width: 0 }, { width: Math.max(18, f * 800), duration: 0.9, ease: "power3.out" }, 0.8 + i * 0.6)
+      .fromTo("#v" + i, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3 }, 1.3 + i * 0.6);
+  });
+  tl.fromTo("#note", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.0)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

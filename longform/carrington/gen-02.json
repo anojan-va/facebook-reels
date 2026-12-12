@@ -1,0 +1,32 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 5,
+ "jobs": [
+  {
+   "out": "img/sunspot-sketch.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: an old scientific pencil drawing of dark sunspots on a round white solar disk, only circles and dark spots, no people, no figures, on yellowed paper on a wooden desk, daylight.",
+   "seed": 41000
+  },
+  {
+   "out": "img/plane-polar.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a passenger airliner flying high in the sky above snowy Arctic mountains and sea ice, seen from a distance, in flight.",
+   "seed": 41001
+  },
+  {
+   "out": "img/telegraph-office.jpg",
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: an 1850s telegraph office interior with brass Morse telegraph keys and paper-tape registers on wooden desks, glass battery jars, oil lamps, blue electric sparks jumping from the brass equipment, no typewriters.",
+   "seed": 41002
+  },
+  {
+   "out": "img/quebec-blackout.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a snowy Canadian city street at night during a total power blackout, every building and street light completely dark, only the headlights of a few cars, snow falling.",
+   "seed": 41003
+  },
+  {
+   "out": "img/fuel-dark.jpg",
+   "prompt": "Documentary photograph, realistic, cinematic lighting, high detail, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere, all screens and signs blank. No visible faces, any people seen from behind or in silhouette. Scene: a completely dark petrol station at night during a power cut, no lights at all, pumps barely visible, no signs.",
+   "seed": 41004
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 2,
+ "jobs": [
+  {
+   "out": "img/telegraph-office.jpg",
+   "seed": 42001,
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a wooden desk in an 1850s telegraph office seen from above at an angle: a single brass Morse key, a row of glass battery jars with copper wires, a coil of paper tape, an oil lamp, blue electric sparks arcing between the wires. Only these objects, nothing else on the desk."
+  },
+  {
+   "out": "img/telegraph-office2.jpg",
+   "seed": 42002,
+   "prompt": "Cinematic historical recreation, photorealistic, 1850s Victorian era, authentic period details, warm oil-lamp and moonlight tones, film grain, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. No visible faces, any people seen from behind or in silhouette. Scene: a long 1850s telegraph room with wooden counters, brass telegraph instruments with paper tape reels, wires running along the walls to the ceiling, oil lamps, bright blue sparks crackling from the wires, an operator seen from behind."
+  }
+ ]
+}

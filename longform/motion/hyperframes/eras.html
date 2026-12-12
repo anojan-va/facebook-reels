@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"hi","type":"string","label":"Highlight index (0-6)","default":"0"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" />
+<style>
+  @font-face { font-family: Serif; src: url(/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf); }
+  #root { background: radial-gradient(ellipse at 50% 50%, #2a170d 0%, #0a0705 75%); }
+  #cap { left: 0; width: 1920px; top: 90px; text-align: center; font: 700 44px Serif; letter-spacing: 8px; color: #e9d7b0; }
+  #axis { left: 140px; top: 560px; width: 1640px; border-top: 4px solid #e9d7b066; }
+  .ev { position: absolute; top: 520px; width: 220px; margin-left: -110px; text-align: center; }
+  .dot { width: 34px; height: 34px; border-radius: 50%; margin: 22px auto 0; background: #6b5a48; border: 4px solid #e9d7b0; }
+  .yr { font-family: Anton; font-size: 64px; color: #e9d7b0; margin-top: 18px; }
+  .ds { font: 800 20px Mont; letter-spacing: 3px; color: #e9d7b099; margin-top: 6px; line-height: 1.4; }
+  .ev.hi .dot { background: #ff5a3a; box-shadow: 0 0 30px #ff5a3a; border-color: #ffd2b0; }
+  .ev.hi .yr { color: #fff; } .ev.hi .ds { color: #ff9a7a; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <div id="cap" class="abs">THE SUN'S BIGGEST HITS</div>
+  <div id="axis" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables(), hi = parseInt(V.hi || "0");
+  const E = [["1859", "CARRINGTON EVENT"], ["1921", "RAILROAD STORM"], ["1989", "QUEBEC BLACKOUT"], ["2003", "HALLOWEEN STORMS"],
+             ["2012", "THE NEAR MISS"], ["2022", "STARLINK LOSSES"], ["2024", "AURORAS FOR MILLIONS"]];
+  const root = document.getElementById("root");
+  E.forEach(([y, d], i) => root.insertAdjacentHTML("beforeend",
+    `<div class="ev ${i === hi ? "hi" : ""}" style="left:${200 + i * 253}px"><div class="dot"></div><div class="yr">${y}</div><div class="ds">${d}</div></div>`));
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#cap", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0)
+    .fromTo("#axis", { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.8, ease: "power2.out" }, 0.2)
+    .fromTo(".ev", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, stagger: 0.12 }, 0.6)
+    .fromTo(".ev.hi .dot", { scale: 1 }, { scale: 1.5, duration: 0.25, yoyo: true, repeat: 3 }, 1.8)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>
