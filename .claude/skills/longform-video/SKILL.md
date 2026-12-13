@@ -29,6 +29,10 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 | 3 | PsychToons-style thumbnails, "couldn't see any text" | Thumbnails: flat cartoon art on black (left half empty, no text in the art) + 2–4 huge words, one red keyword (`longform/thumbtext.py`); give 3 options |
 | 3b | "completely different thumbnail from the last ones, no white avatar" | Vary thumbnail style per video: full-bleed colour art (no characters, a symbol/scene: empty chair, one toothbrush, phone heart) + big text over a gradient with `longform/thumbtext_over.py`; never reuse the white stick figure on black |
 
+**Monetization safety:** before planning ANY new video, read `.claude/skills/monetization-safe/SKILL.md` and follow it
+(textured environments instead of black, little and specific stock, dynamic character, foley + pacing, format variety,
+production archive). It overrides the old "35% stock" mix below.
+
 ## Template check (YouTube "repetitive content" risk; added after the user shared a video on the Nov 2026 demonetisation wave)
 
 YouTube's policy targets content that "looks like it's made with a template" or feels repetitive across several videos in a

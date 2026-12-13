@@ -7,6 +7,7 @@ any work, and follow it exactly, including its feedback table** (those are the c
 | The user asks for | Read first |
 |---|---|
 | A reel, a reel script, or a change to a reel | `.claude/skills/facebook-reels/SKILL.md` |
+| ANY new video, before planning it (monetization safety checklist) | `.claude/skills/monetization-safe/SKILL.md` |
 | A long video, a sample of one, parts, merging, thumbnails, title/description/tags | `.claude/skills/longform-video/SKILL.md` |
 
 `CLAUDE.md` says the same for Claude Code; keep both files pointing at the same skills, and when the user corrects
