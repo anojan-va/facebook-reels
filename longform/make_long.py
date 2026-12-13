@@ -10,7 +10,7 @@ video.json (relative paths resolve against its folder):
   "out": "../output/my-video.mp4",
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
-  "music_volume": 0.35, "fade_out": 1.2, "progress": true,
+  "music_volume": 0.35, "music_duck_db": 7.5, "fade_out": 1.2, "progress": true,
   "look": {"captions": "box" | "mono" | "pill" | "line" | "serif", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
           # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice | archive
   "shots": [{
@@ -32,7 +32,7 @@ video.json (relative paths resolve against its folder):
     "captions": true,
     "sfx": ["whoosh", {"name": "pop", "at": "@word", "gain": 0.8}],                   # names: SFX table
     "amb": {"name": "crowd-murmur", "gain": 0.12},                                    # ambience bed under the shot
-    "music_fx": "muffle",                                                             # low-pass the music during the shot
+    "music_fx": "muffle",                                                             # low-pass the music during the shot ("drop" = silence it: twist/reveal)
     "voice_fx": {"at": "@not", "fx": "echo"},                                          # echo tail on a word
     "pause_before": 0.25
   }]
@@ -90,6 +90,8 @@ SFX.update({
     "zap":        (LS / "electric-glitch.mp3", 0.3, 0.3, 0.6, 0.6),
 })
 AMB = {"crowd-murmur": LS / "crowd-murmur.mp3"}
+# real-world beds (rumble, geiger, seismograph, rain, paper rustle...): drop an mp3 into sfx/amb/, use "amb": {"name": stem}
+AMB.update({p.stem: p for p in sorted((LS / "amb").glob("*.mp3"))})
 
 
 # ---------------------------------------------------------------- drawing helpers
@@ -916,15 +918,25 @@ def main():
             mf = np.convolve(mf, np.ones(ramp) / ramp, "same")
             muff = sosfilt(butter(4, 450, fs=SR, output="sos"), music, axis=0)
             music = music * (1 - mf[:, None]) + muff * mf[:, None] * 1.4
+        # "music_fx": "drop" — cut the music out completely for a twist/reveal shot (0.25 s ramps), it comes back after
+        md = np.zeros(len(music), np.float32)
+        for si, sh in enumerate(shots):
+            if sh.get("music_fx") == "drop":
+                md[int(starts[si] * SR): int(ends[si] * SR)] = 1
+        if md.any():
+            ramp = int(0.25 * SR)
+            md = np.clip(np.convolve(md, np.ones(ramp) / ramp, "same"), 0, 1)
+            music = music * (1 - md[:, None])
         if not args.part:
             write_wav(work / "music.wav", music)
         env = np.abs(voice).mean(axis=1)
         hop = 441
         frames = env[: len(env) // hop * hop].reshape(-1, hop).max(axis=1)
         gain_f, level = np.empty_like(frames), 0.0
+        duck = 10 ** (-spec.get("music_duck_db", 7.5) / 20)   # music under narration: -7.5 dB by default (keep 4-8 dB)
         for i, v in enumerate(frames):
             level = max(v, level * 0.93)
-            gain_f[i] = 0.42 if level > 0.02 else 1.0
+            gain_f[i] = duck if level > 0.02 else 1.0
         gain_f = np.convolve(gain_f, np.ones(8) / 8, "same")
         gain = np.repeat(gain_f, hop)
         gain = np.concatenate([gain, np.full(len(music) - len(gain), 1.0)])

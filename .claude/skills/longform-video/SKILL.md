@@ -9,6 +9,8 @@ Same channel as the reels (`.claude/skills/facebook-reels/SKILL.md`): same voice
 library and the same feedback rules where they apply. Different editing: 1920x1080, a mix of
 **AI line-art images + graded stock video + motion graphics**, and a cut or visual change every 1.5–3 s.
 
+**Before delivering any video, run the `monetization-safe` skill** (`.claude/skills/monetization-safe/SKILL.md`): no raw AI text on screen, spelled-out TTS numbers, ducked music with drops and real SFX, `proof_pack.py` edit evidence.
+
 Everything lives in `longform/`: renderer `make_long.py` (schema in its docstring), stock search `stock.py`,
 extra SFX in `longform/sfx/`, Anton font in `longform/fonts/`, one folder per video (`longform/<slug>/`),
 renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`.

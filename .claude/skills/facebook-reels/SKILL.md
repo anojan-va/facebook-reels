@@ -5,6 +5,8 @@ description: Make a finished 9:16 psychology/dating Facebook reel from a script 
 
 # Facebook psychology reels
 
+Before delivering, apply the `monetization-safe` skill (`.claude/skills/monetization-safe/SKILL.md`, sections 1–3: no AI text on screen, spelled-out numbers in the TTS script, music ducked under the voice with real SFX).
+
 The user sends a script; you deliver a finished MP4 in `D:\Claude\reels\output\`. Do the whole pipeline yourself —
 never propose building an app. Reference look: `D:\Claude\sample.mp4` (9:16, ~45 s, black background, white line
 art, glowing yellow faceless man + anime girl, one word at a time captions in the centre, dark trap bed).

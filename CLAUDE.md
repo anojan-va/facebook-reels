@@ -13,3 +13,8 @@ analysis scripts in `reels/audio/`, one folder per reel, finished videos in `ree
 When the user asks for a long video (or a sample of one), use the **`longform-video` skill**
 (`.claude/skills/longform-video/SKILL.md`): AI line-art + stock video + motion graphics, renderer `longform/make_long.py`,
 stock search `longform/stock.py`, sample project `longform/spotlight-effect/`.
+
+# Monetization safety
+
+Before delivering any video (reel or long-form), run the **`monetization-safe` skill**
+(`.claude/skills/monetization-safe/SKILL.md`) and put its check line in the delivery message.
