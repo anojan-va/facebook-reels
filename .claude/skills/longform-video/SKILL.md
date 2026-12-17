@@ -68,10 +68,14 @@ Before writing a script, read `longform/variety-log.md` (one row per video) and 
 ## Online-money / creator-economy channel (voice approved 2026-12-17)
 
 Separate channel (YouTube policies, monetization, step-by-step skill guides for people making money online).
-- Voice: same Gemini **Algenib** narrator, **tone A** — record with `python3 longform/tts_money.py take.txt take.wav`
-  (style: confident, trustworthy creator-economy expert talking to a friend; calm authority, medium pace, short pause
-  before reveals, never hypey or salesy). The script speeds every take up 12% (`SPEED = 1.12`, pitch kept): the user found the raw pace slow (2026-12-17). Sample: `longform/money-voice-sample/sample-A-faster.mp3` (~2.7 w/s, ~104 Hz).
-- Tone B (energetic insider) was rejected; don't use it unless the user asks.
+- Voice: same Gemini **Algenib** narrator, **tone D** (casual friendly YouTube mentor) — record with
+  `python3 longform/tts_money.py take.txt take.wav` (style: "like a friendly YouTube mentor sharing a secret with his
+  viewers, animated, curious and upbeat, natural and casual"). Sample: `longform/money-voice-sample/sample-D.mp3`
+  (~2.85 w/s, ~111 Hz, no speed-up needed).
+- History: tone A (calm expert) was approved, then sped up 12%, then rejected as "news reading, no tutorial emotions";
+  tone B (news-insider) and C (excited creator, ~143 Hz) were not chosen. The reference channels the user likes:
+  aiTrends, E'Calm, RandomAI, PantherUnlocked (first-person tutorial hosts).
+- Keep style prompts short: the long B prompt was read aloud by Gemini on 2 of 4 attempts.
 - Transcribe every take: Gemini read the style text aloud on some attempts with the longer B style.
 
 ## "What if" videos (non-psychology, e.g. `asteroid-sample/`)
