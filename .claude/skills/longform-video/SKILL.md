@@ -65,6 +65,15 @@ Before writing a script, read `longform/variety-log.md` (one row per video) and 
 9. **Pace of publishing.** Fewer, more distinct videos beat many similar ones; say so if asked to batch-produce
    look-alike topics.
 
+## Online-money / creator-economy channel (voice approved 2026-12-17)
+
+Separate channel (YouTube policies, monetization, step-by-step skill guides for people making money online).
+- Voice: same Gemini **Algenib** narrator, **tone A** — record with `python3 longform/tts_money.py take.txt take.wav`
+  (style: confident, trustworthy creator-economy expert talking to a friend; calm authority, medium pace, short pause
+  before reveals, never hypey or salesy). Sample: `longform/money-voice-sample/sample-A.mp3` (~2.4 w/s, ~104 Hz).
+- Tone B (energetic insider) was rejected; don't use it unless the user asks.
+- Transcribe every take: Gemini read the style text aloud on some attempts with the longer B style.
+
 ## "What if" videos (non-psychology, e.g. `asteroid-sample/`)
 
 - Voice: Gemini TTS voice **Algenib** (the user's preferred Chirp 3 HD voice name; Gemini has the same voice):
