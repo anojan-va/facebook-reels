@@ -70,7 +70,7 @@ Before writing a script, read `longform/variety-log.md` (one row per video) and 
 Separate channel (YouTube policies, monetization, step-by-step skill guides for people making money online).
 - Voice: same Gemini **Algenib** narrator, **tone A** — record with `python3 longform/tts_money.py take.txt take.wav`
   (style: confident, trustworthy creator-economy expert talking to a friend; calm authority, medium pace, short pause
-  before reveals, never hypey or salesy). Sample: `longform/money-voice-sample/sample-A.mp3` (~2.4 w/s, ~104 Hz).
+  before reveals, never hypey or salesy). The script speeds every take up 12% (`SPEED = 1.12`, pitch kept): the user found the raw pace slow (2026-12-17). Sample: `longform/money-voice-sample/sample-A-faster.mp3` (~2.7 w/s, ~104 Hz).
 - Tone B (energetic insider) was rejected; don't use it unless the user asks.
 - Transcribe every take: Gemini read the style text aloud on some attempts with the longer B style.
 
