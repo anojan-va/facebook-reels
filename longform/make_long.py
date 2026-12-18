@@ -11,7 +11,7 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "music_duck_db": 7.5, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
           # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice | archive
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -88,6 +88,8 @@ SFX.update({
     "glitch-hit": (LS / "glitch-hit.mp3", 0.11, 0.1, 1.6, 0.6),
     "glass":      (LS / "glass-hit.mp3", 0.2, 0.16, 3.0, 0.7),
     "zap":        (LS / "electric-glitch.mp3", 0.3, 0.3, 0.6, 0.6),
+    "thunder":    (LS / "thunder-rumble.mp3", 0.96, 0.9, 7.0, 0.7),
+    "thunder-deep": (LS / "thunder-deep.mp3", 0.43, 0.4, 5.0, 0.7),
 })
 AMB = {"crowd-murmur": LS / "crowd-murmur.mp3"}
 # real-world beds (rumble, geiger, seismograph, rain, paper rustle...): drop an mp3 into sfx/amb/, use "amb": {"name": stem}
@@ -760,6 +762,43 @@ def caption_serif_layer(words, active, accent=(235, 80, 95)):
     return np.asarray(Image.alpha_composite(sh, im))
 
 
+@lru_cache(maxsize=48)
+def caption_tape_layer(words, active, accent=(150, 220, 60)):
+    """Alternate caption look 'tape': condensed uppercase words on a strip of off-white masking tape with torn ends,
+    tilted slightly; the active word sits on a highlighter swipe in the accent colour (field-notebook feel)."""
+    f = ImageFont.truetype(ANTON, 58)
+    up = [w.upper() for w in words]
+    sp = f.getlength(" ")
+    ws = [f.getlength(w) for w in up]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(up) - 1))
+    w_, h_ = tw + 70, asc + desc + 26
+    im = Image.new("RGBA", (w_ + 40, h_ + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    rnd = np.random.default_rng(len(" ".join(words)))
+    # torn tape: zig-zag ends
+    pts = [(20, 20)] + [(20 + w_, 20)]
+    pts += [(20 + w_ + (6 if k % 2 else -4) + rnd.integers(-3, 4), 20 + h_ * k / 8) for k in range(1, 8)]
+    pts += [(20 + w_, 20 + h_), (20, 20 + h_)]
+    pts += [(20 + (-6 if k % 2 else 4) + rnd.integers(-3, 4), 20 + h_ * (8 - k) / 8) for k in range(1, 8)]
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).polygon([(x + 4, y + 6) for x, y in pts], fill=(0, 0, 0, 150))
+    sh = sh.filter(ImageFilter.GaussianBlur(6))
+    d.polygon(pts, fill=(238, 231, 210, 246))
+    d.line([24, 24, 16 + w_, 24], fill=(255, 252, 240, 170), width=2)            # light top edge
+    d.line([24, 16 + h_, 16 + w_, 16 + h_], fill=(205, 195, 170, 200), width=2)  # shaded bottom edge
+    bb = f.getbbox("HXG")
+    ty = 20 + (h_ - (bb[3] - bb[1])) / 2 - bb[1]
+    x = 55
+    for k, (w, wl) in enumerate(zip(up, ws)):
+        if k == active:
+            d.rounded_rectangle([x - 7, ty + bb[1] - 6, x + wl + 7, ty + bb[3] + 6], 5, fill=(*accent, 235))
+        d.text((x, ty), w, font=f, fill=(28, 28, 26, 255))
+        x += wl + sp
+    im = Image.alpha_composite(sh, im).rotate(-1.2, resample=Image.BICUBIC, expand=True)
+    return np.asarray(im)
+
+
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
 
 
@@ -797,7 +836,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -947,7 +986,14 @@ def main():
         amb = sh.get("amb")
         if amb:
             a, b = int(starts[si] * SR), int(ends[si] * SR)
-            src = read_audio(AMB[amb["name"]], start=5 + si * 3.1, dur=(b - a) / SR + 0.1)[: b - a]
+            need = (b - a) / SR + 0.1
+            alen = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                                  str(AMB[amb["name"]])]))
+            st = (5 + si * 3.1) % max(1.0, alen - need) if alen > need + 1 else 0.0   # wrap inside short ambience files
+            src = read_audio(AMB[amb["name"]], start=st, dur=need)
+            while len(src) < b - a and len(src):                                     # loop a bed shorter than the shot
+                src = np.concatenate([src, src])
+            src = src[: b - a]
             fade = min(len(src) // 2, int(0.3 * SR))
             src[:fade] *= np.linspace(0, 1, fade)[:, None]
             src[-fade:] *= np.linspace(1, 0, fade)[:, None]
@@ -1152,6 +1198,22 @@ def main():
                     cx = 1.15 - 1.3 * p
                     glow = np.exp(-(((xs - cx) * 1.6) ** 2 + ((ys - 0.45) * 1.1) ** 2) / (0.08 + 0.25 * w))[..., None]
                     fr = np.clip(mix * (1 - 0.25 * w) + glow * np.array([255, 170, 80], np.float32) * (1.4 * w), 0, 255).astype(np.uint8)
+                elif kind == "ripple":
+                    # water-drop impact: concentric ripples push out from the centre while B shows through the rings
+                    w = math.sin(math.pi * p)
+                    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+                    dx, dy = xx - W / 2, yy - H / 2
+                    r = np.sqrt(dx * dx + dy * dy) + 1e-3
+                    R = ease_io(p) * 1.25 * W * 0.6
+                    amp = 26 * w * np.exp(-((r - R) / 140) ** 2)
+                    off = amp * np.sin(r / 22 - 18 * p)
+                    sx = np.clip(xx + dx / r * off, 0, W - 1).astype(np.int32)
+                    sy = np.clip(yy + dy / r * off, 0, H - 1).astype(np.int32)
+                    m = np.clip((R - r) / 90 + 0.5, 0, 1)[..., None]
+                    src_a, src_b = A[sy, sx].astype(np.float32), B[sy, sx].astype(np.float32)
+                    ring = np.exp(-((r - R) / 18) ** 2)[..., None] * w
+                    fr = np.clip(src_a * (1 - m) + src_b * m + ring * np.array([230, 255, 200], np.float32) * 0.45,
+                                 0, 255).astype(np.uint8)
                 elif kind == "wave":
                     # the next shot rises from the bottom behind a wavy water line with a bright foam edge
                     e_ = ease_io(p)
@@ -1216,6 +1278,10 @@ def main():
                         k_in = ease_out((T - s) / 0.10)
                         lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
                         blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "tape":
+                        k_in = ease_out((T - s) / 0.12)
+                        blit(fr, caption_tape_layer(wds, act, tuple(look.get("accent", (150, 220, 60)))), W / 2,
+                             H * 0.855 - bar_h * 0.3 - 26 * (1 - k_in), scale=1 + 0.08 * (1 - k_in), alpha=k_in)
                     elif look.get("captions") == "serif":
                         k_in = ease_out((T - s) / 0.16)
                         blit(fr, caption_serif_layer(wds, act, tuple(look.get("accent", (235, 80, 95)))), W / 2,

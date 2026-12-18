@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"cap","type":"string","label":"Caption","default":"YOUR NEW WEIGHT"},{"id":"big","type":"string","label":"Big","default":"0.3 MG"},{"id":"sub","type":"string","label":"Sub","default":"A THIRD OF A MILLIGRAM"},{"id":"big2","type":"string","label":"Second big","default":""},{"id":"sub2","type":"string","label":"Second sub","default":""},{"id":"note","type":"string","label":"Note","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/field.css" />
+<style>
+  #cap { left: 0; width: 1920px; top: 170px; text-align: center; font-size: 40px; }
+  .bigw { top: 300px; width: 960px; text-align: center; white-space: nowrap; }
+  #big { left: 0; } #big2 { left: 960px; }
+  .big { display: inline-block; font-size: 260px; line-height: 1.05; }
+  .sub { top: 660px; width: 960px; text-align: center; font-size: 34px; }
+  #sub { left: 0; } #sub2 { left: 960px; }
+  #vs { left: 900px; top: 440px; width: 120px; text-align: center; font-size: 70px; color: #4b5a3a; }
+  #note { left: 0; width: 1920px; top: 870px; text-align: center; font: 600 28px Mont; letter-spacing: 4px; color: #4b5a3a; }
+  #t1 { left: 1500px; top: 120px; width: 300px; height: 60px; transform: rotate(6deg); }
+  #t2 { left: 120px; top: 880px; width: 240px; height: 56px; transform: rotate(-5deg); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+  <div id="t1" class="tape"></div><div id="t2" class="tape"></div>
+  <div id="cap" class="abs label"></div>
+  <div id="big" class="abs bigw"><span class="big anton ink lime" id="bigt"></span></div>
+  <div id="sub" class="abs sub label"></div>
+  <div id="vs" class="abs anton">VS</div>
+  <div id="big2" class="abs bigw"><span class="big anton ink" id="big2t"></span></div>
+  <div id="sub2" class="abs sub label"></div>
+  <div id="note" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("cap").textContent = V.cap;
+  document.getElementById("bigt").textContent = V.big;
+  document.getElementById("sub").textContent = V.sub;
+  document.getElementById("big2t").textContent = V.big2;
+  document.getElementById("sub2").textContent = V.sub2;
+  document.getElementById("note").textContent = V.note;
+  const two = !!V.big2;
+  if (!two) { ["#big", "#sub"].forEach(s => { const e = document.querySelector(s); e.style.left = "0px"; e.style.width = "1920px"; });
+              ["#vs", "#big2", "#sub2"].forEach(s => document.querySelector(s).style.display = "none"); }
+  [["big", "bigt"], ["big2", "big2t"]].forEach(([w, t]) => { const W = document.getElementById(w), e = document.getElementById(t); let fs = 260;
+    while (e.offsetWidth > W.clientWidth - 70 && fs > 80) { fs -= 10; e.style.fontSize = fs + "px"; }
+    W.style.top = (300 + (260 - fs) * 0.55) + "px"; });
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(["#t1", "#t2"], { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.25, stagger: 0.1 }, 0)
+    .fromTo("#cap", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.35 }, 0.15)
+    .fromTo("#bigt", { scale: 1.5, opacity: 0, rotation: -3 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.3, ease: "power4.in" }, 0.55)
+    .fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.95)
+    .fromTo("#vs", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.25 }, 1.4)
+    .fromTo("#big2t", { scale: 1.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.in" }, 1.8)
+    .fromTo("#sub2", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.2)
+    .fromTo("#note", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 2.6)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 10, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

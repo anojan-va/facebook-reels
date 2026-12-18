@@ -1,0 +1,22 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 3,
+ "jobs": [
+  {
+   "out": "thumb/raw-drop-ant.jpg",
+   "prompt": "Cinematic macro photography, photorealistic, shallow depth of field, warm natural light, rich saturated colours, ultra detailed, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. Scene: a single huge glistening raindrop falling straight toward a small black ant standing on a green leaf, the drop many times bigger than the ant, dramatic dark rain sky background, strong rim light, no people",
+   "seed": 71000
+  },
+  {
+   "out": "thumb/raw-spider-ant.jpg",
+   "prompt": "Cinematic macro photography, photorealistic, shallow depth of field, warm natural light, rich saturated colours, ultra detailed, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. Scene: a huge garden spider towering over a tiny black ant on bright green moss, low angle, dramatic warm backlight, no people",
+   "seed": 71013
+  },
+  {
+   "out": "thumb/raw-dew-ant.jpg",
+   "prompt": "Cinematic macro photography, photorealistic, shallow depth of field, warm natural light, rich saturated colours, ultra detailed, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. Scene: a black ant standing next to a giant dew drop on a leaf that reflects the whole garden, extreme macro, bright morning light, no people",
+   "seed": 71026
+  }
+ ]
+}

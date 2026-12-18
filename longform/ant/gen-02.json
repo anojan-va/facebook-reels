@@ -1,0 +1,27 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 4,
+ "jobs": [
+  {
+   "out": "img/garden-giant.jpg",
+   "prompt": "Cinematic macro photography, photorealistic, shallow depth of field, warm natural light, rich saturated colours, ultra detailed, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. Scene: a tiny man about three millimetres tall in a red hoodie and blue jeans, seen from behind, face never visible, standing on soil in a lawn where every grass blade towers over him like a giant green tree, morning sun rays and haze, nothing but grass and garden around",
+   "seed": 61000
+  },
+  {
+   "out": "img/drop-car.jpg",
+   "prompt": "Cinematic macro photography, photorealistic, shallow depth of field, warm natural light, rich saturated colours, ultra detailed, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. Scene: a tiny man about three millimetres tall in a red hoodie and blue jeans, seen from behind, face never visible, on a leaf looking up as one enormous perfectly round falling raindrop, a glistening sphere of clear water as big as he is wide many times over, hurtles down toward him, dark rainy sky, no vehicles",
+   "seed": 61011
+  },
+  {
+   "out": "img/haldane-desk.jpg",
+   "prompt": "Cinematic macro photography, photorealistic, shallow depth of field, warm natural light, rich saturated colours, ultra detailed, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. Scene: a 1920s scholar's wooden desk with a fountain pen, an inkwell, a closed leather notebook and a pipe, completely blank cream paper with no writing at all, warm lamp light",
+   "seed": 61022
+  },
+  {
+   "out": "img/back-normal.jpg",
+   "prompt": "Cinematic macro photography, photorealistic, shallow depth of field, warm natural light, rich saturated colours, ultra detailed, horizontal 16:9. No text, letters, numbers, logos or watermarks anywhere. Scene: a full-size man in a red hoodie with the hood up, seen strictly from behind, standing in wet grass at sunrise looking down at the ground, his head and face completely hidden from view, back of the hood only",
+   "seed": 61033
+  }
+ ]
+}

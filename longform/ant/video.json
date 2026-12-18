@@ -1,0 +1,6056 @@
+{
+ "out": "../output/ant-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav",
+  "chapters/take9.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "start": 117.26,
+   "volume": 1.0
+  },
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/trapanomics.mp3",
+   "volume": 0.56,
+   "start": 0.0
+  },
+  {
+   "shot": 21,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 31,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 73,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 112,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 148,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 183,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62,
+   "start": 0.0
+  },
+  {
+   "shot": 215,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 229,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 245,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62
+  },
+  {
+   "shot": 269,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  }
+ ],
+ "music_volume": 0.36,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "tape",
+  "accent": [
+   150,
+   220,
+   60
+  ],
+  "grade": "macro"
+ },
+ "shots": [
+  {
+   "text": "It's eight in the morning.",
+   "v": {
+    "video": "stock/lawn-morning.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "punch": true,
+   "sfx": [
+    "hook"
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "You're standing in a back garden,",
+   "v": {
+    "img": "img/garden-wide.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "and something has gone very wrong.",
+   "v": {
+    "img": "img/garden-wide.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "A second ago you were",
+   "v": {
+    "img": "img/back-normal.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "one point eight metres tall.",
+   "v": {
+    "img": "img/back-normal.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.65
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Now you're three millimetres.",
+   "v": {
+    "img": "img/garden-giant.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@three"
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "The size of an ant.",
+   "v": {
+    "video": "stock/ants-macro.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "The grass around you is as",
+   "v": {
+    "video": "stock/grass-tall.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "tall as a twenty storey building.",
+   "v": {
+    "video": "stock/grass-tall.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "A grain of sand is a boulder.",
+   "v": {
+    "img": "img/sand-boulder.jpg",
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.55
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "And the weather app",
+   "v": {
+    "img": "img/phone-giant.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "on a phone you can",
+   "v": {
+    "img": "img/phone-giant.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "no longer lift says rain",
+   "v": {
+    "img": "img/phone-giant.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "at four o'clock this afternoon.",
+   "v": {
+    "img": "img/phone-giant.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "That matters, because at your new size,",
+   "v": {
+    "video": "stock/storm-clouds.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "a single big raindrop would hit you like",
+   "v": {
+    "img": "img/drop-car.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "a water balloon the size of a car.",
+   "v": {
+    "img": "img/drop-car.jpg",
+    "focus": [
+     0.38,
+     0.45
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.45
+    ],
+    "to_zoom": 1.8
+   },
+   "sfx": [
+    {
+     "name": "thunder-deep",
+     "at": "@car",
+     "gain": 0.6
+    }
+   ],
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "A CAR-SIZED",
+       [
+        150,
+        220,
+        60
+       ]
+      ],
+      [
+       "WATER BALLOON",
+       "white"
+      ]
+     ],
+     "times": [
+      "@water",
+      "@balloon"
+     ],
+     "size": 100,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Your challenge is simple.",
+   "v": {
+    "video": "stock/dew-blade.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Survive twenty four hours.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SURVIVE",
+      "white"
+     ],
+     [
+      "24 HOURS",
+      [
+       150,
+       220,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@twenty"
+    ],
+    "size": 190
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@twenty"
+    }
+   ],
+   "in": "ripple",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "Make it to eight o'clock tomorrow",
+   "v": {
+    "video": "stock/root-sunrise.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "morning and the shrinking wears off.",
+   "v": {
+    "video": "stock/root-sunrise.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "But almost everything in this",
+   "v": {
+    "video": "stock/grass-field.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "garden can kill you now.",
+   "v": {
+    "video": "stock/grass-field.mp4",
+    "start": 6.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Some of it is obvious, like the spiders,",
+   "v": {
+    "video": "stock/spider-gold.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and the ants that can smell you coming.",
+   "v": {
+    "video": "stock/ants-soil.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Some of it is invisible,",
+   "v": {
+    "img": "img/breeze-dust.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "amb": {
+    "name": "breeze",
+    "gain": 0.16
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "like the air itself.",
+   "v": {
+    "img": "img/breeze-dust.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "And the thing most likely to",
+   "v": {
+    "img": "img/spider-loom.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "kill you isn't a predator at all.",
+   "v": {
+    "img": "img/spider-loom.jpg",
+    "focus": [
+     0.38,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "It's something your own body",
+   "v": {
+    "img": "img/cold-hug.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "is already doing, right now.",
+   "v": {
+    "img": "img/cold-hug.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "voice_fx": {
+    "at": "@now",
+    "fx": "echo"
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "I'll be your guide for",
+   "v": {
+    "video": "stock/grass-glow.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.1
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "the next twenty four hours.",
+   "v": {
+    "video": "stock/grass-glow.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "I'll tell you exactly",
+   "v": {
+    "img": "img/ant-beside.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "what's trying to kill you,",
+   "v": {
+    "img": "img/ant-beside.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and the one simple rule",
+   "v": {
+    "img": "img/ant-beside.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "that keeps you alive each time.",
+   "v": {
+    "img": "img/ant-beside.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Let's start the clock.",
+   "v": {
+    "video": "motion/h0.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "ripple",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.47,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.59,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.71,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.83,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.95,
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Hour one. Your new body.",
+   "v": {
+    "video": "motion/h1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "ripple",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.47,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.59,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.71,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.83,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.95,
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "First, the good news.",
+   "v": {
+    "img": "img/ant-beside.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "You're about six hundred times shorter than before, but your weight didn't shrink by six hundred.",
+   "v": {
+    "video": "motion/size.mp4",
+    "start": 0.3,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "ripple",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "It shrank by six hundred, times six hundred, times six hundred.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "600",
+      "white"
+     ],
+     [
+      "× 600",
+      [
+       150,
+       220,
+       60
+      ]
+     ],
+     [
+      "× 600",
+      [
+       150,
+       220,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@times",
+     "@times+0.9"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@times"
+    },
+    {
+     "name": "pop",
+     "at": "@times+0.9"
+    }
+   ],
+   "in": "cut",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "You now weigh about a third of a milligram.",
+   "v": {
+    "video": "motion/weight.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "That's a few times lighter",
+   "v": {
+    "video": "stock/ant-flower.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "than the ant walking past you.",
+   "v": {
+    "video": "stock/ant-flower.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "And here's the strange part.",
+   "v": {
+    "video": "stock/ants-stem.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Your muscles shrank too,",
+   "v": {
+    "img": "img/lift-crumb.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "but their strength depends on how thick they are,",
+   "v": {
+    "img": "img/lift-crumb.jpg",
+    "focus": [
+     0.62,
+     0.4
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.4
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "not how heavy you are.",
+   "v": {
+    "img": "img/lift-crumb.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "So for your size,",
+   "v": {
+    "img": "img/strong-ant.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "you're suddenly hundreds of times stronger.",
+   "v": {
+    "img": "img/strong-ant.jpg",
+    "focus": [
+     0.38,
+     0.55
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.55
+    ],
+    "to_zoom": 1.8
+   },
+   "punch": {
+    "at": "@stronger"
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "In theory, you could lift a",
+   "v": {
+    "video": "stock/ants-trail.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "crumb many times your own weight,",
+   "v": {
+    "video": "stock/ants-trail.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "just like that ant.",
+   "v": {
+    "video": "stock/ants-trail.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Now the bad news.",
+   "v": {
+    "img": "img/giant-shoe.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Try shouting for help.",
+   "v": {
+    "img": "img/shout-up.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Your vocal cords are now tiny,",
+   "v": {
+    "video": "stock/bee-daisy.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and tiny strings vibrate fast.",
+   "v": {
+    "video": "stock/bee-daisy.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Physicist James Kakalios worked out that Ant-Man's voice would jump from around two hundred hertz to thousands of hertz.",
+   "v": {
+    "video": "motion/voice.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "You're even smaller than that.",
+   "v": {
+    "img": "img/sand-boulder.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Your scream would be a",
+   "v": {
+    "img": "img/giant-shoe.jpg",
+    "focus": [
+     0.4,
+     0.4
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.4
+    ],
+    "to_zoom": 1.55
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "squeak so high and so quiet,",
+   "v": {
+    "img": "img/giant-shoe.jpg",
+    "focus": [
+     0.28,
+     0.4
+    ],
+    "zoom": 1.75,
+    "drift": 0,
+    "to": [
+     0.28,
+     0.4
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "the giants above you probably",
+   "v": {
+    "img": "img/giant-shoe.jpg",
+    "focus": [
+     0.52,
+     0.4
+    ],
+    "zoom": 1.75,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.4
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "couldn't hear it at all.",
+   "v": {
+    "img": "img/giant-shoe.jpg",
+    "focus": [
+     0.64,
+     0.4
+    ],
+    "zoom": 2.2,
+    "drift": 0,
+    "to": [
+     0.64,
+     0.4
+    ],
+    "to_zoom": 2.45
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "And you can barely see them anyway.",
+   "v": {
+    "img": "img/blur-view.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.15
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Your pupils are now six hundred times narrower,",
+   "v": {
+    "img": "img/eye-tiny.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "so they let in about three hundred and sixty thousand times less light.",
+   "v": {
+    "video": "motion/light.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Worse, light bends around an opening that small.",
+   "v": {
+    "img": "img/eye-tiny.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Physicists call it diffraction,",
+   "v": {
+    "video": "stock/rain-bokeh.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and it means everything you look",
+   "v": {
+    "video": "stock/rain-bokeh.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "at is a soft, dim blur.",
+   "v": {
+    "video": "stock/rain-bokeh.mp4",
+    "start": 7.0,
+    "zoom": 1.4,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "So, you're strong, you're silent, and you're nearly blind.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "STRONG.",
+      "white"
+     ],
+     [
+      "SILENT.",
+      "white"
+     ],
+     [
+      "BLIND.",
+      [
+       150,
+       220,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     "@strong",
+     "@silent",
+     "@blind"
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "pop",
+     "at": "@strong"
+    },
+    {
+     "name": "pop",
+     "at": "@silent"
+    },
+    {
+     "name": "bass",
+     "at": "@blind"
+    }
+   ],
+   "in": "ripple",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "Time to move.",
+   "v": {
+    "video": "stock/ant-moss.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Hour three. The fall.",
+   "v": {
+    "video": "motion/h3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "ripple",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.47,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.59,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.71,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.83,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.95,
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "You've climbed onto a garden table,",
+   "v": {
+    "img": "img/table-edge.jpg",
+    "focus": [
+     0.7,
+     0.4
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.7,
+     0.4
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "hoping to spot a way out.",
+   "v": {
+    "img": "img/table-edge.jpg",
+    "focus": [
+     0.8,
+     0.4
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.8,
+     0.4
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Then a gust of wind catches you,",
+   "v": {
+    "video": "stock/grass-wind.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "breeze",
+    "gain": 0.16
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and you go over the edge.",
+   "v": {
+    "video": "stock/grass-wind.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "@edge"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "A full metre drop.",
+   "v": {
+    "img": "img/falling-air.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "For your normal body, that's like falling off a six hundred metre tower.",
+   "v": {
+    "video": "motion/drop1m.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "You should be dead. But you're not.",
+   "v": {
+    "img": "img/soft-landing.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "drop",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@dead"
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Here's why.",
+   "v": {
+    "video": "stock/dandelion.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "When something falls,",
+   "v": {
+    "video": "stock/dandelion2.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "air pushes back on its surface,",
+   "v": {
+    "video": "stock/dandelion2.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "while gravity pulls on its weight.",
+   "v": {
+    "video": "stock/dandelion2.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "For a big human, weight wins easily, and you'd hit terminal velocity at around two hundred kilometres an hour.",
+   "v": {
+    "video": "motion/fall.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "But you just lost almost all your weight, and kept a lot of surface.",
+   "v": {
+    "video": "motion/fall.mp4",
+    "start": 5.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "So the air wins.",
+   "v": {
+    "img": "img/falling-air.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Physicists at the University",
+   "v": {
+    "video": "stock/ants-macro.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "tag",
+     "text": "UNIVERSITY OF ILLINOIS · PHYSICS Q&A",
+     "at": 0.0,
+     "pos": [
+      0.04,
+      0.13
+     ]
+    }
+   ],
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "click",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "of Illinois estimate a falling",
+   "v": {
+    "video": "stock/ants-macro.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "ant tops out at",
+   "v": {
+    "video": "stock/ants-macro.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "about six kilometres an hour.",
+   "v": {
+    "video": "stock/ants-macro.mp4",
+    "start": 10.0,
+    "zoom": 1.45,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "That's walking pace.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "~6 KM/H",
+      "white"
+     ],
+     [
+      "= WALKING PACE",
+      [
+       150,
+       220,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@walking"
+    ],
+    "size": 150
+   },
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "And you'd reach that speed",
+   "v": {
+    "video": "stock/dandelion.mp4",
+    "start": 4.43,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "within a fraction of a second,",
+   "v": {
+    "video": "stock/dandelion.mp4",
+    "start": 3.97,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "then just drift down",
+   "v": {
+    "video": "stock/dandelion.mp4",
+    "start": 4.31,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "the rest of the way.",
+   "v": {
+    "video": "stock/dandelion.mp4",
+    "start": 4.25,
+    "zoom": 1.42,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "In nineteen twenty six,",
+   "v": {
+    "img": "img/haldane-desk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "the biologist J B",
+   "v": {
+    "img": "img/haldane-desk.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/haldane",
+     "at": "@biologist"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "S Haldane put it perfectly.",
+   "v": {
+    "img": "img/haldane-desk.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "You can drop a mouse",
+   "v": {
+    "img": "img/mine-shaft.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "down a thousand yard mine shaft,",
+   "v": {
+    "img": "img/mine-shaft.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and on arriving at the bottom,",
+   "v": {
+    "img": "img/mine-shaft.jpg",
+    "focus": [
+     0.5,
+     0.65
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.65
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "it gets a slight shock and walks away.",
+   "v": {
+    "img": "img/mine-shaft.jpg",
+    "focus": [
+     0.38,
+     0.65
+    ],
+    "zoom": 2.2,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.65
+    ],
+    "to_zoom": 2.45
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "A rat is killed. A man is broken. A horse splashes.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A RAT IS KILLED.",
+      "white"
+     ],
+     [
+      "A MAN IS BROKEN.",
+      "white"
+     ],
+     [
+      "A HORSE SPLASHES.",
+      [
+       235,
+       70,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     "@rat",
+     "@man",
+     "@horse"
+    ],
+    "size": 110
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": "@killed"
+    },
+    {
+     "name": "impact",
+     "at": "@broken"
+    },
+    {
+     "name": "bass",
+     "at": "@splashes"
+    }
+   ],
+   "in": "ripple",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "At three millimetres, you're the mouse.",
+   "v": {
+    "img": "img/soft-landing.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.55
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Gravity has basically stopped being your problem.",
+   "v": {
+    "video": "stock/leaf-drip.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "But that means the forces",
+   "v": {
+    "video": "stock/drops-surface.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "that used to be tiny,",
+   "v": {
+    "video": "stock/drops-surface.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "are now the ones in charge.",
+   "v": {
+    "video": "stock/drops-surface.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "And the next one is",
+   "v": {
+    "img": "img/drop-stuck.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "going to try to drown you.",
+   "v": {
+    "img": "img/drop-stuck.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@drown"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Hour four. The ants.",
+   "v": {
+    "video": "motion/h4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "ripple",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.47,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.59,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.71,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.83,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.95,
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "You've landed in the soil",
+   "v": {
+    "video": "stock/ant-grass.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "at the bottom of the table,",
+   "v": {
+    "video": "stock/ant-grass.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and you're not alone.",
+   "v": {
+    "video": "stock/ant-grass.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "A line of ants is marching past,",
+   "v": {
+    "img": "img/ant-line.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and one of them stops.",
+   "v": {
+    "img": "img/ant-line.jpg",
+    "focus": [
+     0.33,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.33,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Its antennae swing toward you.",
+   "v": {
+    "img": "img/ant-antennae.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "glitch",
+     "at": "@antennae",
+     "gain": 0.4
+    }
+   ],
+   "in": "blur",
+   "grade": "macro"
+  },
+  {
+   "text": "Here's what's happening.",
+   "v": {
+    "video": "stock/ants-nest.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Ants live in a world of smell.",
+   "v": {
+    "img": "img/ant-head.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Every ant in a colony is coated",
+   "v": {
+    "video": "stock/ants-soil.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "in a thin layer of waxy chemicals,",
+   "v": {
+    "video": "stock/ants-soil.mp4",
+    "start": 7.0,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and those chemicals add",
+   "v": {
+    "video": "stock/wood-ants.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "up to a colony scent,",
+   "v": {
+    "video": "stock/wood-ants.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "like a family passport.",
+   "v": {
+    "video": "stock/wood-ants.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "An ant touches another ant with its antennae,",
+   "v": {
+    "video": "stock/ants-nest.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and instantly knows, friend, or stranger.",
+   "v": {
+    "video": "stock/ants-nest.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "FRIEND?",
+       "white"
+      ],
+      [
+       "STRANGER?",
+       [
+        235,
+        70,
+        60
+       ]
+      ]
+     ],
+     "times": [
+      "@friend",
+      "@stranger"
+     ],
+     "size": 110,
+     "dy": -320,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "You don't smell like a friend.",
+   "v": {
+    "img": "img/ant-antennae.jpg",
+    "focus": [
+     0.7,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.7,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "You don't smell like an ant at all.",
+   "v": {
+    "video": "stock/ants-soil.mp4",
+    "start": 7.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "You smell like something new,",
+   "v": {
+    "img": "img/ant-head.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "soft, and possibly edible.",
+   "v": {
+    "img": "img/ant-head.jpg",
+    "focus": [
+     0.62,
+     0.6
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.6
+    ],
+    "to_zoom": 2.25
+   },
+   "voice_fx": {
+    "at": "@edible",
+    "fx": "echo"
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "And some ants carry a chemical weapon.",
+   "v": {
+    "video": "stock/wood-ants.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Wood ants can spray formic acid,",
+   "v": {
+    "img": "img/wood-ant-spray.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "@spray"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "an acid strong enough to sting human skin.",
+   "v": {
+    "img": "img/wood-ant-spray.jpg",
+    "focus": [
+     0.33,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.33,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "On your new body, that's not a sting.",
+   "v": {
+    "img": "img/wood-ant-spray.jpg",
+    "focus": [
+     0.7,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.7,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "That's a burn over your entire face.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOT A STING.",
+      "white"
+     ],
+     [
+      "A BURN.",
+      [
+       235,
+       70,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@burn"
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@burn"
+    }
+   ],
+   "in": "ripple",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "So do not run.",
+   "v": {
+    "video": "stock/ants-stem.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Running looks like prey.",
+   "v": {
+    "video": "stock/spider-black.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Stand completely still,",
+   "v": {
+    "img": "img/ant-antennae.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.15
+   },
+   "music_fx": "muffle",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "and let the ant lose interest.",
+   "v": {
+    "img": "img/ant-antennae.jpg",
+    "focus": [
+     0.43000000000000005,
+     0.5
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.43000000000000005,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Then, very slowly, back away from the trail.",
+   "v": {
+    "video": "stock/ants-trail.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "It works. The ant turns,",
+   "v": {
+    "video": "stock/ant-moss.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "reveal",
+     "at": "@works"
+    }
+   ],
+   "in": "blur",
+   "grade": "macro"
+  },
+  {
+   "text": "and rejoins the line.",
+   "v": {
+    "video": "stock/ant-moss.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Remember that smell trick, by the way.",
+   "v": {
+    "video": "stock/ants-grass2.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Ants are going to",
+   "v": {
+    "img": "img/ants-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "night",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "come back into this story,",
+   "v": {
+    "img": "img/ants-night.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "and next time, it's going to be dark.",
+   "v": {
+    "img": "img/ants-night.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "Hour six. Thirst.",
+   "v": {
+    "video": "motion/h6.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "grade": "macro",
+   "in": "ripple",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.47,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.59,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.71,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.83,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.95,
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "text": "It's late morning,",
+   "v": {
+    "img": "img/garden-wide.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "it's getting warm, and you're thirsty.",
+   "v": {
+    "img": "img/garden-wide.jpg",
+    "focus": [
+     0.72,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.72,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Luckily, there's still a drop",
+   "v": {
+    "video": "stock/dew-blade.mp4",
+    "start": 3.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "of dew sitting on a leaf.",
+   "v": {
+    "video": "stock/dew-blade.mp4",
+    "start": 6.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "To you, it's a wobbling",
+   "v": {
+    "img": "img/dew-giant.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "glass ball bigger than a car.",
+   "v": {
+    "img": "img/dew-giant.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "You lean in to drink.",
+   "v": {
+    "img": "img/drop-stuck.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "And that's a mistake.",
+   "v": {
+    "img": "img/drop-stuck.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@mistake"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Water molecules pull on each other,",
+   "v": {
+    "video": "stock/leaf-drops.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and at the surface,",
+   "v": {
+    "video": "stock/leaf-drops.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "that pull acts like a thin, stretchy skin.",
+   "v": {
+    "video": "stock/leaf-drops.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Scientists call it surface tension.",
+   "v": {
+    "img": "img/water-strider.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "SURFACE TENSION",
+       [
+        150,
+        220,
+        60
+       ]
+      ]
+     ],
+     "times": [
+      "@surface"
+     ],
+     "size": 110,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "For you at normal size, it's nothing.",
+   "v": {
+    "video": "stock/dew-lawn.mp4",
+    "start": 3.17,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "You get out of the shower and carry a thin film of water that weighs maybe half a kilo. You don't even notice.",
+   "v": {
+    "video": "motion/film.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "But at three millimetres, the same kind of film could weigh as much as you do.",
+   "v": {
+    "video": "motion/film.mp4",
+    "start": 4.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "The moment your face touches that drop,",
+   "v": {
+    "img": "img/drop-stuck.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "the water grabs you and doesn't let go.",
+   "v": {
+    "img": "img/drop-stuck.jpg",
+    "focus": [
+     0.38,
+     0.45
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.45
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "It's like being glued into",
+   "v": {
+    "video": "stock/drops-surface.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "a giant bubble of jelly.",
+   "v": {
+    "video": "stock/drops-surface.mp4",
+    "start": 7.0,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Haldane saw this too.",
+   "v": {
+    "img": "img/haldane-desk.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "He wrote that an insect",
+   "v": {
+    "video": "stock/leaf-drops.mp4",
+    "start": 5.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "going for a drink is in",
+   "v": {
+    "video": "stock/leaf-drops.mp4",
+    "start": 8.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "as great danger as a",
+   "v": {
+    "video": "stock/leaf-drops.mp4",
+    "start": 8.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "man leaning out over a precipice.",
+   "v": {
+    "video": "stock/leaf-drops.mp4",
+    "start": 11.0,
+    "zoom": 1.45,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "That's why many insects drink through long mouthparts,",
+   "v": {
+    "video": "stock/mosquito.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and why some are covered",
+   "v": {
+    "video": "stock/mosquito.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "in waxy, water proof hairs.",
+   "v": {
+    "video": "stock/mosquito.mp4",
+    "start": 7.0,
+    "zoom": 1.45,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "So here's your survival rule.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SURVIVAL RULE",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.1
+    }
+   ],
+   "in": "ripple",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "Never put your head into water.",
+   "v": {
+    "video": "stock/dew-lawn.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Find a tiny droplet, smaller than your fist,",
+   "v": {
+    "img": "img/sip-edge.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "and sip from the edge.",
+   "v": {
+    "img": "img/sip-edge.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "You're not thirsty any more.",
+   "v": {
+    "video": "stock/leaf-drip.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "But your body is about",
+   "v": {
+    "img": "img/cold-hug.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "muffle",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "to make a much bigger demand.",
+   "v": {
+    "img": "img/cold-hug.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Hour seven. Hunger, and cold.",
+   "v": {
+    "video": "motion/h7.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "ripple",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.47,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.59,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.71,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.83,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.95,
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Remember the threat I said your",
+   "v": {
+    "img": "img/cold-hug.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "amb": {
+    "name": "breeze",
+    "gain": 0.16
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "body was already causing? This is it.",
+   "v": {
+    "img": "img/cold-hug.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Your body makes heat inside its volume,",
+   "v": {
+    "video": "stock/grass-wind.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "breeze",
+    "gain": 0.16
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "but it loses heat through its skin.",
+   "v": {
+    "video": "stock/grass-wind.mp4",
+    "start": 8.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "When you shrank by six hundred times, your volume collapsed far faster than your skin did.",
+   "v": {
+    "video": "motion/size.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "For every gram of you, there's now about six hundred times more surface, leaking heat into the air.",
+   "v": {
+    "video": "motion/skin.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "So even on a warm afternoon,",
+   "v": {
+    "video": "stock/grass-field.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "breeze",
+    "gain": 0.16
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "a gentle breeze is pulling warmth",
+   "v": {
+    "video": "stock/grass-field.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "out of you like a winter storm.",
+   "v": {
+    "video": "stock/grass-field.mp4",
+    "start": 7.0,
+    "zoom": 1.42,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Nature has a version of this problem.",
+   "v": {
+    "video": "stock/beetle-sand.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "The smallest mammals, like shrews,",
+   "v": {
+    "img": "img/shrew-eat.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "burn energy so fast that some species eat close",
+   "v": {
+    "img": "img/shrew-eat.jpg",
+    "focus": [
+     0.33,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.33,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "to their own body weight in food every single day.",
+   "v": {
+    "img": "img/shrew-eat.jpg",
+    "focus": [
+     0.21000000000000002,
+     0.5
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.21000000000000002,
+     0.5
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Their hearts can beat more than a thousand times a minute.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "1,000+",
+      "white"
+     ],
+     [
+      "BEATS A MINUTE",
+      [
+       150,
+       220,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@times"
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.1
+    }
+   ],
+   "in": "ripple",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "And if they go without food for",
+   "v": {
+    "img": "img/shrew-eat.jpg",
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.45
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "just a few hours, they can die.",
+   "v": {
+    "img": "img/shrew-eat.jpg",
+    "focus": [
+     0.72,
+     0.45
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.72,
+     0.45
+    ],
+    "to_zoom": 2.15
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Now here's the scary part.",
+   "v": {
+    "video": "stock/fly-sand.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "You are thousands of times smaller than the smallest shrew.",
+   "v": {
+    "video": "motion/shrew.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "So food is no longer a meal.",
+   "v": {
+    "img": "img/crumb-mountain.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "It's a constant job.",
+   "v": {
+    "img": "img/crumb-mountain.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Luckily, at your size,",
+   "v": {
+    "img": "img/crumb-mountain.jpg",
+    "focus": [
+     0.35,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.35,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "one crumb of bread",
+   "v": {
+    "img": "img/crumb-mountain.jpg",
+    "focus": [
+     0.47,
+     0.45
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.47,
+     0.45
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "is a mountain of food,",
+   "v": {
+    "img": "img/crumb-mountain.jpg",
+    "focus": [
+     0.59,
+     0.45
+    ],
+    "zoom": 2.25,
+    "drift": 0,
+    "to": [
+     0.59,
+     0.45
+    ],
+    "to_zoom": 2.5
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and one drop of sugary juice",
+   "v": {
+    "img": "img/juice-drop.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "could keep you going for hours.",
+   "v": {
+    "img": "img/juice-drop.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Your strategy is simple.",
+   "v": {
+    "video": "stock/honey-drip.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Find something sweet,",
+   "v": {
+    "img": "img/pebble-shelter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "SWEET.",
+       "white"
+      ]
+     ],
+     "times": [
+      "@sweet"
+     ],
+     "size": 100,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "stay out of the wind, and keep eating.",
+   "v": {
+    "img": "img/pebble-shelter.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "SHELTER.",
+       "white"
+      ],
+      [
+       "EAT.",
+       [
+        150,
+        220,
+        60
+       ]
+      ]
+     ],
+     "times": [
+      "@wind",
+      "@eating"
+     ],
+     "size": 100,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Then you hear it.",
+   "v": {
+    "img": "img/dark-sky.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.25
+   },
+   "music_fx": "muffle",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "A low rumble across the sky.",
+   "v": {
+    "img": "img/dark-sky.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 1.7
+   },
+   "sfx": [
+    {
+     "name": "thunder",
+     "at": "@rumble"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "It's four o'clock. And the rain is here.",
+   "v": {
+    "video": "stock/lightning.mp4",
+    "start": 1.0,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "thunder-deep",
+     "at": "@rain"
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Hour eight. The rain.",
+   "v": {
+    "video": "motion/h8.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "ripple",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.47,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.59,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.71,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.83,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.95,
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "The first drop lands a few centimetres away,",
+   "v": {
+    "img": "img/drop-splash.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "and the ground jumps.",
+   "v": {
+    "img": "img/drop-splash.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@jumps"
+    }
+   ],
+   "shake": [
+    "@jumps"
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "To you, it's an explosion.",
+   "v": {
+    "video": "stock/puddle-rings.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Let's do the maths.",
+   "v": {
+    "video": "motion/dropsize.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "A big raindrop is about four millimetres across, so it's wider than you are tall.",
+   "v": {
+    "video": "motion/dropsize.mp4",
+    "start": 2.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "It weighs around thirty milligrams, about a hundred times more than you. And it's falling at roughly nine metres per second.",
+   "v": {
+    "video": "motion/dropmass.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Scale that up to your normal size, and you get a ball of water more than two metres wide, as heavy as an elephant, falling at thirty kilometres an hour.",
+   "v": {
+    "video": "motion/balloon.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "A water balloon the size of a car.",
+   "v": {
+    "img": "img/water-ball-street.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@car"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "So is this the end? Here's the twist.",
+   "v": {
+    "img": "img/drop-above.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.4
+   },
+   "music_fx": "drop",
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "glitch",
+   "sfx": [
+    {
+     "name": "glitch",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "In twenty twelve,",
+   "v": {
+    "img": "img/mosquito-rain.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "engineers at Georgia Tech",
+   "v": {
+    "img": "img/mosquito-rain.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/gatech",
+     "at": "@engineers"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "filmed mosquitoes flying through rain.",
+   "v": {
+    "img": "img/mosquito-rain.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "A raindrop can be fifty times heavier than a mosquito.",
+   "v": {
+    "video": "motion/mosq.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "And yet, the mosquitoes survived.",
+   "v": {
+    "video": "stock/mosquito.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Because they're so light,",
+   "v": {
+    "video": "stock/pond-rain.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "they barely slow the drop down.",
+   "v": {
+    "video": "stock/pond-rain.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "They don't stop it.",
+   "v": {
+    "video": "stock/pond-rain.mp4",
+    "start": 7.0,
+    "zoom": 1.42,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "They just get carried along with it, riding the drop for up to twenty body lengths, before slipping off.",
+   "v": {
+    "video": "motion/mosq.mp4",
+    "start": 3.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "You're even lighter than a mosquito.",
+   "v": {
+    "img": "img/ride-drop.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "So the hit itself probably won't crush you.",
+   "v": {
+    "video": "stock/rain-grass.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "You'll just be swept away.",
+   "v": {
+    "video": "stock/rain-grass.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "The real danger is where",
+   "v": {
+    "img": "img/puddle-ocean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "that water ends up. A puddle.",
+   "v": {
+    "img": "img/puddle-ocean.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "And you already know what",
+   "v": {
+    "video": "stock/puddle-grass.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "water does to someone your size.",
+   "v": {
+    "video": "stock/puddle-grass.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Your survival rule for the rain is simple.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SURVIVAL RULE",
+      "white"
+     ],
+     [
+      "GET UNDER SOMETHING",
+      [
+       150,
+       220,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@simple"
+    ],
+    "size": 130
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.1
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "ripple",
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "Get under something, a leaf, a stone,",
+   "v": {
+    "img": "img/leaf-umbrella.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "the underside of that garden table,",
+   "v": {
+    "img": "img/leaf-umbrella.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "and stay off the ground until it stops.",
+   "v": {
+    "img": "img/under-table.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": 0.12
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Hour twelve. Night falls.",
+   "v": {
+    "video": "motion/h12.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "ripple",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.47,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.59,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.71,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.83,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.95,
+     "gain": 0.55
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "text": "The rain has stopped.",
+   "v": {
+    "video": "stock/web-night.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The garden is dark, wet and cold,",
+   "v": {
+    "img": "img/night-garden.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "and you're finally not the only one awake.",
+   "v": {
+    "img": "img/night-garden.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "Remember the ants? Some species hunt at night,",
+   "v": {
+    "img": "img/ants-night.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "and to them, you're a soft,",
+   "v": {
+    "img": "img/ant-head.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "easy meal that smells like a stranger.",
+   "v": {
+    "img": "img/ant-head.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "Spiders build webs made of silk that,",
+   "v": {
+    "img": "img/web-night.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "weight for weight, is tougher than steel.",
+   "v": {
+    "img": "img/web-night.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "Walk into one strand,",
+   "v": {
+    "video": "stock/spider-gold2.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "and you're not walking out.",
+   "v": {
+    "video": "stock/spider-gold2.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "grade": "night",
+   "voice_fx": {
+    "at": "@out",
+    "fx": "echo"
+   },
+   "in": "cut"
+  },
+  {
+   "text": "Your best defence is the thing",
+   "v": {
+    "img": "img/night-cold.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "that's tried to kill you all day.",
+   "v": {
+    "img": "img/night-cold.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "The cold slows insects down too.",
+   "v": {
+    "img": "img/night-cold.jpg",
+    "focus": [
+     0.4,
+     0.6
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.6
+    ],
+    "to_zoom": 1.5
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "So you find a",
+   "v": {
+    "img": "img/stone-crack.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "dry crack under a stone,",
+   "v": {
+    "img": "img/stone-crack.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "eat the last of",
+   "v": {
+    "img": "img/stone-crack.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "your crumb, and you wait.",
+   "v": {
+    "img": "img/stone-crack.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "Midnight. Two in the morning.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "00:00",
+      "white"
+     ],
+     [
+      "02:00",
+      [
+       150,
+       220,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@two"
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.1
+    },
+    {
+     "name": "tick",
+     "at": "@two"
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "ripple",
+   "captions": false
+  },
+  {
+   "text": "Your body is burning",
+   "v": {
+    "video": "stock/web-meadow.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "fuel just to stay warm,",
+   "v": {
+    "video": "stock/web-meadow.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "and every hour feels like a whole day.",
+   "v": {
+    "video": "stock/web-meadow.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "Four in the morning, the coldest hour,",
+   "v": {
+    "img": "img/night-garden.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": 0.09
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "and the garden is completely silent.",
+   "v": {
+    "img": "img/night-garden.jpg",
+    "focus": [
+     0.72,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.72,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "grade": "night",
+   "in": "cut"
+  },
+  {
+   "text": "Six in the morning. The sky turns grey.",
+   "v": {
+    "img": "img/dawn-grass.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "grade": "macro",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Eight o'clock. And just like that, you're back.",
+   "v": {
+    "video": "stock/root-sunrise.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/survived",
+     "at": "@eight"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "reveal",
+     "at": "@eight"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "One point eight metres tall,",
+   "v": {
+    "img": "img/back-normal.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "standing in the wet grass,",
+   "v": {
+    "img": "img/back-normal.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "looking down at the tiny world that almost killed you six different ways.",
+   "v": {
+    "video": "motion/survlog.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "So, would I take the shrink ray?",
+   "v": {
+    "video": "stock/dandelion2.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Honestly, no.",
+   "v": {
+    "img": "img/garden-wide.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Because here's the part the movies skip.",
+   "v": {
+    "video": "stock/bee-daisy.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "Your atoms can't shrink.",
+   "v": {
+    "img": "img/atoms-glow.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "drop",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@shrink"
+    }
+   ],
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "To be three millimetres tall,",
+   "v": {
+    "img": "img/atoms-glow.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "you'd have to lose almost all of them,",
+   "v": {
+    "img": "img/atoms-glow.jpg",
+    "focus": [
+     0.28,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.28,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "including most of the cells in your brain.",
+   "v": {
+    "img": "img/atoms-glow.jpg",
+    "focus": [
+     0.28,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.28,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "So in real life, you wouldn't survive the first second.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "YOU WOULDN'T SURVIVE",
+      "white"
+     ],
+     [
+      "THE FIRST SECOND",
+      [
+       235,
+       70,
+       60
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@first"
+    ],
+    "size": 130
+   },
+   "in": "ripple",
+   "sfx": [
+    {
+     "name": "pop",
+     "gain": 0.55
+    }
+   ],
+   "captions": false,
+   "grade": "macro"
+  },
+  {
+   "text": "But making this video changed how I",
+   "v": {
+    "img": "img/ant-pavement.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "look at an ant on the pavement.",
+   "v": {
+    "img": "img/ant-pavement.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Everything that would kill me in that garden,",
+   "v": {
+    "video": "stock/ladybug-grass.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "the water, the cold, the rain,",
+   "v": {
+    "video": "stock/ladybug-grass.mp4",
+    "start": 4.0,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "an ant handles every single day,",
+   "v": {
+    "video": "stock/ants-trail.mp4",
+    "start": 5.37,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "macro"
+  },
+  {
+   "text": "without even thinking about it.",
+   "v": {
+    "video": "stock/ants-trail.mp4",
+    "start": 5.35,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "So now I want to know.",
+   "v": {
+    "video": "stock/grass-glow.mp4",
+    "start": 4.55,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "What would kill you first in that garden?",
+   "v": {
+    "video": "stock/grass-glow.mp4",
+    "start": 4.47,
+    "zoom": 1.27,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "macro"
+  },
+  {
+   "text": "Tell me in the comments.",
+   "v": {
+    "img": "img/crumb-feast.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "sparkle",
+     "at": 0.2
+    }
+   ],
+   "in": "blur",
+   "grade": "macro"
+  }
+ ]
+}
