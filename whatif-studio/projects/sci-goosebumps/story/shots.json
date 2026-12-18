@@ -1,0 +1,1092 @@
+{
+ "title": "Why Do We Get Goosebumps",
+ "duration": 33.035,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.704,
+   "line": "Why do we get goosebumps?",
+   "scene": "A person shivers in the snow",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "palette": "snow",
+     "hills": 14,
+     "snow": true,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         44,
+         14
+        ]
+       },
+       "at": [
+        0,
+        -26
+       ],
+       "seed": 3,
+       "s": 1.6,
+       "o": {
+        "color": "#dfe8f0"
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "shiver": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 6,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#3a9aff",
+      "at": 0.2,
+      "a": 0.14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 0.835,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s02",
+   "start": 1.704,
+   "end": 4.877,
+   "line": "Every hair on your body has a tiny muscle attached to it.",
+   "scene": "Extreme close-up on skin: hairs lie flat, each with a tiny muscle",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "terrain": false,
+     "ground": "#eab496",
+     "skyCols": [
+      "#f0c0a0",
+      "#e8b090",
+      "#e8b090"
+     ],
+     "fogColor": "#e8b090",
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.05,
+         1.3,
+         0.05
+        ],
+        "color": "#3a2418"
+       },
+       "rep": {
+        "n": 46,
+        "area": [
+         9,
+         9
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.12,
+       "rz": 1.35,
+       "seed": 8
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0.4,
+        0.15,
+        0.9
+       ],
+       "o": {
+        "color": "#ff3b3b",
+        "size": 0.6,
+        "opacity": 0.9
+       },
+       "twinkle": 3,
+       "show": "mus",
+       "name": "muscle"
+      }
+     ],
+     "focus": [
+      0,
+      0.3,
+      0
+     ],
+     "dist": 5.5,
+     "height": 5.5
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "mus",
+      "at": 1.521,
+      "dur": 0.3
+     }
+    ],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "muscle",
+      "text": "TINY MUSCLE",
+      "at": 1.75,
+      "dx": 140,
+      "dy": -260
+     },
+     {
+      "t": "kin",
+      "text": "EVERY HAIR",
+      "sync": true,
+      "hi": [
+       "HAIR"
+      ],
+      "y": 0.24,
+      "at": 0.15,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.15,
+       0.436
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.75,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.877,
+   "end": 7.819,
+   "line": "When you're cold or scared, your body releases adrenaline.",
+   "scene": "Adrenaline floods through the bloodstream",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood"
+    },
+    "cam": {
+     "type": "push",
+     "d": 8,
+     "from": 1.1,
+     "to": 0.85,
+     "shake": [
+      {
+       "at": 2.105,
+       "amp": 0.4,
+       "dur": 0.8
+      }
+     ]
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "COLD"
+       },
+       {
+        "label": "2",
+        "text": "SCARED"
+       }
+      ],
+      "at": 0.59,
+      "every": 0.5,
+      "y": 0.16
+     },
+     {
+      "t": "kin",
+      "text": "ADRENALINE",
+      "sync": true,
+      "hi": [
+       "ADRENALINE"
+      ],
+      "y": 0.32,
+      "at": 2.105,
+      "hiColor": "#ffd23f",
+      "wt": [
+       2.105
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.59,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 0.883,
+     "name": "dun_dun",
+     "gain": -8
+    },
+    {
+     "at": 2.105,
+     "name": "powerup",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s04",
+   "start": 7.819,
+   "end": 12.362,
+   "line": "Those muscles tighten, pulling each hair upright and raising little bumps.",
+   "scene": "Skin close-up: hairs snap upright and bumps rise",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "terrain": false,
+     "ground": "#eab496",
+     "skyCols": [
+      "#f0c0a0",
+      "#e8b090",
+      "#e8b090"
+     ],
+     "fogColor": "#e8b090",
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.05,
+         1.3,
+         0.05
+        ],
+        "color": "#3a2418"
+       },
+       "rep": {
+        "n": 46,
+        "area": [
+         9,
+         9
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.12,
+       "rz": 1.35,
+       "seed": 8,
+       "hide": "up"
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.05,
+         1.3,
+         0.05
+        ],
+        "color": "#3a2418"
+       },
+       "rep": {
+        "n": 46,
+        "area": [
+         9,
+         9
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.75,
+       "seed": 8,
+       "show": "up",
+       "pop": true
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.42,
+         0.22,
+         0.42
+        ],
+        "color": "#e0a080"
+       },
+       "rep": {
+        "n": 46,
+        "area": [
+         9,
+         9
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.05,
+       "seed": 8,
+       "show": "up",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      0.3,
+      0
+     ],
+     "dist": 5.5,
+     "height": 5.5
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 1.483,
+       "amp": 0.3,
+       "dur": 0.6
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "up",
+      "at": 1.483,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "HAIRS STAND UP",
+      "sync": true,
+      "hi": [
+       "UP"
+      ],
+      "y": 0.24,
+      "at": 1.483,
+      "hiColor": "#ffd23f",
+      "wt": [
+       2.149,
+       2.269,
+       2.391
+      ]
+     },
+     {
+      "t": "stamp",
+      "text": "GOOSEBUMPS!",
+      "at": 3.785,
+      "y": 0.3,
+      "size": 90,
+      "color": "#ff8a1a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.877,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 1.483,
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": 3.785,
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.362,
+   "end": 16.935,
+   "line": "For our hairy ancestors, it trapped a layer of warm air against the skin.",
+   "scene": "A hairy ancestor in the cold, wrapped in a glow of warm air",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "palette": "snow",
+     "hills": 14,
+     "snow": true,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         44,
+         14
+        ]
+       },
+       "at": [
+        0,
+        -26
+       ],
+       "seed": 3,
+       "s": 1.6,
+       "o": {
+        "color": "#dfe8f0"
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.3,
+       "o": {
+        "color": "#7a4a2a"
+       },
+       "seed": 7
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        1.2,
+        0
+       ],
+       "o": {
+        "color": "#ff8a3a",
+        "size": 3.2,
+        "opacity": 0.4
+       },
+       "show": "warm",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6.5,
+     "height": 0.8
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 6.5,
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "warm",
+      "at": 1.735,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "OUR HAIRY ANCESTORS",
+      "at": 0.53,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "kin",
+      "text": "TRAPPED WARM AIR",
+      "sync": true,
+      "hi": [
+       "WARM"
+      ],
+      "y": 0.26,
+      "at": 1.735,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       1.735,
+       2.749,
+       3.002
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.847,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.749,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s06",
+   "start": 16.935,
+   "end": 20.799,
+   "line": "And when scared, it made them look bigger, like a cat puffing up its fur.",
+   "scene": "A startled furry pet puffs up to look bigger",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "bear",
+       "at": [
+        0,
+        0.4
+       ],
+       "ry": 0.4,
+       "s": 0.32,
+       "o": {
+        "color": "#4a4a4a"
+       },
+       "grow": [
+        "puff",
+        1.6
+       ],
+       "name": "pet"
+      }
+     ],
+     "focus": [
+      0,
+      0.6,
+      0.4
+     ],
+     "dist": 4.2,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 2.659,
+       "amp": 0.3,
+       "dur": 0.5
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "puff",
+      "at": 1.718,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "LOOK BIGGER",
+      "sync": true,
+      "hi": [
+       "BIGGER"
+      ],
+      "y": 0.24,
+      "at": 1.718,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.509,
+       1.718
+      ]
+     },
+     {
+      "t": "stamp",
+      "text": "PUFF!",
+      "at": 2.659,
+      "y": 0.3,
+      "size": 100,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.516,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 1.718,
+     "name": "boing",
+     "gain": -8
+    },
+    {
+     "at": 2.659,
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s07",
+   "start": 20.799,
+   "end": 24.842,
+   "line": "Today we've lost most of that hair, so the reflex barely does anything.",
+   "scene": "A modern person shrugs in the cold, hairless skin barely helps",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "palette": "snow",
+     "hills": 14,
+     "snow": true,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         44,
+         14
+        ]
+       },
+       "at": [
+        0,
+        -26
+       ],
+       "seed": 3,
+       "s": 1.6,
+       "o": {
+        "color": "#dfe8f0"
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "shiver": 1
+       },
+       "seed": 3
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 6,
+     "height": 0.5
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "MOST HAIR: GONE",
+      "at": 0.674,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "kin",
+      "text": "BARELY DOES ANYTHING",
+      "sync": true,
+      "hi": [
+       "BARELY"
+      ],
+      "y": 0.26,
+      "at": 2.537,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.537,
+       2.886,
+       3.119
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.674,
+     "name": "sad_trombone",
+     "gain": -12
+    },
+    {
+     "at": 2.537,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s08",
+   "start": 24.842,
+   "end": 27.715,
+   "line": "But it still fires when you hear music that truly moves you.",
+   "scene": "In a dark room, music swirls around a listener",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "look": 0.25
+       },
+       "seed": 6
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 26,
+        "area": [
+         5,
+         3
+        ]
+       },
+       "at": [
+        0,
+        0.5
+       ],
+       "y": 1.0,
+       "o": {
+        "color": "#b07aff",
+        "size": 0.35,
+        "opacity": 0.9
+       },
+       "twinkle": 3,
+       "move": [
+        "notes",
+        [
+         0,
+         2.2,
+         0
+        ]
+       ],
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 5,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 5,
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "notes",
+      "at": 1.414,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "MUSIC THAT MOVES YOU",
+      "sync": true,
+      "hi": [
+       "MUSIC"
+      ],
+      "y": 0.24,
+      "at": 1.414,
+      "hiColor": "#b07aff",
+      "wt": [
+       1.414,
+       1.657,
+       2.095,
+       2.338
+      ]
+     },
+     {
+      "t": "chip",
+      "text": "CHILLS",
+      "at": 2.095,
+      "align": "center",
+      "y": 0.32,
+      "bg": "#7a4aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.414,
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": 2.095,
+     "name": "angelic",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 27.715,
+   "end": 33.035,
+   "line": "Scientists recently found those same muscles help your hair grow back too.",
+   "scene": "Skin close-up: new hairs grow taller",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "terrain": false,
+     "ground": "#eab496",
+     "skyCols": [
+      "#f0c0a0",
+      "#e8b090",
+      "#e8b090"
+     ],
+     "fogColor": "#e8b090",
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.05,
+         1.3,
+         0.05
+        ],
+        "color": "#3a2418"
+       },
+       "rep": {
+        "n": 46,
+        "area": [
+         9,
+         9
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.75,
+       "seed": 8,
+       "grow": [
+        "regrow",
+        1.7
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.42,
+         0.22,
+         0.42
+        ],
+        "color": "#e0a080"
+       },
+       "rep": {
+        "n": 46,
+        "area": [
+         9,
+         9
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.05,
+       "seed": 8
+      }
+     ],
+     "focus": [
+      0,
+      0.3,
+      0
+     ],
+     "dist": 5.5,
+     "height": 5.5
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.85,
+     "to": 1.1
+    },
+    "events": [
+     {
+      "e": "regrow",
+      "at": 3.234,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "NEW STUDY",
+      "at": 0.15,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#2a9a4a"
+     },
+     {
+      "t": "kin",
+      "text": "HELP HAIR GROW BACK",
+      "sync": true,
+      "hi": [
+       "GROW"
+      ],
+      "y": 0.26,
+      "at": 2.508,
+      "hiColor": "#3fe07a",
+      "wt": [
+       2.508,
+       2.992,
+       3.234,
+       3.476
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.239,
+     "name": "idea",
+     "gain": -8
+    },
+    {
+     "at": 3.234,
+     "name": "powerup",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 7.819
+  },
+  {
+   "start": 7.819,
+   "mood": "wonder",
+   "intensity": 0.55,
+   "end": 20.799
+  },
+  {
+   "start": 20.799,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 27.715
+  },
+  {
+   "start": 27.715,
+   "mood": "hopeful",
+   "intensity": 0.65,
+   "end": 33.035
+  }
+ ]
+}

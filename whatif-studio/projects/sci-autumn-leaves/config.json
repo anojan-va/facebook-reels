@@ -1,0 +1,55 @@
+{
+ "title": "Why Do Leaves Change Colour",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "cosmic",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 31.649,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.4,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -5
+ },
+ "loudness": -14,
+ "preset": "whatif",
+ "compositor": "hyperframes",
+ "hook": null,
+ "captionStyle": {
+  "y": 0.7,
+  "max": 3,
+  "size": 92
+ },
+ "compose": {
+  "hook": {
+   "top": "WHY DO LEAVES",
+   "line": "CHANGE",
+   "hi": "COLOUR?"
+  },
+  "highlight": [
+   "chlorophyll",
+   "sunlight",
+   "yellow",
+   "orange",
+   "hiding",
+   "shorter",
+   "colder",
+   "fades",
+   "red",
+   "seals",
+   "falls",
+   "water",
+   "winter",
+   "spring"
+  ],
+  "wordsPerPage": 3
+ }
+}

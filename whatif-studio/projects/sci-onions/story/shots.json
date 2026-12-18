@@ -1,0 +1,1361 @@
+{
+ "title": "Why Do Onions Make You Cry",
+ "duration": 30.482,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.942,
+   "line": "Why do onions make you cry?",
+   "scene": "Kitchen: an onion on a chopping board, a knife ready",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "r": 1.4,
+        "color": "#8a6a4a"
+       }
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         1.6,
+         0.05,
+         1.0
+        ],
+        "color": "#c89a5a"
+       },
+       "pos": [
+        0,
+        1.08,
+        0
+       ]
+      },
+      {
+       "type": "apple",
+       "o": {
+        "color": "#9a3a72"
+       },
+       "s": 2.2,
+       "name": "onion",
+       "pos": [
+        0,
+        1.1,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.75,
+         0.22,
+         0.03
+        ],
+        "color": "#e8ecf2",
+        "emissive": "#5a6070",
+        "ei": 0.5
+       },
+       "pos": [
+        0.95,
+        1.45,
+        0.25
+       ],
+       "move": [
+        "chop",
+        [
+         -0.45,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.45,
+         0.13,
+         0.08
+        ],
+        "color": "#2a1a12"
+       },
+       "pos": [
+        1.5499999999999998,
+        1.49,
+        0.25
+       ],
+       "move": [
+        "chop",
+        [
+         -0.45,
+         0,
+         0
+        ]
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 3.6,
+     "height": 0.9
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "chop",
+      "at": 1.455,
+      "dur": 0.3
+     }
+    ],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#3a9aff",
+      "at": 1.455,
+      "a": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": 1.455,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 1.942,
+   "end": 5.228,
+   "line": "When you cut an onion, you break open thousands of tiny cells.",
+   "scene": "The knife slices in and tiny cells burst open",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "r": 1.4,
+        "color": "#8a6a4a"
+       }
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         1.6,
+         0.05,
+         1.0
+        ],
+        "color": "#c89a5a"
+       },
+       "pos": [
+        0,
+        1.08,
+        0
+       ]
+      },
+      {
+       "type": "apple",
+       "o": {
+        "color": "#9a3a72"
+       },
+       "s": 2.2,
+       "name": "onion",
+       "pos": [
+        0,
+        1.1,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.75,
+         0.22,
+         0.03
+        ],
+        "color": "#e8ecf2",
+        "emissive": "#5a6070",
+        "ei": 0.5
+       },
+       "pos": [
+        0.95,
+        1.45,
+        0.25
+       ],
+       "move": [
+        "cut",
+        [
+         -0.45,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.45,
+         0.13,
+         0.08
+        ],
+        "color": "#2a1a12"
+       },
+       "pos": [
+        1.5499999999999998,
+        1.49,
+        0.25
+       ],
+       "move": [
+        "cut",
+        [
+         -0.45,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 40,
+        "area": [
+         1.4,
+         1.0
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 1.4,
+       "o": {
+        "color": "#fff0b0",
+        "size": 0.18,
+        "opacity": 0.95
+       },
+       "show": "burst",
+       "rnd": true,
+       "seed": 5
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 2.8,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.85,
+     "shake": [
+      {
+       "at": 0.526,
+       "amp": 0.25,
+       "dur": 0.4
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "cut",
+      "at": 0.526,
+      "dur": 0.4
+     },
+     {
+      "e": "burst",
+      "at": 1.384,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "THOUSANDS OF TINY CELLS",
+      "sync": true,
+      "hi": [
+       "CELLS"
+      ],
+      "y": 0.24,
+      "at": 1.866,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.866,
+       2.349,
+       2.456,
+       2.671
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.526,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 1.384,
+     "name": "glass_break",
+     "gain": -14
+    },
+    {
+     "at": 1.866,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.228,
+   "end": 8.882,
+   "line": "Inside, chemicals that were kept apart suddenly mix together.",
+   "scene": "Two kinds of chemicals, once separate, flow together",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 14,
+        "area": [
+         0.7,
+         2.4
+        ]
+       },
+       "at": [
+        -0.9,
+        0
+       ],
+       "y": 1.2,
+       "o": {
+        "color": "#ffd23f",
+        "size": 0.7,
+        "opacity": 0.95
+       },
+       "twinkle": 2,
+       "move": [
+        "mix",
+        [
+         0.8,
+         0,
+         0
+        ]
+       ],
+       "seed": 2
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 14,
+        "area": [
+         0.7,
+         2.4
+        ]
+       },
+       "at": [
+        0.9,
+        0
+       ],
+       "y": 1.2,
+       "o": {
+        "color": "#b07aff",
+        "size": 0.7,
+        "opacity": 0.95
+       },
+       "twinkle": 2,
+       "move": [
+        "mix",
+        [
+         -0.8,
+         0,
+         0
+        ]
+       ],
+       "seed": 3
+      }
+     ],
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "dist": 6,
+     "height": 0.4
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "mix",
+      "at": 2.164,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "KEPT APART",
+      "at": 1.646,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "kin",
+      "text": "THEY MIX",
+      "sync": true,
+      "hi": [
+       "MIX"
+      ],
+      "y": 0.26,
+      "at": 2.625,
+      "hiColor": "#ffd23f",
+      "wt": [
+       3.804,
+       3.924
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.646,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.625,
+     "name": "swish",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.882,
+   "end": 13.803,
+   "line": "They react to make an invisible gas called syn-propanethial-S-oxide.",
+   "scene": "A reaction flashes and a green gas forms",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        1.2,
+        0
+       ],
+       "o": {
+        "color": "#ffffff",
+        "size": 2.2,
+        "opacity": 0.8
+       },
+       "show": "react",
+       "pop": true
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 30,
+        "area": [
+         2.5,
+         1.5
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 1.0,
+       "o": {
+        "color": "#7aff6a",
+        "size": 0.55,
+        "opacity": 0.8
+       },
+       "twinkle": 2,
+       "show": "gas",
+       "rnd": true,
+       "move": [
+        "gas",
+        [
+         0,
+         2.0,
+         0
+        ]
+       ],
+       "seed": 6
+      }
+     ],
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "dist": 6,
+     "height": 0.4
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [
+     {
+      "e": "react",
+      "at": 0.455,
+      "dur": 0.4
+     },
+     {
+      "e": "gas",
+      "at": 1.446,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "AN INVISIBLE GAS",
+      "sync": true,
+      "hi": [
+       "GAS"
+      ],
+      "y": 0.24,
+      "at": 1.446,
+      "hiColor": "#7aff6a",
+      "wt": [
+       1.294,
+       1.446,
+       2.133
+      ]
+     },
+     {
+      "t": "chip",
+      "text": "SYN-PROPANETHIAL-S-OXIDE",
+      "at": 2.819,
+      "align": "center",
+      "y": 0.32,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.455,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 2.133,
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": 2.819,
+     "name": "boing",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.803,
+   "end": 16.044,
+   "line": "The gas drifts up and reaches your eyes.",
+   "scene": "Green gas drifts up from the board toward the cook's face",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "r": 1.4,
+        "color": "#8a6a4a"
+       }
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         1.6,
+         0.05,
+         1.0
+        ],
+        "color": "#c89a5a"
+       },
+       "pos": [
+        0,
+        1.08,
+        0
+       ]
+      },
+      {
+       "type": "apple",
+       "o": {
+        "color": "#9a3a72"
+       },
+       "s": 1.1,
+       "name": "onion",
+       "pos": [
+        0.5,
+        1.1,
+        0.6
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -0.6
+       ],
+       "ry": 0,
+       "seed": 4
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 24,
+        "area": [
+         1.2,
+         0.6
+        ]
+       },
+       "at": [
+        0,
+        0.6
+       ],
+       "y": 1.2,
+       "o": {
+        "color": "#7aff6a",
+        "size": 0.35,
+        "opacity": 0.75
+       },
+       "twinkle": 2,
+       "move": [
+        "rise",
+        [
+         0,
+         0.75,
+         -0.5
+        ]
+       ],
+       "seed": 7
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 4.2,
+     "height": 0.5
+    },
+    "cam": {
+     "type": "crane",
+     "from": -0.2,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "rise",
+      "at": 0.484,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "STRAIGHT TO YOUR EYES",
+      "sync": true,
+      "hi": [
+       "EYES"
+      ],
+      "y": 0.24,
+      "at": 1.097,
+      "hiColor": "#7aff6a",
+      "wt": [
+       1.097,
+       1.217,
+       1.487,
+       1.71
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.484,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.71,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 16.044,
+   "end": 19.675,
+   "line": "There, it irritates the nerves in your eyes and makes them sting.",
+   "scene": "Close on the face: eyes sting",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "shiver": 1
+       },
+       "ev": {},
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        -0.11,
+        2.28,
+        0.4
+       ],
+       "o": {
+        "color": "#ff5a3a",
+        "size": 0.3,
+        "opacity": 0.8
+       },
+       "twinkle": 6,
+       "show": "sting"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0.11,
+        2.28,
+        0.4
+       ],
+       "o": {
+        "color": "#ff5a3a",
+        "size": 0.3,
+        "opacity": 0.8
+       },
+       "twinkle": 6,
+       "show": "sting"
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.85,
+     "shake": [
+      {
+       "at": 3.03,
+       "amp": 0.3,
+       "dur": 0.6
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "sting",
+      "at": 0.726,
+      "dur": 0.3
+     }
+    ],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff3010",
+      "at": 0.726,
+      "a": 0.18
+     },
+     {
+      "t": "glitch",
+      "at": 3.03,
+      "dur": 0.3
+     },
+     {
+      "t": "stamp",
+      "text": "STING!",
+      "at": 3.03,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.726,
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": 3.03,
+     "name": "punch",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s07",
+   "start": 19.675,
+   "end": 22.339,
+   "line": "So your eyes flood with tears to wash it away.",
+   "scene": "Tears stream down to wash the gas away",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {},
+       "ev": {},
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        -0.1,
+        2.22,
+        0.42
+       ],
+       "o": {
+        "color": "#6ac8ff",
+        "size": 0.16,
+        "opacity": 0.95
+       },
+       "move": [
+        "tears",
+        [
+         0,
+         -0.35,
+         0
+        ]
+       ],
+       "show": "tears"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0.1,
+        2.22,
+        0.42
+       ],
+       "o": {
+        "color": "#6ac8ff",
+        "size": 0.16,
+        "opacity": 0.95
+       },
+       "move": [
+        "tears",
+        [
+         0,
+         -0.35,
+         0
+        ]
+       ],
+       "show": "tears"
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "push",
+     "from": 0.95,
+     "to": 0.85
+    },
+    "events": [
+     {
+      "e": "tears",
+      "at": 0.75,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "TEARS WASH IT AWAY",
+      "sync": true,
+      "hi": [
+       "TEARS"
+      ],
+      "y": 0.24,
+      "at": 0.75,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       1.29,
+       1.71,
+       1.95,
+       2.07
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.75,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 1.71,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "start": 22.339,
+   "end": 26.312,
+   "line": "Chill the onion first, and use a sharp knife that crushes fewer cells.",
+   "scene": "Pro tip: a chilled onion and a sharp knife",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "r": 1.4,
+        "color": "#8a6a4a"
+       }
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         1.6,
+         0.05,
+         1.0
+        ],
+        "color": "#c89a5a"
+       },
+       "pos": [
+        0,
+        1.08,
+        0
+       ]
+      },
+      {
+       "type": "apple",
+       "o": {
+        "color": "#9a3a72"
+       },
+       "s": 2.2,
+       "name": "onion",
+       "pos": [
+        0,
+        1.1,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.75,
+         0.22,
+         0.03
+        ],
+        "color": "#e8ecf2",
+        "emissive": "#5a6070",
+        "ei": 0.5
+       },
+       "pos": [
+        0.95,
+        1.45,
+        0.25
+       ],
+       "move": [
+        "slice",
+        [
+         -0.45,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.45,
+         0.13,
+         0.08
+        ],
+        "color": "#2a1a12"
+       },
+       "pos": [
+        1.5499999999999998,
+        1.49,
+        0.25
+       ],
+       "move": [
+        "slice",
+        [
+         -0.45,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 10,
+        "area": [
+         1,
+         1
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 1.5,
+       "o": {
+        "color": "#bfe8ff",
+        "size": 0.25,
+        "opacity": 0.8
+       },
+       "twinkle": 3,
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.8
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 3.2,
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "slice",
+      "at": 1.775,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "CHILL IT FIRST"
+       },
+       {
+        "label": "2",
+        "text": "SHARP KNIFE"
+       }
+      ],
+      "at": 0.15,
+      "every": 1.2,
+      "y": 0.16
+     },
+     {
+      "t": "check",
+      "at": 2.951,
+      "y": 0.42,
+      "r": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "freeze",
+     "gain": -8
+    },
+    {
+     "at": 1.775,
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": 2.951,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 26.312,
+   "end": 30.482,
+   "line": "It's actually the onion's defence system, built to stop animals from eating it.",
+   "scene": "In a field, an animal sniffs a wild onion and backs off",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "hills": 12,
+     "props": [
+      {
+       "type": "apple",
+       "o": {
+        "color": "#9a3a72"
+       },
+       "s": 3.0,
+       "name": "onion",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "bear",
+       "at": [
+        2.6,
+        0
+       ],
+       "ry": -1.57,
+       "s": 0.4,
+       "o": {
+        "color": "#8a5a2a"
+       },
+       "move": [
+        "back",
+        [
+         1.6,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -12
+       ],
+       "seed": 4,
+       "s": 1.3
+      }
+     ],
+     "focus": [
+      1,
+      1.0,
+      0
+     ],
+     "dist": 7,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "back",
+      "at": 1.876,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "DEFENCE SYSTEM",
+      "sync": true,
+      "hi": [
+       "DEFENCE"
+      ],
+      "y": 0.24,
+      "at": 0.953,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       0.953,
+       1.234
+      ]
+     },
+     {
+      "t": "stamp",
+      "text": "BACK OFF!",
+      "at": 1.876,
+      "y": 0.3,
+      "size": 90,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.953,
+     "name": "stinger",
+     "gain": -6
+    },
+    {
+     "at": 1.876,
+     "name": "boing",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 8.882
+  },
+  {
+   "start": 8.882,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 19.675
+  },
+  {
+   "start": 19.675,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 26.312
+  },
+  {
+   "start": 26.312,
+   "mood": "playful",
+   "intensity": 0.65,
+   "end": 30.482
+  }
+ ]
+}

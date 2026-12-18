@@ -79,7 +79,7 @@ def main():
     json.dump(story, open(f"{P}/story/shots.json", "w"), indent=1)
     cfg["duration"] = dur
     if plan.get("style"): cfg["style"] = plan["style"]
-    cfg.setdefault("compose", {})["hook"] = {"top": "WHAT IF", "line": plan["hook"]["line"], "hi": plan["hook"]["hi"]}
+    cfg.setdefault("compose", {})["hook"] = {"top": plan["hook"].get("top", "WHAT IF"), "line": plan["hook"]["line"], "hi": plan["hook"]["hi"]}
     cfg["compose"]["highlight"] = plan.get("highlight", []); cfg["compose"]["wordsPerPage"] = 3
     json.dump(cfg, open(f"{P}/config.json", "w"), indent=1)
     os.makedirs(f"{P}/scenes/shots", exist_ok=True)

@@ -1,0 +1,1087 @@
+{
+ "title": "Why Is The Sky Blue",
+ "duration": 36.449,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.93,
+   "line": "Why is the sky blue?",
+   "scene": "A person looks up at a deep blue sky",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#7aa8e0",
+     "hills": 16,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "anim": {
+        "look": 0.2
+       }
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         40,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -16
+       ],
+       "seed": 2,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -10
+     ],
+     "dist": 14,
+     "height": 0
+    },
+    "cam": {
+     "type": "crane",
+     "from": 0.5,
+     "to": 3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#2a6aff",
+      "at": 0.2,
+      "a": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 1.189,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 1.93,
+   "end": 6.238,
+   "line": "Sunlight looks white, but it's actually a mix of every colour of the rainbow.",
+   "scene": "The Sun's white light splits into a rainbow of colours",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sun": true,
+     "sunR": 2,
+     "sunAt": [
+      0,
+      5,
+      -6
+     ],
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        -2.75,
+        -0.5,
+        0
+       ],
+       "o": {
+        "color": "#ff3b3b",
+        "size": 1.8,
+        "opacity": 0.95
+       },
+       "show": "split",
+       "pop": true
+      },
+      {
+       "type": "glow",
+       "pos": [
+        -1.6500000000000001,
+        -0.5,
+        0
+       ],
+       "o": {
+        "color": "#ff8a1a",
+        "size": 1.8,
+        "opacity": 0.95
+       },
+       "show": "split",
+       "pop": true
+      },
+      {
+       "type": "glow",
+       "pos": [
+        -0.55,
+        -0.5,
+        0
+       ],
+       "o": {
+        "color": "#ffd23f",
+        "size": 1.8,
+        "opacity": 0.95
+       },
+       "show": "split",
+       "pop": true
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0.55,
+        -0.5,
+        0
+       ],
+       "o": {
+        "color": "#3fe07a",
+        "size": 1.8,
+        "opacity": 0.95
+       },
+       "show": "split",
+       "pop": true
+      },
+      {
+       "type": "glow",
+       "pos": [
+        1.6500000000000001,
+        -0.5,
+        0
+       ],
+       "o": {
+        "color": "#3f8aff",
+        "size": 1.8,
+        "opacity": 0.95
+       },
+       "show": "split",
+       "pop": true
+      },
+      {
+       "type": "glow",
+       "pos": [
+        2.75,
+        -0.5,
+        0
+       ],
+       "o": {
+        "color": "#8a4aff",
+        "size": 1.8,
+        "opacity": 0.95
+       },
+       "show": "split",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      0.5,
+      0
+     ],
+     "dist": 14,
+     "height": 0.5
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.95
+    },
+    "events": [
+     {
+      "e": "split",
+      "at": 2.288,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "WHITE = EVERY COLOUR",
+      "sync": true,
+      "hi": [
+       "COLOUR"
+      ],
+      "y": 0.24,
+      "at": 0.901,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.901,
+       2.577,
+       2.866
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.901,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.288,
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": 3.502,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.238,
+   "end": 10.712,
+   "line": "When it enters our atmosphere, it crashes into tiny gas molecules.",
+   "scene": "Sunlight hits Earth's glowing atmosphere",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 1.6,
+     "sun": true,
+     "sunAt": [
+      -80,
+      10,
+      -60
+     ],
+     "earthOpts": {
+      "atmoStrength": 2.8
+     },
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 30,
+        "area": [
+         3,
+         3
+        ]
+       },
+       "pos": [
+        1.5,
+        1.2,
+        1.8
+       ],
+       "o": {
+        "color": "#9fd0ff",
+        "size": 0.25,
+        "opacity": 0.9
+       },
+       "twinkle": 3,
+       "seed": 4
+      }
+     ]
+    },
+    "cam": {
+     "type": "push",
+     "d": 8,
+     "h": 0.8
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "TINY GAS MOLECULES",
+      "sync": true,
+      "hi": [
+       "MOLECULES"
+      ],
+      "y": 0.24,
+      "at": 2.938,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.938,
+       3.21,
+       3.414
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.19,
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": 3.414,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 10.712,
+   "end": 15.392,
+   "line": "Blue light travels in shorter waves, so it gets scattered all across the sky.",
+   "scene": "Blue light particles bounce all across the sky",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#7aa8e0",
+     "hills": 14,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.7,
+         0.7,
+         0.7
+        ],
+        "color": "#3f8aff",
+        "emissive": "#3f8aff",
+        "ei": 1.4
+       },
+       "rep": {
+        "n": 70,
+        "area": [
+         50,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -30
+       ],
+       "y": 12,
+       "seed": 5,
+       "show": "scat",
+       "rnd": true,
+       "ry": 0,
+       "rj": 3
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         40,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -18
+       ],
+       "seed": 3,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      12,
+      -30
+     ],
+     "dist": 30,
+     "height": -4
+    },
+    "cam": {
+     "type": "slide",
+     "from": -0.5,
+     "to": 0.6
+    },
+    "events": [
+     {
+      "e": "scat",
+      "at": 2.791,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SHORT WAVES",
+      "at": 1.309,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "kin",
+      "text": "BLUE SCATTERS",
+      "sync": true,
+      "hi": [
+       "BLUE"
+      ],
+      "y": 0.3,
+      "at": 2.791,
+      "hiColor": "#3f8aff",
+      "wt": [
+       0.15,
+       0.27
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.309,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.791,
+     "name": "swish",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 15.392,
+   "end": 19.117,
+   "line": "Red and orange light have longer waves, and mostly pass straight through.",
+   "scene": "Red and orange light streak straight through",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#7aa8e0",
+     "hills": 14,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.7,
+         0.7,
+         0.7
+        ],
+        "color": "#ff5a1a",
+        "emissive": "#ff5a1a",
+        "ei": 1.4
+       },
+       "rep": {
+        "n": 14,
+        "area": [
+         6,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -30
+       ],
+       "y": 12,
+       "move": [
+        "pass",
+        [
+         60,
+         0,
+         0
+        ]
+       ],
+       "seed": 6,
+       "ry": 0,
+       "rj": 3
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.7,
+         0.7,
+         0.7
+        ],
+        "color": "#3f8aff",
+        "emissive": "#3f8aff",
+        "ei": 1.4
+       },
+       "rep": {
+        "n": 40,
+        "area": [
+         50,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -30
+       ],
+       "y": 12,
+       "seed": 5,
+       "ry": 0,
+       "rj": 3
+      }
+     ],
+     "focus": [
+      0,
+      12,
+      -30
+     ],
+     "dist": 30,
+     "height": -4
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.95
+    },
+    "events": [
+     {
+      "e": "pass",
+      "at": 1.251,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "LONG WAVES",
+      "at": 1.251,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#e0602a"
+     },
+     {
+      "t": "kin",
+      "text": "STRAIGHT THROUGH",
+      "sync": true,
+      "hi": [
+       "THROUGH"
+      ],
+      "y": 0.3,
+      "at": 2.667,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       2.667,
+       3.086
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.251,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 2.667,
+     "name": "zip_away",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s06",
+   "start": 19.117,
+   "end": 22.213,
+   "line": "So wherever you look, scattered blue light reaches your eyes.",
+   "scene": "Wide blue sky over hills; the camera rises",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#7aa8e0",
+     "hills": 22,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "anim": {
+        "look": -0.3
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 20,
+        "area": [
+         60,
+         20
+        ]
+       },
+       "at": [
+        0,
+        -20
+       ],
+       "seed": 5,
+       "s": 1.5
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -10
+     ],
+     "dist": 15,
+     "height": 1
+    },
+    "cam": {
+     "type": "crane",
+     "from": 1,
+     "to": 6
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#2a6aff",
+      "at": 1.585,
+      "dur": 0.6,
+      "a": 0.16
+     },
+     {
+      "t": "kin",
+      "text": "BLUE FROM EVERY DIRECTION",
+      "sync": true,
+      "hi": [
+       "BLUE"
+      ],
+      "y": 0.24,
+      "at": 0.249,
+      "hiColor": "#3f8aff",
+      "wt": [
+       1.585,
+       1.705,
+       1.825,
+       1.945
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.249,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.574,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s07",
+   "start": 22.213,
+   "end": 25.766,
+   "line": "At sunset, sunlight has to travel through much more air.",
+   "scene": "A low sun on the horizon at sunset",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 14,
+     "water": "#2a4a6a",
+     "waterY": -0.9,
+     "props": [
+      {
+       "type": "sun",
+       "pos": [
+        0,
+        4,
+        -160
+       ],
+       "o": {
+        "r": 9,
+        "color": "#ff8a3a"
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 10,
+        "area": [
+         40,
+         6
+        ]
+       },
+       "at": [
+        -14,
+        -10
+       ],
+       "seed": 4,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -40
+     ],
+     "dist": 14,
+     "height": 1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "MUCH MORE AIR",
+      "at": 2.682,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#e0602a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.273,
+     "name": "angelic",
+     "gain": -12
+    },
+    {
+     "at": 2.682,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s08",
+   "start": 25.766,
+   "end": 29.309,
+   "line": "Most of the blue gets scattered away, leaving the reds and oranges.",
+   "scene": "The sunset sky glows deep orange and red",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 14,
+     "water": "#3a4a6a",
+     "waterY": -0.9,
+     "props": [
+      {
+       "type": "sun",
+       "pos": [
+        -10,
+        6,
+        -160
+       ],
+       "o": {
+        "r": 11,
+        "color": "#ff5a2a"
+       }
+      },
+      {
+       "type": "boat",
+       "at": [
+        4,
+        -10
+       ],
+       "ry": 0.5,
+       "bob": 0.3
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 10,
+        "area": [
+         40,
+         6
+        ]
+       },
+       "at": [
+        -14,
+        -10
+       ],
+       "seed": 4,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      4,
+      -40
+     ],
+     "dist": 16,
+     "height": 1
+    },
+    "cam": {
+     "type": "slide",
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff5a1a",
+      "at": 1.888,
+      "dur": 0.8,
+      "a": 0.22
+     },
+     {
+      "t": "kin",
+      "text": "REDS & ORANGES",
+      "sync": true,
+      "hi": [
+       "REDS",
+       "ORANGES"
+      ],
+      "y": 0.24,
+      "at": 1.888,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       2.415,
+       2.783
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.045,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 2.415,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 29.309,
+   "end": 36.449,
+   "line": "On Mars, it's the opposite. The sky looks butterscotch, and sunsets glow blue.",
+   "scene": "Mars: a butterscotch sky, then a blue sunset",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "palette": "desert",
+     "hills": 20,
+     "props": [
+      {
+       "type": "sun",
+       "pos": [
+        0,
+        5,
+        -170
+       ],
+       "o": {
+        "r": 5,
+        "color": "#bfe0ff"
+       }
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        5,
+        -168
+       ],
+       "o": {
+        "color": "#4a8aff",
+        "size": 90,
+        "opacity": 0.6
+       },
+       "show": "sunsets"
+      },
+      {
+       "type": "astronaut",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -40
+     ],
+     "dist": 12,
+     "height": 1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "sunsets",
+      "at": 4.483,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "MARS",
+      "at": 0.308,
+      "y": 0.18,
+      "size": 110,
+      "color": "#ff7a3a"
+     },
+     {
+      "t": "tint",
+      "color": "#d89a4a",
+      "at": 3.065,
+      "a": 0.3,
+      "out": 4.483
+     },
+     {
+      "t": "tint",
+      "color": "#2a6aff",
+      "at": 4.483,
+      "dur": 0.8,
+      "a": 0.25
+     },
+     {
+      "t": "kin",
+      "text": "BLUE SUNSETS",
+      "sync": true,
+      "hi": [
+       "BLUE"
+      ],
+      "y": 0.3,
+      "at": 5.034,
+      "hiColor": "#3f8aff",
+      "wt": [
+       5.349,
+       5.469
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.308,
+     "name": "dun_dun",
+     "gain": -8
+    },
+    {
+     "at": 3.065,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 5.034,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 10.712
+  },
+  {
+   "start": 10.712,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 22.213
+  },
+  {
+   "start": 22.213,
+   "mood": "calm",
+   "intensity": 0.55,
+   "end": 29.309
+  },
+  {
+   "start": 29.309,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 36.449
+  }
+ ]
+}

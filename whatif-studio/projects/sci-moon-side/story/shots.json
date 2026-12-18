@@ -1,0 +1,724 @@
+{
+ "title": "Why We Only See One Side Of The Moon",
+ "duration": 34.472,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.933,
+   "line": "Why do we only ever see one side of the Moon?",
+   "scene": "The full Moon fills the frame",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2
+       },
+       "spinY": 0.15,
+       "name": "moon"
+      }
+     ],
+     "dist": 8,
+     "height": 0.4,
+     "sunDir": [
+      0.35,
+      0.3,
+      1
+     ]
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.2,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ret",
+      "anchor": "moon",
+      "r": 230,
+      "at": 1.464,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 1.464,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.933,
+   "end": 7.407,
+   "line": "The Moon does spin, but it turns exactly once for every trip around Earth.",
+   "scene": "The Moon orbits Earth, turning as it goes",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.0,
+     "moon": true,
+     "moonR": 0.6,
+     "moonAt": [
+      4.5,
+      0.6,
+      1.5
+     ]
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 13,
+     "h": 3,
+     "from": -0.5,
+     "to": 0.5
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "1 SPIN = 1 ORBIT",
+      "at": 1.912,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#7a4aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.842,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.912,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 7.407,
+   "end": 10.14,
+   "line": "So the same face always points toward us.",
+   "scene": "Close on the Moon's familiar face",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2
+       },
+       "spinY": 0.0,
+       "name": "moon"
+      }
+     ],
+     "dist": 7,
+     "height": 0.4,
+     "sunDir": [
+      0.35,
+      0.3,
+      1
+     ]
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.85
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "THE SAME FACE. ALWAYS.",
+      "sync": true,
+      "hi": [
+       "SAME"
+      ],
+      "y": 0.24,
+      "at": 0.475,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.28,
+       0.475,
+       0.735,
+       0.995
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.475,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.775,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 10.14,
+   "end": 12.073,
+   "line": "This is called tidal locking.",
+   "scene": "Earth and Moon locked together",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 1.6,
+     "moon": true,
+     "moonR": 0.6,
+     "moonAt": [
+      4.5,
+      0.6,
+      1.5
+     ],
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        2.25,
+        0.3,
+        0.75
+       ],
+       "o": {
+        "color": "#7ad0ff",
+        "size": 1.2,
+        "opacity": 0.7
+       },
+       "show": "lock",
+       "pop": true
+      }
+     ]
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.15,
+     "a": 0.3,
+     "h": 0.8
+    },
+    "events": [
+     {
+      "e": "lock",
+      "at": 0.843,
+      "dur": 0.5
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "TIDAL LOCKING",
+      "at": 0.843,
+      "y": 0.2,
+      "size": 72,
+      "color": "#3fe0ff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.843,
+     "name": "stinger",
+     "gain": -6
+    },
+    {
+     "at": 1.132,
+     "name": "kick",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.073,
+   "end": 15.561,
+   "line": "Billions of years ago, the Moon spun much faster.",
+   "scene": "Long ago, the young Moon spins fast",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2
+       },
+       "spinY": 2.4,
+       "name": "moon"
+      }
+     ],
+     "dist": 8,
+     "height": 0.4,
+     "sunDir": [
+      0.35,
+      0.3,
+      1
+     ]
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 8,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "BILLIONS OF YEARS AGO",
+      "at": 0.15,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "kin",
+      "text": "SPINNING MUCH FASTER",
+      "sync": true,
+      "hi": [
+       "FASTER"
+      ],
+      "y": 0.28,
+      "at": 2.085,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       2.085,
+       2.362,
+       2.638
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.638,
+     "name": "zip_away",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s06",
+   "start": 15.561,
+   "end": 20.234,
+   "line": "Earth's gravity stretched it slightly, and that pull slowly braked its spin.",
+   "scene": "Earth's gravity tugs the Moon and its spin slows",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.0,
+     "moon": true,
+     "moonR": 0.75,
+     "moonAt": [
+      4,
+      0.4,
+      1.2
+     ],
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        2,
+        0.2,
+        0.6
+       ],
+       "o": {
+        "color": "#ffcf8a",
+        "size": 3,
+        "opacity": 0.35
+       }
+      }
+     ]
+    },
+    "cam": {
+     "type": "push",
+     "d": 11,
+     "h": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "moon",
+      "text": "GRAVITY BRAKE",
+      "at": 2.775,
+      "dx": 140,
+      "dy": -240
+     },
+     {
+      "t": "bar",
+      "label": "SPIN",
+      "value": 0.2,
+      "vt": "SLOWING",
+      "at": 3.4,
+      "color": "#ff8a1a",
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.525,
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": 3.4,
+     "name": "slowmo",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s07",
+   "start": 20.234,
+   "end": 24.647,
+   "line": "The far side isn't dark. It gets just as much sunlight as the side we see.",
+   "scene": "The Sun lights up the far side of the Moon",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sun": true,
+     "sunR": 5,
+     "sunAt": [
+      60,
+      10,
+      -120
+     ],
+     "sunDir": [
+      1,
+      0.2,
+      -0.6
+     ],
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2
+       },
+       "spinY": 0.1,
+       "name": "moon"
+      }
+     ],
+     "dist": 9,
+     "height": 0.4
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 9,
+     "from": 0.6,
+     "to": 1.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "THE FAR SIDE ISN'T DARK",
+      "sync": true,
+      "hi": [
+       "DARK"
+      ],
+      "y": 0.24,
+      "at": 0.347,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.15,
+       0.347,
+       0.544,
+       0.806,
+       1.069
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.069,
+     "name": "record_scratch",
+     "gain": -10
+    },
+    {
+     "at": 2.579,
+     "name": "angelic",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "start": 24.647,
+   "end": 28.882,
+   "line": "No one saw it until a Soviet probe photographed it in nineteen fifty nine.",
+   "scene": "A small probe flies past the Moon",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sunDir": [
+      0.35,
+      0.3,
+      1
+     ],
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        -2
+       ],
+       "o": {
+        "r": 2.2
+       },
+       "spinY": 0.05
+      },
+      {
+       "type": "hubble",
+       "pos": [
+        -6,
+        1.4,
+        2
+       ],
+       "s": 0.4,
+       "move": [
+        "fly",
+        [
+         9,
+         0,
+         0
+        ]
+       ],
+       "name": "probe"
+      }
+     ],
+     "dist": 10,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "slide",
+     "d": 10
+    },
+    "events": [
+     {
+      "e": "fly",
+      "at": 0.767,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "1959",
+      "at": 2.866,
+      "y": 0.18,
+      "size": 110,
+      "color": "#ffd23f"
+     },
+     {
+      "t": "chip",
+      "text": "FIRST PHOTO OF THE FAR SIDE",
+      "at": 1.878,
+      "align": "center",
+      "y": 0.28,
+      "bg": "#7a4aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.57,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 1.878,
+     "name": "flash",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 28.882,
+   "end": 34.472,
+   "line": "And it looks completely different, covered in craters, with almost no dark plains.",
+   "scene": "The cratered far side turns into view",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2
+       },
+       "spinY": 0.35,
+       "name": "moon"
+      }
+     ],
+     "dist": 7,
+     "height": 0.4,
+     "sunDir": [
+      0.35,
+      0.3,
+      1
+     ]
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.85,
+     "to": 1.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "COVERED IN CRATERS",
+      "sync": true,
+      "hi": [
+       "CRATERS"
+      ],
+      "y": 0.24,
+      "at": 1.918,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       1.918,
+       2.305,
+       2.415
+      ]
+     },
+     {
+      "t": "ret",
+      "anchor": "moon",
+      "r": 230,
+      "at": 1.255,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.255,
+     "name": "stinger",
+     "gain": -8
+    },
+    {
+     "at": 2.415,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 10.14
+  },
+  {
+   "start": 10.14,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 20.234
+  },
+  {
+   "start": 20.234,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 28.882
+  },
+  {
+   "start": 28.882,
+   "mood": "wonder",
+   "intensity": 0.65,
+   "end": 34.472
+  }
+ ]
+}

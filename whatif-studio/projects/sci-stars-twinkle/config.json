@@ -1,0 +1,56 @@
+{
+ "title": "Why Do Stars Twinkle",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "cosmic",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 32.724,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.4,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -5
+ },
+ "loudness": -14,
+ "preset": "whatif",
+ "compositor": "hyperframes",
+ "hook": null,
+ "captionStyle": {
+  "y": 0.7,
+  "max": 3,
+  "size": 92
+ },
+ "compose": {
+  "hook": {
+   "top": "WHY DO",
+   "line": "STARS",
+   "hi": "TWINKLE?"
+  },
+  "highlight": [
+   "twinkle",
+   "atmosphere",
+   "tricks",
+   "straight",
+   "swirling",
+   "warm",
+   "cold",
+   "bend",
+   "flicker",
+   "colour",
+   "planets",
+   "discs",
+   "still",
+   "hubble",
+   "space"
+  ],
+  "wordsPerPage": 3
+ }
+}

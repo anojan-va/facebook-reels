@@ -1,0 +1,989 @@
+{
+ "title": "Why Do Stars Twinkle",
+ "duration": 32.724,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.57,
+   "line": "Why do stars twinkle?",
+   "scene": "A twinkling starry sky over a silhouetted forest",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 70,
+        "area": [
+         160,
+         40
+        ]
+       },
+       "at": [
+        0,
+        -110
+       ],
+       "y": 40,
+       "o": {
+        "color": "#f4f8ff",
+        "size": 1.8,
+        "opacity": 1.0
+       },
+       "twinkle": 3,
+       "seed": 6
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         50,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -16
+       ],
+       "seed": 3,
+       "s": 1.5
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 3.14,
+       "anim": {
+        "look": 0.2
+       }
+      }
+     ],
+     "focus": [
+      0,
+      14,
+      -40
+     ],
+     "dist": 24,
+     "height": -2
+    },
+    "cam": {
+     "type": "crane",
+     "from": 0.5,
+     "to": 3
+    },
+    "events": [],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 0.88,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s02",
+   "start": 1.57,
+   "end": 5.114,
+   "line": "Stars don't actually twinkle. It's our atmosphere playing tricks.",
+   "scene": "A star flickers, the air shimmers",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 70,
+        "area": [
+         160,
+         40
+        ]
+       },
+       "at": [
+        0,
+        -110
+       ],
+       "y": 40,
+       "o": {
+        "color": "#f4f8ff",
+        "size": 1.8,
+        "opacity": 1.0
+       },
+       "twinkle": 6,
+       "seed": 6
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         50,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -16
+       ],
+       "seed": 3,
+       "s": 1.5
+      }
+     ],
+     "focus": [
+      0,
+      14,
+      -40
+     ],
+     "dist": 24,
+     "height": -2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "THEY DON'T",
+      "at": 0.418,
+      "y": 0.18,
+      "size": 90,
+      "color": "#ff3b3b"
+     },
+     {
+      "t": "kin",
+      "text": "IT'S OUR ATMOSPHERE",
+      "sync": true,
+      "hi": [
+       "ATMOSPHERE"
+      ],
+      "y": 0.3,
+      "at": 1.918,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       1.596,
+       1.757,
+       1.918
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.418,
+     "name": "record_scratch",
+     "gain": -10
+    },
+    {
+     "at": 2.828,
+     "name": "sneak",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.114,
+   "end": 8.998,
+   "line": "Starlight crosses empty space for years in a perfectly straight line.",
+   "scene": "A beam of starlight travels straight through space",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        -12,
+        0,
+        0
+       ],
+       "o": {
+        "color": "#ffffff",
+        "size": 2.2,
+        "opacity": 1.0
+       },
+       "move": [
+        "go",
+        [
+         20,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "glow",
+       "pos": [
+        -14,
+        0,
+        0
+       ],
+       "o": {
+        "color": "#bfe0ff",
+        "size": 1.0,
+        "opacity": 0.7
+       },
+       "move": [
+        "go",
+        [
+         20,
+         0,
+         0
+        ]
+       ]
+      }
+     ],
+     "dist": 12,
+     "height": 0.3
+    },
+    "cam": {
+     "type": "slide",
+     "d": 12
+    },
+    "events": [
+     {
+      "e": "go",
+      "at": 0.655,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "A PERFECTLY STRAIGHT LINE",
+      "sync": true,
+      "hi": [
+       "STRAIGHT"
+      ],
+      "y": 0.24,
+      "at": 2.283,
+      "hiColor": "#ffd23f",
+      "wt": [
+       2.171,
+       2.283,
+       2.788,
+       3.237
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.655,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 2.788,
+     "name": "zip_away",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.998,
+   "end": 13.078,
+   "line": "Then, in the final moment, it hits our moving, swirling air.",
+   "scene": "The light reaches Earth's glowing atmosphere",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 1.6,
+     "earthOpts": {
+      "atmoStrength": 2.8
+     },
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        6,
+        1.4,
+        4
+       ],
+       "o": {
+        "color": "#ffffff",
+        "size": 1.2,
+        "opacity": 1.0
+       },
+       "move": [
+        "hit",
+        [
+         -4.6,
+         -0.6,
+         -2.4
+        ]
+       ]
+      }
+     ]
+    },
+    "cam": {
+     "type": "push",
+     "d": 8,
+     "h": 0.8
+    },
+    "events": [
+     {
+      "e": "hit",
+      "at": 0.921,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "SWIRLING AIR",
+      "sync": true,
+      "hi": [
+       "SWIRLING"
+      ],
+      "y": 0.24,
+      "at": 2.401,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.979,
+       3.494
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.95,
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": 2.979,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.078,
+   "end": 16.761,
+   "line": "Pockets of warm and cold air bend the light in different directions.",
+   "scene": "Warm and cold pockets of air bend the light",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 70,
+        "area": [
+         160,
+         40
+        ]
+       },
+       "at": [
+        0,
+        -110
+       ],
+       "y": 40,
+       "o": {
+        "color": "#f4f8ff",
+        "size": 1.8,
+        "opacity": 1.0
+       },
+       "twinkle": 5,
+       "seed": 6
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         50,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -16
+       ],
+       "seed": 3,
+       "s": 1.5
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 10,
+        "area": [
+         60,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -40
+       ],
+       "y": 12,
+       "o": {
+        "color": "#ff8a3a",
+        "size": 14,
+        "opacity": 0.18
+       },
+       "drive": [
+        2,
+        0
+       ],
+       "wrap": 80,
+       "seed": 3
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 10,
+        "area": [
+         60,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -40
+       ],
+       "y": 16,
+       "o": {
+        "color": "#3a8aff",
+        "size": 14,
+        "opacity": 0.18
+       },
+       "drive": [
+        -2,
+        0
+       ],
+       "wrap": 80,
+       "seed": 5
+      }
+     ],
+     "focus": [
+      0,
+      14,
+      -40
+     ],
+     "dist": 24,
+     "height": -2
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "WARM AIR",
+      "at": 0.641,
+      "align": "center",
+      "y": 0.13,
+      "bg": "#e0602a"
+     },
+     {
+      "t": "chip",
+      "text": "COLD AIR",
+      "at": 1.023,
+      "align": "center",
+      "y": 0.19,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "kin",
+      "text": "LIGHT BENDS",
+      "sync": true,
+      "hi": [
+       "BENDS"
+      ],
+      "y": 0.3,
+      "at": 1.405,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.787,
+       1.907
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.641,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.023,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.405,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s06",
+   "start": 16.761,
+   "end": 20.075,
+   "line": "So the star seems to flicker, shift and even change colour.",
+   "scene": "One star flickers through colours",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "props": [
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "color": "#ffffff",
+        "size": 1.4,
+        "opacity": 0.9
+       },
+       "twinkle": 3
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "color": "#ff3a3a",
+        "size": 3.6,
+        "opacity": 0.85
+       },
+       "twinkle": 5,
+       "seed": 2
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "color": "#3a6aff",
+        "size": 3.6,
+        "opacity": 0.85
+       },
+       "twinkle": 7,
+       "seed": 3
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "color": "#3aff6a",
+        "size": 3.6,
+        "opacity": 0.85
+       },
+       "twinkle": 9,
+       "seed": 4
+      }
+     ],
+     "dist": 10,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.8
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "FLICKER"
+       },
+       {
+        "label": "2",
+        "text": "SHIFT"
+       },
+       {
+        "label": "3",
+        "text": "CHANGE COLOUR"
+       }
+      ],
+      "at": 1.02,
+      "every": 0.6,
+      "y": 0.16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.02,
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": 1.563,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.541,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 20.075,
+   "end": 24.641,
+   "line": "Planets usually don't twinkle, because they look like tiny discs, not points.",
+   "scene": "A bright steady planet among twinkling stars",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 70,
+        "area": [
+         160,
+         40
+        ]
+       },
+       "at": [
+        0,
+        -110
+       ],
+       "y": 40,
+       "o": {
+        "color": "#f4f8ff",
+        "size": 1.8,
+        "opacity": 1.0
+       },
+       "twinkle": 3,
+       "seed": 6
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         50,
+         8
+        ]
+       },
+       "at": [
+        0,
+        -16
+       ],
+       "seed": 3,
+       "s": 1.5
+      },
+      {
+       "type": "glow",
+       "pos": [
+        14,
+        34,
+        -110
+       ],
+       "o": {
+        "color": "#ffe0a0",
+        "size": 5,
+        "opacity": 1.0
+       },
+       "name": "planet"
+      }
+     ],
+     "focus": [
+      0,
+      14,
+      -40
+     ],
+     "dist": 24,
+     "height": -2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ret",
+      "anchor": "planet",
+      "r": 70,
+      "at": 0.15,
+      "color": "#ffd23f"
+     },
+     {
+      "t": "chip",
+      "text": "TINY DISCS, NOT POINTS",
+      "at": 3.123,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#7a4aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 3.123,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 24.641,
+   "end": 28.664,
+   "line": "Above the atmosphere, astronauts see stars shining perfectly still.",
+   "scene": "An astronaut floats above Earth, stars perfectly still",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 2.2,
+     "focus": [
+      0,
+      2.6,
+      0
+     ],
+     "dist": 6,
+     "height": 0.5,
+     "props": [
+      {
+       "type": "astronaut",
+       "pos": [
+        0.6,
+        2.6,
+        2.5
+       ],
+       "ry": -0.6,
+       "s": 0.5,
+       "bob": 0.1
+      }
+     ]
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 6,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "PERFECTLY STILL",
+      "sync": true,
+      "hi": [
+       "STILL"
+      ],
+      "y": 0.24,
+      "at": 2.859,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.859,
+       3.389
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "angelic",
+     "gain": -12
+    },
+    {
+     "at": 3.389,
+     "name": "freeze",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s09",
+   "start": 28.664,
+   "end": 32.724,
+   "line": "That's why telescopes like Hubble were sent into space.",
+   "scene": "The Hubble telescope orbits above Earth",
+   "params": {
+    "world": "space",
+    "w": {
+     "phase": 1.8,
+     "focus": [
+      0,
+      2.6,
+      0
+     ],
+     "dist": 7,
+     "height": 0.5,
+     "props": [
+      {
+       "type": "hubble",
+       "pos": [
+        0,
+        2.6,
+        2.2
+       ],
+       "ry": 0.5,
+       "s": 0.6,
+       "bob": 0.05,
+       "name": "hubble"
+      }
+     ]
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.85,
+     "to": 1.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "hubble",
+      "text": "HUBBLE",
+      "at": 1.374,
+      "dx": 140,
+      "dy": -260
+     },
+     {
+      "t": "kin",
+      "text": "SENT INTO SPACE",
+      "sync": true,
+      "hi": [
+       "SPACE"
+      ],
+      "y": 0.24,
+      "at": 1.93,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.93,
+       2.153,
+       2.375
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.595,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.375,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 8.998
+  },
+  {
+   "start": 8.998,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 20.075
+  },
+  {
+   "start": 20.075,
+   "mood": "calm",
+   "intensity": 0.55,
+   "end": 28.664
+  },
+  {
+   "start": 28.664,
+   "mood": "wonder",
+   "intensity": 0.7,
+   "end": 32.724
+  }
+ ]
+}

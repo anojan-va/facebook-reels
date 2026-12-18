@@ -1,0 +1,1228 @@
+{
+ "hook": {
+  "top": "HOW DO",
+  "line": "CLOUDS",
+  "hi": "FLOAT?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "billions",
+  "droplets",
+  "warms",
+  "vapour",
+  "colder",
+  "condenses",
+  "dust",
+  "tiny",
+  "five",
+  "tonnes",
+  "spread",
+  "lighter",
+  "heavy",
+  "rain",
+  "floating"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "calm",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "hopeful",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Fluffy white clouds drift across a blue sky",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 14,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 2,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        11.200000000000001,
+        4.0
+       ]
+      },
+      "at": [
+       -10,
+       -60
+      ],
+      "y": 18,
+      "o": {
+       "color": "#ffffff",
+       "size": 8.0,
+       "opacity": 0.6
+      },
+      "seed": 1,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 90
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        14.0,
+        5.0
+       ]
+      },
+      "at": [
+       14,
+       -80
+      ],
+      "y": 24,
+      "o": {
+       "color": "#ffffff",
+       "size": 10.0,
+       "opacity": 0.6
+      },
+      "seed": 2,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 90
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        8.4,
+        3.0
+       ]
+      },
+      "at": [
+       0,
+       -45
+      ],
+      "y": 14,
+      "o": {
+       "color": "#ffffff",
+       "size": 6.0,
+       "opacity": 0.6
+      },
+      "seed": 3,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 90
+     }
+    ],
+    "focus": [
+     0,
+     10,
+     -30
+    ],
+    "dist": 30,
+    "height": -4
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0,
+    "to": 3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "float",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Inside a cloud: countless tiny droplets",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 14,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 2,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.25,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        8,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -2
+      ],
+      "y": 0,
+      "twinkle": 1,
+      "seed": 1
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#cfe6ff",
+       "size": 0.25,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 120,
+       "area": [
+        8,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -2
+      ],
+      "y": 3,
+      "twinkle": 1,
+      "seed": 9
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     -2
+    ],
+    "dist": 6,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.85
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 1000000000,
+     "suffix": "+",
+     "label": "TINY WATER DROPLETS",
+     "at": "billions",
+     "dur": 1.2,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "at": "billions",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "droplets",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "The Sun warms a lake; vapour rises off the water",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "water": true,
+    "waterY": 0.1,
+    "props": [
+     {
+      "type": "sun",
+      "pos": [
+       10,
+       26,
+       -80
+      ],
+      "o": {
+       "r": 6
+      }
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.8,
+       "opacity": 0.45
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        16,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -8
+      ],
+      "y": 0.4,
+      "move": [
+       "rise",
+       [
+        0,
+        10,
+        0
+       ]
+      ],
+      "seed": 4,
+      "twinkle": 1
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     -10
+    ],
+    "dist": 14,
+    "height": 1
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0,
+    "to": 4
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "rise",
+     "at": "rises",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SUN WARMS WATER",
+     "at": "warms",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#e0a02a"
+    },
+    {
+     "t": "kin",
+     "text": "INVISIBLE VAPOUR",
+     "sync": true,
+     "hi": [
+      "VAPOUR"
+     ],
+     "y": 0.26,
+     "at": "invisible",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "warms",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "rises",
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "High and cold: droplets form around dust specks",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 14,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 2,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#bfe0ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 70,
+       "area": [
+        20,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -30
+      ],
+      "y": 12,
+      "show": "cond",
+      "rnd": true,
+      "seed": 7
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a08060",
+       "size": 0.18,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 70,
+       "area": [
+        20,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -30
+      ],
+      "y": 12,
+      "seed": 7
+     }
+    ],
+    "focus": [
+     0,
+     12,
+     -30
+    ],
+    "dist": 16,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "cond",
+     "at": "condenses",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#3a7aff",
+     "at": "colder",
+     "a": 0.18
+    },
+    {
+     "t": "chip",
+     "text": "COLDER UP HIGH",
+     "at": "colder",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "kin",
+     "text": "CONDENSES ON DUST",
+     "sync": true,
+     "hi": [
+      "DUST"
+     ],
+     "y": 0.26,
+     "at": "condenses",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "colder",
+     "name": "freeze",
+     "gain": -8
+    },
+    {
+     "at": "condenses",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Rising air holds the little droplets aloft",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 14,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 2,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        9.799999999999999,
+        3.5
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "y": 14,
+      "o": {
+       "color": "#ffffff",
+       "size": 7.0,
+       "opacity": 0.6
+      },
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.35,
+       "opacity": 0.7
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        14,
+        6
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "y": 4,
+      "move": [
+       "up",
+       [
+        0,
+        8,
+        0
+       ]
+      ],
+      "seed": 5
+     }
+    ],
+    "focus": [
+     0,
+     11,
+     -40
+    ],
+    "dist": 24,
+    "height": -1
+   },
+   "cam": {
+    "type": "crane",
+    "from": -1,
+    "to": 2
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "up",
+     "at": "rising",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "RISING AIR HOLDS THEM UP",
+     "sync": true,
+     "hi": [
+      "RISING"
+     ],
+     "y": 0.24,
+     "at": "rising",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rising",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "holds",
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "line": 5,
+   "scene": "A giant cloud looms; its weight counts up",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 14,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 2,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        16.8,
+        6.0
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "y": 16,
+      "o": {
+       "color": "#ffffff",
+       "size": 12.0,
+       "opacity": 0.7
+      },
+      "seed": 6
+     }
+    ],
+    "focus": [
+     0,
+     13,
+     -40
+    ],
+    "dist": 26,
+    "height": -3
+   },
+   "cam": {
+    "type": "low",
+    "h": 1,
+    "up": 12,
+    "shake": [
+     {
+      "at": "tonnes",
+      "amp": 0.6,
+      "dur": 0.8
+     }
+    ]
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 500,
+     "suffix": " TONNES",
+     "label": "ONE FLUFFY CLOUD",
+     "at": "weigh",
+     "dur": 1.2,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "weigh",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "tonnes",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "A wide sky of spread-out clouds",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 14,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 2,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        11.200000000000001,
+        4.0
+       ]
+      },
+      "at": [
+       -10,
+       -60
+      ],
+      "y": 18,
+      "o": {
+       "color": "#ffffff",
+       "size": 8.0,
+       "opacity": 0.6
+      },
+      "seed": 1,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 90
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        14.0,
+        5.0
+       ]
+      },
+      "at": [
+       14,
+       -80
+      ],
+      "y": 24,
+      "o": {
+       "color": "#ffffff",
+       "size": 10.0,
+       "opacity": 0.6
+      },
+      "seed": 2,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 90
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        8.4,
+        3.0
+       ]
+      },
+      "at": [
+       0,
+       -45
+      ],
+      "y": 14,
+      "o": {
+       "color": "#ffffff",
+       "size": 6.0,
+       "opacity": 0.6
+      },
+      "seed": 3,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 90
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        16.8,
+        6.0
+       ]
+      },
+      "at": [
+       -20,
+       -100
+      ],
+      "y": 20,
+      "o": {
+       "color": "#ffffff",
+       "size": 12.0,
+       "opacity": 0.6
+      },
+      "seed": 7,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 90
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        11.200000000000001,
+        4.0
+       ]
+      },
+      "at": [
+       22,
+       -70
+      ],
+      "y": 16,
+      "o": {
+       "color": "#ffffff",
+       "size": 8.0,
+       "opacity": 0.6
+      },
+      "seed": 8,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 90
+     }
+    ],
+    "focus": [
+     0,
+     12,
+     -40
+    ],
+    "dist": 34,
+    "height": -4
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SPREAD ACROSS A HUGE SPACE",
+     "at": "spread",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#7a4aff"
+    },
+    {
+     "t": "kin",
+     "text": "LIGHTER THAN THE AIR AROUND IT",
+     "sync": true,
+     "hi": [
+      "LIGHTER"
+     ],
+     "y": 0.26,
+     "at": "lighter",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "spread",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "lighter",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Grey clouds gather and rain pours down",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#3a4450",
+     "#5a6470",
+     "#8a949e"
+    ],
+    "fogColor": "#7a848e",
+    "hills": 14,
+    "rain": true,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        14.0,
+        5.0
+       ]
+      },
+      "at": [
+       0,
+       -30
+      ],
+      "y": 14,
+      "o": {
+       "color": "#9aa4b0",
+       "size": 10.0,
+       "opacity": 0.7
+      },
+      "seed": 2
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        14.0,
+        5.0
+       ]
+      },
+      "at": [
+       -12,
+       -50
+      ],
+      "y": 16,
+      "o": {
+       "color": "#9aa4b0",
+       "size": 10.0,
+       "opacity": 0.7
+      },
+      "seed": 3
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -22
+      ],
+      "seed": 3,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     -24
+    ],
+    "dist": 22,
+    "height": -1
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "TOO HEAVY TO FLOAT",
+     "sync": true,
+     "hi": [
+      "HEAVY"
+     ],
+     "y": 0.24,
+     "at": "heavy",
+     "hiColor": "#3fe0ff"
+    },
+    {
+     "t": "stamp",
+     "text": "RAIN",
+     "at": "rain",
+     "y": 0.3,
+     "size": 110,
+     "color": "#3f8aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "bump",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "rain",
+     "name": "thunder",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -14
+   }
+  },
+  {
+   "line": 8,
+   "scene": "A person looks up into the falling rain",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#3a4450",
+     "#5a6470",
+     "#8a949e"
+    ],
+    "fogColor": "#7a848e",
+    "hills": 14,
+    "rain": true,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "look": 0.0
+      },
+      "seed": 7
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "seed": 3,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0,
+    "to": 2
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "IT WAS FLOATING ABOVE YOU",
+     "sync": true,
+     "hi": [
+      "FLOATING"
+     ],
+     "y": 0.24,
+     "at": "water",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "remember",
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": "floating",
+     "name": "angelic",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -14
+   }
+  }
+ ]
+}

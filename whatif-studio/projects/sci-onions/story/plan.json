@@ -1,0 +1,1301 @@
+{
+ "hook": {
+  "top": "WHY DO ONIONS",
+  "line": "MAKE YOU",
+  "hi": "CRY?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "cut",
+  "thousands",
+  "cells",
+  "chemicals",
+  "mix",
+  "react",
+  "gas",
+  "eyes",
+  "irritates",
+  "sting",
+  "tears",
+  "chill",
+  "sharp",
+  "defence"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "playful",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Kitchen: an onion on a chopping board, a knife ready",
+   "world": "room",
+   "w": {
+    "kind": "kitchen",
+    "props": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "r": 1.4,
+       "color": "#8a6a4a"
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        0.05,
+        1.0
+       ],
+       "color": "#c89a5a"
+      },
+      "pos": [
+       0,
+       1.08,
+       0
+      ]
+     },
+     {
+      "type": "apple",
+      "o": {
+       "color": "#9a3a72"
+      },
+      "s": 2.2,
+      "name": "onion",
+      "pos": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.75,
+        0.22,
+        0.03
+       ],
+       "color": "#e8ecf2",
+       "emissive": "#5a6070",
+       "ei": 0.5
+      },
+      "pos": [
+       0.95,
+       1.45,
+       0.25
+      ],
+      "move": [
+       "chop",
+       [
+        -0.45,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.45,
+        0.13,
+        0.08
+       ],
+       "color": "#2a1a12"
+      },
+      "pos": [
+       1.5499999999999998,
+       1.49,
+       0.25
+      ],
+      "move": [
+       "chop",
+       [
+        -0.45,
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 3.6,
+    "height": 0.9
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "events": [
+    {
+     "e": "chop",
+     "at": "cry",
+     "dur": 0.3
+    }
+   ],
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#3a9aff",
+     "at": "cry",
+     "a": 0.12
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": "cry",
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "The knife slices in and tiny cells burst open",
+   "world": "room",
+   "w": {
+    "kind": "kitchen",
+    "props": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "r": 1.4,
+       "color": "#8a6a4a"
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        0.05,
+        1.0
+       ],
+       "color": "#c89a5a"
+      },
+      "pos": [
+       0,
+       1.08,
+       0
+      ]
+     },
+     {
+      "type": "apple",
+      "o": {
+       "color": "#9a3a72"
+      },
+      "s": 2.2,
+      "name": "onion",
+      "pos": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.75,
+        0.22,
+        0.03
+       ],
+       "color": "#e8ecf2",
+       "emissive": "#5a6070",
+       "ei": 0.5
+      },
+      "pos": [
+       0.95,
+       1.45,
+       0.25
+      ],
+      "move": [
+       "cut",
+       [
+        -0.45,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.45,
+        0.13,
+        0.08
+       ],
+       "color": "#2a1a12"
+      },
+      "pos": [
+       1.5499999999999998,
+       1.49,
+       0.25
+      ],
+      "move": [
+       "cut",
+       [
+        -0.45,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 40,
+       "area": [
+        1.4,
+        1.0
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.4,
+      "o": {
+       "color": "#fff0b0",
+       "size": 0.18,
+       "opacity": 0.95
+      },
+      "show": "burst",
+      "rnd": true,
+      "seed": 5
+     }
+    ],
+    "focus": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 2.8,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.85,
+    "shake": [
+     {
+      "at": "cut",
+      "amp": 0.25,
+      "dur": 0.4
+     }
+    ]
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "cut",
+     "at": "cut",
+     "dur": 0.4
+    },
+    {
+     "e": "burst",
+     "at": "break",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "THOUSANDS OF TINY CELLS",
+     "sync": true,
+     "hi": [
+      "CELLS"
+     ],
+     "y": 0.24,
+     "at": "thousands",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "cut",
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": "break",
+     "name": "glass_break",
+     "gain": -14
+    },
+    {
+     "at": "thousands",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Two kinds of chemicals, once separate, flow together",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 14,
+       "area": [
+        0.7,
+        2.4
+       ]
+      },
+      "at": [
+       -0.9,
+       0
+      ],
+      "y": 1.2,
+      "o": {
+       "color": "#ffd23f",
+       "size": 0.7,
+       "opacity": 0.95
+      },
+      "twinkle": 2,
+      "move": [
+       "mix",
+       [
+        0.8,
+        0,
+        0
+       ]
+      ],
+      "seed": 2
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 14,
+       "area": [
+        0.7,
+        2.4
+       ]
+      },
+      "at": [
+       0.9,
+       0
+      ],
+      "y": 1.2,
+      "o": {
+       "color": "#b07aff",
+       "size": 0.7,
+       "opacity": 0.95
+      },
+      "twinkle": 2,
+      "move": [
+       "mix",
+       [
+        -0.8,
+        0,
+        0
+       ]
+      ],
+      "seed": 3
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 6,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "mix",
+     "at": "suddenly",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "KEPT APART",
+     "at": "kept",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#7a4aff"
+    },
+    {
+     "t": "kin",
+     "text": "THEY MIX",
+     "sync": true,
+     "hi": [
+      "MIX"
+     ],
+     "y": 0.26,
+     "at": "mix",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "kept",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "mix",
+     "name": "swish",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "A reaction flashes and a green gas forms",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       1.2,
+       0
+      ],
+      "o": {
+       "color": "#ffffff",
+       "size": 2.2,
+       "opacity": 0.8
+      },
+      "show": "react",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 30,
+       "area": [
+        2.5,
+        1.5
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.0,
+      "o": {
+       "color": "#7aff6a",
+       "size": 0.55,
+       "opacity": 0.8
+      },
+      "twinkle": 2,
+      "show": "gas",
+      "rnd": true,
+      "move": [
+       "gas",
+       [
+        0,
+        2.0,
+        0
+       ]
+      ],
+      "seed": 6
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 6,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.9,
+    "to": 1.1
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "react",
+     "at": "react",
+     "dur": 0.4
+    },
+    {
+     "e": "gas",
+     "at": "invisible",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "AN INVISIBLE GAS",
+     "sync": true,
+     "hi": [
+      "GAS"
+     ],
+     "y": 0.24,
+     "at": "invisible",
+     "hiColor": "#7aff6a"
+    },
+    {
+     "t": "chip",
+     "text": "SYN-PROPANETHIAL-S-OXIDE",
+     "at": "syn",
+     "align": "center",
+     "y": 0.32,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "react",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "gas",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "syn",
+     "name": "boing",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Green gas drifts up from the board toward the cook's face",
+   "world": "room",
+   "w": {
+    "kind": "kitchen",
+    "props": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "r": 1.4,
+       "color": "#8a6a4a"
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        0.05,
+        1.0
+       ],
+       "color": "#c89a5a"
+      },
+      "pos": [
+       0,
+       1.08,
+       0
+      ]
+     },
+     {
+      "type": "apple",
+      "o": {
+       "color": "#9a3a72"
+      },
+      "s": 1.1,
+      "name": "onion",
+      "pos": [
+       0.5,
+       1.1,
+       0.6
+      ]
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       -0.6
+      ],
+      "ry": 0,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 24,
+       "area": [
+        1.2,
+        0.6
+       ]
+      },
+      "at": [
+       0,
+       0.6
+      ],
+      "y": 1.2,
+      "o": {
+       "color": "#7aff6a",
+       "size": 0.35,
+       "opacity": 0.75
+      },
+      "twinkle": 2,
+      "move": [
+       "rise",
+       [
+        0,
+        0.75,
+        -0.5
+       ]
+      ],
+      "seed": 7
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 4.2,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "crane",
+    "from": -0.2,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "rise",
+     "at": "drifts",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "STRAIGHT TO YOUR EYES",
+     "sync": true,
+     "hi": [
+      "EYES"
+     ],
+     "y": 0.24,
+     "at": "reaches",
+     "hiColor": "#7aff6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "drifts",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "eyes",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Close on the face: eyes sting",
+   "world": "room",
+   "w": {
+    "kind": "kitchen",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "shiver": 1
+      },
+      "ev": {},
+      "seed": 4,
+      "name": "face"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.11,
+       2.28,
+       0.4
+      ],
+      "o": {
+       "color": "#ff5a3a",
+       "size": 0.3,
+       "opacity": 0.8
+      },
+      "twinkle": 6,
+      "show": "sting"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0.11,
+       2.28,
+       0.4
+      ],
+      "o": {
+       "color": "#ff5a3a",
+       "size": 0.3,
+       "opacity": 0.8
+      },
+      "twinkle": 6,
+      "show": "sting"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.85,
+    "shake": [
+     {
+      "at": "sting",
+      "amp": 0.3,
+      "dur": 0.6
+     }
+    ]
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "sting",
+     "at": "irritates",
+     "dur": 0.3
+    }
+   ],
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff3010",
+     "at": "irritates",
+     "a": 0.18
+    },
+    {
+     "t": "glitch",
+     "at": "sting",
+     "dur": 0.3
+    },
+    {
+     "t": "stamp",
+     "text": "STING!",
+     "at": "sting",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "irritates",
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": "sting",
+     "name": "punch",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Tears stream down to wash the gas away",
+   "world": "room",
+   "w": {
+    "kind": "kitchen",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {},
+      "ev": {},
+      "seed": 4,
+      "name": "face"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.1,
+       2.22,
+       0.42
+      ],
+      "o": {
+       "color": "#6ac8ff",
+       "size": 0.16,
+       "opacity": 0.95
+      },
+      "move": [
+       "tears",
+       [
+        0,
+        -0.35,
+        0
+       ]
+      ],
+      "show": "tears"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0.1,
+       2.22,
+       0.42
+      ],
+      "o": {
+       "color": "#6ac8ff",
+       "size": 0.16,
+       "opacity": 0.95
+      },
+      "move": [
+       "tears",
+       [
+        0,
+        -0.35,
+        0
+       ]
+      ],
+      "show": "tears"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "push",
+    "from": 0.95,
+    "to": 0.85
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "tears",
+     "at": "flood",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "TEARS WASH IT AWAY",
+     "sync": true,
+     "hi": [
+      "TEARS"
+     ],
+     "y": 0.24,
+     "at": "flood",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "flood",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "wash",
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Pro tip: a chilled onion and a sharp knife",
+   "world": "room",
+   "w": {
+    "kind": "kitchen",
+    "props": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "r": 1.4,
+       "color": "#8a6a4a"
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        0.05,
+        1.0
+       ],
+       "color": "#c89a5a"
+      },
+      "pos": [
+       0,
+       1.08,
+       0
+      ]
+     },
+     {
+      "type": "apple",
+      "o": {
+       "color": "#9a3a72"
+      },
+      "s": 2.2,
+      "name": "onion",
+      "pos": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.75,
+        0.22,
+        0.03
+       ],
+       "color": "#e8ecf2",
+       "emissive": "#5a6070",
+       "ei": 0.5
+      },
+      "pos": [
+       0.95,
+       1.45,
+       0.25
+      ],
+      "move": [
+       "slice",
+       [
+        -0.45,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.45,
+        0.13,
+        0.08
+       ],
+       "color": "#2a1a12"
+      },
+      "pos": [
+       1.5499999999999998,
+       1.49,
+       0.25
+      ],
+      "move": [
+       "slice",
+       [
+        -0.45,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        1,
+        1
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.5,
+      "o": {
+       "color": "#bfe8ff",
+       "size": 0.25,
+       "opacity": 0.8
+      },
+      "twinkle": 3,
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.8
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 3.2,
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "slice",
+     "at": "sharp",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "1",
+       "text": "CHILL IT FIRST"
+      },
+      {
+       "label": "2",
+       "text": "SHARP KNIFE"
+      }
+     ],
+     "at": "chill",
+     "every": 1.2,
+     "y": 0.16
+    },
+    {
+     "t": "check",
+     "at": "fewer",
+     "y": 0.42,
+     "r": 60
+    }
+   ],
+   "sfx": [
+    {
+     "at": "chill",
+     "name": "freeze",
+     "gain": -8
+    },
+    {
+     "at": "sharp",
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": "fewer",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "In a field, an animal sniffs a wild onion and backs off",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 12,
+    "props": [
+     {
+      "type": "apple",
+      "o": {
+       "color": "#9a3a72"
+      },
+      "s": 3.0,
+      "name": "onion",
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "bear",
+      "at": [
+       2.6,
+       0
+      ],
+      "ry": -1.57,
+      "s": 0.4,
+      "o": {
+       "color": "#8a5a2a"
+      },
+      "move": [
+       "back",
+       [
+        1.6,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        30,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -12
+      ],
+      "seed": 4,
+      "s": 1.3
+     }
+    ],
+    "focus": [
+     1,
+     1.0,
+     0
+    ],
+    "dist": 7,
+    "height": 1.2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "back",
+     "at": "stop",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "DEFENCE SYSTEM",
+     "sync": true,
+     "hi": [
+      "DEFENCE"
+     ],
+     "y": 0.24,
+     "at": "defence",
+     "hiColor": "#ff8a1a"
+    },
+    {
+     "t": "stamp",
+     "text": "BACK OFF!",
+     "at": "stop",
+     "y": 0.3,
+     "size": 90,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "defence",
+     "name": "stinger",
+     "gain": -6
+    },
+    {
+     "at": "stop",
+     "name": "boing",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

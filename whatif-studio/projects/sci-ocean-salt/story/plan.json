@@ -1,0 +1,829 @@
+{
+ "hook": {
+  "top": "WHY IS THE",
+  "line": "OCEAN",
+  "hi": "SALTY?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "rain",
+  "acidic",
+  "rocks",
+  "rivers",
+  "minerals",
+  "evaporates",
+  "salt",
+  "millions",
+  "volcanoes",
+  "vents",
+  "fifty",
+  "never",
+  "thirstier"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 1,
+   "mood": "calm",
+   "intensity": 0.5
+  },
+  {
+   "at": 4,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 7,
+   "mood": "wonder",
+   "intensity": 0.65
+  },
+  {
+   "at": 8,
+   "mood": "playful",
+   "intensity": 0.55
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Underwater over a reef, fish swirling",
+   "world": "sea",
+   "w": {
+    "jelly": 3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.2,
+    "to": 0.9
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "salty",
+     "name": "gulp",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "Rain falling over green hills",
+   "world": "land",
+   "w": {
+    "time": "storm",
+    "hills": 22,
+    "rain": true,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 20,
+       "area": [
+        50,
+        20
+       ]
+      },
+      "at": [
+       0,
+       -16
+      ],
+      "seed": 3,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     -10
+    ],
+    "dist": 20,
+    "height": 3
+   },
+   "cam": {
+    "type": "crane",
+    "from": 1,
+    "to": 4
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "IT STARTS WITH RAIN",
+     "sync": true,
+     "hi": [
+      "RAIN"
+     ],
+     "y": 0.24,
+     "at": "starts",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rain",
+     "name": "thunder",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -12
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Rain wears away at rocks",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 10,
+    "rain": true,
+    "props": [
+     {
+      "type": "box",
+      "rep": {
+       "n": 26,
+       "area": [
+        10,
+        8
+       ]
+      },
+      "o": {
+       "size": [
+        1.4,
+        1.0,
+        1.2
+       ],
+       "color": "#a8a8b0"
+      },
+      "ry": 0,
+      "rj": 3,
+      "seed": 5,
+      "name": "rock"
+     }
+    ],
+    "focus": [
+     0,
+     0.6,
+     0
+    ],
+    "dist": 8,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.85
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SLIGHTLY ACIDIC",
+     "at": "acidic",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "kin",
+     "text": "BREAKS DOWN ROCKS",
+     "sync": true,
+     "hi": [
+      "ROCKS"
+     ],
+     "y": 0.3,
+     "at": "breaks",
+     "hiColor": "#ff8a1a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "acidic",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "rocks",
+     "name": "punch",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -14
+   }
+  },
+  {
+   "line": 3,
+   "scene": "A river flows down to the sea",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 16,
+    "water": "#2a7aa8",
+    "waterY": -0.9,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 30,
+       "area": [
+        6,
+        40
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "y": 0.2,
+      "o": {
+       "color": "#ffd23f",
+       "size": 0.6,
+       "opacity": 0.9
+      },
+      "move": [
+       "flow",
+       [
+        0,
+        0,
+        20
+       ]
+      ],
+      "seed": 3
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 12,
+       "area": [
+        40,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "seed": 4,
+      "s": 1.3
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     -6
+    ],
+    "dist": 16,
+    "height": 6
+   },
+   "cam": {
+    "type": "slide",
+    "h": 6
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "flow",
+     "at": "rivers",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "DISSOLVED MINERALS",
+     "at": "dissolved",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#c8862a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rivers",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "minerals",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Water vapour rises off the sea; salt crystals stay",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "terrain": false,
+    "water": "#1a80a8",
+    "amp": 0.3,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 40,
+       "area": [
+        30,
+        16
+       ]
+      },
+      "at": [
+       0,
+       -8
+      ],
+      "y": 0.4,
+      "o": {
+       "color": "#dff6ff",
+       "size": 1.2,
+       "opacity": 0.7
+      },
+      "move": [
+       "evap",
+       [
+        0,
+        12,
+        0
+       ]
+      ],
+      "seed": 4
+     },
+     {
+      "type": "box",
+      "pos": [
+       0,
+       0.2,
+       -1
+      ],
+      "o": {
+       "size": [
+        2.4,
+        0.8,
+        2.4
+       ],
+       "color": "#ffffff",
+       "emissive": "#999999",
+       "ei": 0.5
+      },
+      "ry": 0.6,
+      "show": "stay",
+      "pop": true
+     },
+     {
+      "type": "box",
+      "rep": {
+       "n": 14,
+       "area": [
+        3,
+        3
+       ]
+      },
+      "at": [
+       0,
+       -1
+      ],
+      "y": 0.7,
+      "o": {
+       "size": [
+        0.35,
+        0.35,
+        0.35
+       ],
+       "color": "#ffffff",
+       "emissive": "#999999",
+       "ei": 0.5
+      },
+      "show": "stay",
+      "rnd": true,
+      "seed": 6
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     -4
+    ],
+    "dist": 12,
+    "height": 3
+   },
+   "cam": {
+    "type": "crane",
+    "from": 1,
+    "to": 4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "evap",
+     "at": "evaporates",
+     "dur": 3.0
+    },
+    {
+     "e": "stay",
+     "at": "salt",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WATER LEAVES",
+     "at": "water",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#2a8aff"
+    },
+    {
+     "t": "kin",
+     "text": "SALT STAYS",
+     "sync": true,
+     "hi": [
+      "SALT"
+     ],
+     "y": 0.3,
+     "at": "salt",
+     "hiColor": "#ffffff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "evaporates",
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": "salt",
+     "name": "pop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Time-lapse sweep over a huge ocean",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "terrain": false,
+    "water": "#1a6a98",
+    "amp": 0.8,
+    "props": [
+     {
+      "type": "boat",
+      "at": [
+       0,
+       -10
+      ],
+      "ry": 0.6,
+      "bob": 0.5
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -10
+    ],
+    "dist": 30,
+    "height": 10
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.5,
+    "to": 0.5
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "MILLIONS OF YEARS",
+     "at": "millions",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#7a4aff"
+    },
+    {
+     "t": "bar",
+     "label": "SALT",
+     "value": 0.85,
+     "vt": "BUILDING UP",
+     "at": "built",
+     "color": "#3fe0ff",
+     "y": 0.28
+    }
+   ],
+   "sfx": [
+    {
+     "at": "millions",
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": "built",
+     "name": "riser",
+     "gain": -10,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "A glowing vent on the sea floor",
+   "world": "sea",
+   "w": {
+    "fishCount": 60,
+    "props": [
+     {
+      "type": "fire",
+      "pos": [
+       0,
+       0.5,
+       -4
+      ],
+      "o": {
+       "count": 60,
+       "size": 2
+      }
+     },
+     {
+      "type": "smoke",
+      "pos": [
+       0,
+       2,
+       -4
+      ],
+      "o": {
+       "count": 80
+      },
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       1,
+       -4
+      ],
+      "o": {
+       "color": "#ff6a1a",
+       "size": 5,
+       "opacity": 0.8
+      },
+      "name": "vent"
+     }
+    ]
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.85
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "vent",
+     "text": "UNDERSEA VENT",
+     "at": "vents",
+     "dx": 160,
+     "dy": -260
+    }
+   ],
+   "sfx": [
+    {
+     "at": "undersea",
+     "name": "boom_real",
+     "gain": -12
+    },
+    {
+     "at": "vents",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "A thick white layer of salt rises over the land",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 12,
+    "props": [
+     {
+      "type": "box",
+      "pos": [
+       0,
+       -12,
+       -20
+      ],
+      "o": {
+       "size": [
+        400,
+        10,
+        400
+       ],
+       "color": "#f4f4f8",
+       "emissive": "#666670",
+       "ei": 0.3
+      },
+      "ry": 0,
+      "move": [
+       "fill",
+       [
+        0,
+        12.5,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        40,
+        20
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "seed": 3
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       4
+      ],
+      "ry": 0.3,
+      "anim": {
+       "look": 0.3
+      }
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "dist": 18,
+    "height": 5
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.9,
+    "to": 1.2
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "fill",
+     "at": "cover",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 150,
+     "suffix": "+ METRES",
+     "label": "SALT LAYER",
+     "at": "layer",
+     "dur": 1.0,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "cover",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "fifty",
+     "name": "counter",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "A person on the beach about to drink seawater",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 4,
+    "water": "#1a80a8",
+    "waterY": -0.5,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "think": 1
+      }
+     },
+     {
+      "type": "cup",
+      "at": [
+       0.8,
+       0.6
+      ],
+      "o": {
+       "color": "#2a8aff"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 5.5,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "NEVER DRINK SEAWATER",
+     "at": "never",
+     "y": 0.2,
+     "size": 70,
+     "color": "#ff3b3b"
+    },
+    {
+     "t": "kin",
+     "text": "EVEN THIRSTIER",
+     "sync": true,
+     "hi": [
+      "THIRSTIER"
+     ],
+     "y": 0.32,
+     "at": "leave",
+     "hiColor": "#ff8a1a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "never",
+     "name": "buzz",
+     "gain": -8
+    },
+    {
+     "at": "thirstier",
+     "name": "sad_trombone",
+     "gain": -12
+    }
+   ]
+  }
+ ]
+}

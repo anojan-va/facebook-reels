@@ -138,14 +138,14 @@ export function atmosphere(r, color = '#5aa8ff', sunDir = new THREE.Vector3(-1, 
 // earth({ r, sunDir, clouds, night, seed, frozen, dry, burnt, dark, tilt }) -> Group; .update(t) spins it.
 // .surface .cloudLayer .atmo; set .uniforms.nightK / dayK / tint for "lights out", "sun gone", "burning" looks.
 export function earth(o = {}) {
-  const r = o.r || 2, sunDir = o.sunDir || new THREE.Vector3(-1, 0.25, 0.6).normalize(), maps = earthMaps(o.seed || 7, o);
+  const r = o.r || 2, sunDir = Array.isArray(o.sunDir) ? new THREE.Vector3(...o.sunDir).normalize() : (o.sunDir || new THREE.Vector3(-1, 0.25, 0.6).normalize()), maps = earthMaps(o.seed || 7, o);
   const uniforms = { dayMap: { value: maps.day }, nightMap: { value: maps.night }, specMap: { value: maps.spec }, sunDir: { value: sunDir }, nightK: { value: o.night ?? 1 }, dayK: { value: o.day ?? 1 }, tint: { value: C(o.tint || '#ffffff') } };
   const g = new THREE.Group(), spin = new THREE.Group(); g.add(spin); g.rotation.z = o.tilt ?? 0.41;
   const surface = new THREE.Mesh(new THREE.SphereGeometry(r, 96, 48), new THREE.ShaderMaterial({ vertexShader: PLANET_VS, fragmentShader: EARTH_FS, uniforms })); spin.add(surface);
   let cloudLayer = null; if (o.clouds !== false) { cloudLayer = new THREE.Mesh(new THREE.SphereGeometry(r * 1.012, 96, 48), new THREE.MeshStandardMaterial({ map: maps.clouds, transparent: true, opacity: o.clouds ?? 0.9, depthWrite: false, roughness: 1 })); spin.add(cloudLayer); }
   const atmo = o.atmosphere === false ? null : atmosphere(r, o.atmoColor || '#4f9dff', sunDir, { strength: o.atmoStrength ?? 1.3 }); if (atmo) g.add(atmo);
   Object.assign(g, { surface, cloudLayer, atmo, uniforms, spin, r });
-  g.update = (t, speed = o.spin ?? 0.05) => { spin.rotation.y = (o.phase || 0) + t * speed; if (cloudLayer) cloudLayer.rotation.y = t * speed * 0.25; };
+  g.update = (t, speed) => { if (typeof speed !== 'number') speed = o.spin ?? 0.05; spin.rotation.y = (o.phase || 0) + t * speed; if (cloudLayer) cloudLayer.rotation.y = t * speed * 0.25; };
   g.update(0); return g;
 }
 function moonTex(seed) {
@@ -157,7 +157,7 @@ function moonTex(seed) {
 }
 // moon({ r, seed }) -> Mesh lit by the stage sun (MeshStandard with a bump map); .update(t) slow spin
 export function moon(o = {}) {
-  const t = moonTex(o.seed || 3); const m = new THREE.Mesh(new THREE.SphereGeometry(o.r || 0.55, 96, 48), new THREE.MeshStandardMaterial({ map: t, bumpMap: t, bumpScale: 1.2, roughness: 1, metalness: 0, color: C(o.color || '#ffffff') }));
+  const t = moonTex(o.seed || 3); const m = new THREE.Mesh(new THREE.SphereGeometry(o.r || 0.55, 96, 48), new THREE.MeshStandardMaterial({ map: t, bumpMap: t, bumpScale: 1.2, roughness: 1, metalness: 0, color: C(o.color || '#ffffff'), emissive: C(o.emissive || '#000000'), emissiveMap: o.emissive ? t : null, emissiveIntensity: o.ei ?? 1 }));
   m.castShadow = m.receiveShadow = true; m.update = (tt) => { m.rotation.y = (o.phase || 0) + tt * (o.spin ?? 0.02); }; return m;
 }
 // sun({ r, color }) -> Group with a hot core + layered additive halos; .update(t) pulses the corona

@@ -1,0 +1,902 @@
+{
+ "title": "Why Do We Dream",
+ "duration": 33.43,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.553,
+   "line": "Why do we dream?",
+   "scene": "A sleeper in a moonlit bedroom, dream lights floating above",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "night": true,
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "pos": [
+        0,
+        0.55,
+        0.1
+       ],
+       "ry": 0,
+       "anim": {
+        "sleep": 1
+       },
+       "seed": 3
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#b07aff",
+        "size": 0.5,
+        "opacity": 0.9
+       },
+       "rep": {
+        "n": 18,
+        "area": [
+         2.4,
+         1.6
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 2.4,
+       "twinkle": 2,
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      0.8,
+      0
+     ],
+     "dist": 5,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 0.783,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "snore",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s02",
+   "start": 1.553,
+   "end": 5.127,
+   "line": "Most vivid dreams happen during a stage of sleep called REM.",
+   "scene": "Close on the sleeper as REM sleep begins",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "night": true,
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "pos": [
+        0,
+        0.55,
+        0.1
+       ],
+       "ry": 0,
+       "anim": {
+        "sleep": 1
+       },
+       "seed": 3
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#b07aff",
+        "size": 0.5,
+        "opacity": 0.9
+       },
+       "rep": {
+        "n": 24,
+        "area": [
+         2.4,
+         1.6
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 2.4,
+       "twinkle": 2,
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      0.8,
+      0
+     ],
+     "dist": 3.4,
+     "height": 2
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 3.4,
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "REM",
+      "at": 2.961,
+      "y": 0.2,
+      "size": 140,
+      "color": "#b07aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.885,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.961,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.127,
+   "end": 11.03,
+   "line": "REM stands for Rapid Eye Movement, because your eyes dart around behind your eyelids.",
+   "scene": "Closed eyes darting under the eyelids",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "shut": 0.9,
+        "look": 0.0
+       },
+       "ev": {},
+       "seed": 3,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#b07aff",
+        "size": 0.18,
+        "opacity": 0.9
+       },
+       "pos": [
+        -0.11,
+        2.25,
+        0.42
+       ],
+       "move": [
+        "dart",
+        [
+         0.05,
+         0,
+         0
+        ]
+       ],
+       "twinkle": 8
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#b07aff",
+        "size": 0.18,
+        "opacity": 0.9
+       },
+       "pos": [
+        0.11,
+        2.25,
+        0.42
+       ],
+       "move": [
+        "dart",
+        [
+         0.05,
+         0,
+         0
+        ]
+       ],
+       "twinkle": 8
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1,
+     "night": true
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.85
+    },
+    "events": [
+     {
+      "e": "dart",
+      "at": 3.497,
+      "dur": 0.3
+     }
+    ],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "R",
+        "text": "RAPID"
+       },
+       {
+        "label": "E",
+        "text": "EYE"
+       },
+       {
+        "label": "M",
+        "text": "MOVEMENT"
+       }
+      ],
+      "at": 1.023,
+      "every": 0.4,
+      "y": 0.14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.023,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 1.387,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 1.605,
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 11.03,
+   "end": 13.921,
+   "line": "During REM, your brain is almost as active as when you're awake.",
+   "scene": "The dreaming brain lights up",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      3,
+      0,
+      -1
+     ],
+     "dist": 11
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.3,
+     "to": 0.3,
+     "h": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "glitch",
+      "at": 1.523,
+      "dur": 0.3
+     },
+     {
+      "t": "kin",
+      "text": "AS ACTIVE AS WHEN AWAKE",
+      "sync": true,
+      "hi": [
+       "AWAKE"
+      ],
+      "y": 0.24,
+      "at": 1.523,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.434,
+       1.523,
+       1.789,
+       1.877,
+       2.276
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.859,
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": 2.276,
+     "name": "powerup",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.921,
+   "end": 17.686,
+   "line": "But your body is paralysed, so you don't act out your dreams.",
+   "scene": "The body lies perfectly still, paralysed in sleep",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "night": true,
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "pos": [
+        0,
+        0.55,
+        0.1
+       ],
+       "ry": 0,
+       "anim": {
+        "sleep": 1
+       },
+       "seed": 3
+      }
+     ],
+     "focus": [
+      0,
+      0.8,
+      0
+     ],
+     "dist": 4.2,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#3a6aff",
+      "at": 0.994,
+      "a": 0.2
+     },
+     {
+      "t": "stamp",
+      "text": "PARALYSED",
+      "at": 0.994,
+      "y": 0.2,
+      "size": 96,
+      "color": "#3fe0ff"
+     },
+     {
+      "t": "chip",
+      "text": "SO YOU DON'T ACT THEM OUT",
+      "at": 2.357,
+      "align": "center",
+      "y": 0.3,
+      "bg": "#7a4aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.605,
+     "name": "freeze",
+     "gain": -8
+    },
+    {
+     "at": 2.357,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s06",
+   "start": 17.686,
+   "end": 22.12,
+   "line": "Many scientists think dreams help sort memories and process emotions.",
+   "scene": "Memories and feelings flow through neurons",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 12
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "SORT MEMORIES"
+       },
+       {
+        "label": "2",
+        "text": "PROCESS EMOTIONS"
+       }
+      ],
+      "at": 2.05,
+      "every": 1.0,
+      "y": 0.14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.05,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 3.49,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 22.12,
+   "end": 25.873,
+   "line": "Others think dreaming is how the brain practises dealing with threats.",
+   "scene": "A dream threat: a shadowy beast approaches in the dark",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        -0.6,
+        0
+       ],
+       "ry": 0.8,
+       "anim": {
+        "shiver": 1
+       },
+       "seed": 3
+      },
+      {
+       "type": "bear",
+       "at": [
+        2.6,
+        -1.0
+       ],
+       "ry": -1.2,
+       "s": 0.55,
+       "o": {
+        "color": "#7a6a8a"
+       },
+       "move": [
+        "come",
+        [
+         -1.4,
+         0,
+         0.6
+        ]
+       ]
+      }
+     ],
+     "focus": [
+      0.4,
+      1.2,
+      0
+     ],
+     "dist": 6,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.85,
+     "shake": [
+      {
+       "at": 3.01,
+       "amp": 0.4,
+       "dur": 0.6
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "come",
+      "at": 1.91,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff2010",
+      "at": 3.01,
+      "a": 0.2
+     },
+     {
+      "t": "kin",
+      "text": "PRACTICE FOR THREATS",
+      "sync": true,
+      "hi": [
+       "THREATS"
+      ],
+      "y": 0.24,
+      "at": 1.91,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       1.91,
+       2.03,
+       3.01
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "sneak",
+     "gain": -10
+    },
+    {
+     "at": 3.01,
+     "name": "dun_dun",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 25.873,
+   "end": 28.76,
+   "line": "You dream several times every single night.",
+   "scene": "Night after night, dreams bloom above the sleeper",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "night": true,
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "pos": [
+        0,
+        0.55,
+        0.1
+       ],
+       "ry": 0,
+       "anim": {
+        "sleep": 1
+       },
+       "seed": 3
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#b07aff",
+        "size": 0.5,
+        "opacity": 0.9
+       },
+       "rep": {
+        "n": 30,
+        "area": [
+         2.4,
+         1.6
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 2.4,
+       "twinkle": 2,
+       "seed": 4,
+       "show": "many",
+       "rnd": true
+      }
+     ],
+     "focus": [
+      0,
+      0.8,
+      0
+     ],
+     "dist": 5.5,
+     "height": 2
+    },
+    "cam": {
+     "type": "crane",
+     "from": 0,
+     "to": 1.5
+    },
+    "events": [
+     {
+      "e": "many",
+      "at": 0.657,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "EVERY NIGHT",
+      "at": 1.417,
+      "y": 0.2,
+      "size": 96,
+      "color": "#b07aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.657,
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": 2.113,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s09",
+   "start": 28.76,
+   "end": 33.43,
+   "line": "But you forget most of them within minutes of waking up.",
+   "scene": "Morning: the dream lights fade as the sleeper wakes",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        1.6,
+        1.4
+       ],
+       "ry": -0.3,
+       "anim": {
+        "look": -0.2,
+        "blink": 0.5
+       },
+       "seed": 3
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#b07aff",
+        "size": 0.5,
+        "opacity": 0.9
+       },
+       "rep": {
+        "n": 24,
+        "area": [
+         2.4,
+         1.6
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 2.4,
+       "twinkle": 2,
+       "seed": 4,
+       "hide": "gone"
+      }
+     ],
+     "focus": [
+      0.8,
+      1.4,
+      0.6
+     ],
+     "dist": 6,
+     "height": 1.0
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [
+     {
+      "e": "gone",
+      "at": 0.56,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "FORGOTTEN IN MINUTES",
+      "sync": true,
+      "hi": [
+       "FORGOTTEN"
+      ],
+      "y": 0.24,
+      "at": 0.56,
+      "hiColor": "#b07aff",
+      "wt": [
+       0.56,
+       0.68,
+       2.064
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.56,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 2.679,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 11.03
+  },
+  {
+   "start": 11.03,
+   "mood": "calm",
+   "intensity": 0.55,
+   "end": 22.12
+  },
+  {
+   "start": 22.12,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 28.76
+  },
+  {
+   "start": 28.76,
+   "mood": "calm",
+   "intensity": 0.65,
+   "end": 33.43
+  }
+ ]
+}

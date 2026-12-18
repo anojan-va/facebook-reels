@@ -1,0 +1,1002 @@
+{
+ "title": "Why Do Leaves Change Colour",
+ "duration": 31.649,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.292,
+   "line": "Why do leaves change colour in autumn?",
+   "scene": "A green forest bursts into autumn colours",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 14,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 3,
+       "s": 1.4,
+       "o": {
+        "color": "#3f8a3a"
+       },
+       "hide": "turn",
+       "rnd": true
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 3,
+       "s": 1.4,
+       "o": {
+        "color": "#ff8a1a"
+       },
+       "show": "turn",
+       "rnd": true,
+       "jitter": true
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -8
+     ],
+     "dist": 18,
+     "height": 5
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.15,
+     "to": 0.95
+    },
+    "events": [
+     {
+      "e": "turn",
+      "at": 0.922,
+      "dur": 1.6
+     }
+    ],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 1.24,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.292,
+   "end": 5.963,
+   "line": "Leaves are green because of chlorophyll, which turns sunlight into food.",
+   "scene": "A single green tree soaking up sunlight",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "hills": 10,
+     "props": [
+      {
+       "type": "tree",
+       "at": [
+        0,
+        0
+       ],
+       "s": 2.0,
+       "o": {
+        "color": "#3f8a3a"
+       },
+       "name": "tree"
+      },
+      {
+       "type": "sun",
+       "pos": [
+        -30,
+        40,
+        -80
+       ],
+       "o": {
+        "r": 5
+       }
+      },
+      {
+       "type": "glow",
+       "rep": {
+        "n": 20,
+        "area": [
+         4,
+         4
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 4,
+       "o": {
+        "color": "#7aff6a",
+        "size": 0.5,
+        "opacity": 0.9
+       },
+       "twinkle": 3,
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "dist": 14,
+     "height": 1
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "CHLOROPHYLL",
+      "sync": true,
+      "hi": [
+       "CHLOROPHYLL"
+      ],
+      "y": 0.24,
+      "at": 1.297,
+      "hiColor": "#3fe07a",
+      "wt": [
+       1.297
+      ]
+     },
+     {
+      "t": "chip",
+      "text": "SUNLIGHT \u2192 FOOD",
+      "at": 2.493,
+      "align": "center",
+      "y": 0.32,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.297,
+     "name": "stinger",
+     "gain": -8
+    },
+    {
+     "at": 3.091,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.963,
+   "end": 9.507,
+   "line": "But yellow and orange colours were hiding in the leaf all along.",
+   "scene": "Yellow and orange glow faintly under the green",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "hills": 10,
+     "props": [
+      {
+       "type": "tree",
+       "at": [
+        0,
+        0
+       ],
+       "s": 2.0,
+       "o": {
+        "color": "#3f8a3a"
+       },
+       "hide": "reveal"
+      },
+      {
+       "type": "tree",
+       "at": [
+        0,
+        0
+       ],
+       "s": 2.0,
+       "o": {
+        "color": "#f2c21a"
+       },
+       "show": "reveal"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        4.6,
+        0
+       ],
+       "o": {
+        "color": "#ffb03a",
+        "size": 6,
+        "opacity": 0.35
+       }
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "dist": 14,
+     "height": 1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "reveal",
+      "at": 1.801,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "HIDING ALL ALONG",
+      "sync": true,
+      "hi": [
+       "HIDING"
+      ],
+      "y": 0.24,
+      "at": 1.801,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.801,
+       2.654,
+       2.825
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.321,
+     "name": "sneak",
+     "gain": -10
+    },
+    {
+     "at": 1.801,
+     "name": "shock_effect",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 9.507,
+   "end": 14.13,
+   "line": "As days get shorter and colder, trees stop making chlorophyll.",
+   "scene": "Shorter, colder days settle over the forest",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 14,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 3,
+       "s": 1.4,
+       "o": {
+        "color": "#3f8a3a"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -8
+     ],
+     "dist": 18,
+     "height": 5
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SHORTER DAYS",
+      "at": 0.818,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "chip",
+      "text": "COLDER NIGHTS",
+      "at": 1.56,
+      "align": "center",
+      "y": 0.24,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "stamp",
+      "text": "CHLOROPHYLL: OFF",
+      "at": 2.599,
+      "y": 0.34,
+      "size": 50,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.818,
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": 2.599,
+     "name": "buzz",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s05",
+   "start": 14.13,
+   "end": 18.113,
+   "line": "The green fades away, and the hidden yellows and oranges appear.",
+   "scene": "The green drains away, yellows and oranges appear",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 14,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 5,
+       "s": 1.4,
+       "o": {
+        "color": "#3f8a3a"
+       },
+       "hide": "fade",
+       "rnd": true
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 5,
+       "s": 1.4,
+       "o": {
+        "color": "#f2c21a"
+       },
+       "show": "fade",
+       "rnd": true,
+       "jitter": true
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 5,
+       "s": 1.4,
+       "o": {
+        "color": "#ff8a1a"
+       },
+       "show": "appear",
+       "rnd": true,
+       "jitter": true
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -8
+     ],
+     "dist": 18,
+     "height": 5
+    },
+    "cam": {
+     "type": "crane",
+     "from": 2,
+     "to": 6
+    },
+    "events": [
+     {
+      "e": "fade",
+      "at": 0.647,
+      "dur": 1.6
+     },
+     {
+      "e": "appear",
+      "at": 3.191,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "THE GREEN FADES",
+      "sync": true,
+      "hi": [
+       "GREEN"
+      ],
+      "y": 0.24,
+      "at": 0.336,
+      "hiColor": "#3fe07a",
+      "wt": [
+       0.15,
+       0.336,
+       0.647
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.647,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 3.191,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 18.113,
+   "end": 21.397,
+   "line": "Some trees even make brand new red pigments.",
+   "scene": "Bright red trees join the canopy",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 14,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 7,
+       "s": 1.4,
+       "o": {
+        "color": "#3f8a3a"
+       },
+       "hide": "red",
+       "rnd": true
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 7,
+       "s": 1.4,
+       "o": {
+        "color": "#ff8a1a"
+       },
+       "show": "never",
+       "rnd": true,
+       "jitter": true
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 24,
+        "area": [
+         40,
+         24
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 7,
+       "s": 1.4,
+       "o": {
+        "color": "#c0302a"
+       },
+       "show": "red",
+       "rnd": true,
+       "jitter": true
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -8
+     ],
+     "dist": 18,
+     "height": 5
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "red",
+      "at": 0.804,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "BRAND NEW REDS",
+      "sync": true,
+      "hi": [
+       "REDS"
+      ],
+      "y": 0.24,
+      "at": 1.384,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       1.384,
+       1.747,
+       1.965
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.384,
+     "name": "powerup",
+     "gain": -10
+    },
+    {
+     "at": 2.182,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s07",
+   "start": 21.397,
+   "end": 25.58,
+   "line": "Then a layer of cells seals off each leaf, and it falls.",
+   "scene": "Orange leaves drift down to the ground",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 10,
+     "props": [
+      {
+       "type": "tree",
+       "at": [
+        0,
+        0
+       ],
+       "s": 2.0,
+       "o": {
+        "color": "#ff8a1a"
+       }
+      },
+      {
+       "type": "box",
+       "rep": {
+        "n": 60,
+        "area": [
+         8,
+         8
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 6,
+       "o": {
+        "size": [
+         0.35,
+         0.03,
+         0.28
+        ],
+        "color": "#ff8a1a"
+       },
+       "rz": 0.5,
+       "rj": 3,
+       "move": [
+        "fall",
+        [
+         1.5,
+         -6,
+         0
+        ]
+       ],
+       "seed": 8
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "dist": 13,
+     "height": 1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "fall",
+      "at": 3.375,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SEALED OFF",
+      "at": 1.532,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#c8862a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.532,
+     "name": "zip_away",
+     "gain": -10
+    },
+    {
+     "at": 3.375,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 25.58,
+   "end": 28.279,
+   "line": "This helps the tree save water and survive the winter.",
+   "scene": "Bare snowy forest in winter",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "palette": "snow",
+     "hills": 14,
+     "snow": true,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         40,
+         20
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 3,
+       "s": 1.4,
+       "o": {
+        "color": "#dfe8f0"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -8
+     ],
+     "dist": 16,
+     "height": 4
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "SAVES WATER FOR WINTER",
+      "sync": true,
+      "hi": [
+       "WINTER"
+      ],
+      "y": 0.24,
+      "at": 0.923,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       0.923,
+       1.116,
+       1.236,
+       1.985
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.985,
+     "name": "freeze",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s09",
+   "start": 28.279,
+   "end": 31.649,
+   "line": "In spring, the whole cycle starts again.",
+   "scene": "Spring: a fresh green tree grows back",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "hills": 12,
+     "props": [
+      {
+       "type": "tree",
+       "at": [
+        0,
+        0
+       ],
+       "s": 1.2,
+       "o": {
+        "color": "#5fd04a"
+       },
+       "grow": [
+        "grow",
+        1.6
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         40,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -14
+       ],
+       "seed": 3,
+       "s": 1.3,
+       "o": {
+        "color": "#5fd04a"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      2.5,
+      0
+     ],
+     "dist": 13,
+     "height": 1.5
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.85,
+     "to": 1.2
+    },
+    "events": [
+     {
+      "e": "grow",
+      "at": 0.254,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "AND AGAIN",
+      "sync": true,
+      "hi": [
+       "AGAIN"
+      ],
+      "y": 0.24,
+      "at": 0.88,
+      "hiColor": "#3fe07a",
+      "wt": [
+       0.88,
+       1.713
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.254,
+     "name": "powerup",
+     "gain": -10
+    },
+    {
+     "at": 1.713,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 9.507
+  },
+  {
+   "start": 9.507,
+   "mood": "calm",
+   "intensity": 0.55,
+   "end": 21.397
+  },
+  {
+   "start": 21.397,
+   "mood": "sad",
+   "intensity": 0.5,
+   "end": 28.279
+  },
+  {
+   "start": 28.279,
+   "mood": "hopeful",
+   "intensity": 0.65,
+   "end": 31.649
+  }
+ ]
+}

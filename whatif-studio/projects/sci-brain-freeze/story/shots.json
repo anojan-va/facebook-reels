@@ -1,0 +1,781 @@
+{
+ "title": "Why Do We Get Brain Freeze",
+ "duration": 31.335,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.023,
+   "line": "Why do we get brain freeze?",
+   "scene": "Someone sips an icy drink and winces",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0.9
+       ],
+       "o": {
+        "r": 1.2,
+        "color": "#8a6a4a"
+       }
+      },
+      {
+       "type": "cup",
+       "pos": [
+        0.8,
+        1.06,
+        0.7
+       ],
+       "s": 0.9,
+       "o": {
+        "color": "#3a9aff"
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "shiver": 1
+       },
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 5,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#3a9aff",
+      "at": 1.254,
+      "a": 0.2
+     },
+     {
+      "t": "glitch",
+      "at": 1.254,
+      "dur": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "gulp",
+     "gain": -8
+    },
+    {
+     "at": 1.254,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.023,
+   "end": 5.364,
+   "line": "It starts when something icy cold touches the roof of your mouth.",
+   "scene": "Close on the face, mouth open: cold hits the roof of the mouth",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "yawn": 0.35
+       },
+       "ev": {},
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        2.12,
+        0.4
+       ],
+       "o": {
+        "color": "#9fd8ff",
+        "size": 0.35,
+        "opacity": 0.9
+       },
+       "show": "cold",
+       "twinkle": 3,
+       "name": "roof"
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "cold",
+      "at": 1.287,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "ret",
+      "anchor": "roof",
+      "r": 60,
+      "at": 2.206,
+      "color": "#3fe0ff"
+     },
+     {
+      "t": "kin",
+      "text": "ROOF OF YOUR MOUTH",
+      "sync": true,
+      "hi": [
+       "ROOF"
+      ],
+      "y": 0.24,
+      "at": 2.206,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.206,
+       2.423,
+       2.531,
+       2.747
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.287,
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": 2.206,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.364,
+   "end": 8.66,
+   "line": "Right above it are blood vessels that help supply your brain.",
+   "scene": "Inside: red blood cells rush through vessels toward the brain",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood"
+    },
+    "cam": {
+     "type": "push",
+     "d": 8,
+     "from": 1.1,
+     "to": 0.85
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "BLOOD VESSELS",
+      "sync": true,
+      "hi": [
+       "BLOOD"
+      ],
+      "y": 0.24,
+      "at": 1.001,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       1.001,
+       1.285
+      ]
+     },
+     {
+      "t": "chip",
+      "text": "SUPPLYING YOUR BRAIN",
+      "at": 2.137,
+      "align": "center",
+      "y": 0.32,
+      "bg": "#7a4aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.001,
+     "name": "heartbeat",
+     "gain": -8
+    },
+    {
+     "at": 2.705,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.66,
+   "end": 12.083,
+   "line": "The cold makes them shrink suddenly, then rush to widen again.",
+   "scene": "The vessels clench in the cold, then swell back",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood"
+    },
+    "cam": {
+     "type": "pull",
+     "d": 8,
+     "from": 0.8,
+     "to": 1.15,
+     "shake": [
+      {
+       "at": 2.492,
+       "amp": 0.4,
+       "dur": 0.8
+      }
+     ]
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#3a9aff",
+      "at": 1.021,
+      "a": 0.35,
+      "out": 2.492
+     },
+     {
+      "t": "stamp",
+      "text": "SHRINK",
+      "at": 1.021,
+      "y": 0.2,
+      "size": 96,
+      "color": "#3fe0ff",
+      "out": 2.492
+     },
+     {
+      "t": "stamp",
+      "text": "WIDEN!",
+      "at": 2.492,
+      "y": 0.3,
+      "size": 110,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.021,
+     "name": "slide_down",
+     "gain": -6
+    },
+    {
+     "at": 2.492,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.083,
+   "end": 15.734,
+   "line": "That sudden swelling sets off a big nerve called the trigeminal nerve.",
+   "scene": "A giant nerve lights up with an electric signal",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      3,
+      0,
+      -1
+     ],
+     "dist": 11
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.3,
+     "to": 0.3,
+     "h": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "glitch",
+      "at": 1.085,
+      "dur": 0.3
+     },
+     {
+      "t": "kin",
+      "text": "TRIGEMINAL NERVE",
+      "sync": true,
+      "hi": [
+       "TRIGEMINAL"
+      ],
+      "y": 0.24,
+      "at": 2.435,
+      "hiColor": "#ffd23f",
+      "wt": [
+       2.435,
+       2.955
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.085,
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": 2.435,
+     "name": "powerup",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s06",
+   "start": 15.734,
+   "end": 18.718,
+   "line": "And your brain thinks the pain is coming from your forehead.",
+   "scene": "Close on the face: a red pain glow throbs on the forehead",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "shiver": 1
+       },
+       "ev": {},
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        2.42,
+        0.38
+       ],
+       "o": {
+        "color": "#ff3b3b",
+        "size": 0.7,
+        "opacity": 0.85
+       },
+       "twinkle": 5,
+       "show": "pain",
+       "name": "head"
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.85,
+     "shake": [
+      {
+       "at": 2.169,
+       "amp": 0.3,
+       "dur": 0.8
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "pain",
+      "at": 1.184,
+      "dur": 0.3
+     }
+    ],
+    "gfx": [
+     {
+      "t": "ret",
+      "anchor": "head",
+      "r": 80,
+      "at": 2.169,
+      "color": "#ff3b3b"
+     },
+     {
+      "t": "kin",
+      "text": "FROM YOUR FOREHEAD?",
+      "sync": true,
+      "hi": [
+       "FOREHEAD?"
+      ],
+      "y": 0.24,
+      "at": 1.48,
+      "hiColor": "#ff3b3b",
+      "wt": [
+       1.775,
+       1.972,
+       2.169
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.184,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 2.169,
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s07",
+   "start": 18.718,
+   "end": 21.619,
+   "line": "Scientists call it sphenopalatine ganglioneuralgia.",
+   "scene": "Neurons fire as the long scientific name appears",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 12
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "SPHENOPALATINE",
+      "at": 0.999,
+      "y": 0.2,
+      "size": 64,
+      "color": "#ffd23f"
+     },
+     {
+      "t": "stamp",
+      "text": "GANGLIONEURALGIA",
+      "at": 1.742,
+      "y": 0.27,
+      "size": 60,
+      "color": "#3fe0ff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "thinking",
+     "gain": -12
+    },
+    {
+     "at": 0.999,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.742,
+     "name": "boing",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 21.619,
+   "end": 25.915,
+   "line": "The fix is simple. Press your tongue to the roof of your mouth to warm it up.",
+   "scene": "Back in the kitchen, relief: tongue pressed up to warm the mouth",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "look": 0.1
+       },
+       "ev": {},
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        2.12,
+        0.4
+       ],
+       "o": {
+        "color": "#ffb03a",
+        "size": 0.6,
+        "opacity": 0.8
+       },
+       "show": "warm",
+       "twinkle": 2
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [
+     {
+      "e": "warm",
+      "at": 3.323,
+      "dur": 0.5
+     }
+    ],
+    "gfx": [
+     {
+      "t": "check",
+      "at": 0.62,
+      "y": 0.72,
+      "r": 60
+     },
+     {
+      "t": "kin",
+      "text": "TONGUE TO THE ROOF",
+      "sync": true,
+      "hi": [
+       "TONGUE"
+      ],
+      "y": 0.24,
+      "at": 1.149,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.678,
+       2.031,
+       2.148,
+       2.324
+      ]
+     },
+     {
+      "t": "tint",
+      "color": "#ffb03a",
+      "at": 3.323,
+      "a": 0.18
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.62,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 1.149,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 3.323,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s09",
+   "start": 25.915,
+   "end": 31.335,
+   "line": "And here's the twist. Your brain itself can't feel pain at all.",
+   "scene": "Inside the calm brain: neurons glow softly",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      3,
+      0,
+      -1
+     ],
+     "dist": 13
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.85,
+     "to": 1.15
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "TWIST",
+      "at": 0.971,
+      "y": 0.18,
+      "size": 80,
+      "color": "#ff3b3b"
+     },
+     {
+      "t": "kin",
+      "text": "YOUR BRAIN CAN'T FEEL PAIN",
+      "sync": true,
+      "hi": [
+       "PAIN"
+      ],
+      "y": 0.28,
+      "at": 1.867,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.568,
+       1.867,
+       2.688,
+       2.986,
+       3.285
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.971,
+     "name": "record_scratch",
+     "gain": -8
+    },
+    {
+     "at": 3.285,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 8.66
+  },
+  {
+   "start": 8.66,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 18.718
+  },
+  {
+   "start": 18.718,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 25.915
+  },
+  {
+   "start": 25.915,
+   "mood": "playful",
+   "intensity": 0.65,
+   "end": 31.335
+  }
+ ]
+}

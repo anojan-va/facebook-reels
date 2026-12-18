@@ -1,0 +1,528 @@
+{
+ "hook": {
+  "top": "HOW DOES",
+  "line": "YOUR HEART",
+  "hi": "BEAT?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "hundred",
+  "thousand",
+  "electrical",
+  "spark",
+  "pacemaker",
+  "squeeze",
+  "chambers",
+  "valves",
+  "lub",
+  "dub",
+  "seven",
+  "twice",
+  "never"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 2,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 5,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "hopeful",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A glowing beating heart",
+   "world": "body",
+   "w": {
+    "kind": "heart"
+   },
+   "cam": {
+    "type": "push",
+    "d": 16,
+    "from": 1.15,
+    "to": 0.9
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -6
+    },
+    {
+     "at": "beat",
+     "name": "heartbeat",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "The heart beats as a counter races",
+   "world": "body",
+   "w": {
+    "kind": "heart"
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 16,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 100000,
+     "suffix": "",
+     "label": "BEATS EVERY DAY",
+     "at": "about",
+     "dur": 1.2,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "about",
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": "day",
+     "name": "heartbeat",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "An electric spark flashes at the top of the heart",
+   "world": "body",
+   "w": {
+    "kind": "heart",
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       1.0,
+       1.6,
+       0.9
+      ],
+      "o": {
+       "color": "#fff27a",
+       "size": 2.5,
+       "opacity": 1.0
+      },
+      "show": "spark",
+      "pop": true,
+      "name": "spark"
+     }
+    ]
+   },
+   "cam": {
+    "type": "push",
+    "d": 15,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "spark",
+     "at": "spark",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "flash",
+     "at": "spark",
+     "dur": 0.25,
+     "color": "#fff27a"
+    },
+    {
+     "t": "call",
+     "anchor": "spark",
+     "text": "NATURAL PACEMAKER",
+     "at": "pacemaker",
+     "dx": 140,
+     "dy": -260
+    }
+   ],
+   "sfx": [
+    {
+     "at": "electrical",
+     "name": "buzz",
+     "gain": -8
+    },
+    {
+     "at": "spark",
+     "name": "flash",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "The electrical signal ripples along nerve fibres",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     4,
+     0,
+     -1
+    ],
+    "dist": 12
+   },
+   "cam": {
+    "type": "slide",
+    "h": 0.8
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "THE SIGNAL SPREADS",
+     "sync": true,
+     "hi": [
+      "SPREADS"
+     ],
+     "y": 0.24,
+     "at": "signal",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "signal",
+     "name": "zip_away",
+     "gain": -8
+    },
+    {
+     "at": "squeeze",
+     "name": "punch",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Top chambers, then bottom chambers squeeze",
+   "world": "body",
+   "w": {
+    "kind": "heart"
+   },
+   "cam": {
+    "type": "push",
+    "d": 15
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "1",
+       "text": "TOP CHAMBERS"
+      },
+      {
+       "label": "2",
+       "text": "BOTTOM CHAMBERS"
+      }
+     ],
+     "at": "top",
+     "every": 1.2,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "at": "top",
+     "name": "kick",
+     "gain": -8
+    },
+    {
+     "at": "bottom",
+     "name": "kick",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Valves snap shut: lub dub",
+   "world": "body",
+   "w": {
+    "kind": "heart"
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 14,
+    "from": 0.3,
+    "to": -0.3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "LUB",
+     "at": "lub",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ff3b3b",
+     "out": "dub"
+    },
+    {
+     "t": "stamp",
+     "text": "DUB",
+     "at": "dub",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "snap",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "lub",
+     "name": "heartbeat",
+     "gain": -2
+    },
+    {
+     "at": "dub",
+     "name": "heartbeat",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Rivers of red blood cells rushing through a vessel",
+   "world": "body",
+   "w": {
+    "kind": "blood",
+    "dist": 9
+   },
+   "cam": {
+    "type": "slide",
+    "h": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 7000,
+     "suffix": " LITRES",
+     "label": "PUMPED EVERY DAY",
+     "at": "pumps",
+     "dur": 1.0,
+     "y": 0.2,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pumps",
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": "blood",
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "A glowing red line wraps around the Earth",
+   "world": "space",
+   "w": {
+    "phase": 2.0,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 60,
+       "area": [
+        0.1,
+        0.1
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "color": "#ff3a3a",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "seed": 3,
+      "name": "ring"
+     }
+    ],
+    "earthOpts": {}
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 10,
+    "h": 0.6,
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 2,
+     "suffix": "X AROUND EARTH",
+     "at": "wrap",
+     "dur": 0.8,
+     "y": 0.2
+    },
+    {
+     "t": "kin",
+     "text": "BLOOD VESSELS",
+     "sync": true,
+     "hi": [
+      "VESSELS"
+     ],
+     "y": 0.3,
+     "at": "vessels",
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "long",
+     "name": "riser",
+     "gain": -10,
+     "dur": 1.2
+    },
+    {
+     "at": "twice",
+     "name": "ding",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "A person sleeps peacefully as the heartbeat continues",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "night": true,
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "pos": [
+       0,
+       0.55,
+       0.1
+      ],
+      "ry": 0,
+      "anim": {
+       "sleep": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "dist": 5,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "IT NEVER TAKES A BREAK",
+     "sync": true,
+     "hi": [
+      "NEVER"
+     ],
+     "y": 0.24,
+     "at": "never",
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "never",
+     "name": "heartbeat",
+     "gain": -6
+    },
+    {
+     "at": "sleep",
+     "name": "heartbeat",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -24
+   }
+  }
+ ]
+}

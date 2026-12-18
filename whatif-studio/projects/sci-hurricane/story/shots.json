@@ -1,0 +1,855 @@
+{
+ "title": "How Do Hurricanes Form",
+ "duration": 36.521,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.153,
+   "line": "How do hurricanes form?",
+   "scene": "A hurricane spiral seen from above the ocean",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "terrain": false,
+     "water": "#1d6a9a",
+     "amp": 0.6,
+     "props": [
+      {
+       "type": "cyclone",
+       "pos": [
+        0,
+        22,
+        0
+       ],
+       "o": {
+        "r": 26,
+        "count": 12000,
+        "size": 1.1,
+        "spin": 0.3
+       },
+       "name": "storm"
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 34,
+     "height": 70
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.15,
+     "to": 0.95
+    },
+    "events": [],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "wind",
+     "gain": -6,
+     "dur": 2.5
+    },
+    {
+     "at": 0.691,
+     "name": "thunder",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -14
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.153,
+   "end": 6.717,
+   "line": "It starts over warm tropical oceans, at least twenty six degrees Celsius.",
+   "scene": "Warm turquoise tropical sea under the sun",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "terrain": false,
+     "water": "#1aa0b8",
+     "amp": 0.3,
+     "props": [
+      {
+       "type": "boat",
+       "at": [
+        3,
+        -6
+       ],
+       "ry": 0.6,
+       "bob": 0.3
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -10
+     ],
+     "dist": 20,
+     "height": 4
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 26,
+      "suffix": "\u00b0C+",
+      "label": "SEA SURFACE",
+      "at": 2.383,
+      "dur": 0.9,
+      "y": 0.2,
+      "color": "#ff8a1a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.916,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 2.383,
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.717,
+   "end": 9.926,
+   "line": "Warm, moist air rises from the sea surface.",
+   "scene": "Warm moist air rises off the waves",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "terrain": false,
+     "water": "#1a80a8",
+     "amp": 0.6,
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 40,
+        "area": [
+         40,
+         20
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "y": 0.5,
+       "o": {
+        "color": "#dff6ff",
+        "size": 1.4,
+        "opacity": 0.7
+       },
+       "move": [
+        "rise",
+        [
+         0,
+         14,
+         0
+        ]
+       ],
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -10
+     ],
+     "dist": 20,
+     "height": 4
+    },
+    "cam": {
+     "type": "crane",
+     "from": 1,
+     "to": 6
+    },
+    "events": [
+     {
+      "e": "rise",
+      "at": 1.23,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "WARM AIR RISES",
+      "sync": true,
+      "hi": [
+       "RISES"
+      ],
+      "y": 0.24,
+      "at": 1.23,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       0.15,
+       1.014,
+       1.23
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.23,
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 9.926,
+   "end": 13.969,
+   "line": "As it rises, it cools and builds huge thunderstorm clouds.",
+   "scene": "Towering storm clouds with lightning",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "terrain": false,
+     "water": "#2a4a5a",
+     "amp": 1.0,
+     "props": [
+      {
+       "type": "smoke",
+       "rep": {
+        "n": 6,
+        "area": [
+         50,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -40
+       ],
+       "y": 18,
+       "o": {
+        "count": 90
+       },
+       "s": 6,
+       "seed": 4
+      }
+     ],
+     "focus": [
+      0,
+      14,
+      -30
+     ],
+     "dist": 30,
+     "height": 0,
+     "rain": true
+    },
+    "cam": {
+     "type": "low",
+     "h": 2,
+     "up": 12
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "flash",
+      "at": 2.245,
+      "dur": 0.3
+     },
+     {
+      "t": "flash",
+      "at": 3.431,
+      "dur": 0.2
+     },
+     {
+      "t": "kin",
+      "text": "THUNDERSTORM CLOUDS",
+      "sync": true,
+      "hi": [
+       "THUNDERSTORM"
+      ],
+      "y": 0.24,
+      "at": 1.59,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.245,
+       3.031
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.066,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.245,
+     "name": "thunder",
+     "gain": -4
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -14
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.969,
+   "end": 18.395,
+   "line": "More air rushes in to replace it, and Earth's spin twists it into a giant spiral.",
+   "scene": "The clouds twist into a giant spiral",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "terrain": false,
+     "water": "#1d6a9a",
+     "amp": 0.6,
+     "props": [
+      {
+       "type": "cyclone",
+       "pos": [
+        0,
+        22,
+        0
+       ],
+       "o": {
+        "r": 26,
+        "count": 12000,
+        "size": 1.1,
+        "spin": 0.6
+       },
+       "name": "storm"
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 40,
+     "height": 60
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "EARTH'S SPIN TWISTS IT",
+      "at": 2.398,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "kin",
+      "text": "GIANT SPIRAL",
+      "sync": true,
+      "hi": [
+       "SPIRAL"
+      ],
+      "y": 0.3,
+      "at": 3.462,
+      "hiColor": "#ffd23f",
+      "wt": [
+       3.462,
+       3.758
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.564,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 3.758,
+     "name": "swish",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s06",
+   "start": 18.395,
+   "end": 22.584,
+   "line": "At the centre forms the eye, a calm, often clear circle.",
+   "scene": "Diving down toward the calm eye",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "terrain": false,
+     "water": "#1d6a9a",
+     "amp": 0.6,
+     "props": [
+      {
+       "type": "cyclone",
+       "pos": [
+        0,
+        22,
+        0
+       ],
+       "o": {
+        "r": 22,
+        "count": 12000,
+        "size": 1.1,
+        "spin": 0.4
+       },
+       "name": "storm"
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 18,
+     "height": 60
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.2,
+     "to": 0.7
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ret",
+      "anchor": "storm",
+      "r": 120,
+      "at": 1.472,
+      "color": "#ffd23f"
+     },
+     {
+      "t": "stamp",
+      "text": "THE EYE",
+      "at": 1.472,
+      "y": 0.2,
+      "size": 100,
+      "color": "#ffd23f"
+     },
+     {
+      "t": "chip",
+      "text": "CALM INSIDE",
+      "at": 2.029,
+      "align": "center",
+      "y": 0.3,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.472,
+     "name": "stinger",
+     "gain": -6
+    },
+    {
+     "at": 2.029,
+     "name": "angelic",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 22.584,
+   "end": 26.467,
+   "line": "Around it, winds can blow faster than two hundred and fifty kilometres per hour.",
+   "scene": "Ferocious winds and rain lash a coast",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "hills": 10,
+     "rain": true,
+     "water": "#2a4a5a",
+     "waterY": -0.9,
+     "amp": 1.6,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 14,
+        "area": [
+         30,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "seed": 3,
+       "s": 1.3,
+       "ev": {
+        "bend": 1
+       }
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         20,
+         6
+        ]
+       },
+       "at": [
+        4,
+        -10
+       ],
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -6
+     ],
+     "dist": 16,
+     "height": 3
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 0.692,
+       "amp": 0.5,
+       "dur": 3.0
+      }
+     ]
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 250,
+      "suffix": "+ KM/H",
+      "at": 1.284,
+      "dur": 1.0,
+      "y": 0.2,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.692,
+     "name": "wind",
+     "gain": -4,
+     "dur": 3
+    },
+    {
+     "at": 2.418,
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -10
+   }
+  },
+  {
+   "id": "s08",
+   "start": 26.467,
+   "end": 30.571,
+   "line": "Over land, it loses its warm water fuel and starts to weaken.",
+   "scene": "The storm drifts over land and fades",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 14,
+     "props": [
+      {
+       "type": "cyclone",
+       "pos": [
+        0,
+        12,
+        -20
+       ],
+       "o": {
+        "r": 24,
+        "count": 12000,
+        "size": 1.1,
+        "spin": 0.15
+       },
+       "name": "storm"
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 10,
+        "area": [
+         40,
+         20
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "seed": 6
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      -10
+     ],
+     "dist": 40,
+     "height": 30
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "FUEL",
+      "value": 0.15,
+      "vt": "WARM WATER GONE",
+      "at": 1.041,
+      "color": "#ff8a1a",
+      "y": 0.2
+     },
+     {
+      "t": "kin",
+      "text": "IT WEAKENS",
+      "sync": true,
+      "hi": [
+       "WEAKENS"
+      ],
+      "y": 0.32,
+      "at": 3.234,
+      "hiColor": "#3fe07a",
+      "wt": [
+       0.904,
+       3.234
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.424,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 3.234,
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 30.571,
+   "end": 36.521,
+   "line": "A single hurricane can release more energy than all the world's power plants combined.",
+   "scene": "A city of lights and power towers dwarfed by the storm",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "night",
+     "terrain": false,
+     "ground": "#2a2e36",
+     "city": {
+      "blocks": 9,
+      "spacing": 10,
+      "height": 40,
+      "lit": 0.8
+     },
+     "cityAt": [
+      0,
+      0,
+      -60
+     ],
+     "props": [
+      {
+       "type": "cyclone",
+       "pos": [
+        0,
+        70,
+        -60
+       ],
+       "o": {
+        "r": 60,
+        "count": 12000,
+        "size": 1.1,
+        "spin": 0.2
+       },
+       "name": "storm"
+      },
+      {
+       "type": "tower",
+       "row": {
+        "n": 4,
+        "dx": 14
+       },
+       "at": [
+        0,
+        -10
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      25,
+      -40
+     ],
+     "dist": 60,
+     "height": 4
+    },
+    "cam": {
+     "type": "low",
+     "h": 2,
+     "up": 25
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "MORE ENERGY THAN EVERY POWER PLANT",
+      "sync": true,
+      "hi": [
+       "ENERGY"
+      ],
+      "y": 0.24,
+      "size": 76,
+      "at": 1.366,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.791,
+       2.034,
+       2.399,
+       2.519,
+       3.372,
+       3.676
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.034,
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": 4.041,
+     "name": "boom_real",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "city",
+    "gain": -22
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "tension",
+   "intensity": 0.75,
+   "end": 2.153
+  },
+  {
+   "start": 2.153,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 13.969
+  },
+  {
+   "start": 13.969,
+   "mood": "epic",
+   "intensity": 0.75,
+   "end": 22.584
+  },
+  {
+   "start": 22.584,
+   "mood": "action",
+   "intensity": 0.85,
+   "end": 26.467
+  },
+  {
+   "start": 26.467,
+   "mood": "calm",
+   "intensity": 0.5,
+   "end": 30.571
+  },
+  {
+   "start": 30.571,
+   "mood": "epic",
+   "intensity": 0.7,
+   "end": 36.521
+  }
+ ]
+}

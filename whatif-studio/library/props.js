@@ -39,6 +39,7 @@ export function person(o = {}) {
   const mouth = mesh(new THREE.TorusGeometry(0.07, 0.018, 6, 12, Math.PI), M('#7a2a22'), 0, 0.09, 0.31); mouth.rotation.z = Math.PI; head.add(mouth);
   if (o.hat) { const hm = M(o.hat); head.add(cyl(0.36, 0.04, hm, 0, 0.42, 0), cyl(0.24, 0.22, hm, 0, 0.53, 0)); }
   if (o.helmet) { const hm = new THREE.MeshStandardMaterial({ color: '#cfe8ff', transparent: true, opacity: 0.35, roughness: 0.05, metalness: 0.3 }); head.add(sph(0.48, hm, 0, 0.2, 0)); }
+  const yawnM = sph(0.075, M('#3a0a0a'), 0, 0.075, 0.29); yawnM.visible = false; head.add(yawnM);
   root.parts = { legL, legR, armL, armR, torso, head, eyes, mouth, g };
   root.update = (t, u = {}) => {
     const w = u.walk ? Math.sin(t * (u.run ? 11 : 7)) : 0, amp = u.run ? 0.9 : 0.5;
@@ -53,6 +54,10 @@ export function person(o = {}) {
     if (u.jump != null) { const k = u.jump; g.position.y = Math.max(0, k); legL.rotation.x = -0.4 * clamp(k); legR.rotation.x = 0.2 * clamp(k); armL.rotation.z = 1.4 * clamp(k); armR.rotation.z = -1.4 * clamp(k); }
     if (u.talk) mouth.scale.y = 0.6 + Math.abs(Math.sin(t * 13)) * 1.2; else mouth.scale.y = 1;
     if (u.sleep) { const k = clamp(u.sleep); g.rotation.x = -Math.PI / 2 * k; g.position.y = 0.35 * k; eyes.forEach((e, j) => e.scale.y = (j % 2 ? 0.045 : 0.085) * (1 - 0.9 * k)); } else { g.rotation.x = 0; eyes.forEach((e, j) => e.scale.y = j % 2 ? 0.045 : 0.085); }
+    if (u.yawn) { const k = Math.sin(Math.PI * clamp(u.yawn)); yawnM.visible = k > 0.05; mouth.visible = !yawnM.visible; yawnM.scale.set(0.075 * (1 + 0.3 * k), 0.075 * (0.4 + 1.6 * k), 0.04); head.rotation.x = -0.35 * k; armL.rotation.z = 2.5 * k; armR.rotation.z = -2.5 * k; torso.rotation.x = -0.12 * k; eyes.forEach((e, j) => e.scale.y = (j % 2 ? 0.045 : 0.085) * (1 - 0.8 * k)); } else { yawnM.visible = false; mouth.visible = true; }
+    if (u.blink && !u.yawn) { const ph = (t * u.blink) % 1, k = ph < 0.12 ? Math.sin(Math.PI * ph / 0.12) : 0; eyes.forEach((e, j) => e.scale.y = (j % 2 ? 0.045 : 0.085) * (1 - 0.95 * k)); }
+    if (u.shut != null && !u.yawn) eyes.forEach((e, j) => e.scale.y = (j % 2 ? 0.045 : 0.085) * (1 - 0.95 * clamp(u.shut)));
+    if (u.point) { armR.rotation.x = -1.5 * clamp(u.point); }
     if (u.look != null) head.rotation.y = u.look;
     if (u.sit) { const k = clamp(u.sit); legL.rotation.x = -1.5 * k; legR.rotation.x = -1.5 * k; g.position.y = -0.36 * k + (u.slump ? -0.08 : 0); }
   };

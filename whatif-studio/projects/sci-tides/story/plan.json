@@ -1,0 +1,1025 @@
+{
+ "hook": {
+  "top": "WHAT CAUSES",
+  "line": "THE",
+  "hi": "TIDES?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "moon",
+  "gravity",
+  "bulge",
+  "opposite",
+  "second",
+  "two",
+  "sun",
+  "half",
+  "spring",
+  "fundy",
+  "fifteen",
+  "four",
+  "away"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "wonder",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Golden coast: the tide creeps in toward the houses",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 10,
+    "water": true,
+    "waterY": -0.4,
+    "riseEv": "tide",
+    "riseBy": 0.8,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 5,
+       "area": [
+        24,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "seed": 3,
+      "ry": 0
+     },
+     {
+      "type": "boat",
+      "pos": [
+       3,
+       0,
+       8
+      ],
+      "s": 0.8
+     },
+     {
+      "type": "moon",
+      "pos": [
+       -10,
+       18,
+       -90
+      ],
+      "o": {
+       "r": 4,
+       "color": "#ffffff",
+       "emissive": "#d8d8d8",
+       "ei": 1.0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     4
+    ],
+    "dist": 16,
+    "height": 2.5
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0.5,
+    "to": 3
+   },
+   "events": [
+    {
+     "e": "tide",
+     "at": "causes",
+     "dur": 2.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": "tides",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 1,
+   "scene": "The Moon glides past Earth in space",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sunDir": [
+     -0.4,
+     0.4,
+     1
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        -0.4,
+        0.4,
+        1
+       ]
+      },
+      "name": "earth"
+     },
+     {
+      "type": "moon",
+      "pos": [
+       0,
+       7,
+       0
+      ],
+      "o": {
+       "r": 0.8,
+       "color": "#ffffff",
+       "emissive": "#d8d8d8",
+       "ei": 1.0
+      },
+      "name": "moon"
+     }
+    ],
+    "focus": [
+     0,
+     2.8,
+     0
+    ],
+    "dist": 17,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.92
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "THE MOON",
+     "at": "moon",
+     "y": 0.18,
+     "size": 110,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "moon",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "The ocean bulges toward the Moon",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sunDir": [
+     -0.4,
+     0.4,
+     1
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        -0.4,
+        0.4,
+        1
+       ]
+      },
+      "name": "earth"
+     },
+     {
+      "type": "moon",
+      "pos": [
+       0,
+       7,
+       0
+      ],
+      "o": {
+       "r": 0.8,
+       "color": "#ffffff",
+       "emissive": "#d8d8d8",
+       "ei": 1.0
+      },
+      "name": "moon"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 1.6,
+       "opacity": 0.7
+      },
+      "rep": {
+       "n": 6,
+       "area": [
+        1.6,
+        0.3
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 2.5,
+      "show": "b1",
+      "pop": true,
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     2.8,
+     0
+    ],
+    "dist": 17,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.88
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "b1",
+     "at": "bulge",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GRAVITY",
+     "at": "gravity",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#7a4aff"
+    },
+    {
+     "t": "kin",
+     "text": "WATER BULGES",
+     "sync": true,
+     "hi": [
+      "BULGES"
+     ],
+     "y": 0.26,
+     "at": "bulge",
+     "hiColor": "#3fa8ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "gravity",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "bulge",
+     "name": "slide_up",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "A second bulge rises on Earth's far side",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sunDir": [
+     -0.4,
+     0.4,
+     1
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        -0.4,
+        0.4,
+        1
+       ]
+      },
+      "name": "earth"
+     },
+     {
+      "type": "moon",
+      "pos": [
+       0,
+       7,
+       0
+      ],
+      "o": {
+       "r": 0.8,
+       "color": "#ffffff",
+       "emissive": "#d8d8d8",
+       "ei": 1.0
+      },
+      "name": "moon"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 1.6,
+       "opacity": 0.7
+      },
+      "rep": {
+       "n": 6,
+       "area": [
+        1.6,
+        0.3
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 2.5,
+      "show": "b0",
+      "pop": true,
+      "seed": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 1.6,
+       "opacity": 0.7
+      },
+      "rep": {
+       "n": 6,
+       "area": [
+        1.6,
+        0.3
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -2.5,
+      "show": "b2",
+      "pop": true,
+      "seed": 5
+     }
+    ],
+    "focus": [
+     0,
+     2.8,
+     0
+    ],
+    "dist": 17,
+    "height": 0
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 17,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "b0",
+     "at": 0.05,
+     "dur": 0.2
+    },
+    {
+     "e": "b2",
+     "at": "second",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "AND A SECOND ONE",
+     "at": "second",
+     "y": 0.18,
+     "size": 76,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "opposite",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "second",
+     "name": "slide_up",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Earth spins through both bulges",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sunDir": [
+     -0.4,
+     0.4,
+     1
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        -0.4,
+        0.4,
+        1
+       ]
+      },
+      "name": "earth"
+     },
+     {
+      "type": "moon",
+      "pos": [
+       0,
+       7,
+       0
+      ],
+      "o": {
+       "r": 0.8,
+       "color": "#ffffff",
+       "emissive": "#d8d8d8",
+       "ei": 1.0
+      },
+      "name": "moon"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 1.6,
+       "opacity": 0.7
+      },
+      "rep": {
+       "n": 6,
+       "area": [
+        1.6,
+        0.3
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 2.5,
+      "show": "b0",
+      "pop": true,
+      "seed": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 1.6,
+       "opacity": 0.7
+      },
+      "rep": {
+       "n": 6,
+       "area": [
+        1.6,
+        0.3
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -2.5,
+      "show": "b0",
+      "pop": true,
+      "seed": 5
+     }
+    ],
+    "focus": [
+     0,
+     2.8,
+     0
+    ],
+    "dist": 17,
+    "height": 0
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 17,
+    "from": -0.6,
+    "to": 0.6
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "b0",
+     "at": 0.05,
+     "dur": 0.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "2 HIGH TIDES A DAY",
+     "at": "two",
+     "y": 0.18,
+     "size": 76,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "spins",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "two",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "The distant Sun pulls too, but more weakly",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sun": true,
+    "sunR": 2.4,
+    "sunAt": [
+     0,
+     16,
+     -4
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       2,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        0,
+        1,
+        0.25
+       ]
+      }
+     },
+     {
+      "type": "moon",
+      "pos": [
+       5,
+       -4,
+       0
+      ],
+      "o": {
+       "r": 0.7,
+       "color": "#ffffff",
+       "emissive": "#d8d8d8",
+       "ei": 1.0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 34,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.95
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "SUN'S PULL ON TIDES",
+     "value": 0.46,
+     "vt": "LESS THAN HALF",
+     "at": "half",
+     "color": "#ffb03a",
+     "y": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sun",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "half",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Sun, Earth and Moon line up: a spring tide floods the shore",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sun": true,
+    "sunR": 2.4,
+    "sunAt": [
+     0,
+     16,
+     -4
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       2,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        0,
+        1,
+        0.25
+       ]
+      }
+     },
+     {
+      "type": "moon",
+      "pos": [
+       0,
+       -8,
+       0
+      ],
+      "o": {
+       "r": 0.8,
+       "color": "#ffffff",
+       "emissive": "#d8d8d8",
+       "ei": 1.0
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.06,
+        24,
+        0.06
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.0
+      },
+      "pos": [
+       0,
+       4,
+       0
+      ],
+      "show": "line"
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 34,
+    "height": 0
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 34,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "line",
+     "at": "line",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "SPRING TIDES",
+     "at": "spring",
+     "y": 0.86,
+     "size": 96,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "line",
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": "spring",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Bay of Fundy: the water surges up the coast",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 10,
+    "water": true,
+    "waterY": -0.4,
+    "riseEv": "fundy",
+    "riseBy": 2.6,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 5,
+       "area": [
+        24,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "seed": 3,
+      "ry": 0
+     },
+     {
+      "type": "boat",
+      "pos": [
+       3,
+       0,
+       8
+      ],
+      "s": 0.8
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     4
+    ],
+    "dist": 16,
+    "height": 2.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "fundy",
+     "at": "rise",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BAY OF FUNDY, CANADA",
+     "at": "canada",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 15,
+     "suffix": "+ METRES",
+     "label": "TIDAL RISE",
+     "at": "fifteen",
+     "dur": 1.0,
+     "y": 0.26
+    }
+   ],
+   "sfx": [
+    {
+     "at": "canada",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "rise",
+     "name": "slide_up",
+     "gain": -6
+    },
+    {
+     "at": "metres",
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 8,
+   "scene": "The Moon slowly drifts away from Earth",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sunDir": [
+     -0.4,
+     0.4,
+     1
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        -0.4,
+        0.4,
+        1
+       ]
+      }
+     },
+     {
+      "type": "moon",
+      "pos": [
+       0,
+       6,
+       0
+      ],
+      "o": {
+       "r": 0.8,
+       "color": "#ffffff",
+       "emissive": "#d8d8d8",
+       "ei": 1.0
+      },
+      "move": [
+       "away",
+       [
+        0,
+        2.5,
+        -1
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     2.8,
+     0
+    ],
+    "dist": 17,
+    "height": 0
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.9,
+    "to": 1.15
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "away",
+     "at": "pushing",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 4,
+     "suffix": " CM / YEAR",
+     "label": "MOON DRIFTING AWAY",
+     "at": "four",
+     "dur": 1.0,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pushing",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "year",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

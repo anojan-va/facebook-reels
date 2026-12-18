@@ -1,0 +1,848 @@
+{
+ "hook": {
+  "top": "WHY DO",
+  "line": "WE",
+  "hi": "DREAM?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "rem",
+  "rapid",
+  "eye",
+  "movement",
+  "active",
+  "awake",
+  "paralysed",
+  "memories",
+  "emotions",
+  "threats",
+  "several",
+  "forget"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "calm",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "calm",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A sleeper in a moonlit bedroom, dream lights floating above",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "night": true,
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "pos": [
+       0,
+       0.55,
+       0.1
+      ],
+      "ry": 0,
+      "anim": {
+       "sleep": 1
+      },
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#b07aff",
+       "size": 0.5,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 18,
+       "area": [
+        2.4,
+        1.6
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 2.4,
+      "twinkle": 2,
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "dist": 5,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "dream",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "snore",
+    "gain": -22
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Close on the sleeper as REM sleep begins",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "night": true,
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "pos": [
+       0,
+       0.55,
+       0.1
+      ],
+      "ry": 0,
+      "anim": {
+       "sleep": 1
+      },
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#b07aff",
+       "size": 0.5,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 24,
+       "area": [
+        2.4,
+        1.6
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 2.4,
+      "twinkle": 2,
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "dist": 3.4,
+    "height": 2
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 3.4,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "REM",
+     "at": "rem",
+     "y": 0.2,
+     "size": 140,
+     "color": "#b07aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "stage",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "rem",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Closed eyes darting under the eyelids",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "shut": 0.9,
+       "look": 0.0
+      },
+      "ev": {},
+      "seed": 3,
+      "name": "face"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#b07aff",
+       "size": 0.18,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.11,
+       2.25,
+       0.42
+      ],
+      "move": [
+       "dart",
+       [
+        0.05,
+        0,
+        0
+       ]
+      ],
+      "twinkle": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#b07aff",
+       "size": 0.18,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.11,
+       2.25,
+       0.42
+      ],
+      "move": [
+       "dart",
+       [
+        0.05,
+        0,
+        0
+       ]
+      ],
+      "twinkle": 8
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1,
+    "night": true
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.85
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "dart",
+     "at": "dart",
+     "dur": 0.3
+    }
+   ],
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "R",
+       "text": "RAPID"
+      },
+      {
+       "label": "E",
+       "text": "EYE"
+      },
+      {
+       "label": "M",
+       "text": "MOVEMENT"
+      }
+     ],
+     "at": "rapid",
+     "every": 0.4,
+     "y": 0.14
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rapid",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "eye",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "movement",
+     "name": "blip",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "The dreaming brain lights up",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     3,
+     0,
+     -1
+    ],
+    "dist": 11
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3,
+    "h": 1.0
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "glitch",
+     "at": "active",
+     "dur": 0.3
+    },
+    {
+     "t": "kin",
+     "text": "AS ACTIVE AS WHEN AWAKE",
+     "sync": true,
+     "hi": [
+      "AWAKE"
+     ],
+     "y": 0.24,
+     "at": "active",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "brain",
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": "awake",
+     "name": "powerup",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "The body lies perfectly still, paralysed in sleep",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "night": true,
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "pos": [
+       0,
+       0.55,
+       0.1
+      ],
+      "ry": 0,
+      "anim": {
+       "sleep": 1
+      },
+      "seed": 3
+     }
+    ],
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "dist": 4.2,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#3a6aff",
+     "at": "paralysed",
+     "a": 0.2
+    },
+    {
+     "t": "stamp",
+     "text": "PARALYSED",
+     "at": "paralysed",
+     "y": 0.2,
+     "size": 96,
+     "color": "#3fe0ff"
+    },
+    {
+     "t": "chip",
+     "text": "SO YOU DON'T ACT THEM OUT",
+     "at": "act",
+     "align": "center",
+     "y": 0.3,
+     "bg": "#7a4aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "body",
+     "name": "freeze",
+     "gain": -8
+    },
+    {
+     "at": "act",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Memories and feelings flow through neurons",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     0,
+     0,
+     -1
+    ],
+    "dist": 12
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "1",
+       "text": "SORT MEMORIES"
+      },
+      {
+       "label": "2",
+       "text": "PROCESS EMOTIONS"
+      }
+     ],
+     "at": "sort",
+     "every": 1.0,
+     "y": 0.14
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sort",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "emotions",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "A dream threat: a shadowy beast approaches in the dark",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       -0.6,
+       0
+      ],
+      "ry": 0.8,
+      "anim": {
+       "shiver": 1
+      },
+      "seed": 3
+     },
+     {
+      "type": "bear",
+      "at": [
+       2.6,
+       -1.0
+      ],
+      "ry": -1.2,
+      "s": 0.55,
+      "o": {
+       "color": "#7a6a8a"
+      },
+      "move": [
+       "come",
+       [
+        -1.4,
+        0,
+        0.6
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0.4,
+     1.2,
+     0
+    ],
+    "dist": 6,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.85,
+    "shake": [
+     {
+      "at": "threats",
+      "amp": 0.4,
+      "dur": 0.6
+     }
+    ]
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "come",
+     "at": "practises",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff2010",
+     "at": "threats",
+     "a": 0.2
+    },
+    {
+     "t": "kin",
+     "text": "PRACTICE FOR THREATS",
+     "sync": true,
+     "hi": [
+      "THREATS"
+     ],
+     "y": 0.24,
+     "at": "practises",
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "others",
+     "name": "sneak",
+     "gain": -10
+    },
+    {
+     "at": "threats",
+     "name": "dun_dun",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Night after night, dreams bloom above the sleeper",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "night": true,
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "pos": [
+       0,
+       0.55,
+       0.1
+      ],
+      "ry": 0,
+      "anim": {
+       "sleep": 1
+      },
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#b07aff",
+       "size": 0.5,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 30,
+       "area": [
+        2.4,
+        1.6
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 2.4,
+      "twinkle": 2,
+      "seed": 4,
+      "show": "many",
+      "rnd": true
+     }
+    ],
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "dist": 5.5,
+    "height": 2
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0,
+    "to": 1.5
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "many",
+     "at": "several",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "EVERY NIGHT",
+     "at": "every",
+     "y": 0.2,
+     "size": 96,
+     "color": "#b07aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "several",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "night",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Morning: the dream lights fade as the sleeper wakes",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "props": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0
+     },
+     {
+      "type": "person",
+      "at": [
+       1.6,
+       1.4
+      ],
+      "ry": -0.3,
+      "anim": {
+       "look": -0.2,
+       "blink": 0.5
+      },
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#b07aff",
+       "size": 0.5,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 24,
+       "area": [
+        2.4,
+        1.6
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 2.4,
+      "twinkle": 2,
+      "seed": 4,
+      "hide": "gone"
+     }
+    ],
+    "focus": [
+     0.8,
+     1.4,
+     0.6
+    ],
+    "dist": 6,
+    "height": 1.0
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.9,
+    "to": 1.1
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "gone",
+     "at": "forget",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "FORGOTTEN IN MINUTES",
+     "sync": true,
+     "hi": [
+      "FORGOTTEN"
+     ],
+     "y": 0.24,
+     "at": "forget",
+     "hiColor": "#b07aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "forget",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "waking",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

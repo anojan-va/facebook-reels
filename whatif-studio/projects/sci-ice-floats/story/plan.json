@@ -1,0 +1,1063 @@
+{
+ "hook": {
+  "top": "WHY DOES",
+  "line": "ICE",
+  "hi": "FLOAT?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "denser",
+  "opposite",
+  "hexagon",
+  "gaps",
+  "nine",
+  "lighter",
+  "tenth",
+  "lucky",
+  "lid",
+  "fish",
+  "winter"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "playful",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "hopeful",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Ice chunks float on a calm lake",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "water": true,
+    "waterY": 0,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 14,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.2,
+        0.5,
+        1.0
+       ],
+       "color": "#eef6ff",
+       "emissive": "#8ab0d0",
+       "ei": 0.5
+      },
+      "rep": {
+       "n": 8,
+       "area": [
+        10,
+        6
+       ]
+      },
+      "at": [
+       0,
+       -4
+      ],
+      "y": 0.1,
+      "ry": 0,
+      "rj": 3,
+      "seed": 3,
+      "bob": 0.05
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     -4
+    ],
+    "dist": 11,
+    "height": 2.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": "float",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A grey block sinks below the water's surface",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "water": true,
+    "waterY": 0,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 14,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.2,
+        1.2,
+        1.2
+       ],
+       "color": "#6a6a72"
+      },
+      "pos": [
+       0,
+       1.2,
+       -2
+      ],
+      "move": [
+       "sink",
+       [
+        0,
+        -3,
+        0
+       ]
+      ],
+      "name": "block"
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     -4
+    ],
+    "dist": 8,
+    "height": 1.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "sink",
+     "at": "denser",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SOLIDS USUALLY SINK",
+     "sync": true,
+     "hi": [
+      "SINK"
+     ],
+     "y": 0.24,
+     "at": "substance",
+     "hiColor": "#ff8a1a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "denser",
+     "name": "slide_down",
+     "gain": -6
+    },
+    {
+     "at": "solid",
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "An ice block pops up and bobs on the surface",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "water": true,
+    "waterY": 0,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 14,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.4,
+        0.6,
+        1.2
+       ],
+       "color": "#eef6ff",
+       "emissive": "#8ab0d0",
+       "ei": 0.5
+      },
+      "pos": [
+       0,
+       0.1,
+       -2
+      ],
+      "bob": 0.06,
+      "show": "pop",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     -4
+    ],
+    "dist": 8,
+    "height": 1.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.88
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "pop",
+     "at": "water",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "THE OPPOSITE",
+     "at": "opposite",
+     "y": 0.2,
+     "size": 96,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "water",
+     "name": "boing",
+     "gain": -8
+    },
+    {
+     "at": "opposite",
+     "name": "record_scratch",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Water molecules lock into a hexagon with a gap in the middle",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#9fd8ff",
+       "size": 0.8,
+       "opacity": 0.95
+      },
+      "pos": [
+       1.6,
+       1.4,
+       0
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#9fd8ff",
+       "size": 0.8,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.8,
+       2.79,
+       0
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#9fd8ff",
+       "size": 0.8,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.8,
+       2.79,
+       0
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#9fd8ff",
+       "size": 0.8,
+       "opacity": 0.95
+      },
+      "pos": [
+       -1.6,
+       1.4,
+       0
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#9fd8ff",
+       "size": 0.8,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.8,
+       0.01,
+       0
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#9fd8ff",
+       "size": 0.8,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.8,
+       0.01,
+       0
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff5a5a",
+       "size": 0.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.77,
+       1.82,
+       0.2
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff5a5a",
+       "size": 0.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.02,
+       2.28,
+       0.2
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff5a5a",
+       "size": 0.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.75,
+       1.86,
+       0.2
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff5a5a",
+       "size": 0.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.77,
+       0.98,
+       0.2
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff5a5a",
+       "size": 0.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.02,
+       0.52,
+       0.2
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff5a5a",
+       "size": 0.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.75,
+       0.94,
+       0.2
+      ],
+      "show": "lock",
+      "pop": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.2,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.4,
+       0
+      ],
+      "twinkle": 3,
+      "name": "gap"
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 9,
+    "height": 0
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 9,
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "lock",
+     "at": "lock",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "HEXAGON PATTERN",
+     "sync": true,
+     "hi": [
+      "HEXAGON"
+     ],
+     "y": 0.24,
+     "at": "hexagon",
+     "hiColor": "#3fe0ff"
+    },
+    {
+     "t": "call",
+     "anchor": "gap",
+     "text": "GAPS INSIDE",
+     "at": "gaps",
+     "dx": 120,
+     "dy": 220
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lock",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "hexagon",
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": "gaps",
+     "name": "blip",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Ice floats higher than the water around it",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "water": true,
+    "waterY": 0,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 14,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.2,
+        0.5,
+        1.0
+       ],
+       "color": "#eef6ff",
+       "emissive": "#8ab0d0",
+       "ei": 0.5
+      },
+      "rep": {
+       "n": 6,
+       "area": [
+        8,
+        4
+       ]
+      },
+      "at": [
+       0,
+       -4
+      ],
+      "y": 0.1,
+      "ry": 0,
+      "rj": 3,
+      "seed": 3,
+      "bob": 0.05
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     -4
+    ],
+    "dist": 9,
+    "height": 2
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 9,
+    "h": 2,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 9,
+     "suffix": "% LIGHTER",
+     "label": "THAN LIQUID WATER",
+     "at": "nine",
+     "dur": 1.0,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "nine",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "lighter",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "A huge iceberg: only its tip pokes above the sea",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "snow",
+    "hills": 6,
+    "water": "#1a5a8a",
+    "waterY": 0,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        8,
+        3.2,
+        7
+       ],
+       "color": "#f4faff",
+       "emissive": "#9ac0e0",
+       "ei": 0.4
+      },
+      "pos": [
+       0,
+       1.0,
+       -12
+      ],
+      "ry": 0.4,
+      "name": "berg"
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        2,
+        4
+       ],
+       "color": "#f4faff",
+       "emissive": "#9ac0e0",
+       "ei": 0.4
+      },
+      "pos": [
+       1.5,
+       3.0,
+       -12
+      ],
+      "ry": 0.9
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -12
+    ],
+    "dist": 18,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "low",
+    "h": 0.3,
+    "up": 3
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "ONLY A TENTH SHOWS",
+     "sync": true,
+     "hi": [
+      "TENTH"
+     ],
+     "y": 0.24,
+     "at": "tenth",
+     "hiColor": "#3fe0ff"
+    },
+    {
+     "t": "chip",
+     "text": "90% HIDDEN BELOW",
+     "at": "iceberg",
+     "align": "center",
+     "y": 0.3,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "floats",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "iceberg",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 6,
+   "scene": "A frozen lake under a snowy forest",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "snow",
+    "hills": 14,
+    "snow": true,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 18,
+       "area": [
+        44,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.6,
+      "o": {
+       "color": "#dfe8f0"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -8
+    ],
+    "dist": 12,
+    "height": 2
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0.5,
+    "to": 3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "LUCKY FOR LIFE",
+     "sync": true,
+     "hi": [
+      "LUCKY"
+     ],
+     "y": 0.24,
+     "at": "lucky",
+     "hiColor": "#3fe07a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lucky",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 7,
+   "scene": "A sheet of ice spreads across the lake like a lid",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "water": true,
+    "waterY": 0,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 14,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        30,
+        0.3,
+        20
+       ],
+       "color": "#e8f2fa",
+       "emissive": "#9ab8d0",
+       "ei": 0.4
+      },
+      "pos": [
+       0,
+       0.1,
+       -8
+      ],
+      "show": "lid",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     -4
+    ],
+    "dist": 14,
+    "height": 5
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0,
+    "to": 3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "lid",
+     "at": "lid",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "AN ICE LID",
+     "sync": true,
+     "hi": [
+      "LID"
+     ],
+     "y": 0.24,
+     "at": "lid",
+     "hiColor": "#3fe0ff"
+    },
+    {
+     "t": "chip",
+     "text": "LAKES DON'T FREEZE SOLID",
+     "at": "freezing",
+     "align": "center",
+     "y": 0.3,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lid",
+     "name": "freeze",
+     "gain": -6
+    },
+    {
+     "at": "freezing",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Under the ice, fish swim in the cold water",
+   "world": "sea",
+   "w": {
+    "fish": true,
+    "fishCount": 40,
+    "coral": false,
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 12,
+    "height": 0
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#2a7aff",
+     "at": 0.1,
+     "a": 0.15
+    },
+    {
+     "t": "kin",
+     "text": "FISH SURVIVE BELOW",
+     "sync": true,
+     "hi": [
+      "FISH"
+     ],
+     "y": 0.24,
+     "at": "fish",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fish",
+     "name": "angelic",
+     "gain": -10
+    },
+    {
+     "at": "below",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,886 @@
+{
+ "title": "Why Is The Ocean Salty",
+ "duration": 30.539,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.023,
+   "line": "Why is the ocean salty?",
+   "scene": "Underwater over a reef, fish swirling",
+   "params": {
+    "world": "sea",
+    "w": {
+     "jelly": 3
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.2,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 1.209,
+     "name": "gulp",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.023,
+   "end": 3.254,
+   "line": "It starts with rain.",
+   "scene": "Rain falling over green hills",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "storm",
+     "hills": 22,
+     "rain": true,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 20,
+        "area": [
+         50,
+         20
+        ]
+       },
+       "at": [
+        0,
+        -16
+       ],
+       "seed": 3,
+       "s": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      4,
+      -10
+     ],
+     "dist": 20,
+     "height": 3
+    },
+    "cam": {
+     "type": "crane",
+     "from": 1,
+     "to": 4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "IT STARTS WITH RAIN",
+      "sync": true,
+      "hi": [
+       "RAIN"
+      ],
+      "y": 0.24,
+      "at": 0.246,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       0.15,
+       0.246,
+       0.533,
+       0.725
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.725,
+     "name": "thunder",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -12
+   }
+  },
+  {
+   "id": "s03",
+   "start": 3.254,
+   "end": 7.658,
+   "line": "Rainwater is slightly acidic, so it slowly breaks down rocks on land.",
+   "scene": "Rain wears away at rocks",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "hills": 10,
+     "rain": true,
+     "props": [
+      {
+       "type": "box",
+       "rep": {
+        "n": 26,
+        "area": [
+         10,
+         8
+        ]
+       },
+       "o": {
+        "size": [
+         1.4,
+         1.0,
+         1.2
+        ],
+        "color": "#a8a8b0"
+       },
+       "ry": 0,
+       "rj": 3,
+       "seed": 5,
+       "name": "rock"
+      }
+     ],
+     "focus": [
+      0,
+      0.6,
+      0
+     ],
+     "dist": 8,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.85
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SLIGHTLY ACIDIC",
+      "at": 1.37,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#2a9a4a"
+     },
+     {
+      "t": "kin",
+      "text": "BREAKS DOWN ROCKS",
+      "sync": true,
+      "hi": [
+       "ROCKS"
+      ],
+      "y": 0.3,
+      "at": 2.59,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       2.59,
+       2.975,
+       3.232
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.37,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 3.232,
+     "name": "punch",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -14
+   }
+  },
+  {
+   "id": "s04",
+   "start": 7.658,
+   "end": 10.646,
+   "line": "Rivers carry those dissolved minerals out to the sea.",
+   "scene": "A river flows down to the sea",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 16,
+     "water": "#2a7aa8",
+     "waterY": -0.9,
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 30,
+        "area": [
+         6,
+         40
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "y": 0.2,
+       "o": {
+        "color": "#ffd23f",
+        "size": 0.6,
+        "opacity": 0.9
+       },
+       "move": [
+        "flow",
+        [
+         0,
+         0,
+         20
+        ]
+       ],
+       "seed": 3
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 12,
+        "area": [
+         40,
+         30
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 4,
+       "s": 1.3
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      -6
+     ],
+     "dist": 16,
+     "height": 6
+    },
+    "cam": {
+     "type": "slide",
+     "h": 6
+    },
+    "events": [
+     {
+      "e": "flow",
+      "at": 0.15,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "DISSOLVED MINERALS",
+      "at": 1.052,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#c8862a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.559,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s05",
+   "start": 10.646,
+   "end": 14.937,
+   "line": "When seawater evaporates, the water leaves, but the salt stays behind.",
+   "scene": "Water vapour rises off the sea; salt crystals stay",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "terrain": false,
+     "water": "#1a80a8",
+     "amp": 0.3,
+     "props": [
+      {
+       "type": "glow",
+       "rep": {
+        "n": 40,
+        "area": [
+         30,
+         16
+        ]
+       },
+       "at": [
+        0,
+        -8
+       ],
+       "y": 0.4,
+       "o": {
+        "color": "#dff6ff",
+        "size": 1.2,
+        "opacity": 0.7
+       },
+       "move": [
+        "evap",
+        [
+         0,
+         12,
+         0
+        ]
+       ],
+       "seed": 4
+      },
+      {
+       "type": "box",
+       "pos": [
+        0,
+        0.2,
+        -1
+       ],
+       "o": {
+        "size": [
+         2.4,
+         0.8,
+         2.4
+        ],
+        "color": "#ffffff",
+        "emissive": "#999999",
+        "ei": 0.5
+       },
+       "ry": 0.6,
+       "show": "stay",
+       "pop": true
+      },
+      {
+       "type": "box",
+       "rep": {
+        "n": 14,
+        "area": [
+         3,
+         3
+        ]
+       },
+       "at": [
+        0,
+        -1
+       ],
+       "y": 0.7,
+       "o": {
+        "size": [
+         0.35,
+         0.35,
+         0.35
+        ],
+        "color": "#ffffff",
+        "emissive": "#999999",
+        "ei": 0.5
+       },
+       "show": "stay",
+       "rnd": true,
+       "seed": 6
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      -4
+     ],
+     "dist": 12,
+     "height": 3
+    },
+    "cam": {
+     "type": "crane",
+     "from": 1,
+     "to": 4
+    },
+    "events": [
+     {
+      "e": "evap",
+      "at": 0.857,
+      "dur": 3.0
+     },
+     {
+      "e": "stay",
+      "at": 2.979,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "WATER LEAVES",
+      "at": 1.8,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#2a8aff"
+     },
+     {
+      "t": "kin",
+      "text": "SALT STAYS",
+      "sync": true,
+      "hi": [
+       "SALT"
+      ],
+      "y": 0.3,
+      "at": 2.979,
+      "hiColor": "#ffffff",
+      "wt": [
+       2.979,
+       3.215
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.857,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 2.979,
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 14.937,
+   "end": 17.852,
+   "line": "Over millions of years, that salt has built up.",
+   "scene": "Time-lapse sweep over a huge ocean",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "terrain": false,
+     "water": "#1a6a98",
+     "amp": 0.8,
+     "props": [
+      {
+       "type": "boat",
+       "at": [
+        0,
+        -10
+       ],
+       "ry": 0.6,
+       "bob": 0.5
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -10
+     ],
+     "dist": 30,
+     "height": 10
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.5,
+     "to": 0.5
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "MILLIONS OF YEARS",
+      "at": 0.392,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "bar",
+      "label": "SALT",
+      "value": 0.85,
+      "vt": "BUILDING UP",
+      "at": 2.146,
+      "color": "#3fe0ff",
+      "y": 0.28
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.392,
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": 2.146,
+     "name": "riser",
+     "gain": -10,
+     "dur": 1.2
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s07",
+   "start": 17.852,
+   "end": 20.845,
+   "line": "Undersea volcanoes and vents add even more minerals.",
+   "scene": "A glowing vent on the sea floor",
+   "params": {
+    "world": "sea",
+    "w": {
+     "fishCount": 60,
+     "props": [
+      {
+       "type": "fire",
+       "pos": [
+        0,
+        0.5,
+        -4
+       ],
+       "o": {
+        "count": 60,
+        "size": 2
+       }
+      },
+      {
+       "type": "smoke",
+       "pos": [
+        0,
+        2,
+        -4
+       ],
+       "o": {
+        "count": 80
+       },
+       "s": 1.5
+      },
+      {
+       "type": "glow",
+       "pos": [
+        0,
+        1,
+        -4
+       ],
+       "o": {
+        "color": "#ff6a1a",
+        "size": 5,
+        "opacity": 0.8
+       },
+       "name": "vent"
+      }
+     ]
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.85
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "vent",
+      "text": "UNDERSEA VENT",
+      "at": 1.273,
+      "dx": 160,
+      "dy": -260
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "boom_real",
+     "gain": -12
+    },
+    {
+     "at": 1.273,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "start": 20.845,
+   "end": 25.739,
+   "line": "All the salt in the oceans could cover every continent in a layer over one hundred and fifty metres thick.",
+   "scene": "A thick white layer of salt rises over the land",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "hills": 12,
+     "props": [
+      {
+       "type": "box",
+       "pos": [
+        0,
+        -12,
+        -20
+       ],
+       "o": {
+        "size": [
+         400,
+         10,
+         400
+        ],
+        "color": "#f4f4f8",
+        "emissive": "#666670",
+        "ei": 0.3
+       },
+       "ry": 0,
+       "move": [
+        "fill",
+        [
+         0,
+         12.5,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 10,
+        "area": [
+         40,
+         20
+        ]
+       },
+       "at": [
+        0,
+        -10
+       ],
+       "seed": 3
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        4
+       ],
+       "ry": 0.3,
+       "anim": {
+        "look": 0.3
+       }
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -6
+     ],
+     "dist": 18,
+     "height": 5
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.2
+    },
+    "events": [
+     {
+      "e": "fill",
+      "at": 1.427,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 150,
+      "suffix": "+ METRES",
+      "label": "SALT LAYER",
+      "at": 2.556,
+      "dur": 1.0,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.427,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 3.637,
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s09",
+   "start": 25.739,
+   "end": 30.539,
+   "line": "That's why you should never drink seawater. It would leave you even thirstier.",
+   "scene": "A person on the beach about to drink seawater",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "palette": "desert",
+     "hills": 4,
+     "water": "#1a80a8",
+     "waterY": -0.5,
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.3,
+       "anim": {
+        "think": 1
+       }
+      },
+      {
+       "type": "cup",
+       "at": [
+        0.8,
+        0.6
+       ],
+       "o": {
+        "color": "#2a8aff"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 5.5,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "NEVER DRINK SEAWATER",
+      "at": 0.99,
+      "y": 0.2,
+      "size": 70,
+      "color": "#ff3b3b"
+     },
+     {
+      "t": "kin",
+      "text": "EVEN THIRSTIER",
+      "sync": true,
+      "hi": [
+       "THIRSTIER"
+      ],
+      "y": 0.32,
+      "at": 2.374,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       2.77,
+       2.967
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.99,
+     "name": "buzz",
+     "gain": -8
+    },
+    {
+     "at": 2.967,
+     "name": "sad_trombone",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.55,
+   "end": 2.023
+  },
+  {
+   "start": 2.023,
+   "mood": "calm",
+   "intensity": 0.5,
+   "end": 10.646
+  },
+  {
+   "start": 10.646,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 20.845
+  },
+  {
+   "start": 20.845,
+   "mood": "wonder",
+   "intensity": 0.65,
+   "end": 25.739
+  },
+  {
+   "start": 25.739,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 30.539
+  }
+ ]
+}

@@ -1,0 +1,925 @@
+{
+ "hook": {
+  "top": "WHY DO",
+  "line": "STARS",
+  "hi": "TWINKLE?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "twinkle",
+  "atmosphere",
+  "tricks",
+  "straight",
+  "swirling",
+  "warm",
+  "cold",
+  "bend",
+  "flicker",
+  "colour",
+  "planets",
+  "discs",
+  "still",
+  "hubble",
+  "space"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "calm",
+   "intensity": 0.55
+  },
+  {
+   "at": 8,
+   "mood": "wonder",
+   "intensity": 0.7
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A twinkling starry sky over a silhouetted forest",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 16,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 70,
+       "area": [
+        160,
+        40
+       ]
+      },
+      "at": [
+       0,
+       -110
+      ],
+      "y": 40,
+      "o": {
+       "color": "#f4f8ff",
+       "size": 1.8,
+       "opacity": 1.0
+      },
+      "twinkle": 3,
+      "seed": 6
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 18,
+       "area": [
+        50,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -16
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 3.14,
+      "anim": {
+       "look": 0.2
+      }
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     -40
+    ],
+    "dist": 24,
+    "height": -2
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0.5,
+    "to": 3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "twinkle",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A star flickers, the air shimmers",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 16,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 70,
+       "area": [
+        160,
+        40
+       ]
+      },
+      "at": [
+       0,
+       -110
+      ],
+      "y": 40,
+      "o": {
+       "color": "#f4f8ff",
+       "size": 1.8,
+       "opacity": 1.0
+      },
+      "twinkle": 6,
+      "seed": 6
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 18,
+       "area": [
+        50,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -16
+      ],
+      "seed": 3,
+      "s": 1.5
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     -40
+    ],
+    "dist": 24,
+    "height": -2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "THEY DON'T",
+     "at": "don't",
+     "y": 0.18,
+     "size": 90,
+     "color": "#ff3b3b"
+    },
+    {
+     "t": "kin",
+     "text": "IT'S OUR ATMOSPHERE",
+     "sync": true,
+     "hi": [
+      "ATMOSPHERE"
+     ],
+     "y": 0.3,
+     "at": "atmosphere",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "don't",
+     "name": "record_scratch",
+     "gain": -10
+    },
+    {
+     "at": "tricks",
+     "name": "sneak",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "A beam of starlight travels straight through space",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       -12,
+       0,
+       0
+      ],
+      "o": {
+       "color": "#ffffff",
+       "size": 2.2,
+       "opacity": 1.0
+      },
+      "move": [
+       "go",
+       [
+        20,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -14,
+       0,
+       0
+      ],
+      "o": {
+       "color": "#bfe0ff",
+       "size": 1.0,
+       "opacity": 0.7
+      },
+      "move": [
+       "go",
+       [
+        20,
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    "dist": 12,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "slide",
+    "d": 12
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "go",
+     "at": "crosses",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "A PERFECTLY STRAIGHT LINE",
+     "sync": true,
+     "hi": [
+      "STRAIGHT"
+     ],
+     "y": 0.24,
+     "at": "perfectly",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "crosses",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "straight",
+     "name": "zip_away",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "The light reaches Earth's glowing atmosphere",
+   "world": "space",
+   "w": {
+    "phase": 1.6,
+    "earthOpts": {
+     "atmoStrength": 2.8
+    },
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       6,
+       1.4,
+       4
+      ],
+      "o": {
+       "color": "#ffffff",
+       "size": 1.2,
+       "opacity": 1.0
+      },
+      "move": [
+       "hit",
+       [
+        -4.6,
+        -0.6,
+        -2.4
+       ]
+      ]
+     }
+    ]
+   },
+   "cam": {
+    "type": "push",
+    "d": 8,
+    "h": 0.8
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "hit",
+     "at": "final",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SWIRLING AIR",
+     "sync": true,
+     "hi": [
+      "SWIRLING"
+     ],
+     "y": 0.24,
+     "at": "moving",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hits",
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": "swirling",
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Warm and cold pockets of air bend the light",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 16,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 70,
+       "area": [
+        160,
+        40
+       ]
+      },
+      "at": [
+       0,
+       -110
+      ],
+      "y": 40,
+      "o": {
+       "color": "#f4f8ff",
+       "size": 1.8,
+       "opacity": 1.0
+      },
+      "twinkle": 5,
+      "seed": 6
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 18,
+       "area": [
+        50,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -16
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "y": 12,
+      "o": {
+       "color": "#ff8a3a",
+       "size": 14,
+       "opacity": 0.18
+      },
+      "drive": [
+       2,
+       0
+      ],
+      "wrap": 80,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "y": 16,
+      "o": {
+       "color": "#3a8aff",
+       "size": 14,
+       "opacity": 0.18
+      },
+      "drive": [
+       -2,
+       0
+      ],
+      "wrap": 80,
+      "seed": 5
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     -40
+    ],
+    "dist": 24,
+    "height": -2
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WARM AIR",
+     "at": "warm",
+     "align": "center",
+     "y": 0.13,
+     "bg": "#e0602a"
+    },
+    {
+     "t": "chip",
+     "text": "COLD AIR",
+     "at": "cold",
+     "align": "center",
+     "y": 0.19,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "kin",
+     "text": "LIGHT BENDS",
+     "sync": true,
+     "hi": [
+      "BENDS"
+     ],
+     "y": 0.3,
+     "at": "bend",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "warm",
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": "cold",
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": "bend",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "One star flickers through colours",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "color": "#ffffff",
+       "size": 1.4,
+       "opacity": 0.9
+      },
+      "twinkle": 3
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "color": "#ff3a3a",
+       "size": 3.6,
+       "opacity": 0.85
+      },
+      "twinkle": 5,
+      "seed": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "color": "#3a6aff",
+       "size": 3.6,
+       "opacity": 0.85
+      },
+      "twinkle": 7,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "color": "#3aff6a",
+       "size": 3.6,
+       "opacity": 0.85
+      },
+      "twinkle": 9,
+      "seed": 4
+     }
+    ],
+    "dist": 10,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.8
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "1",
+       "text": "FLICKER"
+      },
+      {
+       "label": "2",
+       "text": "SHIFT"
+      },
+      {
+       "label": "3",
+       "text": "CHANGE COLOUR"
+      }
+     ],
+     "at": "flicker",
+     "every": 0.6,
+     "y": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "at": "flicker",
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": "shift",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "colour",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "A bright steady planet among twinkling stars",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 16,
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 70,
+       "area": [
+        160,
+        40
+       ]
+      },
+      "at": [
+       0,
+       -110
+      ],
+      "y": 40,
+      "o": {
+       "color": "#f4f8ff",
+       "size": 1.8,
+       "opacity": 1.0
+      },
+      "twinkle": 3,
+      "seed": 6
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 18,
+       "area": [
+        50,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -16
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "pos": [
+       14,
+       34,
+       -110
+      ],
+      "o": {
+       "color": "#ffe0a0",
+       "size": 5,
+       "opacity": 1.0
+      },
+      "name": "planet"
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     -40
+    ],
+    "dist": 24,
+    "height": -2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "ret",
+     "anchor": "planet",
+     "r": 70,
+     "at": "planets",
+     "color": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "TINY DISCS, NOT POINTS",
+     "at": "discs",
+     "align": "center",
+     "y": 0.2,
+     "bg": "#7a4aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "planets",
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": "discs",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "An astronaut floats above Earth, stars perfectly still",
+   "world": "space",
+   "w": {
+    "phase": 2.2,
+    "focus": [
+     0,
+     2.6,
+     0
+    ],
+    "dist": 6,
+    "height": 0.5,
+    "props": [
+     {
+      "type": "astronaut",
+      "pos": [
+       0.6,
+       2.6,
+       2.5
+      ],
+      "ry": -0.6,
+      "s": 0.5,
+      "bob": 0.1
+     }
+    ]
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 6,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "PERFECTLY STILL",
+     "sync": true,
+     "hi": [
+      "STILL"
+     ],
+     "y": 0.24,
+     "at": "perfectly",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "above",
+     "name": "angelic",
+     "gain": -12
+    },
+    {
+     "at": "still",
+     "name": "freeze",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "The Hubble telescope orbits above Earth",
+   "world": "space",
+   "w": {
+    "phase": 1.8,
+    "focus": [
+     0,
+     2.6,
+     0
+    ],
+    "dist": 7,
+    "height": 0.5,
+    "props": [
+     {
+      "type": "hubble",
+      "pos": [
+       0,
+       2.6,
+       2.2
+      ],
+      "ry": 0.5,
+      "s": 0.6,
+      "bob": 0.05,
+      "name": "hubble"
+     }
+    ]
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.85,
+    "to": 1.2
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "hubble",
+     "text": "HUBBLE",
+     "at": "hubble",
+     "dx": 140,
+     "dy": -260
+    },
+    {
+     "t": "kin",
+     "text": "SENT INTO SPACE",
+     "sync": true,
+     "hi": [
+      "SPACE"
+     ],
+     "y": 0.24,
+     "at": "sent",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "telescopes",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "space",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

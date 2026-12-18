@@ -1,0 +1,976 @@
+{
+ "title": "Why Does The Moon Turn Red",
+ "duration": 30.666,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.508,
+   "line": "Why does the Moon sometimes turn red?",
+   "scene": "A huge red moon hangs over a dark forest",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "night",
+     "hills": 16,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 16,
+        "area": [
+         50,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -30
+       ],
+       "seed": 4,
+       "s": 1.6
+      },
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        16,
+        -90
+       ],
+       "o": {
+        "r": 7,
+        "color": "#ff6a4a",
+        "emissive": "#8a1a08",
+        "ei": 1.2
+       }
+      }
+     ],
+     "focus": [
+      0,
+      4,
+      -20
+     ],
+     "dist": 20,
+     "height": -1
+    },
+    "cam": {
+     "type": "crane",
+     "from": 0.5,
+     "to": 3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff3010",
+      "at": 1.981,
+      "a": 0.15
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 1.981,
+     "name": "dun_dun",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.508,
+   "end": 5.781,
+   "line": "It happens during a total lunar eclipse.",
+   "scene": "Sun, Earth and Moon in space",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sun": true,
+     "sunR": 2.6,
+     "sunAt": [
+      0,
+      17,
+      -4
+     ],
+     "props": [
+      {
+       "type": "earth",
+       "pos": [
+        0,
+        2,
+        0
+       ],
+       "o": {
+        "r": 2.4,
+        "sunDir": [
+         0,
+         1,
+         0.25
+        ]
+       },
+       "name": "earth"
+      },
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        -9,
+        0
+       ],
+       "o": {
+        "r": 0.9,
+        "color": "#ffffff",
+        "emissive": "#6a6a6a",
+        "ei": 1.0
+       },
+       "name": "moon"
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "dist": 36,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.95
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "TOTAL LUNAR ECLIPSE",
+      "at": 1.464,
+      "y": 0.12,
+      "size": 64,
+      "color": "#ff6a3a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.464,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 2.237,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.781,
+   "end": 8.693,
+   "line": "That's when Earth passes directly between the Sun and the Moon.",
+   "scene": "Sun, Earth and Moon line up perfectly",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sun": true,
+     "sunR": 2.6,
+     "sunAt": [
+      0,
+      17,
+      -4
+     ],
+     "props": [
+      {
+       "type": "earth",
+       "pos": [
+        0,
+        2,
+        0
+       ],
+       "o": {
+        "r": 2.4,
+        "sunDir": [
+         0,
+         1,
+         0.25
+        ]
+       },
+       "name": "earth"
+      },
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        -9,
+        0
+       ],
+       "o": {
+        "r": 0.9,
+        "color": "#ffffff",
+        "emissive": "#6a6a6a",
+        "ei": 1.0
+       },
+       "name": "moon"
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.06,
+         26,
+         0.06
+        ],
+        "color": "#ffd23f",
+        "emissive": "#ffd23f",
+        "ei": 1.0
+       },
+       "pos": [
+        0,
+        4,
+        0
+       ],
+       "show": "line"
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "dist": 36,
+     "height": 0
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 36,
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "line",
+      "at": 1.088,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "earth",
+      "text": "EARTH",
+      "at": 0.572,
+      "dx": 150,
+      "dy": -60
+     },
+     {
+      "t": "kin",
+      "text": "PERFECTLY LINED UP",
+      "sync": true,
+      "hi": [
+       "LINED"
+      ],
+      "y": 0.86,
+      "at": 1.088,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.088,
+       1.208,
+       1.328
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.806,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 1.088,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.693,
+   "end": 12.572,
+   "line": "Earth blocks the sunlight, casting a giant shadow over the Moon.",
+   "scene": "Earth's shadow sweeps across the Moon",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sunDir": [
+      0,
+      0,
+      1
+     ],
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2,
+        "color": "#ffffff",
+        "emissive": "#d8d8d8",
+        "ei": 1.0
+       },
+       "name": "moon",
+       "hide": "shadow"
+      },
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2,
+        "color": "#4a3a3a",
+        "emissive": "#000000",
+        "ei": 0
+       },
+       "show": "shadow"
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 9,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "shadow",
+      "at": 2.516,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "EARTH BLOCKS THE SUNLIGHT",
+      "sync": true,
+      "hi": [
+       "BLOCKS"
+      ],
+      "y": 0.24,
+      "at": 0.453,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       0.15,
+       0.453,
+       0.817,
+       0.999
+      ]
+     },
+     {
+      "t": "tint",
+      "color": "#000000",
+      "at": 2.516,
+      "a": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.453,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 2.516,
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.572,
+   "end": 14.761,
+   "line": "But the Moon doesn't go completely dark.",
+   "scene": "The darkened Moon still faintly glows",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sunDir": [
+      0,
+      0,
+      1
+     ],
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2,
+        "color": "#6a3a30",
+        "emissive": "#3a0a04",
+        "ei": 0.8
+       },
+       "name": "moon"
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 8.5,
+     "height": 0
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 8.5,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "NOT COMPLETELY DARK",
+      "at": 0.988,
+      "y": 0.18,
+      "size": 64,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.616,
+     "name": "record_scratch",
+     "gain": -10
+    },
+    {
+     "at": 1.454,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s06",
+   "start": 14.761,
+   "end": 18.409,
+   "line": "Some sunlight bends through Earth's atmosphere and still reaches it.",
+   "scene": "Backlit Earth with a glowing ring of atmosphere bending sunlight",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "props": [
+      {
+       "type": "earth",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2,
+        "sunDir": [
+         0,
+         0.1,
+         -1
+        ],
+        "atmoStrength": 3.2
+       }
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff8a3a",
+        "size": 0.6,
+        "opacity": 0.95
+       },
+       "rep": {
+        "n": 16,
+        "area": [
+         0.4,
+         4.4
+        ]
+       },
+       "at": [
+        -8,
+        0
+       ],
+       "y": 0,
+       "move": [
+        "bend",
+        [
+         14,
+         0,
+         0
+        ]
+       ],
+       "seed": 3
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 8,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "bend",
+      "at": 0.784,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "LIGHT BENDS THROUGH OUR AIR",
+      "sync": true,
+      "hi": [
+       "BENDS"
+      ],
+      "y": 0.24,
+      "at": 0.784,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       0.784,
+       0.784,
+       1.048,
+       3.798,
+       3.918
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.784,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 1.735,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s07",
+   "start": 18.409,
+   "end": 22.473,
+   "line": "Our air scatters away the blue light, and lets the red light through.",
+   "scene": "Blue light scatters away; red light passes through",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "props": [
+      {
+       "type": "earth",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2,
+        "sunDir": [
+         0,
+         0.1,
+         -1
+        ],
+        "atmoStrength": 3.2
+       }
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#3f8aff",
+        "size": 0.5,
+        "opacity": 0.95
+       },
+       "rep": {
+        "n": 30,
+        "area": [
+         7,
+         7
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0,
+       "show": "blue",
+       "rnd": true,
+       "seed": 5
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff3b3b",
+        "size": 0.6,
+        "opacity": 0.95
+       },
+       "rep": {
+        "n": 12,
+        "area": [
+         0.4,
+         3
+        ]
+       },
+       "at": [
+        -7,
+        0
+       ],
+       "y": 1.5,
+       "move": [
+        "red",
+        [
+         14,
+         0,
+         0
+        ]
+       ],
+       "seed": 6
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 9,
+     "height": 0
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [
+     {
+      "e": "blue",
+      "at": 0.483,
+      "dur": 1.2
+     },
+     {
+      "e": "red",
+      "at": 2.533,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "BLUE: SCATTERED",
+      "at": 1.314,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "RED: PASSES THROUGH",
+      "at": 2.533,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d0302a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.483,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 2.533,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 22.473,
+   "end": 27.456,
+   "line": "So the Moon glows red, lit by every sunrise and sunset on Earth at once.",
+   "scene": "Close on the glowing red Moon",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sunDir": [
+      0,
+      0,
+      1
+     ],
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2,
+        "color": "#ff6a4a",
+        "emissive": "#8a1a08",
+        "ei": 1.2
+       },
+       "name": "moon"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff5a2a",
+        "size": 7,
+        "opacity": 0.25
+       },
+       "pos": [
+        0,
+        0,
+        -1
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 8,
+     "height": 0
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 8,
+     "from": 0.3,
+     "to": -0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "EVERY SUNRISE AND SUNSET",
+      "sync": true,
+      "hi": [
+       "SUNRISE",
+       "SUNSET"
+      ],
+      "y": 0.24,
+      "at": 1.992,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       1.992,
+       2.361,
+       2.877,
+       3.098
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.813,
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": 4.204,
+     "name": "angelic",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s09",
+   "start": 27.456,
+   "end": 30.666,
+   "line": "That's why people call it a blood moon.",
+   "scene": "A person watches the blood moon above the hills",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "night",
+     "hills": 16,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 16,
+        "area": [
+         50,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -30
+       ],
+       "seed": 4,
+       "s": 1.6
+      },
+      {
+       "type": "moon",
+       "pos": [
+        4,
+        14,
+        -90
+       ],
+       "o": {
+        "r": 6,
+        "color": "#ff6a4a",
+        "emissive": "#8a1a08",
+        "ei": 1.2
+       }
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -14
+       ],
+       "ry": 3.14,
+       "anim": {
+        "look": 0.4
+       }
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      -26
+     ],
+     "dist": 20,
+     "height": -1
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "BLOOD MOON",
+      "at": 1.328,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.328,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 8.693
+  },
+  {
+   "start": 8.693,
+   "mood": "wonder",
+   "intensity": 0.55,
+   "end": 18.409
+  },
+  {
+   "start": 18.409,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 27.456
+  },
+  {
+   "start": 27.456,
+   "mood": "wonder",
+   "intensity": 0.65,
+   "end": 30.666
+  }
+ ]
+}

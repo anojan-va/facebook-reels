@@ -1,0 +1,1038 @@
+{
+ "title": "Why Do We Get Hiccups",
+ "duration": 34.638,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.973,
+   "line": "Why do we get hiccups?",
+   "scene": "Someone at the table jolts with a hiccup",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0.9
+       ],
+       "o": {
+        "r": 1.3,
+        "color": "#8a6a4a"
+       }
+      },
+      {
+       "type": "burger",
+       "pos": [
+        -0.35,
+        1.06,
+        0.9
+       ],
+       "s": 0.9
+      },
+      {
+       "type": "cup",
+       "pos": [
+        0.45,
+        1.06,
+        0.9
+       ],
+       "s": 0.9,
+       "o": {
+        "color": "#d62828"
+       }
+      },
+      {
+       "type": "fries",
+       "pos": [
+        0.05,
+        1.06,
+        1.3
+       ],
+       "s": 0.8
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "jumpEv": "hic",
+       "jumpH": 0.25,
+       "seed": 5
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 5,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 1.005,
+       "amp": 0.3,
+       "dur": 0.4
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "hic",
+      "at": 1.005,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "HIC!",
+      "at": 1.005,
+      "y": 0.2,
+      "size": 120,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.0
+    },
+    {
+     "at": 1.005,
+     "name": "boing",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 1.973,
+   "end": 5.706,
+   "line": "It starts with your diaphragm, the dome-shaped muscle under your lungs.",
+   "scene": "Inside the chest: a red dome-shaped muscle beneath pink lungs",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "hemi",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "r": 1.7
+       },
+       "name": "diaph",
+       "bob": 0.08
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff9ab0",
+        "size": 2.6,
+        "opacity": 0.55
+       },
+       "pos": [
+        -1.0,
+        2.4,
+        0
+       ],
+       "name": "lungL"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff9ab0",
+        "size": 2.6,
+        "opacity": 0.55
+       },
+       "pos": [
+        1.0,
+        2.4,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 7,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 7,
+     "from": -0.4,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "diaph",
+      "text": "DIAPHRAGM",
+      "at": 1.02,
+      "dx": 130,
+      "dy": -280
+     },
+     {
+      "t": "kin",
+      "text": "DOME-SHAPED MUSCLE",
+      "sync": true,
+      "hi": [
+       "MUSCLE"
+      ],
+      "y": 0.24,
+      "at": 1.836,
+      "hiColor": "#ff5a5a",
+      "wt": [
+       1.836,
+       2.38
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.02,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 1.836,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.706,
+   "end": 8.466,
+   "line": "Normally, it moves smoothly every time you breathe.",
+   "scene": "The diaphragm rises and falls gently with each breath",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "hemi",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "r": 1.7
+       },
+       "name": "diaph",
+       "bob": 0.08
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff9ab0",
+        "size": 2.6,
+        "opacity": 0.55
+       },
+       "pos": [
+        -1.0,
+        2.4,
+        0
+       ],
+       "name": "lungL"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff9ab0",
+        "size": 2.6,
+        "opacity": 0.55
+       },
+       "pos": [
+        1.0,
+        2.4,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 7,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "SMOOTH BREATHS",
+      "sync": true,
+      "hi": [
+       "SMOOTH"
+      ],
+      "y": 0.24,
+      "at": 1.042,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       1.042,
+       1.162
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.042,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 2.034,
+     "name": "slide_up",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.466,
+   "end": 12.369,
+   "line": "But eating too fast, fizzy drinks or excitement can irritate it.",
+   "scene": "Burger, fries and a fizzy drink on the table",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0.9
+       ],
+       "o": {
+        "r": 1.3,
+        "color": "#8a6a4a"
+       }
+      },
+      {
+       "type": "burger",
+       "pos": [
+        -0.35,
+        1.06,
+        0.9
+       ],
+       "s": 0.9
+      },
+      {
+       "type": "cup",
+       "pos": [
+        0.45,
+        1.06,
+        0.9
+       ],
+       "s": 0.9,
+       "o": {
+        "color": "#d62828"
+       }
+      },
+      {
+       "type": "fries",
+       "pos": [
+        0.05,
+        1.06,
+        1.3
+       ],
+       "s": 0.8
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0.9
+     ],
+     "dist": 3.6,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 3.6,
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "EATING TOO FAST"
+       },
+       {
+        "label": "2",
+        "text": "FIZZY DRINKS"
+       },
+       {
+        "label": "3",
+        "text": "EXCITEMENT"
+       }
+      ],
+      "at": 0.329,
+      "every": 0.8,
+      "y": 0.14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.329,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 1.283,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.059,
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.369,
+   "end": 15.282,
+   "line": "Then it suddenly spasms, and you gulp in air.",
+   "scene": "The diaphragm suddenly spasms; air rushes into the lungs",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "hemi",
+       "at": [
+        0,
+        0
+       ],
+       "o": {
+        "r": 1.7
+       },
+       "name": "diaph"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff9ab0",
+        "size": 2.6,
+        "opacity": 0.55
+       },
+       "pos": [
+        -1.0,
+        2.4,
+        0
+       ],
+       "name": "lungL"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff9ab0",
+        "size": 2.6,
+        "opacity": 0.55
+       },
+       "pos": [
+        1.0,
+        2.4,
+        0
+       ]
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#bfe8ff",
+        "size": 0.4,
+        "opacity": 0.95
+       },
+       "rep": {
+        "n": 20,
+        "area": [
+         1.4,
+         0.6
+        ]
+       },
+       "at": [
+        0,
+        1
+       ],
+       "y": 4.4,
+       "move": [
+        "gulp",
+        [
+         0,
+         -2.0,
+         -1
+        ]
+       ],
+       "show": "gulp",
+       "seed": 3
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 7,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.85,
+     "shake": [
+      {
+       "at": 1.007,
+       "amp": 0.6,
+       "dur": 0.6
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "gulp",
+      "at": 1.926,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "flash",
+      "at": 1.007,
+      "dur": 0.2,
+      "color": "#ff5a5a"
+     },
+     {
+      "t": "stamp",
+      "text": "SPASM!",
+      "at": 1.007,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ff3b3b"
+     },
+     {
+      "t": "kin",
+      "text": "GULP!",
+      "sync": true,
+      "hi": [
+       "GULP!"
+      ],
+      "y": 0.3,
+      "at": 1.926,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       1.926
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.007,
+     "name": "punch",
+     "gain": -6
+    },
+    {
+     "at": 1.926,
+     "name": "gulp",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 15.282,
+   "end": 20.286,
+   "line": "A split second later, your vocal cords snap shut. That makes the hic sound.",
+   "scene": "Close on the face: the vocal cords snap shut, HIC",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {},
+       "ev": {},
+       "seed": 5,
+       "name": "face"
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.88,
+     "shake": [
+      {
+       "at": 3.874,
+       "amp": 0.4,
+       "dur": 0.4
+      }
+     ]
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "VOCAL CORDS SNAP SHUT",
+      "sync": true,
+      "hi": [
+       "SNAP"
+      ],
+      "y": 0.24,
+      "at": 1.756,
+      "hiColor": "#ffd23f",
+      "wt": [
+       1.756,
+       2.077,
+       2.398,
+       2.654
+      ]
+     },
+     {
+      "t": "stamp",
+      "text": "HIC!",
+      "at": 3.874,
+      "y": 0.74,
+      "size": 130,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.398,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 3.874,
+     "name": "boing",
+     "gain": -4
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s07",
+   "start": 20.286,
+   "end": 26.155,
+   "line": "Some scientists think it's a leftover reflex that helped babies clear air from their stomachs while feeding.",
+   "scene": "A baby's bedroom: a leftover reflex from feeding time",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        1.8,
+        -1.5
+       ],
+       "ry": -0.3
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "kid": true,
+       "anim": {
+        "blink": 0.4
+       },
+       "seed": 8
+      },
+      {
+       "type": "cup",
+       "pos": [
+        0.55,
+        0,
+        0.3
+       ],
+       "s": 0.6,
+       "o": {
+        "color": "#ffffff"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.0,
+      0
+     ],
+     "dist": 4.2,
+     "height": 0.4
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "LEFTOVER REFLEX",
+      "at": 1.564,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "kin",
+      "text": "CLEARING AIR FROM BABIES' TUMMIES",
+      "sync": true,
+      "hi": [
+       "AIR"
+      ],
+      "y": 0.26,
+      "at": 2.979,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       3.332,
+       3.627,
+       3.804,
+       3.924,
+       4.044
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.564,
+     "name": "thinking",
+     "gain": -12
+    },
+    {
+     "at": 2.979,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "start": 26.155,
+   "end": 29.988,
+   "line": "One man, Charles Osborne, hiccupped for sixty-eight years straight.",
+   "scene": "One man hiccupping through the decades",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "jumpEv": "h2",
+       "jumpH": 0.2,
+       "seed": 11
+      },
+      {
+       "type": "calendar",
+       "at": [
+        0,
+        -2.5
+       ],
+       "s": 0.45,
+       "y": 1.2
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 5.5,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "h2",
+      "at": 1.56,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "CHARLES OSBORNE",
+      "at": 0.638,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#e0602a"
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 68,
+      "suffix": " YEARS",
+      "label": "OF NONSTOP HICCUPS",
+      "at": 2.211,
+      "dur": 1.2,
+      "y": 0.26
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.638,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.56,
+     "name": "boing",
+     "gain": -8
+    },
+    {
+     "at": 2.753,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s09",
+   "start": 29.988,
+   "end": 34.638,
+   "line": "Luckily, most hiccups stop on their own within a few minutes.",
+   "scene": "Relief: the hiccups stop and the person relaxes",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "kitchen",
+     "props": [
+      {
+       "type": "table",
+       "at": [
+        0,
+        0.9
+       ],
+       "o": {
+        "r": 1.3,
+        "color": "#8a6a4a"
+       }
+      },
+      {
+       "type": "burger",
+       "pos": [
+        -0.35,
+        1.06,
+        0.9
+       ],
+       "s": 0.9
+      },
+      {
+       "type": "cup",
+       "pos": [
+        0.45,
+        1.06,
+        0.9
+       ],
+       "s": 0.9,
+       "o": {
+        "color": "#d62828"
+       }
+      },
+      {
+       "type": "fries",
+       "pos": [
+        0.05,
+        1.06,
+        1.3
+       ],
+       "s": 0.8
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "cheer": 0.3
+       },
+       "seed": 5
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "dist": 5,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "check",
+      "at": 1.372,
+      "y": 0.3,
+      "r": 60
+     },
+     {
+      "t": "kin",
+      "text": "GONE IN MINUTES",
+      "sync": true,
+      "hi": [
+       "MINUTES"
+      ],
+      "y": 0.72,
+      "at": 2.653,
+      "hiColor": "#3fe07a",
+      "wt": [
+       2.653,
+       2.773,
+       2.827
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.372,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 2.827,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 8.466
+  },
+  {
+   "start": 8.466,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 20.286
+  },
+  {
+   "start": 20.286,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 29.988
+  },
+  {
+   "start": 29.988,
+   "mood": "hopeful",
+   "intensity": 0.65,
+   "end": 34.638
+  }
+ ]
+}

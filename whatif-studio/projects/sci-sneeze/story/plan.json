@@ -1,0 +1,901 @@
+{
+ "hook": {
+  "top": "WHY DO",
+  "line": "WE",
+  "hi": "SNEEZE?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "clearing",
+  "dust",
+  "pollen",
+  "germs",
+  "alarm",
+  "reflex",
+  "breath",
+  "tightens",
+  "shut",
+  "blasts",
+  "eight",
+  "sunlight",
+  "photic",
+  "four",
+  "heart",
+  "myth"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "playful",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Someone at home winds up for a huge sneeze, then sprays droplets",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 1.57,
+      "ev": {
+       "yawn": "wind"
+      },
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 50,
+       "area": [
+        0.6,
+        1.2
+       ]
+      },
+      "at": [
+       0.45,
+       0
+      ],
+      "y": 2.15,
+      "o": {
+       "color": "#bfe8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "show": "achoo",
+      "move": [
+       "achoo",
+       [
+        1.6,
+        -0.3,
+        0.8
+       ]
+      ],
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0.75,
+     1.8,
+     0
+    ],
+    "dist": 4.6,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9,
+    "shake": [
+     {
+      "at": "sneeze",
+      "amp": 0.4,
+      "dur": 0.5
+     }
+    ]
+   },
+   "events": [
+    {
+     "e": "wind",
+     "at": "why",
+     "dur": 0.8
+    },
+    {
+     "e": "achoo",
+     "at": "sneeze",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "flash",
+     "at": "sneeze",
+     "dur": 0.2,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.0
+    },
+    {
+     "at": "sneeze",
+     "name": "punch",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Close on the face, nose in focus",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {},
+      "ev": {},
+      "seed": 4,
+      "name": "face"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       2.2,
+       0.42
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "size": 0.3,
+       "opacity": 0.8
+      },
+      "twinkle": 3,
+      "name": "nose"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.85
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "ret",
+     "anchor": "nose",
+     "r": 60,
+     "at": "nose",
+     "color": "#ffd23f"
+    },
+    {
+     "t": "kin",
+     "text": "NOSE CLEANER",
+     "sync": true,
+     "hi": [
+      "CLEANER"
+     ],
+     "y": 0.24,
+     "at": "clearing",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "clearing",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "nose",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Dust and pollen drift through a sunny garden",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "hills": 12,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.4,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 60,
+       "area": [
+        10,
+        6
+       ]
+      },
+      "at": [
+       0,
+       1
+      ],
+      "y": 1.8,
+      "o": {
+       "color": "#ffe07a",
+       "size": 0.18,
+       "opacity": 0.95
+      },
+      "twinkle": 2,
+      "drive": [
+       0.6,
+       0
+      ],
+      "wrap": 12,
+      "seed": 3
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "seed": 5,
+      "s": 1.3
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "1",
+       "text": "DUST"
+      },
+      {
+       "label": "2",
+       "text": "POLLEN"
+      },
+      {
+       "label": "3",
+       "text": "GERMS"
+      }
+     ],
+     "at": "dust",
+     "every": 0.45,
+     "y": 0.16
+    },
+    {
+     "t": "stamp",
+     "text": "ALARM!",
+     "at": "alarm",
+     "y": 0.36,
+     "size": 90,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "dust",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "pollen",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "germs",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "alarm",
+     "name": "notification",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Inside the brain, a reflex signal fires",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     3,
+     0,
+     -1
+    ],
+    "dist": 11
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3,
+    "h": 1.0
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "glitch",
+     "at": "fires",
+     "dur": 0.3
+    },
+    {
+     "t": "kin",
+     "text": "A REFLEX YOU CAN'T STOP",
+     "sync": true,
+     "hi": [
+      "CAN'T"
+     ],
+     "y": 0.24,
+     "at": "reflex",
+     "hiColor": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fires",
+     "name": "buzz",
+     "gain": -8
+    },
+    {
+     "at": "stop",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Close-up: deep breath in, eyes squeezing shut",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {},
+      "ev": {
+       "yawn": "breath"
+      },
+      "seed": 4,
+      "name": "face"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.85
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "breath",
+     "at": "deep",
+     "dur": 3.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "1",
+       "text": "DEEP BREATH"
+      },
+      {
+       "label": "2",
+       "text": "CHEST TIGHTENS"
+      },
+      {
+       "label": "3",
+       "text": "EYES SHUT"
+      }
+     ],
+     "at": "deep",
+     "every": 0.9,
+     "y": 0.14
+    }
+   ],
+   "sfx": [
+    {
+     "at": "deep",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "tightens",
+     "name": "tick",
+     "gain": -8
+    },
+    {
+     "at": "shut",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Wide: a sneeze sprays droplets clear across the room",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       -0.7,
+       0
+      ],
+      "ry": 2.5,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 90,
+       "area": [
+        0.6,
+        1.2
+       ]
+      },
+      "at": [
+       -0.45,
+       -0.3
+      ],
+      "y": 2.1,
+      "o": {
+       "color": "#bfe8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "show": "blast",
+      "move": [
+       "blast",
+       [
+        1.6,
+        -1.0,
+        -6
+       ]
+      ],
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 40,
+       "area": [
+        0.6,
+        1.2
+       ]
+      },
+      "at": [
+       -0.45,
+       -0.3
+      ],
+      "y": 2.1,
+      "o": {
+       "color": "#ffffff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "show": "blast",
+      "move": [
+       "blast",
+       [
+        1.0,
+        0.2,
+        -4.5
+       ]
+      ],
+      "seed": 9
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     -2
+    ],
+    "dist": 7,
+    "height": 0.8
+   },
+   "cam": {
+    "type": "slide",
+    "shake": [
+     {
+      "at": "blasts",
+      "amp": 0.5,
+      "dur": 0.6
+     }
+    ]
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "blast",
+     "at": "blasts",
+     "dur": 2.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "flash",
+     "at": "blasts",
+     "dur": 0.2,
+     "color": "#ffffff"
+    },
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 8,
+     "suffix": " METRES",
+     "label": "DROPLETS CAN FLY",
+     "at": "eight",
+     "dur": 1.0,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "blasts",
+     "name": "punch",
+     "gain": -6
+    },
+    {
+     "at": "spraying",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "eight",
+     "name": "counter",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Stepping into bright sunlight triggers a sneeze",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       -5
+      ],
+      "ry": 3.14,
+      "anim": {
+       "look": 0.5
+      },
+      "seed": 4
+     },
+     {
+      "type": "sun",
+      "pos": [
+       6,
+       18,
+       -70
+      ],
+      "o": {
+       "r": 6
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -12
+      ],
+      "seed": 6,
+      "s": 1.3
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     -12
+    ],
+    "dist": 14,
+    "height": -0.5
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0.5,
+    "to": 3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "flash",
+     "at": "sunlight",
+     "dur": 0.4,
+     "color": "#fff4c0"
+    },
+    {
+     "t": "chip",
+     "text": "PHOTIC SNEEZE REFLEX",
+     "at": "photic",
+     "align": "center",
+     "y": 0.2,
+     "bg": "#e0a02a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sunlight",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "photic",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Four people in a row; one lights up",
+   "world": "room",
+   "w": {
+    "kind": "office",
+    "props": [
+     {
+      "type": "person",
+      "row": {
+       "n": 4,
+       "dx": 1.3
+      },
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "pos": [
+       1.95,
+       2.4,
+       0
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "size": 1.4,
+       "opacity": 0.9
+      },
+      "show": "one",
+      "pop": true,
+      "name": "one"
+     }
+    ],
+    "focus": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 7,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "one",
+     "at": "one",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "1 IN 4",
+     "at": "one",
+     "y": 0.2,
+     "size": 120,
+     "color": "#ffd23f"
+    },
+    {
+     "t": "ret",
+     "anchor": "one",
+     "r": 60,
+     "at": "four",
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "one",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "four",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "A heart keeps beating steadily: the myth busted",
+   "world": "body",
+   "w": {
+    "kind": "heart"
+   },
+   "cam": {
+    "type": "push",
+    "d": 16,
+    "from": 1.1,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "YOUR HEART DOESN'T STOP",
+     "sync": true,
+     "hi": [
+      "DOESN'T"
+     ],
+     "y": 0.24,
+     "at": "heart",
+     "hiColor": "#ff3b3b"
+    },
+    {
+     "t": "stamp",
+     "text": "MYTH",
+     "at": "myth",
+     "y": 0.78,
+     "size": 120,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "heart",
+     "name": "heartbeat",
+     "gain": -6
+    },
+    {
+     "at": "myth",
+     "name": "record_scratch",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

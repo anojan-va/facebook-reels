@@ -1,0 +1,754 @@
+{
+ "hook": {
+  "top": "WHY DO",
+  "line": "WE",
+  "hi": "BLINK?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "fifteen",
+  "twenty",
+  "minute",
+  "tears",
+  "wet",
+  "clean",
+  "dust",
+  "tenth",
+  "two",
+  "hour",
+  "never",
+  "brain",
+  "screens",
+  "half",
+  "dry"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "playful",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Close on a face blinking",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "blink": 1.2
+      },
+      "ev": {},
+      "seed": 6,
+      "name": "face"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.88
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.0
+    },
+    {
+     "at": "blink",
+     "name": "blip",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Blink after blink, counted every minute",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "blink": 1.5
+      },
+      "ev": {},
+      "seed": 6,
+      "name": "face"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 3.2,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "15\u201320",
+     "at": "fifteen",
+     "y": 0.16,
+     "size": 120,
+     "color": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "BLINKS EVERY MINUTE",
+     "at": "minute",
+     "align": "center",
+     "y": 0.26,
+     "bg": "#7a4aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fifteen",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "minute",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "A shimmering film of tears spreads across the eyes",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "blink": 0.6
+      },
+      "ev": {},
+      "seed": 6,
+      "name": "face"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#6ac8ff",
+       "size": 0.22,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.11,
+       2.25,
+       0.42
+      ],
+      "show": "tear"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#6ac8ff",
+       "size": 0.22,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.11,
+       2.25,
+       0.42
+      ],
+      "show": "tear"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "push",
+    "from": 0.95,
+    "to": 0.82
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "tear",
+     "at": "spreads",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "A LAYER OF TEARS",
+     "sync": true,
+     "hi": [
+      "TEARS"
+     ],
+     "y": 0.24,
+     "at": "layer",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "spreads",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "tears",
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Dust drifts toward the eyes; a blink sweeps it away",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "blink": 0.8
+      },
+      "ev": {},
+      "seed": 6,
+      "name": "face"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#c8a878",
+       "size": 0.12,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 30,
+       "area": [
+        1.4,
+        0.6
+       ]
+      },
+      "at": [
+       0,
+       1.2
+      ],
+      "y": 2.3,
+      "drive": [
+       0.25,
+       0
+      ],
+      "wrap": 1.6,
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "1",
+       "text": "WET"
+      },
+      {
+       "label": "2",
+       "text": "CLEAN"
+      },
+      {
+       "label": "3",
+       "text": "PROTECTED"
+      }
+     ],
+     "at": "wet",
+     "every": 0.5,
+     "y": 0.14
+    }
+   ],
+   "sfx": [
+    {
+     "at": "wet",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "clean",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "dust",
+     "name": "blip",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "One blink in slow motion",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {},
+      "ev": {
+       "shut": "close"
+      },
+      "seed": 6,
+      "name": "face"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "push",
+    "from": 0.9,
+    "to": 0.8
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "close",
+     "at": "tenth",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "0.1 SEC",
+     "at": "tenth",
+     "y": 0.18,
+     "size": 120,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "single",
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": "tenth",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "A clock-like tally: minutes spent with eyes closed",
+   "world": "room",
+   "w": {
+    "kind": "office",
+    "props": [
+     {
+      "type": "desk",
+      "at": [
+       0,
+       0.6
+      ],
+      "ry": 3.14
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "sit": 1,
+       "blink": 1.4
+      },
+      "seed": 6
+     },
+     {
+      "type": "chair",
+      "at": [
+       0,
+       -0.1
+      ],
+      "ry": 0
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 4.5,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 4.5,
+    "from": 0.9,
+    "to": 1.15
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 2,
+     "suffix": " MINUTES",
+     "label": "EYES CLOSED EVERY HOUR",
+     "at": "two",
+     "dur": 0.8,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "at": "add",
+     "name": "clock",
+     "gain": -12
+    },
+    {
+     "at": "hour",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "The brain stitches the gaps together",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     3,
+     0,
+     -1
+    ],
+    "dist": 11
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3,
+    "h": 1.0
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "YOUR BRAIN FILLS THE GAPS",
+     "sync": true,
+     "hi": [
+      "BRAIN"
+     ],
+     "y": 0.24,
+     "at": "brain",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "never",
+     "name": "thinking",
+     "gain": -12
+    },
+    {
+     "at": "gaps",
+     "name": "powerup",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Staring at a glowing screen, the blinks slow down",
+   "world": "room",
+   "w": {
+    "kind": "office",
+    "props": [
+     {
+      "type": "desk",
+      "at": [
+       0,
+       -0.6
+      ],
+      "ry": 0,
+      "o": {
+       "screen": "#5a9aff"
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       0.3
+      ],
+      "ry": 3.14,
+      "anim": {
+       "sit": 1
+      },
+      "seed": 6
+     },
+     {
+      "type": "chair",
+      "at": [
+       0,
+       0.4
+      ],
+      "ry": 3.14
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     -0.4
+    ],
+    "dist": 3.6,
+    "height": 0.4,
+    "night": true
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "BLINKS",
+     "value": 0.5,
+     "vt": "CUT IN HALF",
+     "at": "half",
+     "color": "#ff3b3b",
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "screens",
+     "name": "notification",
+     "gain": -10
+    },
+    {
+     "at": "half",
+     "name": "slide_down",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Late at night on the phone: dry, tired eyes",
+   "world": "room",
+   "w": {
+    "kind": "bedroom",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "blink": 0.2
+      },
+      "ev": {},
+      "seed": 6,
+      "name": "face"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff5a3a",
+       "size": 0.22,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.11,
+       2.25,
+       0.42
+      ],
+      "twinkle": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff5a3a",
+       "size": 0.22,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.11,
+       2.25,
+       0.42
+      ],
+      "twinkle": 4
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1,
+    "night": true
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.86
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff3010",
+     "at": "dry",
+     "a": 0.16
+    },
+    {
+     "t": "kin",
+     "text": "DRY EYES",
+     "sync": true,
+     "hi": [
+      "DRY"
+     ],
+     "y": 0.24,
+     "at": "dry",
+     "hiColor": "#ff5a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "dry",
+     "name": "dun_dun",
+     "gain": -8
+    },
+    {
+     "at": "phone",
+     "name": "phonebuzz",
+     "gain": -10
+    }
+   ]
+  }
+ ]
+}

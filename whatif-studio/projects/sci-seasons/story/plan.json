@@ -1,0 +1,1058 @@
+{
+ "hook": {
+  "top": "WHY DO WE",
+  "line": "HAVE",
+  "hi": "SEASONS?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "closer",
+  "doesn't",
+  "closest",
+  "january",
+  "tilted",
+  "twenty",
+  "same",
+  "toward",
+  "directly",
+  "longer",
+  "summer",
+  "winter",
+  "australia",
+  "europe",
+  "uranus",
+  "side",
+  "years"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "wonder",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Tilted Earth glows in sunlight, its yellow axis visible",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2,
+       "sunDir": [
+        -60,
+        10,
+        40
+       ],
+       "atmoStrength": 1.6
+      },
+      "name": "earth"
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.05,
+        6.4,
+        0.05
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.2
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "rz": 0.41
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 9,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 9,
+    "from": -0.4,
+    "to": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "seasons",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "Earth drifts toward the Sun... then stops: wrong",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sun": true,
+    "sunR": 1.1,
+    "sunAt": [
+     -7,
+     0,
+     0
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       5,
+       0,
+       0
+      ],
+      "o": {
+       "r": 1.1,
+       "sunDir": [
+        -1,
+        0,
+        0.2
+       ]
+      },
+      "move": [
+       "close",
+       [
+        -4,
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 16,
+    "height": 1
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "close",
+     "at": "closer",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "CLOSER IN SUMMER?",
+     "sync": true,
+     "hi": [
+      "SUMMER?"
+     ],
+     "y": 0.24,
+     "at": "closer",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "stamp",
+     "text": "WRONG",
+     "at": "doesn't",
+     "y": 0.62,
+     "size": 110,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "closer",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "doesn't",
+     "name": "record_scratch",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Snowy January landscape: yet Earth is nearest the Sun",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "snow",
+    "hills": 14,
+    "snow": true,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 18,
+       "area": [
+        44,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.6,
+      "o": {
+       "color": "#dfe8f0"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     2.5,
+     -6
+    ],
+    "dist": 13,
+    "height": 1.5
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0.5,
+    "to": 3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "CLOSEST TO THE SUN",
+     "at": "closest",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#e0602a"
+    },
+    {
+     "t": "stamp",
+     "text": "JANUARY",
+     "at": "january",
+     "y": 0.27,
+     "size": 96,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "closest",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "january",
+     "name": "freeze",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Earth with its tilted axis, the tilt angle highlighted",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        -60,
+        10,
+        40
+       ],
+       "atmoStrength": 1.6
+      },
+      "name": "earth"
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.05,
+        7.040000000000001,
+        0.05
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.2
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "rz": 0.41
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.03,
+        7.0,
+        0.03
+       ],
+       "color": "#ffffff",
+       "emissive": "#ffffff",
+       "ei": 0.8
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "show": "tilt"
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 10,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "tilt",
+     "at": "tilted",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "EARTH IS TILTED",
+     "sync": true,
+     "hi": [
+      "TILTED"
+     ],
+     "y": 0.24,
+     "at": "real",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "stamp",
+     "text": "23.5\u00b0",
+     "at": "twenty",
+     "y": 0.75,
+     "size": 120,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tilted",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "twenty",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Top view: Earth at four points of its orbit, every axis leaning the same way",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sun": true,
+    "sunR": 1.1,
+    "sunAt": [
+     0,
+     0,
+     0
+    ],
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       5.53,
+       0,
+       2.34
+      ],
+      "o": {
+       "r": 0.75,
+       "sunDir": [
+        -5.53,
+        0,
+        -2.34
+       ],
+       "atmoStrength": 1.6
+      },
+      "name": null
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.05,
+        2.4000000000000004,
+        0.05
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.2
+      },
+      "pos": [
+       5.53,
+       0,
+       2.34
+      ],
+      "rz": 0.41
+     },
+     {
+      "type": "earth",
+      "pos": [
+       -2.34,
+       0,
+       5.53
+      ],
+      "o": {
+       "r": 0.75,
+       "sunDir": [
+        2.34,
+        0,
+        -5.53
+       ],
+       "atmoStrength": 1.6
+      },
+      "name": null
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.05,
+        2.4000000000000004,
+        0.05
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.2
+      },
+      "pos": [
+       -2.34,
+       0,
+       5.53
+      ],
+      "rz": 0.41
+     },
+     {
+      "type": "earth",
+      "pos": [
+       -5.53,
+       0,
+       -2.34
+      ],
+      "o": {
+       "r": 0.75,
+       "sunDir": [
+        5.53,
+        0,
+        2.34
+       ],
+       "atmoStrength": 1.6
+      },
+      "name": null
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.05,
+        2.4000000000000004,
+        0.05
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.2
+      },
+      "pos": [
+       -5.53,
+       0,
+       -2.34
+      ],
+      "rz": 0.41
+     },
+     {
+      "type": "earth",
+      "pos": [
+       2.34,
+       0,
+       -5.53
+      ],
+      "o": {
+       "r": 0.75,
+       "sunDir": [
+        -2.34,
+        0,
+        5.53
+       ],
+       "atmoStrength": 1.6
+      },
+      "name": null
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.05,
+        2.4000000000000004,
+        0.05
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.2
+      },
+      "pos": [
+       2.34,
+       0,
+       -5.53
+      ],
+      "rz": 0.41
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 15,
+    "height": 11
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 15,
+    "h": 11,
+    "from": -0.3,
+    "to": 0.4
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "ONE ORBIT = ONE YEAR",
+     "at": "orbit",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#7a4aff"
+    },
+    {
+     "t": "kin",
+     "text": "ALWAYS THE SAME WAY",
+     "sync": true,
+     "hi": [
+      "SAME"
+     ],
+     "y": 0.26,
+     "at": "always",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "orbit",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "same",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Bright summer day, sun high over green fields",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 14,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        44,
+        12
+       ]
+      },
+      "at": [
+       0,
+       -24
+      ],
+      "seed": 2,
+      "s": 1.5,
+      "o": {
+       "color": "#4ac04a"
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       -5
+      ],
+      "ry": 3.14,
+      "anim": {
+       "look": 0.5
+      }
+     },
+     {
+      "type": "sun",
+      "pos": [
+       8,
+       20,
+       -80
+      ],
+      "o": {
+       "r": 6
+      }
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     -12
+    ],
+    "dist": 14,
+    "height": -0.5
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0.5,
+    "to": 4
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "DIRECT SUNLIGHT",
+     "at": "directly",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#e0a02a"
+    },
+    {
+     "t": "kin",
+     "text": "LONGER DAYS",
+     "sync": true,
+     "hi": [
+      "LONGER"
+     ],
+     "y": 0.27,
+     "at": "longer",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "tint",
+     "color": "#ffb03a",
+     "at": "sun",
+     "a": 0.12
+    }
+   ],
+   "sfx": [
+    {
+     "at": "toward",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "directly",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "longer",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Summer meadow freezes into a winter snowscape",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "palette": "snow",
+    "hills": 14,
+    "snow": true,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 18,
+       "area": [
+        44,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.6,
+      "o": {
+       "color": "#dfe8f0"
+      }
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       -4
+      ],
+      "ry": 0,
+      "anim": {
+       "shiver": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     -4
+    ],
+    "dist": 7,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ffb03a",
+     "at": 0,
+     "a": 0.35,
+     "out": "winter"
+    },
+    {
+     "t": "stamp",
+     "text": "SUMMER",
+     "at": "summer",
+     "y": 0.18,
+     "size": 90,
+     "color": "#ffd23f",
+     "out": "six"
+    },
+    {
+     "t": "stamp",
+     "text": "WINTER",
+     "at": "winter",
+     "y": 0.3,
+     "size": 100,
+     "color": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "summer",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "six",
+     "name": "tick",
+     "gain": -10
+    },
+    {
+     "at": "winter",
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Earth close up: north leaning away, south leaning in",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "r": 2.2,
+       "sunDir": [
+        -60,
+        0,
+        30
+       ],
+       "atmoStrength": 1.6
+      },
+      "name": null
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.05,
+        7.040000000000001,
+        0.05
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.2
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "rz": 0.41
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 8.5,
+    "height": 0
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 8.5,
+    "from": 0.2,
+    "to": -0.2
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "EUROPE: WINTER \u2744",
+     "at": "europe",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "AUSTRALIA: SUMMER \u2600",
+     "at": "australia",
+     "align": "center",
+     "y": 0.8,
+     "bg": "#e0602a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "australia",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "europe",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Uranus rolls on its side around the distant Sun",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "planet",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "type": "neptune",
+       "r": 2.2,
+       "seed": 4
+      },
+      "rz": 1.71,
+      "name": "uranus"
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.05,
+        7.0,
+        0.05
+       ],
+       "color": "#ffd23f",
+       "emissive": "#ffd23f",
+       "ei": 1.2
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "rz": 1.71
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 9,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.85,
+    "to": 1.15
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "uranus",
+     "text": "URANUS",
+     "at": "uranus",
+     "dx": 120,
+     "dy": -300
+    },
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 21,
+     "suffix": " YEARS",
+     "label": "ONE SEASON",
+     "at": "season",
+     "dur": 1.2,
+     "y": 0.72
+    }
+   ],
+   "sfx": [
+    {
+     "at": "uranus",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "side",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "years",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

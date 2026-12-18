@@ -1,0 +1,54 @@
+{
+ "title": "Why We Only See One Side Of The Moon",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "cosmic",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 34.472,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.4,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -5
+ },
+ "loudness": -14,
+ "preset": "whatif",
+ "compositor": "hyperframes",
+ "hook": null,
+ "captionStyle": {
+  "y": 0.7,
+  "max": 3,
+  "size": 92
+ },
+ "compose": {
+  "hook": {
+   "top": "WHY WE ONLY SEE",
+   "line": "ONE SIDE OF",
+   "hi": "THE MOON"
+  },
+  "highlight": [
+   "spin",
+   "once",
+   "same",
+   "tidal",
+   "locking",
+   "faster",
+   "gravity",
+   "braked",
+   "sunlight",
+   "1959",
+   "nineteen",
+   "craters",
+   "different"
+  ],
+  "wordsPerPage": 3
+ }
+}

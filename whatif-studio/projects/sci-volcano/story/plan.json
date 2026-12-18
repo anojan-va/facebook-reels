@@ -1,0 +1,1334 @@
+{
+ "hook": {
+  "top": "HOW DO",
+  "line": "VOLCANOES",
+  "hi": "ERUPT?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "magma",
+  "melts",
+  "lighter",
+  "rises",
+  "chamber",
+  "gases",
+  "bubbles",
+  "pressure",
+  "soda",
+  "erupts",
+  "thousand",
+  "active"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "epic",
+   "intensity": 0.7
+  },
+  {
+   "at": 1,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 4,
+   "mood": "tension",
+   "intensity": 0.75
+  },
+  {
+   "at": 6,
+   "mood": "action",
+   "intensity": 0.85
+  },
+  {
+   "at": 8,
+   "mood": "epic",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A volcano erupts at dusk",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 18,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 80,
+     "at": [
+      0,
+      38,
+      -200
+     ],
+     "color": "#4a3a34",
+     "cap": false
+    },
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       82,
+       -200
+      ],
+      "o": {
+       "color": "#ff6a1a",
+       "size": 40,
+       "opacity": 0.9
+      }
+     },
+     {
+      "type": "fire",
+      "pos": [
+       0,
+       80,
+       -200
+      ],
+      "o": {
+       "count": 160,
+       "size": 9
+      },
+      "show": "go"
+     },
+     {
+      "type": "smoke",
+      "pos": [
+       0,
+       95,
+       -200
+      ],
+      "o": {
+       "count": 160
+      },
+      "show": "go",
+      "s": 8
+     }
+    ],
+    "focus": [
+     0,
+     40,
+     -180
+    ],
+    "dist": 230,
+    "height": -8
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.95,
+    "shake": [
+     {
+      "at": "erupt",
+      "amp": 0.6,
+      "dur": 1.2
+     }
+    ]
+   },
+   "events": [
+    {
+     "e": "go",
+     "at": 0.3,
+     "dur": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "boom_real",
+     "gain": -6
+    },
+    {
+     "at": "erupt",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Deep underground, rock glows and melts",
+   "world": "land",
+   "w": {
+    "time": "apocalypse",
+    "terrain": false,
+    "ground": "#4a140a",
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 30,
+       "area": [
+        30,
+        20
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "y": 0.4,
+      "o": {
+       "color": "#ff4a0a",
+       "size": 3,
+       "opacity": 0.5
+      },
+      "twinkle": 1,
+      "seed": 3
+     },
+     {
+      "type": "fire",
+      "rep": {
+       "n": 5,
+       "area": [
+        24,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "o": {
+       "count": 50,
+       "size": 3
+      },
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "dist": 14,
+    "height": 4
+   },
+   "cam": {
+    "type": "slide",
+    "h": 4
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff3010",
+     "at": "hot",
+     "a": 0.2
+    },
+    {
+     "t": "kin",
+     "text": "ROCK MELTS INTO MAGMA",
+     "sync": true,
+     "hi": [
+      "MAGMA"
+     ],
+     "y": 0.24,
+     "at": "melts",
+     "hiColor": "#ff6a1a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "deep",
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.5
+    },
+    {
+     "at": "magma",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Glowing blobs of magma float upward",
+   "world": "land",
+   "w": {
+    "time": "apocalypse",
+    "terrain": false,
+    "ground": "#4a140a",
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 30,
+       "area": [
+        30,
+        20
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "y": 0.4,
+      "o": {
+       "color": "#ff4a0a",
+       "size": 3,
+       "opacity": 0.5
+      },
+      "twinkle": 1,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 14,
+       "area": [
+        16,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -4
+      ],
+      "y": 0,
+      "o": {
+       "color": "#ffb03a",
+       "size": 3,
+       "opacity": 0.95
+      },
+      "move": [
+       "rise",
+       [
+        0,
+        14,
+        0
+       ]
+      ],
+      "seed": 6
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "dist": 16,
+    "height": 2
+   },
+   "cam": {
+    "type": "crane",
+    "from": 1,
+    "to": 6
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "rise",
+     "at": "rises",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "LIGHTER THAN ROCK",
+     "at": "lighter",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#e0602a"
+    },
+    {
+     "t": "kin",
+     "text": "SO IT RISES",
+     "sync": true,
+     "hi": [
+      "RISES"
+     ],
+     "y": 0.3,
+     "at": "rises",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lighter",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "rises",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "honey",
+     "name": "gulp",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "A glowing chamber beneath the mountain",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 18,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 80,
+     "at": [
+      0,
+      38,
+      -200
+     ],
+     "color": "#4a3a34",
+     "cap": false
+    },
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       82,
+       -200
+      ],
+      "o": {
+       "color": "#ff6a1a",
+       "size": 40,
+       "opacity": 0.9
+      }
+     },
+     {
+      "type": "smoke",
+      "pos": [
+       0,
+       90,
+       -200
+      ],
+      "o": {
+       "count": 60
+      },
+      "s": 5
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       6,
+       -200
+      ],
+      "o": {
+       "color": "#ff5a0a",
+       "size": 70,
+       "opacity": 0.8
+      },
+      "name": "chamber"
+     }
+    ],
+    "focus": [
+     0,
+     40,
+     -180
+    ],
+    "dist": 230,
+    "height": -8
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "chamber",
+     "text": "MAGMA CHAMBER",
+     "at": "chamber",
+     "dx": 160,
+     "dy": -260
+    }
+   ],
+   "sfx": [
+    {
+     "at": "collects",
+     "name": "gulp",
+     "gain": -10
+    },
+    {
+     "at": "chamber",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Bubbles of gas form inside the magma",
+   "world": "land",
+   "w": {
+    "time": "apocalypse",
+    "terrain": false,
+    "ground": "#4a140a",
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 30,
+       "area": [
+        30,
+        20
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "y": 0.4,
+      "o": {
+       "color": "#ff4a0a",
+       "size": 3,
+       "opacity": 0.5
+      },
+      "twinkle": 1,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "rep": {
+       "n": 40,
+       "area": [
+        20,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -4
+      ],
+      "y": 0.5,
+      "o": {
+       "color": "#ffffff",
+       "size": 1.0,
+       "opacity": 0.9
+      },
+      "move": [
+       "bub",
+       [
+        0,
+        6,
+        0
+       ]
+      ],
+      "show": "bub",
+      "rnd": true,
+      "seed": 9
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "dist": 12,
+    "height": 3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.85
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "bub",
+     "at": "bubbles",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WATER VAPOUR \u2022 CO2",
+     "at": "water",
+     "align": "center",
+     "y": 0.18,
+     "bg": "#7a4aff"
+    },
+    {
+     "t": "kin",
+     "text": "BUBBLES FORM",
+     "sync": true,
+     "hi": [
+      "BUBBLES"
+     ],
+     "y": 0.3,
+     "at": "forming",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "gases",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "bubbles",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "bubbles+0.3",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "A shaken soda bottle about to burst",
+   "world": "room",
+   "w": {
+    "kind": "kitchen",
+    "props": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       0
+      ],
+      "o": {
+       "r": 1.6,
+       "color": "#8a6a4a"
+      }
+     },
+     {
+      "type": "cup",
+      "pos": [
+       0,
+       1.06,
+       0
+      ],
+      "s": 1.3,
+      "o": {
+       "color": "#2a9a4a"
+      },
+      "name": "soda"
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 4.5,
+    "height": 0.8
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.85,
+    "shake": [
+     {
+      "at": "shaking",
+      "amp": 0.35,
+      "dur": 1.6
+     }
+    ]
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "bar",
+     "label": "PRESSURE",
+     "value": 0.95,
+     "vt": "MAX",
+     "at": "pressure",
+     "color": "#ff3b3b",
+     "y": 0.2
+    },
+    {
+     "t": "kin",
+     "text": "LIKE A SHAKEN SODA",
+     "sync": true,
+     "hi": [
+      "SODA"
+     ],
+     "y": 0.32,
+     "at": "shaking",
+     "hiColor": "#3fe07a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pressure",
+     "name": "riser",
+     "gain": -8,
+     "dur": 2
+    },
+    {
+     "at": "soda",
+     "name": "buzz",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "The volcano blasts lava and ash into the sky",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 18,
+    "fog": [
+     200,
+     1400
+    ],
+    "mountain": {
+     "r": 70,
+     "h": 80,
+     "at": [
+      0,
+      38,
+      -200
+     ],
+     "color": "#4a3a34",
+     "cap": false
+    },
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       0,
+       82,
+       -200
+      ],
+      "o": {
+       "color": "#ff6a1a",
+       "size": 40,
+       "opacity": 0.9
+      }
+     },
+     {
+      "type": "fire",
+      "pos": [
+       0,
+       80,
+       -200
+      ],
+      "o": {
+       "count": 160,
+       "size": 9
+      },
+      "show": "boom"
+     },
+     {
+      "type": "smoke",
+      "pos": [
+       0,
+       95,
+       -200
+      ],
+      "o": {
+       "count": 160
+      },
+      "show": "boom",
+      "s": 8
+     }
+    ],
+    "focus": [
+     0,
+     40,
+     -180
+    ],
+    "dist": 230,
+    "height": -8
+   },
+   "cam": {
+    "type": "low",
+    "h": 2,
+    "up": 20,
+    "shake": [
+     {
+      "at": "volcano",
+      "amp": 1.0,
+      "dur": 1.8
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "boom",
+     "at": "volcano",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "flash",
+     "at": "volcano",
+     "dur": 0.35,
+     "color": "#ffb03a"
+    },
+    {
+     "t": "stamp",
+     "text": "ERUPTION",
+     "at": "volcano",
+     "y": 0.2,
+     "size": 100,
+     "color": "#ff3b3b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hold",
+     "name": "riser",
+     "gain": -8,
+     "dur": 1.2
+    },
+    {
+     "at": "volcano",
+     "name": "boom_real",
+     "gain": -2
+    },
+    {
+     "at": "volcano+0.1",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Close on glowing rivers of lava",
+   "world": "land",
+   "w": {
+    "time": "apocalypse",
+    "terrain": false,
+    "ground": "#4a140a",
+    "props": [
+     {
+      "type": "glow",
+      "rep": {
+       "n": 30,
+       "area": [
+        30,
+        20
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "y": 0.4,
+      "o": {
+       "color": "#ff4a0a",
+       "size": 3,
+       "opacity": 0.5
+      },
+      "twinkle": 1,
+      "seed": 3
+     },
+     {
+      "type": "fire",
+      "rep": {
+       "n": 5,
+       "area": [
+        20,
+        12
+       ]
+      },
+      "at": [
+       0,
+       -6
+      ],
+      "o": {
+       "count": 30,
+       "size": 2.4
+      },
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "dist": 12,
+    "height": 3
+   },
+   "cam": {
+    "type": "slide",
+    "h": 2
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 1000,
+     "suffix": "\u00b0C+",
+     "at": "hotter",
+     "dur": 1.0,
+     "y": 0.2,
+     "color": "#ff6a1a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lava",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "thousand",
+     "name": "counter",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -26
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Earth from space with hotspots of volcanoes",
+   "world": "space",
+   "w": {
+    "phase": 1.4,
+    "props": [
+     {
+      "type": "glow",
+      "pos": [
+       -0.695,
+       1.08,
+       1.598
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -1.057,
+       0.499,
+       1.684
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -1.14,
+       -0.612,
+       1.59
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       1.311,
+       -0.7,
+       1.411
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0.432,
+       -0.1,
+       2.001
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.144,
+       -0.012,
+       2.045
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.842,
+       0.792,
+       1.693
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -1.124,
+       -0.643,
+       1.589
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -1.299,
+       -0.566,
+       1.481
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.251,
+       0.951,
+       1.799
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.331,
+       -0.917,
+       1.804
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.604,
+       1.14,
+       1.593
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -1.236,
+       0.295,
+       1.608
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.368,
+       0.393,
+       1.978
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.479,
+       0.466,
+       1.938
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.007,
+       0.366,
+       2.017
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       1.155,
+       0.2,
+       1.681
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.908,
+       -1.023,
+       1.526
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       1.271,
+       -0.028,
+       1.608
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.782,
+       1.046,
+       1.581
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0.233,
+       0.556,
+       1.959
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       1.072,
+       -0.521,
+       1.668
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -0.393,
+       0.898,
+       1.8
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -1.014,
+       0.639,
+       1.663
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -1.133,
+       0.464,
+       1.644
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "pos": [
+       0.525,
+       1.054,
+       1.678
+      ],
+      "o": {
+       "color": "#ff5a1a",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "twinkle": 2
+     }
+    ]
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 10,
+    "h": 0.6,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 1300,
+     "suffix": "",
+     "label": "POTENTIALLY ACTIVE VOLCANOES",
+     "at": "around",
+     "dur": 1.2,
+     "y": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "at": "around",
+     "name": "counter",
+     "gain": -8
+    },
+    {
+     "at": "earth",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,810 @@
+{
+ "title": "Why Do We Yawn",
+ "duration": 30.762,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.674,
+   "line": "Why do we yawn?",
+   "scene": "An office worker lets out a giant yawn",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        -1.2
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "ev": {
+        "yawn": "y"
+       },
+       "anim": {
+        "sit": 1
+       },
+       "name": "me"
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -0.1
+       ],
+       "ry": 0
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 4.2,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.85
+    },
+    "events": [
+     {
+      "e": "y",
+      "at": 0.2,
+      "dur": 1.6
+     }
+    ],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 1.075,
+     "name": "boing",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 1.674,
+   "end": 4.457,
+   "line": "Everyone yawns, even babies before they're born.",
+   "scene": "A child in a bedroom yawns too",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        2,
+        -2
+       ],
+       "ry": -0.3
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.3,
+       "kid": true,
+       "ev": {
+        "yawn": "y"
+       },
+       "name": "kid"
+      }
+     ],
+     "focus": [
+      0,
+      1.0,
+      0
+     ],
+     "dist": 4,
+     "height": 0.4
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [
+     {
+      "e": "y",
+      "at": 0.564,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "EVEN BEFORE BIRTH",
+      "sync": true,
+      "hi": [
+       "BIRTH"
+      ],
+      "y": 0.24,
+      "at": 1.186,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.979,
+       1.496,
+       1.616
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.186,
+     "name": "angelic",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.457,
+   "end": 9.561,
+   "line": "For years, people thought yawning brought in extra oxygen. Studies don't support that.",
+   "scene": "A big question: more oxygen? Myth.",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "lab",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        -1.2
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "ev": {
+        "yawn": "y"
+       },
+       "anim": {
+        "sit": 1
+       },
+       "name": "me"
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -0.1
+       ],
+       "ry": 0
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 4.2,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "y",
+      "at": 1.581,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "MORE OXYGEN?",
+      "at": 2.833,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#2a6aff",
+      "out": 3.37
+     },
+     {
+      "t": "stamp",
+      "text": "MYTH",
+      "at": 4.026,
+      "y": 0.2,
+      "size": 120,
+      "color": "#ff3b3b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.833,
+     "name": "thinking",
+     "gain": -10
+    },
+    {
+     "at": 4.026,
+     "name": "buzz",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s04",
+   "start": 9.561,
+   "end": 12.944,
+   "line": "A leading idea is that yawning helps cool down your brain.",
+   "scene": "Inside the brain: neurons cool from red to blue",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      3,
+      0,
+      -1
+     ],
+     "dist": 11
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.3,
+     "to": 0.3,
+     "h": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "tint",
+      "color": "#ff4a1a",
+      "at": 0.0,
+      "a": 0.18,
+      "out": 1.961
+     },
+     {
+      "t": "tint",
+      "color": "#3fa0ff",
+      "at": 1.961,
+      "dur": 0.8,
+      "a": 0.2
+     },
+     {
+      "t": "kin",
+      "text": "COOLS YOUR BRAIN",
+      "sync": true,
+      "hi": [
+       "COOLS"
+      ],
+      "y": 0.24,
+      "at": 1.961,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       1.961,
+       2.429,
+       2.662
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.676,
+     "name": "idea",
+     "gain": -10
+    },
+    {
+     "at": 1.961,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.944,
+   "end": 17.597,
+   "line": "The big stretch of your jaw boosts blood flow, and the deep breath pulls in cooler air.",
+   "scene": "Blood rushes through vessels",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "blood",
+     "dist": 9
+    },
+    "cam": {
+     "type": "slide",
+     "h": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "MORE BLOOD FLOW",
+      "at": 1.737,
+      "align": "center",
+      "y": 0.18,
+      "bg": "#d0202a"
+     },
+     {
+      "t": "chip",
+      "text": "+ COOLER AIR",
+      "at": 3.72,
+      "align": "center",
+      "y": 0.26,
+      "bg": "#2a8aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.49,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 1.737,
+     "name": "heartbeat",
+     "gain": -8
+    },
+    {
+     "at": 3.72,
+     "name": "wind",
+     "gain": -10,
+     "dur": 1.2
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s06",
+   "start": 17.597,
+   "end": 20.271,
+   "line": "That may help you stay alert when you're tired or bored.",
+   "scene": "The worker yawns, then sits up wide awake",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "desk",
+       "at": [
+        0,
+        -1.2
+       ]
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.2,
+       "ev": {
+        "yawn": "y"
+       },
+       "anim": {
+        "sit": 1
+       },
+       "name": "me"
+      },
+      {
+       "type": "chair",
+       "at": [
+        0,
+        -0.1
+       ],
+       "ry": 0
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 4.2,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "y",
+      "at": 0.505,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "STAY ALERT",
+      "sync": true,
+      "hi": [
+       "ALERT"
+      ],
+      "y": 0.24,
+      "at": 1.062,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.859,
+       1.062
+      ]
+     },
+     {
+      "t": "check",
+      "at": 1.062,
+      "y": 0.4,
+      "r": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.062,
+     "name": "ding",
+     "gain": -6
+    },
+    {
+     "at": 2.125,
+     "name": "snore",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 20.271,
+   "end": 25.614,
+   "line": "Yawning is also contagious. Just seeing someone yawn can set you off.",
+   "scene": "A yawn spreads person to person across the office",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "office",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        -1.5,
+        0
+       ],
+       "ry": 0.4,
+       "ev": {
+        "yawn": "a"
+       },
+       "seed": 1
+      },
+      {
+       "type": "person",
+       "at": [
+        0,
+        -0.5
+       ],
+       "ry": 0.0,
+       "ev": {
+        "yawn": "b"
+       },
+       "seed": 4
+      },
+      {
+       "type": "person",
+       "at": [
+        1.5,
+        0
+       ],
+       "ry": -0.4,
+       "ev": {
+        "yawn": "c"
+       },
+       "seed": 7,
+       "female": true
+      }
+     ],
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "dist": 6,
+     "height": 0.4
+    },
+    "cam": {
+     "type": "slide",
+     "from": -0.5,
+     "to": 0.5
+    },
+    "events": [
+     {
+      "e": "a",
+      "at": 0.15,
+      "dur": 1.4
+     },
+     {
+      "e": "b",
+      "at": 1.196,
+      "dur": 1.4
+     },
+     {
+      "e": "c",
+      "at": 2.564,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "CONTAGIOUS",
+      "at": 1.196,
+      "y": 0.2,
+      "size": 92,
+      "color": "#ff8a1a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.196,
+     "name": "dun_dun",
+     "gain": -8
+    },
+    {
+     "at": 2.564,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 25.614,
+   "end": 27.952,
+   "line": "Even dogs can catch yawns from their owners.",
+   "scene": "Owner and a pet in a cosy home",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        -0.8,
+        0
+       ],
+       "ry": 0.5,
+       "ev": {
+        "yawn": "y"
+       },
+       "seed": 2
+      },
+      {
+       "type": "bear",
+       "at": [
+        1.0,
+        0.2
+       ],
+       "ry": -0.6,
+       "s": 0.3,
+       "o": {
+        "color": "#8a5a2a"
+       },
+       "name": "pet"
+      }
+     ],
+     "focus": [
+      0.1,
+      1.0,
+      0
+     ],
+     "dist": 6.5,
+     "height": 0.8
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.95
+    },
+    "events": [
+     {
+      "e": "y",
+      "at": 0.355,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "EVEN DOGS CATCH THEM",
+      "sync": true,
+      "hi": [
+       "DOGS"
+      ],
+      "y": 0.24,
+      "at": 0.355,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.15,
+       0.355,
+       0.714,
+       0.834
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.355,
+     "name": "boing",
+     "gain": -10
+    },
+    {
+     "at": 1.688,
+     "name": "laugh_single",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s09",
+   "start": 27.952,
+   "end": 30.762,
+   "line": "Did you yawn while watching this?",
+   "scene": "Close on a giant yawn, straight to camera",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "ev": {
+        "yawn": "y"
+       },
+       "seed": 5
+      }
+     ],
+     "focus": [
+      0,
+      1.95,
+      0
+     ],
+     "dist": 3.0,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.85
+    },
+    "events": [
+     {
+      "e": "y",
+      "at": 0.15,
+      "dur": 1.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "DID YOU YAWN?",
+      "sync": true,
+      "hi": [
+       "YAWN"
+      ],
+      "y": 0.2,
+      "at": 0.15,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.15,
+       0.292,
+       0.434
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 0.86,
+     "name": "rimshot",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 9.561
+  },
+  {
+   "start": 9.561,
+   "mood": "wonder",
+   "intensity": 0.55,
+   "end": 20.271
+  },
+  {
+   "start": 20.271,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 30.762
+  }
+ ]
+}

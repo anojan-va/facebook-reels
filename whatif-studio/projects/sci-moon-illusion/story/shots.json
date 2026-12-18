@@ -1,0 +1,956 @@
+{
+ "title": "Why The Moon Looks Bigger On The Horizon",
+ "duration": 34.841,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.682,
+   "line": "Why does the Moon look bigger near the horizon?",
+   "scene": "A giant Moon rises over the hills and rooftops",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        6,
+        -110
+       ],
+       "o": {
+        "r": 9,
+        "color": "#fff4dc",
+        "emissive": "#f0e0b8",
+        "ei": 1.0
+       },
+       "name": "moon"
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         60,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -34
+       ],
+       "seed": 4,
+       "s": 1.7
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -24
+       ],
+       "seed": 5,
+       "ry": 0
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      -40
+     ],
+     "dist": 30,
+     "height": -2
+    },
+    "cam": {
+     "type": "crane",
+     "from": 0,
+     "to": 2
+    },
+    "events": [],
+    "gfx": []
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": 1.227,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.682,
+   "end": 6.576,
+   "line": "When the Moon is rising, it can look enormous.",
+   "scene": "The rising Moon looks enormous behind the trees",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        8,
+        -110
+       ],
+       "o": {
+        "r": 11,
+        "color": "#fff4dc",
+        "emissive": "#f0e0b8",
+        "ei": 1.0
+       },
+       "name": "moon"
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         60,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -34
+       ],
+       "seed": 4,
+       "s": 1.7
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -24
+       ],
+       "seed": 5,
+       "ry": 0
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      -40
+     ],
+     "dist": 30,
+     "height": -2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.88
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "ENORMOUS",
+      "at": 2.675,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.209,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 2.675,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.576,
+   "end": 10.039,
+   "line": "But hours later, high in the sky, it looks much smaller.",
+   "scene": "Hours later the Moon rides high and small",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "night",
+     "hills": 16,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        42,
+        -110
+       ],
+       "o": {
+        "r": 6,
+        "color": "#fff4dc",
+        "emissive": "#f0e0b8",
+        "ei": 1.0
+       },
+       "name": "moon"
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         60,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -34
+       ],
+       "seed": 4,
+       "s": 1.7
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -24
+       ],
+       "seed": 5,
+       "ry": 0
+      }
+     ],
+     "focus": [
+      0,
+      22,
+      -50
+     ],
+     "dist": 30,
+     "height": -8
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "MUCH SMALLER?",
+      "sync": true,
+      "hi": [
+       "SMALLER?"
+      ],
+      "y": 0.24,
+      "at": 2.661,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       2.422,
+       2.661
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.329,
+     "name": "tick",
+     "gain": -10
+    },
+    {
+     "at": 2.661,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s04",
+   "start": 10.039,
+   "end": 12.933,
+   "line": "Here's the thing. It's the same size the whole time.",
+   "scene": "Two Moons side by side: identical size",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sunDir": [
+      0,
+      0,
+      1
+     ],
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        2.6,
+        0
+       ],
+       "o": {
+        "r": 2,
+        "color": "#ffffff",
+        "emissive": "#d8d8d8",
+        "ei": 1.0
+       },
+       "name": "m1"
+      },
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        -2.6,
+        0
+       ],
+       "o": {
+        "r": 2,
+        "color": "#ffffff",
+        "emissive": "#d8d8d8",
+        "ei": 1.0
+       },
+       "name": "m2"
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 16,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "SAME SIZE",
+      "at": 1.426,
+      "y": 0.5,
+      "size": 110,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.614,
+     "name": "record_scratch",
+     "gain": -8
+    },
+    {
+     "at": 1.426,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 12.933,
+   "end": 17.308,
+   "line": "In fact, the rising Moon is slightly further away from you, so it's a tiny bit smaller.",
+   "scene": "Earth and Moon: the horizon viewer is slightly further away",
+   "params": {
+    "world": "space",
+    "w": {
+     "earth": false,
+     "sunDir": [
+      -0.4,
+      0.4,
+      1
+     ],
+     "props": [
+      {
+       "type": "earth",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 2.2,
+        "sunDir": [
+         -0.4,
+         0.4,
+         1
+        ]
+       },
+       "name": "earth"
+      },
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        7,
+        0
+       ],
+       "o": {
+        "r": 0.8,
+        "color": "#ffffff",
+        "emissive": "#d8d8d8",
+        "ei": 1.0
+       },
+       "name": "moon"
+      }
+     ],
+     "focus": [
+      0,
+      2.8,
+      0
+     ],
+     "dist": 17,
+     "height": 0
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 14,
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "SLIGHTLY FURTHER AWAY",
+      "sync": true,
+      "hi": [
+       "FURTHER"
+      ],
+      "y": 0.24,
+      "at": 1.808,
+      "hiColor": "#3fe0ff",
+      "wt": [
+       1.394,
+       1.808,
+       2.171
+      ]
+     },
+     {
+      "t": "chip",
+      "text": "A TINY BIT SMALLER",
+      "at": 3.259,
+      "align": "center",
+      "y": 0.32,
+      "bg": "#7a4aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.808,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 3.259,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 17.308,
+   "end": 19.652,
+   "line": "It's an illusion created by your brain.",
+   "scene": "The brain plays tricks",
+   "params": {
+    "world": "body",
+    "w": {
+     "kind": "neuron",
+     "focus": [
+      3,
+      0,
+      -1
+     ],
+     "dist": 11
+    },
+    "cam": {
+     "type": "orbit",
+     "from": -0.3,
+     "to": 0.3,
+     "h": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "glitch",
+      "at": 0.442,
+      "dur": 0.3
+     },
+     {
+      "t": "stamp",
+      "text": "ILLUSION",
+      "at": 0.442,
+      "y": 0.2,
+      "size": 110,
+      "color": "#b07aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.442,
+     "name": "glitch",
+     "gain": -8
+    },
+    {
+     "at": 1.665,
+     "name": "thinking",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s07",
+   "start": 19.652,
+   "end": 24.154,
+   "line": "Near the horizon, your brain compares the Moon to trees, hills and buildings.",
+   "scene": "Low Moon framed by trees, hills and buildings",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        7,
+        -110
+       ],
+       "o": {
+        "r": 10,
+        "color": "#fff4dc",
+        "emissive": "#f0e0b8",
+        "ei": 1.0
+       },
+       "name": "moon"
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         60,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -34
+       ],
+       "seed": 4,
+       "s": 1.7
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -24
+       ],
+       "seed": 5,
+       "ry": 0
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      -40
+     ],
+     "dist": 30,
+     "height": -2,
+     "city": {
+      "blocks": 5,
+      "spacing": 9,
+      "height": 26,
+      "lit": 0.6
+     },
+     "cityAt": [
+      0,
+      0,
+      -70
+     ]
+    },
+    "cam": {
+     "type": "slide"
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "TREES"
+       },
+       {
+        "label": "2",
+        "text": "HILLS"
+       },
+       {
+        "label": "3",
+        "text": "BUILDINGS"
+       }
+      ],
+      "at": 2.675,
+      "every": 0.4,
+      "y": 0.14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.675,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 3.145,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 3.615,
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 24.154,
+   "end": 28.261,
+   "line": "Hold out your thumb at arm's length. It covers the Moon the same, low or high.",
+   "scene": "A person holds out a thumb toward the Moon",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        8,
+        -110
+       ],
+       "o": {
+        "r": 8,
+        "color": "#fff4dc",
+        "emissive": "#f0e0b8",
+        "ei": 1.0
+       },
+       "name": "moon"
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         60,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -34
+       ],
+       "seed": 4,
+       "s": 1.7
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -24
+       ],
+       "seed": 5,
+       "ry": 0
+      },
+      {
+       "type": "person",
+       "at": [
+        0.4,
+        -5
+       ],
+       "ry": 3.14,
+       "anim": {
+        "point": 1,
+        "look": 0.2
+       },
+       "seed": 6
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -16
+     ],
+     "dist": 16,
+     "height": 0.5
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "THE THUMB TEST",
+      "sync": true,
+      "hi": [
+       "THUMB"
+      ],
+      "y": 0.24,
+      "at": 0.765,
+      "hiColor": "#ffd23f",
+      "wt": [
+       2.33,
+       2.45,
+       2.57
+      ]
+     },
+     {
+      "t": "chip",
+      "text": "SAME LOW OR HIGH",
+      "at": 1.994,
+      "align": "center",
+      "y": 0.3,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.765,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.994,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s09",
+   "start": 28.261,
+   "end": 34.841,
+   "line": "Scientists have studied this illusion for over two thousand years, and still argue about why it happens.",
+   "scene": "The Moon rises over a quiet town at dusk",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 16,
+     "props": [
+      {
+       "type": "moon",
+       "pos": [
+        0,
+        10,
+        -110
+       ],
+       "o": {
+        "r": 10,
+        "color": "#fff4dc",
+        "emissive": "#f0e0b8",
+        "ei": 1.0
+       },
+       "name": "moon"
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 18,
+        "area": [
+         60,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -34
+       ],
+       "seed": 4,
+       "s": 1.7
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 4,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -24
+       ],
+       "seed": 5,
+       "ry": 0
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      -40
+     ],
+     "dist": 30,
+     "height": -2
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 2000,
+      "suffix": "+ YEARS",
+      "label": "STILL DEBATED",
+      "at": 2.407,
+      "dur": 1.0,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.94,
+     "name": "thinking",
+     "gain": -12
+    },
+    {
+     "at": 3.93,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 10.039
+  },
+  {
+   "start": 10.039,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 19.652
+  },
+  {
+   "start": 19.652,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 28.261
+  },
+  {
+   "start": 28.261,
+   "mood": "wonder",
+   "intensity": 0.65,
+   "end": 34.841
+  }
+ ]
+}
