@@ -1,0 +1,914 @@
+{
+ "hook": {
+  "top": "WHY DO OUR",
+  "line": "FINGERS",
+  "hi": "WRINKLE?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "sponge",
+  "nervous",
+  "purpose",
+  "five",
+  "shrink",
+  "wrinkles",
+  "damaged",
+  "grip",
+  "tread",
+  "tyre",
+  "faster"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "playful",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A wrinkly, pruney hand rises from the bath",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "hand",
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.2,
+      "o": {
+       "wrinkle": true
+      },
+      "name": "hand"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.35,
+       "opacity": 0.85
+      },
+      "rep": {
+       "n": 24,
+       "area": [
+        2.4,
+        0.6
+       ]
+      },
+      "at": [
+       0,
+       0.4
+      ],
+      "y": 0.4,
+      "twinkle": 3,
+      "seed": 6
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 4.6,
+    "height": 0.2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "PRUNE FINGERS?",
+     "at": "wrinkle",
+     "y": 0.16,
+     "size": 90,
+     "color": "#b07aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.0
+    },
+    {
+     "at": "wrinkle",
+     "name": "boing",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "The myth: water soaking into skin like a sponge",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "hand",
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.2,
+      "o": {
+       "wrinkle": false
+      },
+      "name": "hand"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 20,
+       "area": [
+        2.4,
+        2.4
+       ]
+      },
+      "at": [
+       0,
+       1.6
+      ],
+      "y": 1.4,
+      "move": [
+       "soak",
+       [
+        0,
+        0,
+        -1.4
+       ]
+      ],
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 4.6,
+    "height": 0.2
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 4.6,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "soak",
+     "at": "soaks",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "MYTH",
+     "at": "think",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "kin",
+     "text": "SOAKS UP WATER LIKE A SPONGE",
+     "sync": true,
+     "hi": [
+      "SPONGE"
+     ],
+     "y": 0.26,
+     "at": "soaks",
+     "hiColor": "#3fa8ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "think",
+     "name": "buzz",
+     "gain": -12,
+     "dur": 0.4
+    },
+    {
+     "at": "sponge",
+     "name": "gulp",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Signals fire along the nerves",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     3,
+     0,
+     -1
+    ],
+    "dist": 11
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3,
+    "h": 1.0
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "YOUR NERVOUS SYSTEM",
+     "sync": true,
+     "hi": [
+      "NERVOUS"
+     ],
+     "y": 0.24,
+     "at": "nervous",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "ON PURPOSE",
+     "at": "purpose",
+     "align": "center",
+     "y": 0.32,
+     "bg": "#7a4aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "nervous",
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": "purpose",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Blood vessels in the fingertips squeeze tight",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "hand",
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.2,
+      "o": {
+       "wrinkle": false
+      },
+      "name": "hand"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.35,
+       "opacity": 0.85
+      },
+      "rep": {
+       "n": 24,
+       "area": [
+        2.4,
+        0.6
+       ]
+      },
+      "at": [
+       0,
+       0.4
+      ],
+      "y": 0.4,
+      "twinkle": 3,
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff3a3a",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.33,
+       1.65,
+       0.16
+      ],
+      "grow": [
+       "shrink",
+       0.35
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff3a3a",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.11,
+       1.78,
+       0.16
+      ],
+      "grow": [
+       "shrink",
+       0.35
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff3a3a",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.11,
+       1.74,
+       0.16
+      ],
+      "grow": [
+       "shrink",
+       0.35
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff3a3a",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.33,
+       1.58,
+       0.16
+      ],
+      "grow": [
+       "shrink",
+       0.35
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 3.6,
+    "height": 0.2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "shrink",
+     "at": "shrink",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 5,
+     "suffix": " MIN",
+     "label": "IN THE WATER",
+     "at": "five",
+     "dur": 0.8,
+     "y": 0.14
+    },
+    {
+     "t": "chip",
+     "text": "BLOOD VESSELS SHRINK",
+     "at": "shrink",
+     "align": "center",
+     "y": 0.26,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "five",
+     "name": "clock",
+     "gain": -10,
+     "dur": 1.0
+    },
+    {
+     "at": "shrink",
+     "name": "slide_down",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "The fingertip skin folds into wrinkles",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "hand",
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.2,
+      "o": {
+       "wrinkle": false
+      },
+      "hide": "fold"
+     },
+     {
+      "type": "hand",
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.2,
+      "o": {
+       "wrinkle": true
+      },
+      "show": "fold"
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 3.4,
+    "height": 0.2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.88
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "fold",
+     "at": "folds",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SKIN FOLDS INTO WRINKLES",
+     "sync": true,
+     "hi": [
+      "WRINKLES"
+     ],
+     "y": 0.24,
+     "at": "folds",
+     "hiColor": "#b07aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "volume",
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": "folds",
+     "name": "pop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Healthy nerves versus damaged nerves",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "hand",
+      "at": [
+       -0.85,
+       0
+      ],
+      "y": 0.2,
+      "o": {
+       "wrinkle": true
+      }
+     },
+     {
+      "type": "hand",
+      "at": [
+       0.85,
+       0
+      ],
+      "y": 0.2,
+      "o": {
+       "wrinkle": false
+      },
+      "show": "dmg"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff3a3a",
+       "size": 0.5,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.85,
+       1.2,
+       0.3
+      ],
+      "show": "dmg",
+      "twinkle": 4
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 7,
+    "height": 0.2
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 7,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "dmg",
+     "at": "damaged",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "DAMAGED NERVES = NO WRINKLES",
+     "at": "damaged",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "damaged",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "A puzzled person wonders why",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "think": 1
+      },
+      "seed": 6
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 5,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "WHY?",
+     "sync": true,
+     "hi": [
+      "WHY?"
+     ],
+     "y": 0.24,
+     "at": "why",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "stamp",
+     "text": "GRIP!",
+     "at": "grip",
+     "y": 0.3,
+     "size": 130,
+     "color": "#3fe07a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "why",
+     "name": "thinking",
+     "gain": -12
+    },
+    {
+     "at": "grip",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "A car's tyres grip a rainy road",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "rain": true,
+    "skyCols": [
+     "#5a6470",
+     "#7a8490",
+     "#9aa4b0"
+    ],
+    "fogColor": "#8a94a0",
+    "terrain": false,
+    "ground": "#4a4a52",
+    "props": [
+     {
+      "type": "car",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 1.57,
+      "o": {
+       "color": "#2a6aff"
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        40,
+        6
+       ]
+      },
+      "at": [
+       0,
+       -14
+      ],
+      "seed": 3,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "dist": 8,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "LIKE TYRE TREAD",
+     "sync": true,
+     "hi": [
+      "TREAD"
+     ],
+     "y": 0.24,
+     "at": "tread",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "CHANNELS WATER AWAY",
+     "at": "channelling",
+     "align": "center",
+     "y": 0.32,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tread",
+     "name": "car_drive",
+     "gain": -10
+    },
+    {
+     "at": "channelling",
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -20
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Wet marbles moved by a wrinkly hand",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       0.4
+      ],
+      "o": {
+       "r": 1.4,
+       "color": "#8a6a4a"
+      }
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.28,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 8,
+       "area": [
+        1.4,
+        0.6
+       ]
+      },
+      "at": [
+       -0.4,
+       0.8
+      ],
+      "y": 1.18,
+      "seed": 3,
+      "move": [
+       "move",
+       [
+        0.9,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "hand",
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.1,
+      "s": 0.5,
+      "o": {
+       "wrinkle": true
+      },
+      "rx": -0.4
+     }
+    ],
+    "focus": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 4,
+    "height": 1.2
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 4,
+    "h": 1.2,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "move",
+     "at": "moved",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WRINKLY FINGERS WON",
+     "at": "faster",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "check",
+     "at": "faster",
+     "y": 0.26,
+     "r": 56
+    }
+   ],
+   "sfx": [
+    {
+     "at": "marbles",
+     "name": "tick",
+     "gain": -10
+    },
+    {
+     "at": "faster",
+     "name": "ding",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

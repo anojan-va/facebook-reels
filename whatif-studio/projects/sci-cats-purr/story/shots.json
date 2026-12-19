@@ -1,0 +1,1126 @@
+{
+ "title": "How Do Cats Purr",
+ "duration": 38.982,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.633,
+   "line": "How do cats purr?",
+   "scene": "A content cat curled on the rug, purring",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "cat",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.25,
+       "o": {
+        "purr": true,
+        "sleepy": true
+       },
+       "name": "cat"
+      }
+     ],
+     "focus": [
+      0,
+      0.7,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "PURRR...",
+      "at": 0.935,
+      "y": 0.18,
+      "size": 110,
+      "color": "#ffb04a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.0
+    },
+    {
+     "at": 0.935,
+     "name": "snore",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 1.633,
+   "end": 5.667,
+   "line": "For a long time, nobody knew exactly how cats made that sound.",
+   "scene": "A big question mark over the cat",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "cat",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.25,
+       "o": {
+        "purr": false,
+        "sleepy": false
+       },
+       "name": "cat"
+      },
+      {
+       "type": "bubble",
+       "at": [
+        0.2,
+        0
+       ],
+       "y": 1.9,
+       "o": {
+        "text": "?",
+        "w": 0.9
+       },
+       "show": "q",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      0.7,
+      0
+     ],
+     "dist": 3.6,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 3.6,
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "q",
+      "at": 1.179,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "A LONG MYSTERY",
+      "sync": true,
+      "hi": [
+       "MYSTERY"
+      ],
+      "y": 0.24,
+      "at": 1.179,
+      "hiColor": "#b07aff",
+      "wt": [
+       0.343,
+       0.472,
+       0.592
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.179,
+     "name": "thinking",
+     "gain": -10
+    },
+    {
+     "at": 3.236,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.667,
+   "end": 11.34,
+   "line": "The secret is in the voice box. Tiny muscles there twitch up to a hundred and fifty times a second.",
+   "scene": "Inside the voice box: muscles twitching fast",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff7a9a",
+        "size": 5,
+        "opacity": 0.2
+       },
+       "pos": [
+        0,
+        1.6,
+        -1.5
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.9,
+         0.12,
+         0.3
+        ],
+        "color": "#ff7a9a",
+        "emissive": "#7a2030",
+        "ei": 0.9
+       },
+       "pos": [
+        -0.5,
+        1.5,
+        0
+       ],
+       "rz": 0.12,
+       "bob": 0.03
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.9,
+         0.12,
+         0.3
+        ],
+        "color": "#ff7a9a",
+        "emissive": "#7a2030",
+        "ei": 0.9
+       },
+       "pos": [
+        0.5,
+        1.5,
+        0
+       ],
+       "rz": -0.12,
+       "bob": 0.03
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.25,
+         3,
+         0.25
+        ],
+        "color": "#d0607a",
+        "emissive": "#5a1a2a",
+        "ei": 0.5
+       },
+       "pos": [
+        -1.15,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.25,
+         3,
+         0.25
+        ],
+        "color": "#d0607a",
+        "emissive": "#5a1a2a",
+        "ei": 0.5
+       },
+       "pos": [
+        1.15,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 5,
+     "height": 0.3
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 2.745,
+       "amp": 0.15,
+       "dur": 1.5
+      }
+     ]
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "THE VOICE BOX",
+      "at": 1.115,
+      "align": "center",
+      "y": 0.14,
+      "bg": "#d04a7a"
+     },
+     {
+      "t": "ct",
+      "from": 0,
+      "to": 150,
+      "suffix": "\u00d7 / SEC",
+      "label": "MUSCLE TWITCHES",
+      "at": 3.469,
+      "dur": 1.0,
+      "y": 0.22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.115,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.745,
+     "name": "buzz",
+     "gain": -12,
+     "dur": 1.0
+    },
+    {
+     "at": 4.797,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 11.34,
+   "end": 15.813,
+   "line": "Each twitch opens and closes the vocal folds, making the air vibrate.",
+   "scene": "The vocal folds flutter and the air vibrates",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ff7a9a",
+        "size": 5,
+        "opacity": 0.2
+       },
+       "pos": [
+        0,
+        1.6,
+        -1.5
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.9,
+         0.12,
+         0.3
+        ],
+        "color": "#ff7a9a",
+        "emissive": "#7a2030",
+        "ei": 0.9
+       },
+       "pos": [
+        -0.5,
+        1.5,
+        0
+       ],
+       "rz": 0.12,
+       "bob": 0.03
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.9,
+         0.12,
+         0.3
+        ],
+        "color": "#ff7a9a",
+        "emissive": "#7a2030",
+        "ei": 0.9
+       },
+       "pos": [
+        0.5,
+        1.5,
+        0
+       ],
+       "rz": -0.12,
+       "bob": 0.03
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.25,
+         3,
+         0.25
+        ],
+        "color": "#d0607a",
+        "emissive": "#5a1a2a",
+        "ei": 0.5
+       },
+       "pos": [
+        -1.15,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.25,
+         3,
+         0.25
+        ],
+        "color": "#d0607a",
+        "emissive": "#5a1a2a",
+        "ei": 0.5
+       },
+       "pos": [
+        1.15,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffffff",
+        "size": 0.35,
+        "opacity": 0.8
+       },
+       "rep": {
+        "n": 10,
+        "area": [
+         0.4,
+         0.2
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.2,
+       "move": [
+        "air",
+        [
+         0,
+         3.4,
+         0
+        ]
+       ],
+       "seed": 3,
+       "twinkle": 14
+      }
+     ],
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "dist": 5,
+     "height": 0.3
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 5,
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "air",
+      "at": 3.335,
+      "dur": 1.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "THE AIR VIBRATES",
+      "sync": true,
+      "hi": [
+       "VIBRATES"
+      ],
+      "y": 0.24,
+      "at": 3.53,
+      "hiColor": "#ff9ab0",
+      "wt": [
+       1.71,
+       3.335,
+       3.53
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 3.53,
+     "name": "hum",
+     "gain": -10,
+     "dur": 0.8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 15.813,
+   "end": 21.017,
+   "line": "Cats purr both when they breathe in and when they breathe out, so it never stops.",
+   "scene": "The cat breathes in and out, purring all the while",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "cat",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.25,
+       "o": {
+        "purr": true,
+        "sleepy": true
+       },
+       "name": "cat"
+      }
+     ],
+     "focus": [
+      0,
+      0.7,
+      0
+     ],
+     "dist": 2.8,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "\u2193",
+        "text": "BREATHE IN: PURR"
+       },
+       {
+        "label": "\u2191",
+        "text": "BREATHE OUT: PURR"
+       }
+      ],
+      "at": 2.006,
+      "every": 0.8,
+      "y": 0.13
+     },
+     {
+      "t": "chip",
+      "text": "NON-STOP",
+      "at": 4.411,
+      "align": "center",
+      "y": 0.3,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.006,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 3.38,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 4.411,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s06",
+   "start": 21.017,
+   "end": 25.1,
+   "line": "Kittens start purring when they're just a few days old, to tell their mother they're okay.",
+   "scene": "A mother cat with her tiny kittens",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "cat",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.25,
+       "o": {
+        "purr": true,
+        "sleepy": true
+       },
+       "name": "cat"
+      },
+      {
+       "type": "cat",
+       "pos": [
+        -0.6,
+        0,
+        1.0
+       ],
+       "ry": 0.6,
+       "s": 0.45,
+       "o": {
+        "purr": true,
+        "color": "#e08a3a",
+        "sleepy": false
+       }
+      },
+      {
+       "type": "cat",
+       "pos": [
+        0.1,
+        0,
+        1.25
+       ],
+       "ry": 0.1,
+       "s": 0.45,
+       "o": {
+        "purr": true,
+        "color": "#5a5a60",
+        "sleepy": false
+       }
+      },
+      {
+       "type": "cat",
+       "pos": [
+        0.7,
+        0,
+        0.9500000000000001
+       ],
+       "ry": -0.5,
+       "s": 0.45,
+       "o": {
+        "purr": true,
+        "color": "#f0e0c8",
+        "sleepy": false
+       }
+      }
+     ],
+     "focus": [
+      0,
+      0.7,
+      0
+     ],
+     "dist": 3.8,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 3.8,
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "JUST DAYS OLD",
+      "at": 1.947,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#d04a9a"
+     },
+     {
+      "t": "kin",
+      "text": "\"I'M OKAY, MUM!\"",
+      "sync": true,
+      "hi": [
+       "OKAY,"
+      ],
+      "y": 0.26,
+      "at": 3.509,
+      "hiColor": "#ffd23f",
+      "wt": [
+       3.509,
+       3.509,
+       3.629
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 3.509,
+     "name": "angelic",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 25.1,
+   "end": 30.041,
+   "line": "But purring doesn't always mean happy. Cats also purr when they're stressed, sick or hurt.",
+   "scene": "A worried cat purrs in a dim, cold room",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "cat",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0.25,
+       "o": {
+        "purr": true,
+        "sleepy": false
+       },
+       "name": "cat"
+      }
+     ],
+     "focus": [
+      0,
+      0.7,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "NOT ALWAYS HAPPY",
+      "at": 1.642,
+      "y": 0.14,
+      "size": 70,
+      "color": "#ff8a1a"
+     },
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "!",
+        "text": "STRESSED"
+       },
+       {
+        "label": "!",
+        "text": "SICK"
+       },
+       {
+        "label": "!",
+        "text": "HURT"
+       }
+      ],
+      "at": 3.363,
+      "every": 0.45,
+      "y": 0.22
+     },
+     {
+      "t": "tint",
+      "color": "#2a4aff",
+      "at": 3.363,
+      "a": 0.14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.642,
+     "name": "record_scratch",
+     "gain": -10
+    },
+    {
+     "at": 3.363,
+     "name": "heartbeat",
+     "gain": -10,
+     "dur": 1.6
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 30.041,
+   "end": 34.102,
+   "line": "Some scientists think the low hum may even help heal bones and muscles.",
+   "scene": "Low hum waves ripple through a glowing bone",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "dark",
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.35,
+         2.6,
+         0.35
+        ],
+        "color": "#f4f0e8",
+        "emissive": "#8a8a80",
+        "ei": 0.6
+       },
+       "pos": [
+        0,
+        0.1,
+        0
+       ],
+       "name": "bone"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffffff",
+        "size": 0.9,
+        "opacity": 0.9
+       },
+       "pos": [
+        0,
+        2.75,
+        0
+       ]
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffffff",
+        "size": 0.9,
+        "opacity": 0.9
+       },
+       "pos": [
+        0,
+        0.1,
+        0
+       ]
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffb04a",
+        "size": 1.0,
+        "opacity": 0.25
+       },
+       "pos": [
+        0,
+        1.4,
+        -0.2
+       ],
+       "twinkle": 2
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffb04a",
+        "size": 1.9,
+        "opacity": 0.25
+       },
+       "pos": [
+        0,
+        1.4,
+        -0.2
+       ],
+       "twinkle": 3
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffb04a",
+        "size": 2.8,
+        "opacity": 0.25
+       },
+       "pos": [
+        0,
+        1.4,
+        -0.2
+       ],
+       "twinkle": 4
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffb04a",
+        "size": 3.7,
+        "opacity": 0.25
+       },
+       "pos": [
+        0,
+        1.4,
+        -0.2
+       ],
+       "twinkle": 5
+      }
+     ],
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "dist": 6,
+     "height": 0.3
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 6,
+     "from": -0.3,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SOME SCIENTISTS THINK",
+      "at": 0.396,
+      "align": "center",
+      "y": 0.14,
+      "bg": "#7a4aff"
+     },
+     {
+      "t": "kin",
+      "text": "IT MAY HELP HEAL BONES",
+      "sync": true,
+      "hi": [
+       "HEAL"
+      ],
+      "y": 0.24,
+      "at": 2.542,
+      "hiColor": "#ffb04a",
+      "wt": [
+       2.542,
+       1.867,
+       2.296,
+       2.542,
+       2.787
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.683,
+     "name": "hum",
+     "gain": -10,
+     "dur": 1.0
+    },
+    {
+     "at": 2.542,
+     "name": "powerup",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s09",
+   "start": 34.102,
+   "end": 38.982,
+   "line": "So that cosy rumble on your lap might be your cat looking after itself.",
+   "scene": "The cat snoozes cosily on a soft bed",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "bedroom",
+     "props": [
+      {
+       "type": "bed",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0
+      },
+      {
+       "type": "cat",
+       "pos": [
+        0,
+        0.55,
+        0.3
+       ],
+       "ry": 0.4,
+       "s": 0.8,
+       "o": {
+        "purr": true,
+        "sleepy": true
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1.0,
+      0.3
+     ],
+     "dist": 3.6,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "A CAT LOOKING AFTER ITSELF",
+      "sync": true,
+      "hi": [
+       "ITSELF"
+      ],
+      "y": 0.24,
+      "at": 2.418,
+      "hiColor": "#ff7ad0",
+      "wt": [
+       2.825,
+       2.945,
+       3.065,
+       3.185,
+       3.116
+      ]
+     },
+     {
+      "t": "check",
+      "at": 3.116,
+      "y": 0.74,
+      "r": 56
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.499,
+     "name": "snore",
+     "gain": -12
+    },
+    {
+     "at": 3.116,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 11.34
+  },
+  {
+   "start": 11.34,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 25.1
+  },
+  {
+   "start": 25.1,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 34.102
+  },
+  {
+   "start": 34.102,
+   "mood": "calm",
+   "intensity": 0.65,
+   "end": 38.982
+  }
+ ]
+}

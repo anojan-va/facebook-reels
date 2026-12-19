@@ -1,0 +1,1633 @@
+{
+ "hook": {
+  "top": "HOW DO",
+  "line": "BEES MAKE",
+  "hi": "HONEY?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "flower",
+  "nectar",
+  "tongues",
+  "honey",
+  "stomach",
+  "mouth",
+  "enzymes",
+  "germs",
+  "fan",
+  "dry",
+  "seal",
+  "wax",
+  "twelfth",
+  "teaspoon",
+  "spoils",
+  "edible"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "wonder",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A bee buzzes over a flower garden",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "props": [
+     {
+      "type": "flower",
+      "pos": [
+       -7.0,
+       0,
+       -6.0
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 0.8,
+       "seed": 0
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       1.65,
+       0,
+       -3.74
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 1.05,
+       "seed": 1
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -3.7,
+       0,
+       -1.48
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 1.3,
+       "seed": 2
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       4.96,
+       0,
+       -5.21
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 0.8,
+       "seed": 3
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -0.39,
+       0,
+       -2.95
+      ],
+      "o": {
+       "color": "#ffffff",
+       "h": 1.05,
+       "seed": 4
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -5.74,
+       0,
+       -0.69
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 1.3,
+       "seed": 5
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       2.91,
+       0,
+       -4.43
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 0.8,
+       "seed": 6
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -2.44,
+       0,
+       -2.17
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 1.05,
+       "seed": 7
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       6.22,
+       0,
+       -5.9
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 1.3,
+       "seed": 8
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       0.87,
+       0,
+       -3.64
+      ],
+      "o": {
+       "color": "#ffffff",
+       "h": 0.8,
+       "seed": 9
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -4.48,
+       0,
+       -1.38
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 1.05,
+       "seed": 10
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       4.17,
+       0,
+       -5.12
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 1.3,
+       "seed": 11
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -1.18,
+       0,
+       -2.86
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 0.8,
+       "seed": 12
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -6.52,
+       0,
+       -0.59
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 1.05,
+       "seed": 13
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       2.13,
+       0,
+       -4.33
+      ],
+      "o": {
+       "color": "#ffffff",
+       "h": 1.3,
+       "seed": 14
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -3.22,
+       0,
+       -2.07
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 0.8,
+       "seed": 15
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       5.43,
+       0,
+       -5.81
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 1.05,
+       "seed": 16
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       0.08,
+       0,
+       -3.55
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 1.3,
+       "seed": 17
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -5.26,
+       0,
+       -1.28
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 0.8,
+       "seed": 18
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       3.39,
+       0,
+       -5.02
+      ],
+      "o": {
+       "color": "#ffffff",
+       "h": 1.05,
+       "seed": 19
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -1.96,
+       0,
+       -2.76
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 1.3,
+       "seed": 20
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       6.69,
+       0,
+       -0.5
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 0.8,
+       "seed": 21
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       1.34,
+       0,
+       -4.24
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 1.05,
+       "seed": 22
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -4.0,
+       0,
+       -1.97
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 1.3,
+       "seed": 23
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        40,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "bee",
+      "pos": [
+       -2,
+       1.6,
+       0
+      ],
+      "ry": 1.57,
+      "s": 1.4,
+      "bob": 0.08,
+      "drive": [
+       1.0,
+       0
+      ],
+      "wrap": 6
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 6,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.92
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "buzz",
+     "gain": -12,
+     "dur": 2.0
+    },
+    {
+     "at": "honey",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "The bee lands on a flower and sips nectar",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "props": [
+     {
+      "type": "flower",
+      "pos": [
+       -7.0,
+       0,
+       -6.0
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 0.8,
+       "seed": 0
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       1.65,
+       0,
+       -3.74
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 1.05,
+       "seed": 1
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -3.7,
+       0,
+       -1.48
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 1.3,
+       "seed": 2
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       4.96,
+       0,
+       -5.21
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 0.8,
+       "seed": 3
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -0.39,
+       0,
+       -2.95
+      ],
+      "o": {
+       "color": "#ffffff",
+       "h": 1.05,
+       "seed": 4
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -5.74,
+       0,
+       -0.69
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 1.3,
+       "seed": 5
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       2.91,
+       0,
+       -4.43
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 0.8,
+       "seed": 6
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -2.44,
+       0,
+       -2.17
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 1.05,
+       "seed": 7
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       6.22,
+       0,
+       -5.9
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 1.3,
+       "seed": 8
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       0.87,
+       0,
+       -3.64
+      ],
+      "o": {
+       "color": "#ffffff",
+       "h": 0.8,
+       "seed": 9
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -4.48,
+       0,
+       -1.38
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 1.05,
+       "seed": 10
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       4.17,
+       0,
+       -5.12
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 1.3,
+       "seed": 11
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -1.18,
+       0,
+       -2.86
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 0.8,
+       "seed": 12
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -6.52,
+       0,
+       -0.59
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 1.05,
+       "seed": 13
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       2.13,
+       0,
+       -4.33
+      ],
+      "o": {
+       "color": "#ffffff",
+       "h": 1.3,
+       "seed": 14
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -3.22,
+       0,
+       -2.07
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 0.8,
+       "seed": 15
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       5.43,
+       0,
+       -5.81
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 1.05,
+       "seed": 16
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       0.08,
+       0,
+       -3.55
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 1.3,
+       "seed": 17
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -5.26,
+       0,
+       -1.28
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 0.8,
+       "seed": 18
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       3.39,
+       0,
+       -5.02
+      ],
+      "o": {
+       "color": "#ffffff",
+       "h": 1.05,
+       "seed": 19
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -1.96,
+       0,
+       -2.76
+      ],
+      "o": {
+       "color": "#ff6aa8",
+       "h": 1.3,
+       "seed": 20
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       6.69,
+       0,
+       -0.5
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "h": 0.8,
+       "seed": 21
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       1.34,
+       0,
+       -4.24
+      ],
+      "o": {
+       "color": "#b07aff",
+       "h": 1.05,
+       "seed": 22
+      }
+     },
+     {
+      "type": "flower",
+      "pos": [
+       -4.0,
+       0,
+       -1.97
+      ],
+      "o": {
+       "color": "#ff8a3a",
+       "h": 1.3,
+       "seed": 23
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        40,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "flower",
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "s": 2.0,
+      "o": {
+       "color": "#ff6aa8",
+       "h": 0.9
+      }
+     },
+     {
+      "type": "bee",
+      "pos": [
+       0,
+       2.35,
+       1.2
+      ],
+      "ry": 1.57,
+      "s": 1.0,
+      "bob": 0.08
+     }
+    ],
+    "focus": [
+     0,
+     2.0,
+     1
+    ],
+    "dist": 3.4,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 3.4,
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SWEET NECTAR",
+     "sync": true,
+     "hi": [
+      "NECTAR"
+     ],
+     "y": 0.24,
+     "at": "nectar",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "LONG TONGUE",
+     "at": "tongues",
+     "align": "center",
+     "y": 0.32,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "flower",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "nectar",
+     "name": "gulp",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Inside the bee: a glowing honey stomach",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "bee",
+      "pos": [
+       0,
+       1.4,
+       0
+      ],
+      "ry": 1.57,
+      "s": 4,
+      "bob": 0.08,
+      "name": "bee"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffb020",
+       "size": 1.6,
+       "opacity": 0.8
+      },
+      "pos": [
+       0,
+       1.4,
+       0.8
+      ],
+      "twinkle": 2,
+      "name": "crop"
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 6,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "call",
+     "anchor": "crop",
+     "text": "HONEY STOMACH",
+     "at": "honey",
+     "dx": 120,
+     "dy": -300
+    },
+    {
+     "t": "chip",
+     "text": "SEPARATE FROM ITS FOOD STOMACH",
+     "at": "separate",
+     "align": "center",
+     "y": 0.78,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "honey",
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": "separate",
+     "name": "blip",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Bees pass nectar mouth to mouth in the hive",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "comb",
+      "pos": [
+       0,
+       1.6,
+       -1.6
+      ],
+      "o": {
+       "fill": 0.3
+      }
+     },
+     {
+      "type": "bee",
+      "pos": [
+       -1.3,
+       1.4,
+       0.6
+      ],
+      "ry": 1.57,
+      "s": 1.4,
+      "bob": 0.08
+     },
+     {
+      "type": "bee",
+      "pos": [
+       1.3,
+       1.4,
+       0.6
+      ],
+      "ry": -1.57,
+      "s": 1.4,
+      "bob": 0.08
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffb020",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.5,
+       1.45,
+       0.6
+      ],
+      "move": [
+       "pass",
+       [
+        1.0,
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 7,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 7,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "pass",
+     "at": "pass",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BACK AT THE HIVE",
+     "at": "hive",
+     "align": "center",
+     "y": 0.14,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "kin",
+     "text": "MOUTH TO MOUTH",
+     "sync": true,
+     "hi": [
+      "MOUTH"
+     ],
+     "y": 0.24,
+     "at": "mouth",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hive",
+     "name": "buzz",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "mouth",
+     "name": "kiss",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Enzymes snip big sugars into small ones",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffd23f",
+       "size": 1.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       -1.2,
+       2.0,
+       0
+      ],
+      "hide": "split"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffd23f",
+       "size": 1.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       1.0,
+       1.5999999999999999,
+       0
+      ],
+      "hide": "split"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffd23f",
+       "size": 1.4,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       0.7,
+       0
+      ],
+      "hide": "split"
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffb020",
+       "size": 0.6,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 14,
+       "area": [
+        3.6,
+        2.6
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.4,
+      "seed": 5,
+      "show": "split",
+      "rnd": true,
+      "twinkle": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 8,
+       "area": [
+        4,
+        3
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 1.4,
+      "seed": 8,
+      "twinkle": 6
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 6,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "split",
+     "at": "break",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "ENZYMES",
+     "at": "enzymes",
+     "align": "center",
+     "y": 0.14,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "kin",
+     "text": "NO GERMS ALLOWED",
+     "sync": true,
+     "hi": [
+      "GERMS"
+     ],
+     "y": 0.24,
+     "at": "germs",
+     "hiColor": "#3fe07a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "enzymes",
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": "break",
+     "name": "glass_break",
+     "gain": -14
+    },
+    {
+     "at": "germs",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Bees fan the honeycomb with their wings",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "comb",
+      "pos": [
+       0,
+       1.0,
+       -0.6
+      ],
+      "o": {
+       "fill": 0.8
+      }
+     },
+     {
+      "type": "bee",
+      "pos": [
+       -0.9,
+       2.6,
+       0.6
+      ],
+      "ry": 0,
+      "s": 1.3,
+      "bob": 0.08,
+      "o": {
+       "flap": 90
+      }
+     },
+     {
+      "type": "bee",
+      "pos": [
+       0.9,
+       2.0,
+       0.6
+      ],
+      "ry": 0,
+      "s": 1.3,
+      "bob": 0.08
+     },
+     {
+      "type": "bee",
+      "pos": [
+       0,
+       0.4,
+       0.6
+      ],
+      "ry": 0,
+      "s": 1.3,
+      "bob": 0.08
+     }
+    ],
+    "focus": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 6.5,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "INTO WAX CELLS",
+     "at": "wax",
+     "align": "center",
+     "y": 0.14,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "kin",
+     "text": "FAN IT DRY",
+     "sync": true,
+     "hi": [
+      "DRY"
+     ],
+     "y": 0.24,
+     "at": "fan",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "wax",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "fan",
+     "name": "wind",
+     "gain": -10,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Finished cells sealed with wax caps",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "comb",
+      "pos": [
+       0,
+       1.4,
+       0
+      ],
+      "o": {
+       "fill": 0.8
+      },
+      "hide": "cap"
+     },
+     {
+      "type": "comb",
+      "pos": [
+       0,
+       1.4,
+       0
+      ],
+      "o": {
+       "fill": 0.8,
+       "capped": true
+      },
+      "show": "cap"
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 5.5,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 5.5,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "cap",
+     "at": "seal",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "SEALED!",
+     "at": "seal",
+     "y": 0.16,
+     "size": 120,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "thick",
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": "seal",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "One tiny worker bee and her lifetime's work",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "bee",
+      "pos": [
+       0,
+       1.6,
+       0
+      ],
+      "ry": 1.57,
+      "s": 2.5,
+      "bob": 0.08
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffb020",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       0.4,
+       0.6
+      ],
+      "show": "drop",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 5,
+    "height": 0.3
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "events": [
+    {
+     "e": "drop",
+     "at": "twelfth",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "1/12 TEASPOON",
+     "at": "twelfth",
+     "y": 0.16,
+     "size": 90,
+     "color": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "IN HER WHOLE LIFE",
+     "at": "whole",
+     "align": "center",
+     "y": 0.26,
+     "bg": "#d04a9a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "single",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "twelfth",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "life",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Ancient pyramids in the golden desert",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "terrain": false,
+    "ground": "#d8b46a",
+    "skyCols": [
+     "#e08a3a",
+     "#f0b060",
+     "#f8d8a0"
+    ],
+    "fogColor": "#f0c890",
+    "props": [
+     {
+      "type": "tent",
+      "pos": [
+       0,
+       0,
+       -30
+      ],
+      "o": {
+       "r": 14,
+       "h": 13,
+       "color": "#d8a85a"
+      }
+     },
+     {
+      "type": "tent",
+      "pos": [
+       -22,
+       0,
+       -50
+      ],
+      "o": {
+       "r": 10,
+       "h": 9,
+       "color": "#c8984a"
+      }
+     },
+     {
+      "type": "tent",
+      "pos": [
+       20,
+       0,
+       -44
+      ],
+      "o": {
+       "r": 8,
+       "h": 7,
+       "color": "#c8984a"
+      }
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffb020",
+       "size": 1.6,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.2,
+       -8
+      ],
+      "show": "pot",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     -30
+    ],
+    "dist": 42,
+    "height": 0.2
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "pot",
+     "at": "pots",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "ANCIENT EGYPT",
+     "at": "egyptian",
+     "align": "center",
+     "y": 0.14,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "kin",
+     "text": "STILL EDIBLE!",
+     "sync": true,
+     "hi": [
+      "EDIBLE!"
+     ],
+     "y": 0.24,
+     "at": "edible",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "spoils",
+     "name": "stinger",
+     "gain": -10
+    },
+    {
+     "at": "edible",
+     "name": "angelic",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  }
+ ]
+}
