@@ -1,0 +1,1833 @@
+{
+ "hook": {
+  "top": "WHY IS",
+  "line": "SPACE",
+  "hi": "DARK?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "billions",
+  "trillions",
+  "blazing",
+  "olbers",
+  "paradox",
+  "infinitely",
+  "thirteen",
+  "billion",
+  "reached",
+  "expands",
+  "stretched",
+  "air",
+  "black",
+  "beginning"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "wonder",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "The pitch-black depths of space, scattered with stars",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -10,
+      "twinkle": 2,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -5,
+      "twinkle": 2,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 0,
+      "twinkle": 2,
+      "seed": 5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 5,
+      "twinkle": 2,
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 10,
+      "twinkle": 2,
+      "seed": 7
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 15,
+      "twinkle": 2,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 20,
+      "twinkle": 2,
+      "seed": 9
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 20,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "dark",
+     "name": "dun_dun",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "Stars upon stars upon stars",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -10,
+      "twinkle": 2,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -5,
+      "twinkle": 2,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 0,
+      "twinkle": 2,
+      "seed": 5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 5,
+      "twinkle": 2,
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 10,
+      "twinkle": 2,
+      "seed": 7
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 15,
+      "twinkle": 2,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 20,
+      "twinkle": 2,
+      "seed": 9
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffe0b0",
+       "size": 0.35,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 200,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -4,
+      "twinkle": 3,
+      "seed": 7,
+      "show": "more",
+      "rnd": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffe0b0",
+       "size": 0.35,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 200,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 4,
+      "twinkle": 3,
+      "seed": 8,
+      "show": "more",
+      "rnd": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffe0b0",
+       "size": 0.35,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 200,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 12,
+      "twinkle": 3,
+      "seed": 9,
+      "show": "more",
+      "rnd": true
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 20,
+    "height": 0
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.85,
+    "to": 1.15
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "more",
+     "at": "billions",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "BILLIONS OF TRILLIONS OF STARS",
+     "sync": true,
+     "hi": [
+      "TRILLIONS"
+     ],
+     "y": 0.24,
+     "at": "billions",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "billions",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "stars",
+     "name": "counter",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Imagine a sky blazing white with starlight",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -10,
+      "twinkle": 2,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -5,
+      "twinkle": 2,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 0,
+      "twinkle": 2,
+      "seed": 5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 5,
+      "twinkle": 2,
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 10,
+      "twinkle": 2,
+      "seed": 7
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 15,
+      "twinkle": 2,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 20,
+      "twinkle": 2,
+      "seed": 9
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 30,
+       "opacity": 0.0
+      },
+      "pos": [
+       0,
+       4,
+       -20
+      ],
+      "show": "blaze"
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 20,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "blaze",
+     "at": "blazing",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "flash",
+     "at": "blazing",
+     "dur": 0.6,
+     "color": "#ffffff"
+    },
+    {
+     "t": "kin",
+     "text": "WHY ISN'T THE SKY BLAZING?",
+     "sync": true,
+     "hi": [
+      "BLAZING?"
+     ],
+     "y": 0.24,
+     "at": "isn't",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "blazing",
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": "light",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "A famous cosmic puzzle",
+   "world": "space",
+   "w": {
+    "phase": 2.0,
+    "dist": 10,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "OLBERS' PARADOX",
+     "at": "olbers",
+     "y": 0.18,
+     "size": 90,
+     "color": "#b07aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "scientists",
+     "name": "thinking",
+     "gain": -12
+    },
+    {
+     "at": "olbers",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "The universe was born: not infinitely old",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -10,
+      "twinkle": 2,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -5,
+      "twinkle": 2,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 0,
+      "twinkle": 2,
+      "seed": 5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 5,
+      "twinkle": 2,
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 10,
+      "twinkle": 2,
+      "seed": 7
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 15,
+      "twinkle": 2,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 20,
+      "twinkle": 2,
+      "seed": 9
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 4,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       4,
+       0
+      ],
+      "grow": [
+       "born",
+       4
+      ],
+      "show": "born",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 20,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "born",
+     "at": "answer",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "NOT INFINITELY OLD",
+     "sync": true,
+     "hi": [
+      "OLD"
+     ],
+     "y": 0.24,
+     "at": "infinitely",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "answer",
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": "old",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Light from distant stars still racing toward us",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -10,
+      "twinkle": 2,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -5,
+      "twinkle": 2,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 0,
+      "twinkle": 2,
+      "seed": 5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 5,
+      "twinkle": 2,
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 10,
+      "twinkle": 2,
+      "seed": 7
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 15,
+      "twinkle": 2,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 20,
+      "twinkle": 2,
+      "seed": 9
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffe0a0",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 14,
+       "area": [
+        10,
+        2
+       ]
+      },
+      "at": [
+       0,
+       -30
+      ],
+      "y": 4,
+      "move": [
+       "race",
+       [
+        0,
+        0,
+        24
+       ]
+      ],
+      "seed": 4
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 20,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "race",
+     "at": "light",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "13.8 BILLION YEARS",
+     "at": "thirteen",
+     "y": 0.18,
+     "size": 80,
+     "color": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "LIGHT HASN'T REACHED US YET",
+     "at": "reached",
+     "align": "center",
+     "y": 0.28,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "thirteen",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "reached",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Faraway light stretches from blue to deep red and fades",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -10,
+      "twinkle": 2,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -5,
+      "twinkle": 2,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 0,
+      "twinkle": 2,
+      "seed": 5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 5,
+      "twinkle": 2,
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 10,
+      "twinkle": 2,
+      "seed": 7
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 15,
+      "twinkle": 2,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 20,
+      "twinkle": 2,
+      "seed": 9
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#5a8aff",
+       "size": 0.7,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 20,
+       "area": [
+        12,
+        2
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "y": 4,
+      "hide": "stretch",
+      "rnd": true,
+      "seed": 5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ff3a2a",
+       "size": 0.7,
+       "opacity": 0.8
+      },
+      "rep": {
+       "n": 20,
+       "area": [
+        12,
+        2
+       ]
+      },
+      "at": [
+       0,
+       -10
+      ],
+      "y": 4,
+      "show": "stretch",
+      "rnd": true,
+      "seed": 5
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 20,
+    "height": 0
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.9,
+    "to": 1.15
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "stretch",
+     "at": "stretched",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "THE UNIVERSE EXPANDS",
+     "at": "expands",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#7a4aff"
+    },
+    {
+     "t": "kin",
+     "text": "LIGHT GETS STRETCHED",
+     "sync": true,
+     "hi": [
+      "STRETCHED"
+     ],
+     "y": 0.26,
+     "at": "stretched",
+     "hiColor": "#ff5a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "expands",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "stretched",
+     "name": "slide_down",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "An astronaut beside the blazing Sun under a black sky",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "sun": true,
+    "sunR": 3,
+    "sunAt": [
+     -7,
+     13,
+     -40
+    ],
+    "props": [
+     {
+      "type": "astronaut",
+      "pos": [
+       0.4,
+       0,
+       2
+      ],
+      "ry": -0.4,
+      "s": 0.6,
+      "bob": 0.1
+     }
+    ],
+    "focus": [
+     0,
+     0.6,
+     0
+    ],
+    "dist": 8,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 8,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "NO AIR TO SCATTER LIGHT",
+     "at": "air",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "kin",
+     "text": "THE SKY STAYS BLACK",
+     "sync": true,
+     "hi": [
+      "BLACK"
+     ],
+     "y": 0.26,
+     "at": "black",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "air",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "black",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Earth among the stars: a universe with a beginning",
+   "world": "space",
+   "w": {
+    "earth": false,
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -10,
+      "twinkle": 2,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": -5,
+      "twinkle": 2,
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 0,
+      "twinkle": 2,
+      "seed": 5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 5,
+      "twinkle": 2,
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 10,
+      "twinkle": 2,
+      "seed": 7
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 15,
+      "twinkle": 2,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#f4f8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 160,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "y": 20,
+      "twinkle": 2,
+      "seed": 9
+     },
+     {
+      "type": "earth",
+      "pos": [
+       0,
+       2,
+       6
+      ],
+      "o": {
+       "r": 1.6,
+       "sunDir": [
+        -1,
+        0.3,
+        0.6
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 20,
+    "height": 0
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.85,
+    "to": 1.15
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "THE UNIVERSE HAD A BEGINNING",
+     "sync": true,
+     "hi": [
+      "BEGINNING"
+     ],
+     "y": 0.24,
+     "at": "universe",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "amazing",
+     "name": "angelic",
+     "gain": -10
+    },
+    {
+     "at": "beginning",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

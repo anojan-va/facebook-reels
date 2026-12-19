@@ -1,0 +1,987 @@
+{
+ "title": "Why Do Our Ears Pop",
+ "duration": 31.162,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.012,
+   "line": "Why do our ears pop?",
+   "scene": "Close on a face: a sudden POP",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {},
+       "ev": {},
+       "seed": 4,
+       "name": "face"
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.1,
+     "to": 0.88,
+     "shake": [
+      {
+       "at": 1.25,
+       "amp": 0.3,
+       "dur": 0.3
+      }
+     ]
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "POP!",
+      "at": 1.25,
+      "y": 0.2,
+      "size": 130,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.0
+    },
+    {
+     "at": 1.25,
+     "name": "pop",
+     "gain": -4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.012,
+   "end": 5.312,
+   "line": "Behind each eardrum is a small pocket of air.",
+   "scene": "Side view: a glowing air pocket behind the eardrum",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": -1.57,
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#7ad8ff",
+        "size": 0.32,
+        "opacity": 0.85
+       },
+       "pos": [
+        0,
+        2.15,
+        0.5
+       ],
+       "twinkle": 1,
+       "name": "pocket"
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.14,
+         0.14,
+         0.03
+        ],
+        "color": "#ff7a5a",
+        "emissive": "#7a2010",
+        "ei": 0.8
+       },
+       "pos": [
+        0,
+        2.15,
+        0.44
+       ],
+       "name": "drum"
+      }
+     ],
+     "focus": [
+      0,
+      2.0,
+      0
+     ],
+     "dist": 3.4,
+     "height": 0.2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "pocket",
+      "text": "AIR POCKET",
+      "at": 1.944,
+      "dx": 140,
+      "dy": -260
+     },
+     {
+      "t": "kin",
+      "text": "BEHIND YOUR EARDRUM",
+      "sync": true,
+      "hi": [
+       "EARDRUM"
+      ],
+      "y": 0.24,
+      "at": 0.15,
+      "hiColor": "#ffd23f",
+      "wt": [
+       0.15,
+       0.27,
+       0.84
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.84,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 1.944,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s03",
+   "start": 5.312,
+   "end": 8.867,
+   "line": "Normally, the pressure inside matches the air outside.",
+   "scene": "Pressure inside and out, perfectly balanced",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": -1.57,
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#7ad8ff",
+        "size": 0.32,
+        "opacity": 0.85
+       },
+       "pos": [
+        0,
+        2.15,
+        0.5
+       ],
+       "twinkle": 1
+      }
+     ],
+     "focus": [
+      0,
+      2.0,
+      0
+     ],
+     "dist": 3.4,
+     "height": 0.2
+    },
+    "cam": {
+     "type": "orbit",
+     "d": 3.4,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "bar",
+      "label": "INSIDE",
+      "value": 0.6,
+      "vt": "=",
+      "at": 1.029,
+      "color": "#3fa8ff",
+      "y": 0.16
+     },
+     {
+      "t": "bar",
+      "label": "OUTSIDE",
+      "value": 0.6,
+      "vt": "=",
+      "at": 1.907,
+      "color": "#3fe07a",
+      "y": 0.24
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.029,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 1.907,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.867,
+   "end": 13.021,
+   "line": "But when you fly, or drive up a mountain, the outside pressure changes quickly.",
+   "scene": "A car climbs a winding mountain road",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 24,
+     "amp": 1.6,
+     "mountain": {
+      "r": 60,
+      "h": 70,
+      "at": [
+       0,
+       30,
+       -160
+      ]
+     },
+     "props": [
+      {
+       "type": "car",
+       "at": [
+        -8,
+        -8
+       ],
+       "ry": 1.57,
+       "drive": [
+        2.5,
+        0
+       ],
+       "wrap": 22,
+       "o": {
+        "color": "#d62828"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         40,
+         12
+        ]
+       },
+       "at": [
+        0,
+        -18
+       ],
+       "seed": 3,
+       "s": 1.5
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -10
+     ],
+     "dist": 16,
+     "height": 1
+    },
+    "cam": {
+     "type": "crane",
+     "from": 0,
+     "to": 4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "FLYING"
+       },
+       {
+        "label": "2",
+        "text": "MOUNTAIN ROADS"
+       }
+      ],
+      "at": 0.672,
+      "every": 0.8,
+      "y": 0.14
+     },
+     {
+      "t": "chip",
+      "text": "PRESSURE CHANGES FAST",
+      "at": 3.072,
+      "align": "center",
+      "y": 0.3,
+      "bg": "#d0302a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.672,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 1.559,
+     "name": "car_drive",
+     "gain": -10
+    },
+    {
+     "at": 3.072,
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": 1
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.021,
+   "end": 16.833,
+   "line": "Your eardrum gets pushed in or out, and sounds go muffled.",
+   "scene": "The eardrum bulges and sounds turn muffled",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": -1.57,
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#7ad8ff",
+        "size": 0.32,
+        "opacity": 0.85
+       },
+       "pos": [
+        0,
+        2.15,
+        0.5
+       ],
+       "grow": [
+        "bulge",
+        1.5
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.14,
+         0.14,
+         0.03
+        ],
+        "color": "#ff7a5a",
+        "emissive": "#7a2010",
+        "ei": 0.8
+       },
+       "pos": [
+        0,
+        2.15,
+        0.44
+       ],
+       "move": [
+        "bulge",
+        [
+         0,
+         0,
+         0.12
+        ]
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      2.0,
+      0
+     ],
+     "dist": 3.4,
+     "height": 0.2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.85,
+     "shake": [
+      {
+       "at": 1.142,
+       "amp": 0.2,
+       "dur": 0.6
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "bulge",
+      "at": 1.142,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "EARDRUM PUSHED",
+      "sync": true,
+      "hi": [
+       "PUSHED"
+      ],
+      "y": 0.24,
+      "at": 1.142,
+      "hiColor": "#ff8a1a",
+      "wt": [
+       0.415,
+       1.142
+      ]
+     },
+     {
+      "t": "stamp",
+      "text": "MUFFLED...",
+      "at": 2.928,
+      "y": 0.3,
+      "size": 90,
+      "color": "#8a9aaa"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.142,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 2.928,
+     "name": "hum",
+     "gain": -10,
+     "dur": 0.8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 16.833,
+   "end": 21.737,
+   "line": "A tiny tube, called the Eustachian tube, connects your ear to the back of your throat.",
+   "scene": "A thin tube links the ear to the throat",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": -1.57,
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#7ad8ff",
+        "size": 0.32,
+        "opacity": 0.85
+       },
+       "pos": [
+        0,
+        2.15,
+        0.5
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.07,
+         0.6,
+         0.07
+        ],
+        "color": "#ff7a9a",
+        "emissive": "#7a2030",
+        "ei": 0.9
+       },
+       "pos": [
+        0,
+        1.88,
+        0.15
+       ],
+       "rx": 0.5,
+       "show": "tube",
+       "pop": true,
+       "name": "tube"
+      }
+     ],
+     "focus": [
+      0,
+      2.0,
+      0
+     ],
+     "dist": 3.4,
+     "height": 0.2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "tube",
+      "at": 0.265,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "call",
+      "anchor": "tube",
+      "text": "EUSTACHIAN TUBE",
+      "at": 1.417,
+      "dx": 140,
+      "dy": 220
+     },
+     {
+      "t": "kin",
+      "text": "EAR TO THROAT",
+      "sync": true,
+      "hi": [
+       "THROAT"
+      ],
+      "y": 0.24,
+      "at": 2.395,
+      "hiColor": "#ff7a9a",
+      "wt": [
+       3.086,
+       3.259,
+       4.122
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.496,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 4.122,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 21.737,
+   "end": 25.18,
+   "line": "When you swallow or yawn, it opens and lets air through.",
+   "scene": "A big yawn: the tube opens and air flows through",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {},
+       "ev": {
+        "yawn": "yawn"
+       },
+       "seed": 4,
+       "name": "face"
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.88
+    },
+    "events": [
+     {
+      "e": "yawn",
+      "at": 0.581,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "steps",
+      "items": [
+       {
+        "label": "1",
+        "text": "SWALLOW"
+       },
+       {
+        "label": "2",
+        "text": "YAWN"
+       }
+      ],
+      "at": 0.581,
+      "every": 0.6,
+      "y": 0.14
+     },
+     {
+      "t": "chip",
+      "text": "THE TUBE OPENS",
+      "at": 1.69,
+      "align": "center",
+      "y": 0.72,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.581,
+     "name": "gulp",
+     "gain": -8
+    },
+    {
+     "at": 1.135,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 1.69,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "whip",
+    "dir": -1
+   }
+  },
+  {
+   "id": "s08",
+   "start": 25.18,
+   "end": 27.652,
+   "line": "The pressure evens out, and you hear that pop.",
+   "scene": "Pressure equalises: POP",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": -1.57,
+       "seed": 4,
+       "name": "face"
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffd23f",
+        "size": 0.6,
+        "opacity": 0.85
+       },
+       "pos": [
+        0,
+        2.15,
+        0.5
+       ],
+       "show": "pop",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      2.0,
+      0
+     ],
+     "dist": 3.4,
+     "height": 0.2
+    },
+    "cam": {
+     "type": "push",
+     "from": 1.0,
+     "to": 0.85,
+     "shake": [
+      {
+       "at": 1.967,
+       "amp": 0.4,
+       "dur": 0.3
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "pop",
+      "at": 1.967,
+      "dur": 0.3
+     }
+    ],
+    "gfx": [
+     {
+      "t": "kin",
+      "text": "PRESSURE EVENS OUT",
+      "sync": true,
+      "hi": [
+       "EVENS"
+      ],
+      "y": 0.24,
+      "at": 0.301,
+      "hiColor": "#3fe07a",
+      "wt": [
+       0.301,
+       0.705,
+       0.958
+      ]
+     },
+     {
+      "t": "stamp",
+      "text": "POP!",
+      "at": 1.967,
+      "y": 0.3,
+      "size": 130,
+      "color": "#ffd23f"
+     },
+     {
+      "t": "flash",
+      "at": 1.967,
+      "dur": 0.2,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.705,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 1.967,
+     "name": "pop",
+     "gain": -3
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 27.652,
+   "end": 31.162,
+   "line": "That's why chewing gum on a plane really helps.",
+   "scene": "A traveller chews gum, ears happy",
+   "params": {
+    "world": "room",
+    "w": {
+     "kind": "home",
+     "props": [
+      {
+       "type": "person",
+       "at": [
+        0,
+        0
+       ],
+       "ry": 0,
+       "anim": {
+        "talk": 1
+       },
+       "ev": {},
+       "seed": 4,
+       "name": "face"
+      }
+     ],
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "dist": 3.2,
+     "height": 0.1
+    },
+    "cam": {
+     "type": "pull",
+     "from": 0.9,
+     "to": 1.1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "PRO TIP",
+      "at": 0.15,
+      "align": "center",
+      "y": 0.16,
+      "bg": "#d04a9a"
+     },
+     {
+      "t": "kin",
+      "text": "CHEW GUM WHEN YOU FLY",
+      "sync": true,
+      "hi": [
+       "GUM"
+      ],
+      "y": 0.26,
+      "at": 0.564,
+      "hiColor": "#ff7ad0",
+      "wt": [
+       0.564,
+       0.926,
+       1.046,
+       1.166,
+       1.286
+      ]
+     },
+     {
+      "t": "check",
+      "at": 1.856,
+      "y": 0.74,
+      "r": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.564,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.856,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 8.867
+  },
+  {
+   "start": 8.867,
+   "mood": "wonder",
+   "intensity": 0.55,
+   "end": 21.737
+  },
+  {
+   "start": 21.737,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 27.652
+  },
+  {
+   "start": 27.652,
+   "mood": "playful",
+   "intensity": 0.65,
+   "end": 31.162
+  }
+ ]
+}

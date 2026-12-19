@@ -1,0 +1,956 @@
+{
+ "hook": {
+  "top": "WHY DO",
+  "line": "WE",
+  "hi": "SWEAT?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "thirty",
+  "hot",
+  "glands",
+  "million",
+  "salty",
+  "evaporates",
+  "cools",
+  "humid",
+  "sticky",
+  "litre",
+  "smell",
+  "bacteria"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "playful",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A runner under the blazing sun, glowing with heat",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 12,
+    "props": [
+     {
+      "type": "sun",
+      "pos": [
+       8,
+       22,
+       -80
+      ],
+      "o": {
+       "r": 7
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "seed": 4,
+      "s": 1.5
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0.3,
+      "anim": {
+       "run": 1,
+       "walk": 1
+      },
+      "seed": 7
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff7a1a",
+     "at": 0.1,
+     "a": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": "sweat",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Body temperature gauge holds at thirty-seven",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 12,
+    "props": [
+     {
+      "type": "sun",
+      "pos": [
+       8,
+       22,
+       -80
+      ],
+      "o": {
+       "r": 7
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "seed": 4,
+      "s": 1.5
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "seed": 7
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 5,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 5,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 37,
+     "suffix": "\u00b0C",
+     "label": "YOUR IDEAL BODY TEMPERATURE",
+     "at": "thirty",
+     "dur": 1.0,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "at": "thirty",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "celsius",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "The brain fires a signal: cool down!",
+   "world": "body",
+   "w": {
+    "kind": "neuron",
+    "focus": [
+     3,
+     0,
+     -1
+    ],
+    "dist": 11
+   },
+   "cam": {
+    "type": "orbit",
+    "from": -0.3,
+    "to": 0.3,
+    "h": 1.0
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "tint",
+     "color": "#ff3010",
+     "at": "hot",
+     "a": 0.18
+    },
+    {
+     "t": "kin",
+     "text": "SWEAT GLANDS ON",
+     "sync": true,
+     "hi": [
+      "ON"
+     ],
+     "y": 0.24,
+     "at": "switches",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hot",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "switches",
+     "name": "powerup",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Skin close-up dotted with countless pores",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "terrain": false,
+    "ground": "#eab496",
+    "skyCols": [
+     "#f0c0a0",
+     "#e8b090",
+     "#e8b090"
+    ],
+    "fogColor": "#e8b090",
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.3,
+        0.06,
+        0.3
+       ],
+       "color": "#c88a70"
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.02,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffb08a",
+       "size": 0.45,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.1,
+      "seed": 8,
+      "twinkle": 2
+     }
+    ],
+    "focus": [
+     0,
+     0.3,
+     0
+    ],
+    "dist": 5.5,
+    "height": 5.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.1,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "2\u20134 MILLION",
+     "at": "two",
+     "y": 0.18,
+     "size": 110,
+     "color": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "SWEAT GLANDS",
+     "at": "million",
+     "align": "center",
+     "y": 0.28,
+     "bg": "#e0602a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "two",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "million",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "Beads of sweat well up from every pore",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "terrain": false,
+    "ground": "#eab496",
+    "skyCols": [
+     "#f0c0a0",
+     "#e8b090",
+     "#e8b090"
+    ],
+    "fogColor": "#e8b090",
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.3,
+        0.06,
+        0.3
+       ],
+       "color": "#c88a70"
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.02,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#8ad0ff",
+       "size": 0.45,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.25,
+      "seed": 8,
+      "show": "sweat",
+      "rnd": true
+     }
+    ],
+    "focus": [
+     0,
+     0.3,
+     0
+    ],
+    "dist": 5.5,
+    "height": 5.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.88
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "sweat",
+     "at": "push",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "SALTY WATER",
+     "sync": true,
+     "hi": [
+      "SALTY"
+     ],
+     "y": 0.24,
+     "at": "salty",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "push",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "salty",
+     "name": "blip",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Sweat drops lift off as steam, carrying heat away",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "terrain": false,
+    "ground": "#eab496",
+    "skyCols": [
+     "#f0c0a0",
+     "#e8b090",
+     "#e8b090"
+    ],
+    "fogColor": "#e8b090",
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.3,
+        0.06,
+        0.3
+       ],
+       "color": "#c88a70"
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.02,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#8ad0ff",
+       "size": 0.45,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.25,
+      "seed": 8,
+      "hide": "evap",
+      "rnd": true
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 1.1,
+       "opacity": 0.6
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.3,
+      "seed": 8,
+      "show": "evap",
+      "rnd": true,
+      "move": [
+       "evap",
+       [
+        0,
+        4,
+        0
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     0.3,
+     0
+    ],
+    "dist": 5.5,
+    "height": 5.5
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.95,
+    "to": 1.1
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "evap",
+     "at": "evaporates",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "EVAPORATES = COOLS YOU",
+     "sync": true,
+     "hi": [
+      "COOLS"
+     ],
+     "y": 0.24,
+     "at": "evaporates",
+     "hiColor": "#3fe0ff"
+    },
+    {
+     "t": "tint",
+     "color": "#3a9aff",
+     "at": "cools",
+     "a": 0.14
+    }
+   ],
+   "sfx": [
+    {
+     "at": "evaporates",
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": "cools",
+     "name": "freeze",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "A muggy, hazy day: sweat just sits on the skin",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#9aa4a0",
+     "#b8c0b0",
+     "#d0d4c0"
+    ],
+    "fogColor": "#c8ccb8",
+    "fog": [
+     10,
+     120
+    ],
+    "hills": 12,
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "shiver": 0.3
+      },
+      "seed": 7
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        40,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -20
+      ],
+      "seed": 4,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "HUMID AIR",
+     "at": "humid",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#2a9a8a"
+    },
+    {
+     "t": "stamp",
+     "text": "STICKY!",
+     "at": "sticky",
+     "y": 0.27,
+     "size": 100,
+     "color": "#ff8a1a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "humid",
+     "name": "hum",
+     "gain": -12,
+     "dur": 0.8
+    },
+    {
+     "at": "sticky",
+     "name": "boing",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Hard training in the heat",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 12,
+    "props": [
+     {
+      "type": "sun",
+      "pos": [
+       8,
+       22,
+       -80
+      ],
+      "o": {
+       "r": 7
+      }
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "seed": 4,
+      "s": 1.5
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 1.57,
+      "anim": {
+       "run": 1,
+       "walk": 1
+      },
+      "seed": 7
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "slide"
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 1,
+     "suffix": "+ LITRE / HOUR",
+     "label": "SWEAT LOST",
+     "at": "litre",
+     "dur": 0.6,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "at": "exercise",
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": "litre",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Tiny green bacteria swarm on the skin",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "terrain": false,
+    "ground": "#eab496",
+    "skyCols": [
+     "#f0c0a0",
+     "#e8b090",
+     "#e8b090"
+    ],
+    "fogColor": "#e8b090",
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.3,
+        0.06,
+        0.3
+       ],
+       "color": "#c88a70"
+      },
+      "rep": {
+       "n": 40,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.02,
+      "seed": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7aff6a",
+       "size": 0.3,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 60,
+       "area": [
+        9,
+        9
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.2,
+      "seed": 3,
+      "twinkle": 4,
+      "show": "bac",
+      "rnd": true
+     }
+    ],
+    "focus": [
+     0,
+     0.3,
+     0
+    ],
+    "dist": 5.5,
+    "height": 5.5
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 5.5,
+    "h": 5.5,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "bac",
+     "at": "odour",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "FRESH SWEAT: NO SMELL",
+     "at": "smell",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "kin",
+     "text": "IT'S THE BACTERIA",
+     "sync": true,
+     "hi": [
+      "BACTERIA"
+     ],
+     "y": 0.26,
+     "at": "bacteria",
+     "hiColor": "#7aff6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "smell",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "bacteria",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

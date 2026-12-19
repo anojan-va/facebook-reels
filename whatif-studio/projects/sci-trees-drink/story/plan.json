@@ -1,0 +1,1677 @@
+{
+ "hook": {
+  "top": "HOW DO",
+  "line": "TREES DRINK",
+  "hi": "WATER?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "heart",
+  "pump",
+  "roots",
+  "soil",
+  "xylem",
+  "pores",
+  "evaporates",
+  "pulls",
+  "cling",
+  "chain",
+  "hundreds",
+  "litres",
+  "hundred",
+  "metres"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "calm",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "wonder",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A huge green tree under a blue sky",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "props": [
+     {
+      "type": "tree",
+      "at": [
+       0,
+       0
+      ],
+      "s": 2.4,
+      "o": {
+       "color": "#4ac04a"
+      },
+      "name": "tree"
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.5
+     }
+    ],
+    "focus": [
+     0,
+     3.5,
+     0
+    ],
+    "dist": 14,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "crane",
+    "from": 0,
+    "to": 3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.4
+    },
+    {
+     "at": "water",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Water rises mysteriously up to the highest leaves",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "props": [
+     {
+      "type": "tree",
+      "at": [
+       0,
+       0
+      ],
+      "s": 2.4,
+      "o": {
+       "color": "#4ac04a"
+      },
+      "name": "tree"
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       0.2,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       0.55,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       0.9,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       1.25,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       1.6,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       1.95,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       2.3,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       2.65,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       3.0,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       3.35,
+       1.05
+      ],
+      "move": [
+       "up",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     3.5,
+     0
+    ],
+    "dist": 14,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "up",
+     "at": "lift",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "label": "\u2715",
+       "text": "NO HEART"
+      },
+      {
+       "label": "\u2715",
+       "text": "NO PUMP"
+      }
+     ],
+     "at": "heart",
+     "every": 0.6,
+     "y": 0.14
+    }
+   ],
+   "sfx": [
+    {
+     "at": "heart",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "pump",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "lift",
+     "name": "slide_up",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "Roots soak water from the dark soil",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        10,
+        4,
+        0.5
+       ],
+       "color": "#4a2e1a"
+      },
+      "pos": [
+       0,
+       0.8,
+       -2.5
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.12,
+        1.6,
+        0.12
+       ],
+       "color": "#c8a070"
+      },
+      "rep": {
+       "n": 10,
+       "area": [
+        5,
+        0.4
+       ]
+      },
+      "at": [
+       0,
+       0.4
+      ],
+      "y": 0.4,
+      "rz": 0.3,
+      "seed": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.35,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 30,
+       "area": [
+        6,
+        0.5
+       ]
+      },
+      "at": [
+       0,
+       1.2
+      ],
+      "y": 0.2,
+      "move": [
+       "soak",
+       [
+        0,
+        1.0,
+        0
+       ]
+      ],
+      "seed": 5,
+      "twinkle": 2
+     }
+    ],
+    "focus": [
+     0,
+     0.8,
+     0
+    ],
+    "dist": 6,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "soak",
+     "at": "soak",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "UNDERGROUND",
+     "at": "underground",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#7a4a2a"
+    },
+    {
+     "t": "kin",
+     "text": "ROOTS SOAK IT UP",
+     "sync": true,
+     "hi": [
+      "ROOTS"
+     ],
+     "y": 0.26,
+     "at": "roots",
+     "hiColor": "#3fa8ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "underground",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "soak",
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Inside the trunk, water climbs thin tubes",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.18,
+        6,
+        0.18
+       ],
+       "color": "#8a5a3a",
+       "emissive": "#3a2010",
+       "ei": 0.4
+      },
+      "rep": {
+       "n": 6,
+       "area": [
+        1.6,
+        0.4
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 2.0,
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 8,
+       "area": [
+        1.6,
+        0.4
+       ]
+      },
+      "at": [
+       0,
+       0.2
+      ],
+      "y": -0.8,
+      "move": [
+       "climb",
+       [
+        0,
+        5.5,
+        0
+       ]
+      ],
+      "seed": 3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 8,
+       "area": [
+        1.6,
+        0.4
+       ]
+      },
+      "at": [
+       0,
+       0.2
+      ],
+      "y": -0.8,
+      "move": [
+       "climb",
+       [
+        0,
+        5.5,
+        0
+       ]
+      ],
+      "seed": 4
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 8,
+       "area": [
+        1.6,
+        0.4
+       ]
+      },
+      "at": [
+       0,
+       0.2
+      ],
+      "y": -0.8,
+      "move": [
+       "climb",
+       [
+        0,
+        5.5,
+        0
+       ]
+      ],
+      "seed": 5
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     0
+    ],
+    "dist": 6.5,
+    "height": 0
+   },
+   "cam": {
+    "type": "crane",
+    "from": -1,
+    "to": 1
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "climb",
+     "at": "travels",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "XYLEM",
+     "at": "xylem",
+     "y": 0.2,
+     "size": 110,
+     "color": "#3fe07a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "travels",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "xylem",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "A giant leaf covered in tiny pores",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        3.6,
+        0.06,
+        2.2
+       ],
+       "color": "#3aa83a",
+       "emissive": "#0a3a0a",
+       "ei": 0.6
+      },
+      "pos": [
+       0,
+       1.6,
+       0
+      ],
+      "rx": 1.3
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#bfffc0",
+       "size": 0.18,
+       "opacity": 0.9
+      },
+      "rep": {
+       "n": 36,
+       "area": [
+        3.2,
+        1.0
+       ]
+      },
+      "at": [
+       0,
+       0.2
+      ],
+      "y": 1.7,
+      "seed": 6,
+      "twinkle": 3
+     }
+    ],
+    "focus": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 5,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.88
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "TINY PORES",
+     "sync": true,
+     "hi": [
+      "PORES"
+     ],
+     "y": 0.24,
+     "at": "pores",
+     "hiColor": "#3fe07a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "leaves",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "pores",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Vapour escapes the leaf, pulling water up behind it",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        3.6,
+        0.06,
+        2.2
+       ],
+       "color": "#3aa83a",
+       "emissive": "#0a3a0a",
+       "ei": 0.6
+      },
+      "pos": [
+       0,
+       1.6,
+       0
+      ],
+      "rx": 0.9
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.4,
+       "opacity": 0.5
+      },
+      "rep": {
+       "n": 30,
+       "area": [
+        3.2,
+        1.0
+       ]
+      },
+      "at": [
+       0,
+       0.2
+      ],
+      "y": 1.9,
+      "move": [
+       "vap",
+       [
+        0,
+        1.4,
+        0.4
+       ]
+      ],
+      "seed": 6
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.3,
+       "opacity": 0.95
+      },
+      "rep": {
+       "n": 10,
+       "area": [
+        0.2,
+        0.2
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -1.6,
+      "move": [
+       "vap",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ],
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     2.2,
+     0
+    ],
+    "dist": 8,
+    "height": 0
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.9,
+    "to": 1.1
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "vap",
+     "at": "evaporates",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "IT PULLS THE WATER UP",
+     "sync": true,
+     "hi": [
+      "PULLS"
+     ],
+     "y": 0.24,
+     "at": "pulls",
+     "hiColor": "#3fa8ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "evaporates",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "pulls",
+     "name": "slide_up",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Water molecules linked in a rising chain",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.0,
+       -1.0,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.2,
+       -0.6,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.24,
+       -0.19999999999999996,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.11,
+       0.20000000000000018,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.11,
+       0.6000000000000001,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.24,
+       1.0,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.19,
+       1.4000000000000004,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.0,
+       1.8000000000000003,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.2,
+       2.2,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.24,
+       2.6,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.1,
+       3.0,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.11,
+       3.4000000000000004,
+       0
+      ],
+      "move": [
+       "chain",
+       [
+        0,
+        1.6,
+        0
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 7,
+    "height": 0
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 7,
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "chain",
+     "at": "rise",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "AN UNBROKEN CHAIN",
+     "sync": true,
+     "hi": [
+      "CHAIN"
+     ],
+     "y": 0.24,
+     "at": "unbroken",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "MOLECULES CLING TOGETHER",
+     "at": "cling",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "cling",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "chain",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "The big tree drinks all day long",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 12,
+    "props": [
+     {
+      "type": "tree",
+      "at": [
+       0,
+       0
+      ],
+      "s": 2.4,
+      "o": {
+       "color": "#4ac04a"
+      },
+      "name": "tree"
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        50,
+        10
+       ]
+      },
+      "at": [
+       0,
+       -26
+      ],
+      "seed": 3,
+      "s": 1.5
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       0.2,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       0.55,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       0.9,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       1.25,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       1.6,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       1.95,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       2.3,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       2.65,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       3.0,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#3fa8ff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0,
+       3.35,
+       1.05
+      ],
+      "move": [
+       "up2",
+       [
+        0,
+        3.0,
+        0
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     3.5,
+     0
+    ],
+    "dist": 14,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 14,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "up2",
+     "at": "large",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "HUNDREDS OF LITRES",
+     "at": "hundreds",
+     "y": 0.18,
+     "size": 76,
+     "color": "#3fe0ff"
+    },
+    {
+     "t": "chip",
+     "text": "IN A SINGLE DAY",
+     "at": "single",
+     "align": "center",
+     "y": 0.27,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hundreds",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "day",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Looking up the towering trunks of giant pines",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 10,
+    "props": [
+     {
+      "type": "pine",
+      "rep": {
+       "n": 7,
+       "area": [
+        22,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -24
+      ],
+      "seed": 5,
+      "s": 5.5
+     },
+     {
+      "type": "person",
+      "at": [
+       0,
+       -6
+      ],
+      "ry": 3.14,
+      "anim": {
+       "look": 0.6
+      },
+      "seed": 4,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     -20
+    ],
+    "dist": 30,
+    "height": -3
+   },
+   "cam": {
+    "type": "crane",
+    "from": -1,
+    "to": 3
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "ct",
+     "from": 0,
+     "to": 100,
+     "suffix": "+ METRES",
+     "label": "TALLEST TREES ON EARTH",
+     "at": "hundred",
+     "dur": 1.0,
+     "y": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tallest",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "metres",
+     "name": "stinger",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

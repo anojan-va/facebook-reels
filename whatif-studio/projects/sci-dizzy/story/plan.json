@@ -1,0 +1,3531 @@
+{
+ "hook": {
+  "top": "WHY DO WE",
+  "line": "GET",
+  "hi": "DIZZY?"
+ },
+ "style": "cosmic",
+ "highlight": [
+  "three",
+  "loops",
+  "fluid",
+  "balance",
+  "vestibular",
+  "swirls",
+  "hairs",
+  "stop",
+  "keeps",
+  "eyes",
+  "mismatch",
+  "spin",
+  "ballet",
+  "spot",
+  "settles"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "calm",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Someone spins round and round in the living room",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "spin": 1
+      },
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 5.6,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 5,
+    "from": -0.8,
+    "to": 0.8
+   },
+   "gfx": [
+    {
+     "t": "glitch",
+     "at": "dizzy",
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": "dizzy",
+     "name": "boing",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Inside the ear: three glowing fluid loops",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.4,
+       1.8,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.36,
+       2.08,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.24,
+       2.34,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.05,
+       2.56,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.18,
+       2.71,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.46,
+       2.79,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.74,
+       2.79,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.02,
+       2.71,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.25,
+       2.56,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.44,
+       2.34,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.56,
+       2.08,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.6,
+       1.8,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.56,
+       1.52,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.44,
+       1.26,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.25,
+       1.04,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.02,
+       0.89,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.74,
+       0.81,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.46,
+       0.81,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.18,
+       0.89,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.05,
+       1.04,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.24,
+       1.26,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.36,
+       1.52,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.6,
+       1.4,
+       0.0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.56,
+       1.4,
+       0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.44,
+       1.4,
+       0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.25,
+       1.4,
+       0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.02,
+       1.4,
+       0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.74,
+       1.4,
+       0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.46,
+       1.4,
+       0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.18,
+       1.4,
+       0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.05,
+       1.4,
+       0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.24,
+       1.4,
+       0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.36,
+       1.4,
+       0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.4,
+       1.4,
+       0.0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.36,
+       1.4,
+       -0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.24,
+       1.4,
+       -0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.05,
+       1.4,
+       -0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.18,
+       1.4,
+       -0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.46,
+       1.4,
+       -0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.74,
+       1.4,
+       -0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.02,
+       1.4,
+       -0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.25,
+       1.4,
+       -0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.44,
+       1.4,
+       -0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.56,
+       1.4,
+       -0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.4,
+       -0.4
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.36,
+       -0.12
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.24,
+       0.14
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.05,
+       0.36
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.82,
+       0.51
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.54,
+       0.59
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.26,
+       0.59
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.98,
+       0.51
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.75,
+       0.36
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.56,
+       0.14
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.44,
+       -0.12
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.4,
+       -0.4
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.44,
+       -0.68
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.56,
+       -0.94
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.75,
+       -1.16
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.98,
+       -1.31
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.26,
+       -1.39
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.54,
+       -1.39
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.82,
+       -1.31
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.05,
+       -1.16
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.24,
+       -0.94
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.36,
+       -0.68
+      ],
+      "twinkle": 2
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     0
+    ],
+    "dist": 7,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 7,
+    "from": -0.5,
+    "to": 0.5
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "3 TINY LOOPS",
+     "at": "three",
+     "y": 0.18,
+     "size": 100,
+     "color": "#3fe0ff"
+    },
+    {
+     "t": "chip",
+     "text": "FILLED WITH FLUID",
+     "at": "fluid",
+     "align": "center",
+     "y": 0.28,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "three",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "fluid",
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "The loops shimmer: your balance system",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.4,
+       1.8,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.36,
+       2.08,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.24,
+       2.34,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.05,
+       2.56,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.18,
+       2.71,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.46,
+       2.79,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.74,
+       2.79,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.02,
+       2.71,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.25,
+       2.56,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.44,
+       2.34,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.56,
+       2.08,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.6,
+       1.8,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.56,
+       1.52,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.44,
+       1.26,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.25,
+       1.04,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.02,
+       0.89,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.74,
+       0.81,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.46,
+       0.81,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.18,
+       0.89,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.05,
+       1.04,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.24,
+       1.26,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.36,
+       1.52,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.6,
+       1.4,
+       0.0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.56,
+       1.4,
+       0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.44,
+       1.4,
+       0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.25,
+       1.4,
+       0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.02,
+       1.4,
+       0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.74,
+       1.4,
+       0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.46,
+       1.4,
+       0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.18,
+       1.4,
+       0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.05,
+       1.4,
+       0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.24,
+       1.4,
+       0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.36,
+       1.4,
+       0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.4,
+       1.4,
+       0.0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.36,
+       1.4,
+       -0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.24,
+       1.4,
+       -0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.05,
+       1.4,
+       -0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.18,
+       1.4,
+       -0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.46,
+       1.4,
+       -0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.74,
+       1.4,
+       -0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.02,
+       1.4,
+       -0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.25,
+       1.4,
+       -0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.44,
+       1.4,
+       -0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.56,
+       1.4,
+       -0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.4,
+       -0.4
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.36,
+       -0.12
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.24,
+       0.14
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.05,
+       0.36
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.82,
+       0.51
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.54,
+       0.59
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.26,
+       0.59
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.98,
+       0.51
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.75,
+       0.36
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.56,
+       0.14
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.44,
+       -0.12
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.4,
+       -0.4
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.44,
+       -0.68
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.56,
+       -0.94
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.75,
+       -1.16
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.98,
+       -1.31
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.26,
+       -1.39
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.54,
+       -1.39
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.82,
+       -1.31
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.05,
+       -1.16
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.24,
+       -0.94
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.36,
+       -0.68
+      ],
+      "twinkle": 2
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     0
+    ],
+    "dist": 7,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "YOUR BALANCE SYSTEM",
+     "sync": true,
+     "hi": [
+      "BALANCE"
+     ],
+     "y": 0.24,
+     "at": "balance",
+     "hiColor": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "VESTIBULAR SYSTEM",
+     "at": "vestibular",
+     "align": "center",
+     "y": 0.32,
+     "bg": "#7a4aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "balance",
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": "vestibular",
+     "name": "thinking",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Spinning: the fluid swirls and bends tiny hairs",
+   "world": "room",
+   "w": {
+    "kind": "dark",
+    "props": [
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.4,
+       1.8,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.36,
+       2.08,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.24,
+       2.34,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.05,
+       2.56,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.18,
+       2.71,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.46,
+       2.79,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.74,
+       2.79,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.02,
+       2.71,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.25,
+       2.56,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.44,
+       2.34,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.56,
+       2.08,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.6,
+       1.8,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.56,
+       1.52,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.44,
+       1.26,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.25,
+       1.04,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -1.02,
+       0.89,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.74,
+       0.81,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.46,
+       0.81,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.18,
+       0.89,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.05,
+       1.04,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.24,
+       1.26,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7ad8ff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.36,
+       1.52,
+       0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.6,
+       1.4,
+       0.0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.56,
+       1.4,
+       0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.44,
+       1.4,
+       0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.25,
+       1.4,
+       0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.02,
+       1.4,
+       0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.74,
+       1.4,
+       0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.46,
+       1.4,
+       0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.18,
+       1.4,
+       0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.05,
+       1.4,
+       0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.24,
+       1.4,
+       0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.36,
+       1.4,
+       0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.4,
+       1.4,
+       0.0
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.36,
+       1.4,
+       -0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.24,
+       1.4,
+       -0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       -0.05,
+       1.4,
+       -0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.18,
+       1.4,
+       -0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.46,
+       1.4,
+       -0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0.74,
+       1.4,
+       -0.99
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.02,
+       1.4,
+       -0.91
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.25,
+       1.4,
+       -0.76
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.44,
+       1.4,
+       -0.54
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#a07aff",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       1.56,
+       1.4,
+       -0.28
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.4,
+       -0.4
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.36,
+       -0.12
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.24,
+       0.14
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.05,
+       0.36
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.82,
+       0.51
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.54,
+       0.59
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.26,
+       0.59
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.98,
+       0.51
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.75,
+       0.36
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.56,
+       0.14
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.44,
+       -0.12
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.4,
+       -0.4
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.44,
+       -0.68
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.56,
+       -0.94
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.75,
+       -1.16
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       1.98,
+       -1.31
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.26,
+       -1.39
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.54,
+       -1.39
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       2.82,
+       -1.31
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.05,
+       -1.16
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.24,
+       -0.94
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#7affb0",
+       "size": 0.35,
+       "opacity": 0.9
+      },
+      "pos": [
+       0,
+       3.36,
+       -0.68
+      ],
+      "twinkle": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       0.4,
+       1.8,
+       0.1
+      ],
+      "twinkle": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.05969769413186021,
+       2.6414709848078965,
+       0.1
+      ],
+      "twinkle": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -1.0161468365471424,
+       2.7092974268256818,
+       0.1
+      ],
+      "twinkle": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -1.5899924966004453,
+       1.9411200080598672,
+       0.1
+      ],
+      "twinkle": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -1.253643620863612,
+       1.0431975046920718,
+       0.1
+      ],
+      "twinkle": 8
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffffff",
+       "size": 0.5,
+       "opacity": 0.95
+      },
+      "pos": [
+       -0.31633781453677373,
+       0.8410757253368616,
+       0.1
+      ],
+      "twinkle": 8
+     }
+    ],
+    "focus": [
+     0,
+     1.8,
+     0
+    ],
+    "dist": 7,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 7,
+    "from": -1.2,
+    "to": 1.2,
+    "shake": [
+     {
+      "at": "swirls",
+      "amp": 0.3,
+      "dur": 1.0
+     }
+    ]
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "gfx": [
+    {
+     "t": "kin",
+     "text": "FLUID SWIRLS",
+     "sync": true,
+     "hi": [
+      "SWIRLS"
+     ],
+     "y": 0.24,
+     "at": "swirls",
+     "hiColor": "#3fe0ff"
+    },
+    {
+     "t": "chip",
+     "text": "\"YOU'RE TURNING!\"",
+     "at": "telling",
+     "align": "center",
+     "y": 0.32,
+     "bg": "#e0602a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "spin",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "swirls",
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": "turning",
+     "name": "blip",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "The spinner stops, but the fluid keeps going",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "shiver": 1
+      },
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 5.6,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.0,
+    "to": 0.88
+   },
+   "in": {
+    "type": "cut"
+   },
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "STOP!",
+     "at": "stop",
+     "y": 0.18,
+     "size": 110,
+     "color": "#ff3b3b"
+    },
+    {
+     "t": "kin",
+     "text": "FLUID KEEPS SWIRLING",
+     "sync": true,
+     "hi": [
+      "SWIRLING"
+     ],
+     "y": 0.28,
+     "at": "keeps",
+     "hiColor": "#3fe0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "stop",
+     "name": "car_brake",
+     "gain": -10
+    },
+    {
+     "at": "swirling",
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "Ears versus eyes: conflicting signals",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "shiver": 1
+      },
+      "ev": {},
+      "seed": 2,
+      "name": "face"
+     }
+    ],
+    "focus": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 3.2,
+    "height": 0.1
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 3.2,
+    "from": -0.4,
+    "to": 0.4
+   },
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "EARS: STILL SPINNING",
+     "at": "ears",
+     "align": "center",
+     "y": 0.14,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "EYES: STOPPED",
+     "at": "eyes",
+     "align": "center",
+     "y": 0.2,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ears",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "eyes",
+     "name": "blip",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "The whole room whirls around the confused person",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "shiver": 1
+      },
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 5.6,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "orbit",
+    "d": 5,
+    "from": -2.5,
+    "to": 2.5,
+    "shake": [
+     {
+      "at": "mismatch",
+      "amp": 0.5,
+      "dur": 1.2
+     }
+    ]
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "gfx": [
+    {
+     "t": "glitch",
+     "at": "mismatch",
+     "dur": 0.4
+    },
+    {
+     "t": "stamp",
+     "text": "MISMATCH",
+     "at": "mismatch",
+     "y": 0.18,
+     "size": 100,
+     "color": "#ff8a1a"
+    },
+    {
+     "t": "kin",
+     "text": "THE ROOM SPINS",
+     "sync": true,
+     "hi": [
+      "SPINS"
+     ],
+     "y": 0.28,
+     "at": "room",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "mismatch",
+     "name": "glitch",
+     "gain": -8
+    },
+    {
+     "at": "spin",
+     "name": "slowmo",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "A dancer twirls, eyes locked on a glowing spot",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "spin": 1
+      },
+      "seed": 2
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffd23f",
+       "size": 0.6,
+       "opacity": 0.95
+      },
+      "pos": [
+       1.4,
+       1.9,
+       -2.0
+      ],
+      "twinkle": 2,
+      "name": "spot"
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 5.6,
+    "height": 0.6,
+    "seed": 5
+   },
+   "cam": {
+    "type": "push",
+    "from": 1.05,
+    "to": 0.9
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BALLET TRICK",
+     "at": "ballet",
+     "align": "center",
+     "y": 0.16,
+     "bg": "#d04a9a"
+    },
+    {
+     "t": "kin",
+     "text": "FIX ON ONE SPOT",
+     "sync": true,
+     "hi": [
+      "SPOT"
+     ],
+     "y": 0.26,
+     "at": "snapping",
+     "hiColor": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ballet",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "spot",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Calm returns: the person stands steady",
+   "world": "room",
+   "w": {
+    "kind": "home",
+    "props": [
+     {
+      "type": "person",
+      "at": [
+       0,
+       0
+      ],
+      "ry": 0,
+      "anim": {
+       "cheer": 0.3
+      },
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 5.6,
+    "height": 0.6
+   },
+   "cam": {
+    "type": "pull",
+    "from": 0.9,
+    "to": 1.1
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "gfx": [
+    {
+     "t": "check",
+     "at": "settles",
+     "y": 0.14,
+     "r": 60
+    },
+    {
+     "t": "kin",
+     "text": "THE WORLD STOPS SPINNING",
+     "sync": true,
+     "hi": [
+      "STOPS"
+     ],
+     "y": 0.72,
+     "at": "world",
+     "hiColor": "#3fe07a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "settles",
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": "spinning",
+     "name": "angelic",
+     "gain": -10
+    }
+   ]
+  }
+ ]
+}
