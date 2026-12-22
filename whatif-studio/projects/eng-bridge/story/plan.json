@@ -1,0 +1,1846 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "bay",
+  "deep",
+  "pillars",
+  "towers",
+  "cables",
+  "anchor",
+  "hundreds",
+  "road",
+  "weight",
+  "carry",
+  "winds",
+  "twist",
+  "sway",
+  "ribbon",
+  "stiffen",
+  "frame",
+  "fog",
+  "orange",
+  "cars",
+  "three",
+  "suspension",
+  "golden"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "An empty bay between two rocky shores; a pillar tries to stand in the deep water and sinks",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 0,
+       "cables": 0,
+       "hangers": 0,
+       "deck": 0,
+       "truss": 0,
+       "paint": 0,
+       "cars": 0,
+       "twist": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "boat",
+      "pos": [
+       6,
+       0.1,
+       18
+      ],
+      "ry": 1.5708,
+      "drive": [
+       1.2,
+       0
+      ],
+      "wrap": 90,
+      "s": 1.2
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        2.4,
+        10,
+        2.4
+       ],
+       "color": "#b8b2a6"
+      },
+      "pos": [
+       0,
+       2,
+       0
+      ],
+      "show": "pillars",
+      "sink": "pillars",
+      "sinkBy": 14
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 52,
+    "height": 14
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.75,
+    "from": 1.12,
+    "to": 0.96
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "pillars",
+     "at": "pillars",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TOO DEEP",
+     "at": "deep",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "bay",
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": "deep",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "pillars",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Two tall steel towers rise out of the water near each shore",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": [
+        "towers",
+        0,
+        1
+       ],
+       "cables": 0,
+       "hangers": 0,
+       "deck": 0,
+       "truss": 0,
+       "paint": 0,
+       "cars": 0,
+       "twist": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     0
+    ],
+    "dist": 46,
+    "height": 14
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.55,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "towers",
+     "at": "towers",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2 TOWERS",
+     "at": "towers",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "towers",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "shore",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Huge main cables drape over the towers and anchor into concrete blocks on land",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 1,
+       "cables": [
+        "drape",
+        0,
+        1
+       ],
+       "hangers": 0,
+       "deck": 0,
+       "truss": 0,
+       "paint": 0,
+       "cars": 0,
+       "twist": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     0
+    ],
+    "dist": 48,
+    "height": 16
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.9,
+    "from": 1.0,
+    "to": 0.93
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "drape",
+     "at": "drape",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "MAIN CABLES",
+     "at": "cables",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d08a00"
+    },
+    {
+     "t": "chip",
+     "text": "ANCHORS",
+     "at": "anchor",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "drape",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "anchor",
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": "rock",
+     "name": "knock",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Close on the main cable: hundreds of thin vertical cables drop down from it",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 1,
+       "cables": 1,
+       "hangers": [
+        "hundreds",
+        0,
+        1
+       ],
+       "deck": 0,
+       "truss": 0,
+       "paint": 0,
+       "cars": 0,
+       "twist": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     -6,
+     8,
+     0
+    ],
+    "dist": 20,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": -0.15,
+    "to": 0.15
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "hundreds",
+     "at": "hundreds",
+     "dur": 2.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "HANGING CABLES",
+     "at": "thin",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "alone",
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": "hundreds",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "straight",
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "The flat road deck is hung piece by piece from the thin cables; the main cables carry the weight to the towers",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 1,
+       "cables": 1,
+       "hangers": 1,
+       "deck": [
+        "road",
+        0,
+        1
+       ],
+       "truss": 0,
+       "paint": 0,
+       "cars": 0,
+       "twist": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       -6,
+       3.2,
+       2.4
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 1.6,
+       "color": "#ff5a3a",
+       "r": 0.14
+      },
+      "show": "weight",
+      "pop": true
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       0,
+       3.2,
+       2.4
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 1.6,
+       "color": "#ff5a3a",
+       "r": 0.14
+      },
+      "show": "weight",
+      "pop": true
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       6,
+       3.2,
+       2.4
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 1.6,
+       "color": "#ff5a3a",
+       "r": 0.14
+      },
+      "show": "weight",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 40,
+    "height": 14
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.02,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "road",
+     "at": "road",
+     "dur": 2.4
+    },
+    {
+     "e": "weight",
+     "at": "weight",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WEIGHT",
+     "at": "weight",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "TO THE TOWERS",
+     "at": "carry",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "road",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "weight",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "carry",
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "A storm wind hits; the long deck twists and ripples like a ribbon",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 1,
+       "cables": 1,
+       "hangers": 1,
+       "deck": 1,
+       "truss": 0,
+       "paint": 0,
+       "cars": 0,
+       "twist": [
+        "winds",
+        0,
+        1
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -30,
+       3,
+       0
+      ],
+      "o": {
+       "area": [
+        60,
+        10,
+        14
+       ],
+       "n": 90
+      },
+      "call": {
+       "mess": 0.6,
+       "amount": [
+        "winds",
+        0,
+        1
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     0
+    ],
+    "dist": 34,
+    "height": 9
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.8,
+    "from": 1.0,
+    "to": 0.92,
+    "shake": [
+     {
+      "at": "twist",
+      "amp": 0.3,
+      "dur": 1.2
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "winds",
+     "at": "winds",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TWIST",
+     "at": "twist",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "SWAY",
+     "at": "sway",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "problem",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "winds",
+     "name": "wind",
+     "gain": -6
+    },
+    {
+     "at": "twist",
+     "name": "glitch",
+     "gain": -12
+    },
+    {
+     "at": "ribbon",
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 6,
+   "scene": "A deep steel truss is added under the deck; the wind passes through and the deck goes still",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 1,
+       "cables": 1,
+       "hangers": 1,
+       "deck": 1,
+       "truss": [
+        "stiffen",
+        0,
+        1
+       ],
+       "paint": 0,
+       "cars": 0,
+       "twist": [
+        "passes",
+        0.7,
+        0
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -30,
+       3,
+       0
+      ],
+      "o": {
+       "area": [
+        60,
+        8,
+        14
+       ],
+       "n": 90
+      },
+      "call": {
+       "mess": [
+        "passes",
+        0.6,
+        0
+       ],
+       "amount": 1
+      }
+     }
+    ],
+    "focus": [
+     -4,
+     3.5,
+     0
+    ],
+    "dist": 16,
+    "height": -1.5
+   },
+   "cam": {
+    "type": "slide",
+    "a": 0.55,
+    "from": -2,
+    "to": 2
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "stiffen",
+     "at": "stiffen",
+     "dur": 2.0
+    },
+    {
+     "e": "passes",
+     "at": "passes",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STEEL TRUSS",
+     "at": "frame",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "stiffen",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "frame",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "passes",
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Sea fog rolls in; the grey steel is painted bright orange, glowing through the fog",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": null,
+    "fogColor": "#c8d4dc",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 1,
+       "cables": 1,
+       "hangers": 1,
+       "deck": 1,
+       "truss": 1,
+       "paint": [
+        "orange",
+        0,
+        1
+       ],
+       "cars": 0,
+       "twist": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     0
+    ],
+    "dist": 34,
+    "height": 8,
+    "fog": [
+     8,
+     70
+    ]
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.05,
+    "to": 0.95
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "orange",
+     "at": "orange",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SALT FOG = RUST",
+     "at": "eats",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#7a6a5a"
+    },
+    {
+     "t": "chip",
+     "text": "ORANGE PAINT",
+     "at": "orange",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#e0602a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fog",
+     "name": "wind",
+     "gain": -14
+    },
+    {
+     "at": "eats",
+     "name": "dun_dun",
+     "gain": -12
+    },
+    {
+     "at": "orange",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Cars stream across the finished bridge over open water",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 1,
+       "cables": 1,
+       "hangers": 1,
+       "deck": 1,
+       "truss": 1,
+       "paint": 1,
+       "cars": [
+        "cars",
+        0,
+        1
+       ],
+       "twist": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     6,
+     5,
+     0
+    ],
+    "dist": 14,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.3,
+    "from": 0.2,
+    "to": -0.2
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "cars",
+     "at": "cars",
+     "dur": 0.3
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "≈ 3 KM",
+     "at": "three",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "cars",
+     "name": "carpass",
+     "gain": -8
+    },
+    {
+     "at": "open",
+     "name": "car_horn",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the finished orange suspension bridge spans the bay",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "water": "#2a7ab0",
+    "amp": 0.35,
+    "hills": 60,
+    "flat": 90,
+    "groundY": -4,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       -35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "headland",
+      "pos": [
+       35,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        18,
+        34
+       ],
+       "h": 4.0,
+       "seed": 9
+      }
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       -37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 3,
+      "s": 1.0
+     },
+     {
+      "type": "pine",
+      "rep": {
+       "n": 10,
+       "area": [
+        12,
+        26
+       ]
+      },
+      "at": [
+       37,
+       0
+      ],
+      "y": 4.2,
+      "seed": 6,
+      "s": 1.0
+     },
+     {
+      "type": "sbridge",
+      "call": {
+       "towers": 1,
+       "cables": 1,
+       "hangers": 1,
+       "deck": 1,
+       "truss": 1,
+       "paint": 1,
+       "cars": 1,
+       "twist": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     0
+    ],
+    "dist": 56,
+    "height": 13
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.7,
+    "from": 0.88,
+    "to": 1.02
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SUSPENSION BRIDGE",
+     "at": "suspension",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#e0602a"
+    },
+    {
+     "t": "chip",
+     "text": "GOLDEN GATE",
+     "at": "golden",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "suspension",
+     "name": "stinger",
+     "gain": -8
+    },
+    {
+     "at": "golden",
+     "name": "angelic",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

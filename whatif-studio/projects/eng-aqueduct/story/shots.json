@@ -1,0 +1,2020 @@
+{
+ "title": "How Roman Aqueducts Worked",
+ "duration": 49.53,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 6.423,
+   "line": "Let's say... your city needs fresh water, but the nearest clean spring is far away, up in the hills.",
+   "scene": "A thirsty hilltop city with a dry fountain; far across a valley, a spring in the hills",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#9ad8ff",
+        "size": 3,
+        "opacity": 0.9
+       },
+       "pos": [
+        -34,
+        8.6,
+        -2
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         1.6,
+         0.6,
+         1.6
+        ],
+        "color": "#c8b48a"
+       },
+       "pos": [
+        26,
+        7.7,
+        2
+       ]
+      }
+     ],
+     "focus": [
+      6,
+      7,
+      0
+     ],
+     "dist": 48,
+     "height": 8
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.2,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "FRESH WATER?",
+      "at": 2.08,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a8ad8"
+     },
+     {
+      "t": "chip",
+      "text": "SPRING: FAR AWAY",
+      "at": 5.586,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.571,
+     "name": "murmur",
+     "gain": -14
+    },
+    {
+     "at": 2.363,
+     "name": "gulp",
+     "gain": -12
+    },
+    {
+     "at": 5.586,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 6.423,
+   "end": 10.717,
+   "line": "No pumps. No electricity. So you let gravity do the work.",
+   "scene": "No pumps, no power: just gravity pulling water downhill",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": 0,
+        "tier2": 0,
+        "channel": 0.3,
+        "water": 0.3,
+        "cover": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      }
+     ],
+     "focus": [
+      -24,
+      8,
+      0
+     ],
+     "dist": 20,
+     "height": 5
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.5,
+     "from": 1.05,
+     "to": 0.95
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "NO PUMPS \u2715",
+      "at": 0.248,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "chip",
+      "text": "GRAVITY \u2193",
+      "at": 2.928,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.248,
+     "name": "record_scratch",
+     "gain": -12
+    },
+    {
+     "at": 2.928,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s03",
+   "start": 10.717,
+   "end": 16.28,
+   "line": "You dig a channel that slopes down gently, just a few centimeters every hundred meters.",
+   "scene": "A stone channel is laid from the spring, sloping very gently downhill, water flowing in it",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": 0,
+        "tier2": 0,
+        "channel": [
+         "channel",
+         0,
+         0.32
+        ],
+        "water": [
+         "slopes",
+         0,
+         0.3
+        ],
+        "cover": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      }
+     ],
+     "focus": [
+      -22,
+      8,
+      0
+     ],
+     "dist": 16,
+     "height": 3
+    },
+    "cam": {
+     "type": "slide",
+     "a": 0.4,
+     "from": -1,
+     "to": 0.8
+    },
+    "events": [
+     {
+      "e": "channel",
+      "at": 0.638,
+      "dur": 2.2
+     },
+     {
+      "e": "slopes",
+      "at": 1.31,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TINY SLOPE",
+      "at": 3.546,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.638,
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": 1.31,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 3.546,
+     "name": "tick",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s04",
+   "start": 16.28,
+   "end": 21.163,
+   "line": "But then a valley gets in the way. The water would rush down, and never climb back up.",
+   "scene": "The channel reaches the valley edge; water would just pour down and never climb back",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": 0,
+        "tier2": 0,
+        "channel": 0.32,
+        "water": 0.32,
+        "cover": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      },
+      {
+       "type": "stream",
+       "pos": [
+        -12.2,
+        4,
+        0
+       ],
+       "rx": 1.5708,
+       "o": {
+        "size": [
+         1,
+         8
+        ],
+        "speed": 1.8,
+        "color": "#7ad0f8"
+       },
+       "call": {
+        "amount": [
+         "valley",
+         0,
+         1
+        ]
+       }
+      }
+     ],
+     "focus": [
+      -6,
+      5,
+      0
+     ],
+     "dist": 30,
+     "height": 6
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.5,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "valley",
+      "at": 0.54,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "VALLEY!",
+      "at": 0.54,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "chip",
+      "text": "CAN'T CLIMB BACK",
+      "at": 3.723,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#5a5a6a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.54,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 2.756,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 3.723,
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s05",
+   "start": 21.163,
+   "end": 25.567,
+   "line": "So you build a bridge of stone arches, to carry the channel straight across.",
+   "scene": "Arch after arch, a stone bridge grows across the valley",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": [
+         "bridge",
+         0,
+         1
+        ],
+        "tier2": [
+         "arches",
+         0,
+         1
+        ],
+        "channel": 0.32,
+        "water": 0.32,
+        "cover": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      }
+     ],
+     "focus": [
+      0,
+      4,
+      0
+     ],
+     "dist": 40,
+     "height": 6
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.3,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [
+     {
+      "e": "bridge",
+      "at": 0.824,
+      "dur": 1.8
+     },
+     {
+      "e": "arches",
+      "at": 3.015,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "STONE ARCHES",
+      "at": 1.555,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#8a5a2a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.824,
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": 1.555,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 3.465,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s06",
+   "start": 25.567,
+   "end": 30.3,
+   "line": "Arches push their weight outward and down... so they can stand without any cement.",
+   "scene": "Close on one arch: force arrows run around the curve and down into the piers",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "channel": 1,
+        "water": 1,
+        "cover": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      },
+      {
+       "type": "arrow",
+       "pos": [
+        -3.2,
+        4.0,
+        1.0
+       ],
+       "rz": -2.4,
+       "o": {
+        "len": 1.4,
+        "color": "#ff7a2a",
+        "r": 0.12
+       },
+       "show": "outward",
+       "pop": true
+      },
+      {
+       "type": "arrow",
+       "pos": [
+        -0.8,
+        4.0,
+        1.0
+       ],
+       "rz": -0.74,
+       "o": {
+        "len": 1.4,
+        "color": "#ff7a2a",
+        "r": 0.12
+       },
+       "show": "outward",
+       "pop": true
+      }
+     ],
+     "focus": [
+      -2,
+      3,
+      0
+     ],
+     "dist": 10,
+     "height": 1
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.15,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "outward",
+      "at": 1.283,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "OUTWARD + DOWN",
+      "at": 1.283,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     },
+     {
+      "t": "chip",
+      "text": "NO CEMENT",
+      "at": 3.855,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.283,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 3.855,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 30.3,
+   "end": 34.543,
+   "line": "Stack arches on top of arches, and the bridge gets taller.",
+   "scene": "A second row of smaller arches stacks on top, lifting the channel higher",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": 1,
+        "tier2": [
+         "taller",
+         0.2,
+         1
+        ],
+        "channel": 1,
+        "water": 1,
+        "cover": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      }
+     ],
+     "focus": [
+      0,
+      5,
+      0
+     ],
+     "dist": 24,
+     "height": 2
+    },
+    "cam": {
+     "type": "crane",
+     "a": 0.6,
+     "from": -1,
+     "to": 4
+    },
+    "events": [
+     {
+      "e": "taller",
+      "at": 0.15,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "2 TIERS",
+      "at": 3.16,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": 3.16,
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s08",
+   "start": 34.543,
+   "end": 40.817,
+   "line": "You cover the channel to keep it clean, and the water flows day and night, into fountains and baths.",
+   "scene": "The channel gets a stone cover; water flows into the city and the fountain springs to life",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "channel": 1,
+        "water": 1,
+        "cover": [
+         "cover",
+         0,
+         1
+        ]
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      },
+      {
+       "type": "jet",
+       "pos": [
+        26,
+        8.2,
+        2
+       ],
+       "o": {
+        "n": 120,
+        "spread": [
+         0.2,
+         0.1,
+         0.2
+        ],
+        "vel": [
+         0,
+         3.2,
+         0
+        ],
+        "g": 7,
+        "life": 0.9,
+        "size": 0.25,
+        "color": "#9ad8ff"
+       },
+       "call": {
+        "amount": [
+         "fountains",
+         0,
+         1
+        ]
+       }
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         1.6,
+         0.6,
+         1.6
+        ],
+        "color": "#c8b48a"
+       },
+       "pos": [
+        26,
+        7.7,
+        2
+       ]
+      }
+     ],
+     "focus": [
+      18,
+      8,
+      2
+     ],
+     "dist": 20,
+     "height": 6
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.7,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "cover",
+      "at": 0.304,
+      "dur": 1.6
+     },
+     {
+      "e": "fountains",
+      "at": 4.387,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "COVERED = CLEAN",
+      "at": 0.304,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "FOUNTAINS + BATHS",
+      "at": 4.387,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a8ad8"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.304,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 4.387,
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": 5.058,
+     "name": "cheer",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s09",
+   "start": 40.817,
+   "end": 44.29,
+   "line": "Some of these are still standing, two thousand years later.",
+   "scene": "Two thousand years later: the weathered arches still stand in the green valley",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "channel": 1,
+        "water": 0,
+        "cover": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      }
+     ],
+     "focus": [
+      0,
+      5,
+      0
+     ],
+     "dist": 28,
+     "height": 1
+    },
+    "cam": {
+     "type": "orbit",
+     "a": -0.4,
+     "from": 0,
+     "to": 0.5
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "2,000 YEARS LATER",
+      "at": 1.916,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.899,
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": 1.916,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s10",
+   "start": 44.29,
+   "end": 49.53,
+   "line": "Congratulations! You just built a Roman aqueduct.",
+   "scene": "Golden hour: the full aqueduct, spring to city, water running",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 26,
+     "flat": 50,
+     "ground": "#7aa04a",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "headland",
+       "pos": [
+        -26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.9,
+        "seed": 4,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "headland",
+       "pos": [
+        26,
+        0,
+        0
+       ],
+       "o": {
+        "size": [
+         28,
+         24
+        ],
+        "h": 7.4,
+        "seed": 8,
+        "rock": "#a89070"
+       }
+      },
+      {
+       "type": "pine",
+       "rep": {
+        "n": 8,
+        "area": [
+         16,
+         16
+        ]
+       },
+       "at": [
+        -30,
+        -4
+       ],
+       "y": 8.1,
+       "seed": 3
+      },
+      {
+       "type": "house",
+       "rep": {
+        "n": 7,
+        "area": [
+         14,
+         10
+        ]
+       },
+       "at": [
+        28,
+        4
+       ],
+       "y": 7.6,
+       "ry": 0,
+       "s": 0.7,
+       "seed": 5,
+       "jitter": false
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        0.05,
+        0
+       ],
+       "o": {
+        "size": [
+         4,
+         30
+        ],
+        "speed": 0.3
+       },
+       "ry": 0.3
+      },
+      {
+       "type": "aqueduct",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "channel": 1,
+        "water": 1,
+        "cover": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 64,
+        "cx": 0
+       }
+      },
+      {
+       "type": "jet",
+       "pos": [
+        26,
+        8.2,
+        2
+       ],
+       "o": {
+        "n": 120,
+        "spread": [
+         0.2,
+         0.1,
+         0.2
+        ],
+        "vel": [
+         0,
+         3.2,
+         0
+        ],
+        "g": 7,
+        "life": 0.9,
+        "size": 0.25,
+        "color": "#9ad8ff"
+       },
+       "call": {
+        "amount": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      0
+     ],
+     "dist": 56,
+     "height": 12
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0.35,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "ROMAN AQUEDUCT",
+      "at": 3.051,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 3.051,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 16.28
+  },
+  {
+   "start": 16.28,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 30.3
+  },
+  {
+   "start": 30.3,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 40.817
+  },
+  {
+   "start": 40.817,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 49.53
+  }
+ ]
+}

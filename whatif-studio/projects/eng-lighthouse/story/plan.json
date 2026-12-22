@@ -1,0 +1,1423 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "ships",
+  "crashing",
+  "rocky",
+  "night",
+  "fire",
+  "dim",
+  "tower",
+  "top",
+  "farther",
+  "spreads",
+  "every",
+  "wasted",
+  "lens",
+  "glass",
+  "rings",
+  "beam",
+  "thirty",
+  "sailor",
+  "which",
+  "spin",
+  "pattern",
+  "signature",
+  "stripes",
+  "daytime",
+  "lighthouse"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Night sea: a ship sails toward the dark rocky headland and crashes",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 0,
+       "light": 0,
+       "fire": 0,
+       "spread": 0,
+       "lens": 0,
+       "beam": 0,
+       "spin": 0,
+       "stripes": 0,
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     },
+     {
+      "type": "boat",
+      "pos": [
+       18,
+       0.1,
+       22
+      ],
+      "ry": -0.9,
+      "s": 1.6,
+      "move": [
+       "crashing",
+       [
+        -11,
+        0,
+        -11
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffd88a",
+       "size": 3,
+       "opacity": 0.95
+      },
+      "pos": [
+       18,
+       2.6,
+       22
+      ],
+      "move": [
+       "crashing",
+       [
+        -11,
+        0,
+        -11
+       ]
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#cfe0ff",
+       "size": 60,
+       "opacity": 0.25
+      },
+      "pos": [
+       -60,
+       50,
+       -120
+      ]
+     }
+    ],
+    "focus": [
+     4,
+     2,
+     6
+    ],
+    "dist": 28,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.7,
+    "from": 1.05,
+    "to": 0.9,
+    "shake": [
+     {
+      "at": "rocky",
+      "amp": 0.45,
+      "dur": 0.7
+     }
+    ]
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [
+    {
+     "e": "crashing",
+     "at": "ships",
+     "dur": 2.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "CRASH!",
+     "at": "rocky",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ff5a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ships",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "rocky",
+     "name": "impact",
+     "gain": -3
+    },
+    {
+     "at": "night",
+     "name": "dun_dun",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A small fire flickers on the cliff, tiny against the dark sea",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 0,
+       "light": 0,
+       "fire": [
+        "fire",
+        0,
+        1
+       ],
+       "spread": 0,
+       "lens": 0,
+       "beam": 0,
+       "spin": 0,
+       "stripes": 0,
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 40,
+    "height": 8
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.4,
+    "from": 0.6,
+    "to": 1.0
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "fire",
+     "at": "fire",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TOO DIM",
+     "at": "dim",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fire",
+     "name": "flash",
+     "gain": -10
+    },
+    {
+     "at": "dim",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 2,
+   "scene": "A tall stone tower rises and the light climbs to its top",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": [
+        "tower",
+        0,
+        1
+       ],
+       "light": [
+        "light",
+        0,
+        1
+       ],
+       "fire": 0,
+       "spread": 0,
+       "lens": 0,
+       "beam": 0,
+       "spin": 0,
+       "stripes": 0,
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     0
+    ],
+    "dist": 30,
+    "height": 4
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.5,
+    "from": 0.5,
+    "to": 5
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "tower",
+     "at": "tower",
+     "dur": 2.0
+    },
+    {
+     "e": "light",
+     "at": "light",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TALL TOWER",
+     "at": "tower",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "SEEN FARTHER",
+     "at": "farther",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tower",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "light",
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": "farther",
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 3,
+   "scene": "The bare light glows in every direction, most of it lost into sky and rock",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 1,
+       "light": 1,
+       "fire": 0,
+       "spread": [
+        "spreads",
+        0,
+        1
+       ],
+       "lens": 0,
+       "beam": 0,
+       "spin": 0,
+       "stripes": 0,
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     0
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "spreads",
+     "at": "spreads",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "EVERY DIRECTION",
+     "at": "every",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d08a00"
+    },
+    {
+     "t": "chip",
+     "text": "WASTED",
+     "at": "wasted",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "spreads",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "wasted",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Close-up: glass lens rings close around the flame and squeeze the light into one bright beam",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 1,
+       "light": 1,
+       "fire": 0,
+       "spread": [
+        "beam",
+        1,
+        0
+       ],
+       "lens": [
+        "lens",
+        0,
+        1
+       ],
+       "beam": [
+        "beam",
+        0,
+        1
+       ],
+       "spin": 0,
+       "stripes": 0,
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     15.2,
+     0
+    ],
+    "dist": 7,
+    "height": 0.4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.9,
+    "from": 0,
+    "to": 0.5
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "lens",
+     "at": "lens",
+     "dur": 1.0
+    },
+    {
+     "e": "beam",
+     "at": "beam",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GLASS RINGS",
+     "at": "rings",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "ONE BEAM",
+     "at": "beam",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lens",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "rings",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "beam",
+     "name": "powerup",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 5,
+   "scene": "Wide: the bright beam reaches far out across the dark sea",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 1,
+       "light": 1,
+       "fire": 0,
+       "spread": 0,
+       "lens": 1,
+       "beam": 1,
+       "spin": 0.15,
+       "stripes": 0,
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     -6,
+     8,
+     6
+    ],
+    "dist": 46,
+    "height": 6
+   },
+   "cam": {
+    "type": "pull",
+    "a": 1.2,
+    "from": 0.8,
+    "to": 1.0
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "30+ KM",
+     "at": "thirty",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "beam",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "thirty",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 6,
+   "scene": "From a boat at sea, two distant lights on the coast look the same",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 1,
+       "light": 1,
+       "fire": 0,
+       "spread": 0,
+       "lens": 1,
+       "beam": 1,
+       "spin": 0.15,
+       "stripes": 0,
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     },
+     {
+      "type": "boat",
+      "pos": [
+       10,
+       0.1,
+       30
+      ],
+      "ry": 0.4,
+      "s": 1.6,
+      "bob": 0.15
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#fff2b0",
+       "size": 4,
+       "opacity": 0.9
+      },
+      "pos": [
+       -40,
+       6,
+       -30
+      ]
+     }
+    ],
+    "focus": [
+     5,
+     4,
+     14
+    ],
+    "dist": 30,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.25,
+    "from": 0.2,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WHICH ONE?",
+     "at": "which",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sailor",
+     "name": "thinking",
+     "gain": -12
+    },
+    {
+     "at": "which",
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 7,
+   "scene": "The lens rotates: the beam sweeps round, flashing in a pattern",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 1,
+       "light": 1,
+       "fire": 0,
+       "spread": 0,
+       "lens": 1,
+       "beam": 1,
+       "spin": [
+        "spin",
+        0,
+        1
+       ],
+       "stripes": 0,
+       "flash": 1
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     0
+    ],
+    "dist": 34,
+    "height": 6
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "spin",
+     "at": "spin",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "FLASH • FLASH • PAUSE",
+     "at": "pattern",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "ITS SIGNATURE",
+     "at": "signature",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "spin",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "pattern",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "signature",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Daytime: red and white stripes paint up the tower",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 1,
+       "light": 0.3,
+       "fire": 0,
+       "spread": 0,
+       "lens": 1,
+       "beam": 1,
+       "spin": 1,
+       "stripes": [
+        "stripes",
+        0,
+        1
+       ],
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     0
+    ],
+    "dist": 24,
+    "height": 3
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [
+    {
+     "e": "stripes",
+     "at": "stripes",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "DAYMARK STRIPES",
+     "at": "stripes",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "stripes",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "daytime",
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Dusk: the striped lighthouse sweeps its beam as a ship sails safely past",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "water": "#1f5f8a",
+    "amp": 0.55,
+    "hills": 50,
+    "flat": 80,
+    "groundY": -5,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        16,
+        20
+       ],
+       "h": 4.0,
+       "seed": 5
+      }
+     },
+     {
+      "type": "boulder",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        26
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": -0.2,
+      "o": {
+       "r": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "lhouse",
+      "call": {
+       "tower": 1,
+       "light": 1,
+       "fire": 0,
+       "spread": 0,
+       "lens": 1,
+       "beam": 1,
+       "spin": 1,
+       "stripes": 1,
+       "flash": 0
+      },
+      "pos": [
+       0,
+       4.2,
+       0
+      ]
+     },
+     {
+      "type": "boat",
+      "pos": [
+       30,
+       0.1,
+       10
+      ],
+      "ry": -1.5708,
+      "s": 1.6,
+      "drive": [
+       -1.8,
+       0
+      ],
+      "wrap": 90
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     0
+    ],
+    "dist": 40,
+    "height": 8
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.6,
+    "from": 0.88,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "LIGHTHOUSE",
+     "at": "lighthouse",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "lighthouse",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  }
+ ]
+}

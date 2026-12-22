@@ -1,0 +1,1158 @@
+{
+ "title": "How the Channel Tunnel Was Built",
+ "duration": 56.1,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 7.283,
+   "line": "Let's say... you want to travel from England to France, but there's thirty-eight kilometers of sea in between.",
+   "scene": "Side cutaway: England's white cliffs, the sea, France's cliffs",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         60
+        ],
+        "color": "#2a6a9a"
+       },
+       "pos": [
+        0,
+        -2.05,
+        -34
+       ]
+      },
+      {
+       "type": "chunnel",
+       "call": {
+        "dig": 0,
+        "flood": 0,
+        "marl": 0,
+        "meet": 0,
+        "train": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        -8,
+        0.25,
+        0
+       ],
+       "ry": 0,
+       "s": 0.6,
+       "drive": [
+        1.5,
+        0
+       ],
+       "wrap": 60
+      }
+     ],
+     "focus": [
+      0,
+      -2,
+      0
+     ],
+     "dist": 62,
+     "height": 4
+    },
+    "cam": {
+     "type": "push",
+     "a": 0,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "ENGLAND",
+      "at": 2.439,
+      "align": "center",
+      "y": 0.2,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "FRANCE",
+      "at": 2.965,
+      "align": "center",
+      "y": 0.27,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "chip",
+      "text": "38 KM OF SEA",
+      "at": 4.665,
+      "align": "center",
+      "y": 0.13,
+      "bg": "#2a8ad8"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.439,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 2.965,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 5.981,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 7.283,
+   "end": 11.667,
+   "line": "A bridge would block the busy shipping lanes. So you go under.",
+   "scene": "Busy ships cross where a bridge would stand; the camera dives under the seabed",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         60
+        ],
+        "color": "#2a6a9a"
+       },
+       "pos": [
+        0,
+        -2.05,
+        -34
+       ]
+      },
+      {
+       "type": "chunnel",
+       "call": {
+        "dig": 0,
+        "flood": 0,
+        "marl": 0,
+        "meet": 0,
+        "train": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        -18,
+        0.25,
+        0
+       ],
+       "ry": 0,
+       "s": 0.5,
+       "drive": [
+        1.4,
+        0
+       ],
+       "wrap": 60,
+       "seed": 0
+      },
+      {
+       "type": "cship",
+       "pos": [
+        4,
+        0.25,
+        0
+       ],
+       "ry": 0,
+       "s": 0.5,
+       "drive": [
+        -1.2,
+        0
+       ],
+       "wrap": 60,
+       "seed": 1
+      },
+      {
+       "type": "cship",
+       "pos": [
+        18,
+        0.25,
+        0
+       ],
+       "ry": 0,
+       "s": 0.5,
+       "drive": [
+        1.6,
+        0
+       ],
+       "wrap": 60,
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      -4,
+      0
+     ],
+     "dist": 40,
+     "height": 0
+    },
+    "cam": {
+     "type": "crane",
+     "a": 0,
+     "from": 12,
+     "to": -2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SHIPPING LANES",
+      "at": 1.37,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "stamp",
+      "text": "GO UNDER \u2193",
+      "at": 3.492,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.37,
+     "name": "car_horn",
+     "gain": -16
+    },
+    {
+     "at": 3.492,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s03",
+   "start": 11.667,
+   "end": 15.75,
+   "line": "But dig through the wrong rock... and the sea floods in.",
+   "scene": "A test tunnel in cracked rock: seawater gushes in",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         60
+        ],
+        "color": "#2a6a9a"
+       },
+       "pos": [
+        0,
+        -2.05,
+        -34
+       ]
+      },
+      {
+       "type": "chunnel",
+       "call": {
+        "dig": 0,
+        "flood": [
+         "wrong",
+         0,
+         1
+        ],
+        "marl": 0,
+        "meet": 0,
+        "train": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      -12,
+      -7,
+      0
+     ],
+     "dist": 18,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "a": 0,
+     "from": 1.0,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 2.731,
+       "amp": 0.35,
+       "dur": 0.8
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "wrong",
+      "at": 0.853,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "WRONG ROCK",
+      "at": 1.072,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "stamp",
+      "text": "FLOOD!",
+      "at": 2.731,
+      "y": 0.2,
+      "size": 110,
+      "color": "#3fd0ff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.853,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 2.731,
+     "name": "glass_break",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 15.75,
+   "end": 21.533,
+   "line": "So you follow a layer of chalky rock. Soft enough to cut, but it keeps the water out.",
+   "scene": "A soft chalky rock layer lights up along the route",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         60
+        ],
+        "color": "#2a6a9a"
+       },
+       "pos": [
+        0,
+        -2.05,
+        -34
+       ]
+      },
+      {
+       "type": "chunnel",
+       "call": {
+        "dig": 0,
+        "flood": 0,
+        "marl": [
+         "chalky",
+         0,
+         1
+        ],
+        "meet": 0,
+        "train": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      -9,
+      0
+     ],
+     "dist": 40,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "a": 0,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "chalky",
+      "at": 1.259,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "CHALK MARL",
+      "at": 1.259,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a8ad8"
+     },
+     {
+      "t": "chip",
+      "text": "SOFT + WATERTIGHT",
+      "at": 4.666,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.259,
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": 2.725,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 4.666,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 21.533,
+   "end": 29.267,
+   "line": "You launch giant boring machines from both sides. They spin, cut, and line the tunnel with concrete rings as they go.",
+   "scene": "Giant boring machines launch from both coasts, lining the tunnel with rings as they go",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         60
+        ],
+        "color": "#2a6a9a"
+       },
+       "pos": [
+        0,
+        -2.05,
+        -34
+       ]
+      },
+      {
+       "type": "chunnel",
+       "call": {
+        "dig": [
+         "boring",
+         0,
+         0.75
+        ],
+        "flood": 0,
+        "marl": 1,
+        "meet": 0,
+        "train": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      -10,
+      0
+     ],
+     "dist": 44,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "a": 0,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "boring",
+      "at": 1.019,
+      "dur": 5.5
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TUNNEL BORING MACHINES",
+      "at": 1.019,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     },
+     {
+      "t": "chip",
+      "text": "CONCRETE RINGS",
+      "at": 6.287,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#5a5a6a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.019,
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": 3.766,
+     "name": "buzz",
+     "gain": -12
+    },
+    {
+     "at": 6.287,
+     "name": "knock",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 29.267,
+   "end": 33.99,
+   "line": "Years later... the two tunnels meet in the middle, less than half a meter apart.",
+   "scene": "Years later the two machines meet in the middle with a flash",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         60
+        ],
+        "color": "#2a6a9a"
+       },
+       "pos": [
+        0,
+        -2.05,
+        -34
+       ]
+      },
+      {
+       "type": "chunnel",
+       "call": {
+        "dig": [
+         "meet",
+         0.75,
+         1.0
+        ],
+        "flood": 0,
+        "marl": 1,
+        "meet": [
+         "half",
+         0,
+         1
+        ],
+        "train": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      -11,
+      0
+     ],
+     "dist": 16,
+     "height": 0
+    },
+    "cam": {
+     "type": "push",
+     "a": 0,
+     "from": 1.05,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "meet",
+      "at": 0.15,
+      "dur": 2.0
+     },
+     {
+      "e": "half",
+      "at": 3.375,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "< HALF A METER OFF",
+      "at": 3.375,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a4a"
+     },
+     {
+      "t": "stamp",
+      "text": "\ud83e\udd1d",
+      "at": 1.479,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": 1.479,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 3.375,
+     "name": "cheer",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 33.99,
+   "end": 40.373,
+   "line": "But one tunnel isn't safe enough. So you dig three: two for trains, and a service tunnel in between.",
+   "scene": "End-on view: three tunnels side by side, two for trains and a service tunnel between",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "night",
+     "terrain": false,
+     "skyCols": [
+      "#1a1410",
+      "#2a2018",
+      "#3a2a1e"
+     ],
+     "fogColor": "#2a2018",
+     "props": [
+      {
+       "type": "tunnels3",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "call": {}
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         30,
+         14,
+         1
+        ],
+        "color": "#4a3a2c"
+       },
+       "pos": [
+        -16,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      6,
+      0,
+      0
+     ],
+     "dist": 18,
+     "height": 1.5
+    },
+    "cam": {
+     "type": "push",
+     "a": 1.5708,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "3 TUNNELS",
+      "at": 2.813,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "SERVICE TUNNEL",
+      "at": 4.387,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.813,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 4.387,
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 40.373,
+   "end": 45.797,
+   "line": "And speeding trains push air ahead of them... so you link the tunnels with pressure relief ducts.",
+   "scene": "Pressure relief ducts arc over the service tunnel, air flowing between the rail tunnels",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "night",
+     "terrain": false,
+     "skyCols": [
+      "#1a1410",
+      "#2a2018",
+      "#3a2a1e"
+     ],
+     "fogColor": "#2a2018",
+     "props": [
+      {
+       "type": "tunnels3",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "call": {
+        "ducts": [
+         "ducts",
+         0,
+         1
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0,
+      0.5,
+      0
+     ],
+     "dist": 16,
+     "height": 6
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 1.0,
+     "from": 0,
+     "to": 0.5
+    },
+    "events": [
+     {
+      "e": "ducts",
+      "at": 4.622,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "AIR PUSHED AHEAD",
+      "at": 1.571,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "RELIEF DUCTS",
+      "at": 4.622,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d08a00"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.571,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 4.622,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 45.797,
+   "end": 50.69,
+   "line": "Now trains carry cars and trucks under the sea, in about thirty-five minutes.",
+   "scene": "A lit shuttle train carrying cars races through the rail tunnel",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "night",
+     "terrain": false,
+     "skyCols": [
+      "#1a1410",
+      "#2a2018",
+      "#3a2a1e"
+     ],
+     "fogColor": "#2a2018",
+     "props": [
+      {
+       "type": "tunnels3",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "call": {
+        "train": 1
+       }
+      }
+     ],
+     "focus": [
+      4,
+      0,
+      3.2
+     ],
+     "dist": 10,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "slide",
+     "a": 1.3,
+     "from": -1,
+     "to": 1
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "CARS + TRUCKS",
+      "at": 1.029,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "35 MINUTES",
+      "at": 3.792,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.338,
+     "name": "car_drive",
+     "gain": -8
+    },
+    {
+     "at": 3.792,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s10",
+   "start": 50.69,
+   "end": 56.1,
+   "line": "Congratulations! You just built the Channel Tunnel.",
+   "scene": "Golden hour cutaway: ships above, the finished tunnel glowing beneath the sea",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         60
+        ],
+        "color": "#2a6a9a"
+       },
+       "pos": [
+        0,
+        -2.05,
+        -34
+       ]
+      },
+      {
+       "type": "chunnel",
+       "call": {
+        "dig": 1,
+        "flood": 0,
+        "marl": 0.4,
+        "meet": 0,
+        "train": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        -4,
+        0.25,
+        0
+       ],
+       "ry": 0,
+       "s": 0.6,
+       "drive": [
+        1.4,
+        0
+       ],
+       "wrap": 60
+      }
+     ],
+     "focus": [
+      0,
+      -4,
+      0
+     ],
+     "dist": 64,
+     "height": 3
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "CHANNEL TUNNEL",
+      "at": 3.324,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 3.324,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.6,
+   "end": 15.75
+  },
+  {
+   "start": 15.75,
+   "mood": "tension",
+   "intensity": 0.55,
+   "end": 33.99
+  },
+  {
+   "start": 33.99,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 45.797
+  },
+  {
+   "start": 45.797,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 56.1
+  }
+ ]
+}

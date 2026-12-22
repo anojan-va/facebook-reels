@@ -1,0 +1,1343 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "beachfront",
+  "full",
+  "land",
+  "sea",
+  "dredge",
+  "spray",
+  "arc",
+  "rainbowing",
+  "washed",
+  "waves",
+  "wall",
+  "rock",
+  "trunk",
+  "fronds",
+  "beach",
+  "liquid",
+  "earthquake",
+  "shake",
+  "vibrating",
+  "homes",
+  "hotels",
+  "train",
+  "tree",
+  "Palm"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A packed beachfront lined with towers; not a free metre of sand",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 0
+      }
+     },
+     {
+      "type": "person",
+      "rep": {
+       "n": 14,
+       "area": [
+        40,
+        4
+       ]
+      },
+      "at": [
+       0,
+       34
+      ],
+      "y": 0.6,
+      "s": 0.6,
+      "seed": 3
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     34
+    ],
+    "dist": 26,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.3,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "NO BEACH LEFT",
+     "at": "full",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "beachfront",
+     "name": "murmur",
+     "gain": -12
+    },
+    {
+     "at": "full",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Looking out at the empty open sea",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 40,
+    "height": 24
+   },
+   "cam": {
+    "type": "push",
+    "a": 0,
+    "from": 1.05,
+    "to": 0.95
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BUILD LAND IN THE SEA",
+     "at": "land",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "land",
+     "name": "idea",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "A dredger ship sprays a huge arc of sand that piles up into a mound",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": [
+        "arc",
+        0,
+        1
+       ],
+       "wash": 0,
+       "shape": 0,
+       "crescent": 0,
+       "homes": 0,
+       "probes": 0
+      }
+     },
+     {
+      "type": "cship",
+      "pos": [
+       -14,
+       0.25,
+       6
+      ],
+      "ry": 0.4,
+      "s": 0.6,
+      "o": {
+       "color": "#d0a020"
+      }
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -12,
+       2.4,
+       5
+      ],
+      "o": {
+       "n": 400,
+       "spread": [
+        0.3,
+        0.3,
+        0.3
+       ],
+       "vel": [
+        6,
+        7,
+        1.5
+       ],
+       "g": 5,
+       "life": 1.6,
+       "size": 0.35,
+       "color": "#e8d0a0"
+      },
+      "call": {
+       "amount": [
+        "spray",
+        0,
+        1
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     10
+    ],
+    "dist": 36,
+    "height": 14
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "spray",
+     "at": "dredge",
+     "dur": 1.0
+    },
+    {
+     "e": "arc",
+     "at": "spray",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "DREDGE THE SEABED",
+     "at": "dredge",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "RAINBOWING 🌈",
+     "at": "rainbowing",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "dredge",
+     "name": "hum",
+     "gain": -8
+    },
+    {
+     "at": "spray",
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": "rainbowing",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Waves eat away at the bare sand mound",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.8,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 1,
+       "wash": [
+        "washed",
+        0,
+        1
+       ],
+       "shape": 0,
+       "crescent": 0,
+       "homes": 0,
+       "probes": 0
+      }
+     },
+     {
+      "type": "jet",
+      "pos": [
+       0,
+       0.4,
+       -6
+      ],
+      "o": {
+       "n": 260,
+       "spread": [
+        24,
+        0.2,
+        2
+       ],
+       "vel": [
+        0,
+        1.2,
+        2
+       ],
+       "g": 5,
+       "life": 0.6,
+       "size": 0.3,
+       "color": "#e8f6ff"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     8
+    ],
+    "dist": 34,
+    "height": 14
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.3,
+    "from": 1.0,
+    "to": 0.92,
+    "shake": [
+     {
+      "at": "waves",
+      "amp": 0.25,
+      "dur": 0.6
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "washed",
+     "at": "washed",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "WASHED AWAY",
+     "at": "waves",
+     "y": 0.2,
+     "size": 110,
+     "color": "#3fd0ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "washed",
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": "waves",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 4,
+   "scene": "A long curved breakwater of rock rises around the site",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 0.5,
+       "wash": 1,
+       "shape": 0,
+       "crescent": [
+        "wall",
+        0,
+        1
+       ],
+       "homes": 0,
+       "probes": 0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     6
+    ],
+    "dist": 60,
+    "height": 52
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.2,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "wall",
+     "at": "wall",
+     "dur": 2.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "ROCK BREAKWATER",
+     "at": "rock",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "wall",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "rock",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "From above, the sand is shaped into a trunk and long fronds",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 0.5,
+       "wash": 1,
+       "shape": [
+        "trunk",
+        0,
+        1
+       ],
+       "crescent": 1,
+       "homes": 0,
+       "probes": 0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     6
+    ],
+    "dist": 66,
+    "height": 60
+   },
+   "cam": {
+    "type": "top"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "trunk",
+     "at": "trunk",
+     "dur": 3.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TRUNK + FRONDS",
+     "at": "fronds",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "A BEACH FOR EVERY HOUSE",
+     "at": "beach",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "trunk",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "fronds",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "beach",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Giant vibrating probes shake the loose sand tight",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 0,
+       "wash": 0,
+       "shape": 1,
+       "crescent": 1,
+       "homes": 0,
+       "probes": [
+        "vibrating",
+        0,
+        1
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     10
+    ],
+    "dist": 20,
+    "height": 8
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.0,
+    "to": 0.9,
+    "shake": [
+     {
+      "at": "shake",
+      "amp": 0.3,
+      "dur": 1.2
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "vibrating",
+     "at": "shake",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "EARTHQUAKE RISK",
+     "at": "earthquake",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "VIBRO-COMPACTION",
+     "at": "vibrating",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "liquid",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "shake",
+     "name": "buzz",
+     "gain": -8
+    },
+    {
+     "at": "tight",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Homes, hotels and a train line fill the island",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 0,
+       "wash": 0,
+       "shape": 1,
+       "crescent": 1,
+       "homes": [
+        "homes",
+        0,
+        1
+       ],
+       "probes": 0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     8
+    ],
+    "dist": 30,
+    "height": 16
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.3,
+    "from": 0,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "homes",
+     "at": "homes",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "HOMES + HOTELS",
+     "at": "hotels",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "TRAIN",
+     "at": "train",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "homes",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "hotels",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "train",
+     "name": "car_drive",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Straight down: a giant palm tree floating on the turquoise sea",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 0,
+       "wash": 0,
+       "shape": 1,
+       "crescent": 1,
+       "homes": 1,
+       "probes": 0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     4
+    ],
+    "dist": 74,
+    "height": 70
+   },
+   "cam": {
+    "type": "top"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "A TREE ON THE SEA 🌴",
+     "at": "tree",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tree",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the palm island with the city skyline behind",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "water": "#1a8ab8",
+    "amp": 0.25,
+    "hills": 30,
+    "flat": 90,
+    "groundY": -6,
+    "city": {
+     "blocks": 7,
+     "spacing": 7,
+     "height": 18,
+     "lit": 0.3
+    },
+    "cityAt": [
+     0,
+     0,
+     60
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        200,
+        3,
+        40
+       ],
+       "color": "#e8d4a0"
+      },
+      "pos": [
+       0,
+       -0.9,
+       52
+      ]
+     },
+     {
+      "type": "palm",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "z0": 26
+      },
+      "call": {
+       "blob": 0,
+       "wash": 0,
+       "shape": 1,
+       "crescent": 1,
+       "homes": 1,
+       "probes": 0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     6
+    ],
+    "dist": 64,
+    "height": 30
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.6,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "PALM JUMEIRAH",
+     "at": "Palm",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Palm",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

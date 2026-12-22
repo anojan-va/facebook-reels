@@ -1,0 +1,1503 @@
+{
+ "title": "How the Hoover Dam Was Built",
+ "duration": 55.825,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 5.003,
+   "line": "Let's say... you want to block a raging river, deep inside a desert canyon.",
+   "scene": "A raging river roars through a deep desert canyon",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        -0.1,
+        -6
+       ],
+       "o": {
+        "size": [
+         9,
+         60
+        ],
+        "speed": 1.4
+       },
+       "call": {
+        "amount": 1.0
+       }
+      },
+      {
+       "type": "jet",
+       "pos": [
+        0,
+        0,
+        -4
+       ],
+       "o": {
+        "n": 200,
+        "spread": [
+         8,
+         0.2,
+         16
+        ],
+        "vel": [
+         0,
+         0.6,
+         3
+        ],
+        "g": 4,
+        "life": 0.8,
+        "size": 0.25,
+        "color": "#e8f6ff"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -8
+     ],
+     "dist": 20,
+     "height": 5
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.12,
+     "from": 1.1,
+     "to": 0.95
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "RAGING RIVER",
+      "at": 1.884,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a8ad8"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.884,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 4.109,
+     "name": "wind",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s02",
+   "start": 5.003,
+   "end": 12.227,
+   "line": "First, you need it dry. So you blast four huge tunnels through the canyon walls, and send the river around.",
+   "scene": "Four tunnels are blasted through the canyon walls; the river is sent around and the bed runs dry",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        -0.1,
+        -6
+       ],
+       "o": {
+        "size": [
+         9,
+         60
+        ],
+        "speed": 1.4
+       },
+       "call": {
+        "amount": [
+         "around",
+         1,
+         0.05
+        ]
+       }
+      },
+      {
+       "type": "glow",
+       "pos": [
+        -4.4,
+        1.2,
+        -14
+       ],
+       "o": {
+        "color": "#1a1210",
+        "size": 2.2,
+        "opacity": 0.9
+       }
+      },
+      {
+       "type": "glow",
+       "pos": [
+        -4.4,
+        1.2,
+        2
+       ],
+       "o": {
+        "color": "#1a1210",
+        "size": 2.2,
+        "opacity": 0.9
+       }
+      },
+      {
+       "type": "glow",
+       "pos": [
+        4.4,
+        1.2,
+        -14
+       ],
+       "o": {
+        "color": "#1a1210",
+        "size": 2.2,
+        "opacity": 0.9
+       }
+      },
+      {
+       "type": "glow",
+       "pos": [
+        4.4,
+        1.2,
+        2
+       ],
+       "o": {
+        "color": "#1a1210",
+        "size": 2.2,
+        "opacity": 0.9
+       }
+      },
+      {
+       "type": "jet",
+       "pos": [
+        -3.8,
+        0.6,
+        -14
+       ],
+       "o": {
+        "n": 80,
+        "spread": [
+         0.3,
+         0.3,
+         1
+        ],
+        "vel": [
+         -2.5,
+         0,
+         0
+        ],
+        "g": 2,
+        "life": 0.6,
+        "size": 0.3,
+        "color": "#bfe6ff"
+       },
+       "call": {
+        "amount": [
+         "around",
+         0,
+         1
+        ]
+       }
+      },
+      {
+       "type": "jet",
+       "pos": [
+        3.8,
+        0.6,
+        -14
+       ],
+       "o": {
+        "n": 80,
+        "spread": [
+         0.3,
+         0.3,
+         1
+        ],
+        "vel": [
+         2.5,
+         0,
+         0
+        ],
+        "g": 2,
+        "life": 0.6,
+        "size": 0.3,
+        "color": "#bfe6ff"
+       },
+       "call": {
+        "amount": [
+         "around",
+         0,
+         1
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      -10
+     ],
+     "dist": 22,
+     "height": 7
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.12,
+     "from": 1.05,
+     "to": 0.92,
+     "shake": [
+      {
+       "at": 2.402,
+       "amp": 0.4,
+       "dur": 0.6
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "around",
+      "at": 6.201,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "4 TUNNELS",
+      "at": 3.239,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "RIVER DIVERTED",
+      "at": 6.201,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a8ad8"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.402,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 3.239,
+     "name": "punch",
+     "gain": -10
+    },
+    {
+     "at": 6.201,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s03",
+   "start": 12.227,
+   "end": 21.07,
+   "line": "Now you pour concrete. But one giant pour heats up as it sets... and would take over a hundred years to cool, cracking as it shrinks.",
+   "scene": "One giant pour of concrete glows hot, then cracks as it cools and shrinks",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "archdam",
+       "call": {
+        "mono": [
+         "concrete",
+         0,
+         1
+        ],
+        "heat": 1,
+        "crack": [
+         "cracking",
+         0,
+         1
+        ],
+        "blocks": 0,
+        "pipes": 0,
+        "cool": 1
+       },
+       "pos": [
+        0,
+        -0.4,
+        -7.6
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      4,
+      -7
+     ],
+     "dist": 26,
+     "height": 5
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.12,
+     "from": 1.05,
+     "to": 0.92,
+     "shake": [
+      {
+       "at": 6.833,
+       "amp": 0.3,
+       "dur": 0.6
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "concrete",
+      "at": 0.481,
+      "dur": 1.6
+     },
+     {
+      "e": "cracking",
+      "at": 6.833,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "HOT!",
+      "at": 2.891,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#ff5a1a"
+     },
+     {
+      "t": "chip",
+      "text": "100+ YEARS TO COOL",
+      "at": 5.663,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "stamp",
+      "text": "CRACK!",
+      "at": 6.833,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ff5a3a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.481,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 2.891,
+     "name": "flash",
+     "gain": -10
+    },
+    {
+     "at": 6.833,
+     "name": "glass_break",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 21.07,
+   "end": 24.673,
+   "line": "So you pour it in blocks, like giant building bricks.",
+   "scene": "Instead, the dam rises as a grid of separate blocks, like giant bricks",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "archdam",
+       "call": {
+        "mono": 0,
+        "heat": 0,
+        "crack": 0,
+        "blocks": [
+         "blocks",
+         0,
+         0.55
+        ],
+        "pipes": 0,
+        "cool": 0.3
+       },
+       "pos": [
+        0,
+        -0.4,
+        -7.6
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      -7
+     ],
+     "dist": 20,
+     "height": 5
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.12,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [
+     {
+      "e": "blocks",
+      "at": 0.723,
+      "dur": 2.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "BLOCKS",
+      "at": 0.723,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.723,
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": 2.74,
+     "name": "knock",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 24.673,
+   "end": 29.427,
+   "line": "And through every block, you run steel pipes... carrying ice-cold water.",
+   "scene": "Glowing blue cooling pipes thread through every block, carrying ice-cold water",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "archdam",
+       "call": {
+        "mono": 0,
+        "heat": 0,
+        "crack": 0,
+        "blocks": 0.75,
+        "pipes": [
+         "pipes",
+         0,
+         1
+        ],
+        "cool": 0.2
+       },
+       "pos": [
+        0,
+        -0.4,
+        -7.6
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      3.5,
+      -6
+     ],
+     "dist": 12,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.12,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "pipes",
+      "at": 2.037,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "STEEL PIPES",
+      "at": 2.037,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "ICE-COLD WATER \u2744",
+      "at": 3.5,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a8ad8"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.037,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 3.5,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 29.427,
+   "end": 33.66,
+   "line": "Now the concrete cools in months, instead of a century.",
+   "scene": "The orange heat drains out of the blocks; they cool in months",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "archdam",
+       "call": {
+        "mono": 0,
+        "heat": 0,
+        "crack": 0,
+        "blocks": 1,
+        "pipes": 1,
+        "cool": [
+         "months",
+         0.2,
+         1
+        ]
+       },
+       "pos": [
+        0,
+        -0.4,
+        -7.6
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      4,
+      -7
+     ],
+     "dist": 19,
+     "height": 4.5
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.0,
+     "from": 0,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "months",
+      "at": 1.64,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "MONTHS, NOT A CENTURY",
+      "at": 1.64,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.64,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 3.06,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 33.66,
+   "end": 41.283,
+   "line": "Then you curve the wall upstream, like an arch. The water pushes it into the canyon walls, locking it in place.",
+   "scene": "Seen from above, the dam curves upstream like an arch, pressing into the canyon walls",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "archdam",
+       "call": {
+        "mono": 0,
+        "heat": 0,
+        "crack": 0,
+        "blocks": 1,
+        "pipes": 0,
+        "cool": 1
+       },
+       "pos": [
+        0,
+        -0.4,
+        -7.6
+       ]
+      },
+      {
+       "type": "pool",
+       "pos": [
+        0,
+        -0.4,
+        -22
+       ],
+       "o": {
+        "size": [
+         9.2,
+         28
+        ],
+        "level": 0.3
+       },
+       "call": {
+        "level": 3.0
+       }
+      },
+      {
+       "type": "arrow",
+       "pos": [
+        -2.8,
+        9.6,
+        -6.16
+       ],
+       "ry": 2.7916,
+       "o": {
+        "len": 2.0,
+        "color": "#ff6a2a",
+        "r": 0.16
+       },
+       "show": "walls",
+       "pop": true
+      },
+      {
+       "type": "arrow",
+       "pos": [
+        2.8,
+        9.6,
+        -6.16
+       ],
+       "ry": 0.35,
+       "o": {
+        "len": 2.0,
+        "color": "#ff6a2a",
+        "r": 0.16
+       },
+       "show": "walls",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      4,
+      -7
+     ],
+     "dist": 24,
+     "height": 24
+    },
+    "cam": {
+     "type": "top"
+    },
+    "events": [
+     {
+      "e": "walls",
+      "at": 5.426,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "ARCH",
+      "at": 2.31,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "PUSHED INTO THE WALLS",
+      "at": 5.426,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d08a00"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.57,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 5.426,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 5.916,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 41.283,
+   "end": 46.107,
+   "line": "Behind it, the river fills a lake big enough to supply millions of people.",
+   "scene": "Behind the dam, the river fills a huge blue lake",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "archdam",
+       "call": {
+        "mono": 0,
+        "heat": 0,
+        "crack": 0,
+        "blocks": 1,
+        "pipes": 0,
+        "cool": 1
+       },
+       "pos": [
+        0,
+        -0.4,
+        -7.6
+       ]
+      },
+      {
+       "type": "pool",
+       "pos": [
+        0,
+        -0.4,
+        -22
+       ],
+       "o": {
+        "size": [
+         9.2,
+         28
+        ],
+        "level": 0.3
+       },
+       "call": {
+        "level": [
+         "lake",
+         0.3,
+         8.4
+        ]
+       }
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        -0.1,
+        -6
+       ],
+       "o": {
+        "size": [
+         9,
+         60
+        ],
+        "speed": 1.4
+       },
+       "call": {
+        "amount": 0.15
+       }
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      -14
+     ],
+     "dist": 30,
+     "height": 9
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.12,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "lake",
+      "at": 1.354,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "HUGE LAKE",
+      "at": 1.797,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a8ad8"
+     },
+     {
+      "t": "chip",
+      "text": "MILLIONS OF PEOPLE",
+      "at": 3.127,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.354,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 3.127,
+     "name": "cheer",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 46.107,
+   "end": 51.3,
+   "line": "And inside, giant turbines turn that water into power for three states.",
+   "scene": "Inside the powerhouse at the base, turbines spin and power lines head out",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "archdam",
+       "call": {
+        "mono": 0,
+        "heat": 0,
+        "crack": 0,
+        "blocks": 1,
+        "pipes": 0,
+        "cool": 1
+       },
+       "pos": [
+        0,
+        -0.4,
+        -7.6
+       ]
+      },
+      {
+       "type": "pool",
+       "pos": [
+        0,
+        -0.4,
+        -22
+       ],
+       "o": {
+        "size": [
+         9.2,
+         28
+        ],
+        "level": 0.3
+       },
+       "call": {
+        "level": 8.4
+       }
+      },
+      {
+       "type": "generator",
+       "pos": [
+        -2.5,
+        -0.4,
+        4
+       ],
+       "ry": -1.5708,
+       "anim": {
+        "on": 1
+       },
+       "s": 0.8
+      },
+      {
+       "type": "generator",
+       "pos": [
+        0,
+        -0.4,
+        4
+       ],
+       "ry": -1.5708,
+       "anim": {
+        "on": 1
+       },
+       "s": 0.8
+      },
+      {
+       "type": "generator",
+       "pos": [
+        2.5,
+        -0.4,
+        4
+       ],
+       "ry": -1.5708,
+       "anim": {
+        "on": 1
+       },
+       "s": 0.8
+      },
+      {
+       "type": "tower",
+       "pos": [
+        -8,
+        9,
+        14
+       ],
+       "s": 0.6
+      },
+      {
+       "type": "tower",
+       "pos": [
+        8,
+        9,
+        14
+       ],
+       "s": 0.6
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      3
+     ],
+     "dist": 12,
+     "height": 3
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.12,
+     "from": 0,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TURBINES",
+      "at": 1.35,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     },
+     {
+      "t": "chip",
+      "text": "POWER FOR 3 STATES",
+      "at": 3.681,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.35,
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": 3.116,
+     "name": "buzz",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s10",
+   "start": 51.3,
+   "end": 55.825,
+   "line": "Congratulations! You just built the Hoover Dam.",
+   "scene": "Golden hour: the curved concrete dam holds back the blue lake in the desert canyon",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "palette": "desert",
+     "hills": 30,
+     "flat": 40,
+     "props": [
+      {
+       "type": "valley",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "len": 60,
+        "w": 9,
+        "h": 9,
+        "z0": -36,
+        "rock": "#b87a4a",
+        "grass": "#c89a5a",
+        "rocks": 30
+       }
+      },
+      {
+       "type": "archdam",
+       "call": {
+        "mono": 0,
+        "heat": 0,
+        "crack": 0,
+        "blocks": 1,
+        "pipes": 0,
+        "cool": 1
+       },
+       "pos": [
+        0,
+        -0.4,
+        -7.6
+       ]
+      },
+      {
+       "type": "pool",
+       "pos": [
+        0,
+        -0.4,
+        -22
+       ],
+       "o": {
+        "size": [
+         9.2,
+         28
+        ],
+        "level": 0.3
+       },
+       "call": {
+        "level": 8.4
+       }
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        -0.1,
+        -6
+       ],
+       "o": {
+        "size": [
+         9,
+         60
+        ],
+        "speed": 1.4
+       },
+       "call": {
+        "amount": 0.15
+       }
+      }
+     ],
+     "focus": [
+      0,
+      5,
+      -8
+     ],
+     "dist": 30,
+     "height": 8
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0.12,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "HOOVER DAM",
+      "at": 2.743,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 2.743,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 21.07
+  },
+  {
+   "start": 21.07,
+   "mood": "wonder",
+   "intensity": 0.55,
+   "end": 33.66
+  },
+  {
+   "start": 33.66,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 46.107
+  },
+  {
+   "start": 46.107,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 55.825
+  }
+ ]
+}

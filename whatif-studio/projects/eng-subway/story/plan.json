@@ -1,0 +1,3727 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "jammed",
+  "traffic",
+  "roads",
+  "underground",
+  "trench",
+  "street",
+  "collapse",
+  "concrete",
+  "walls",
+  "box",
+  "tracks",
+  "cover",
+  "road",
+  "dark",
+  "stuffy",
+  "fans",
+  "shafts",
+  "rooms",
+  "stairs",
+  "trains",
+  "thousands",
+  "subway"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "playful",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A city street jammed bumper to bumper",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -14
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 0
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 1
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -2
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 2
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       4
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 3
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       10
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 4
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 5
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 6
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       0
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 7
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 8
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 9
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       -11
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 10
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       1
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 11
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       -5
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 12
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 13
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 0,
+       "collapse": 0,
+       "walls": 0,
+       "box": 0,
+       "cover": 0,
+       "shaft": 0,
+       "station": 0,
+       "train": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 30,
+    "height": 12
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.4,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "JAMMED",
+     "at": "jammed",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "NO ROOM",
+     "at": "roads",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "jammed",
+     "name": "car_horn",
+     "gain": -10
+    },
+    {
+     "at": "traffic",
+     "name": "car_horn",
+     "gain": -12
+    },
+    {
+     "at": "roads",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -18
+   }
+  },
+  {
+   "line": 1,
+   "scene": "The camera drops to reveal the earth under the street in cross-section",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -14
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 0
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 1
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -2
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 2
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       4
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 3
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       10
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 4
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 5
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 6
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       0
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 7
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 8
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 9
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       -11
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 10
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       1
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 11
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       -5
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 12
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 13
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 0,
+       "collapse": 0,
+       "walls": 0,
+       "box": 0,
+       "cover": 0,
+       "shaft": 0,
+       "station": 0,
+       "train": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     -3.5,
+     20
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0,
+    "from": 14,
+    "to": 2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GO UNDERGROUND ↓",
+     "at": "underground",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "underground",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "line": 2,
+   "scene": "A long trench is dug down the middle of the street",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": [
+        "trench",
+        0,
+        1
+       ],
+       "collapse": 0,
+       "walls": 0,
+       "box": 0,
+       "cover": 0,
+       "shaft": 0,
+       "station": 0,
+       "train": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     -3.5,
+     20
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.15,
+    "from": 1.05,
+    "to": 0.95
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "trench",
+     "at": "dig",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TRENCH",
+     "at": "trench",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a5a2a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "dig",
+     "name": "punch",
+     "gain": -10
+    },
+    {
+     "at": "trench",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Dirt caves in from the sides; then concrete walls are driven into the ground",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 1,
+       "collapse": [
+        "collapse",
+        0,
+        1
+       ],
+       "walls": [
+        "walls",
+        0,
+        1
+       ],
+       "box": 0,
+       "cover": 0,
+       "shaft": 0,
+       "station": 0,
+       "train": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     -3.5,
+     20
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.15,
+    "from": 1.0,
+    "to": 0.92,
+    "shake": [
+     {
+      "at": "collapse",
+      "amp": 0.35,
+      "dur": 0.8
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "collapse",
+     "at": "collapse",
+     "dur": 1.0
+    },
+    {
+     "e": "walls",
+     "at": "walls",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "CAVE-IN!",
+     "at": "collapse",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ff5a3a"
+    },
+    {
+     "t": "chip",
+     "text": "CONCRETE WALLS",
+     "at": "walls",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "collapse",
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": "walls",
+     "name": "knock",
+     "gain": -6
+    },
+    {
+     "at": "ground",
+     "name": "slide_down",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "A concrete box tunnel is built in the trench, with rails along the floor",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 1,
+       "collapse": 0,
+       "walls": 1,
+       "box": [
+        "box",
+        0,
+        1
+       ],
+       "cover": 0,
+       "shaft": 0,
+       "station": 0,
+       "train": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     -3.5,
+     20
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.1,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "box",
+     "at": "box",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "CONCRETE BOX",
+     "at": "box",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "TRACKS",
+     "at": "tracks",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#8a8a9a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "box",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "tracks",
+     "name": "knock",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "The trench is filled back over the box and the road returns, traffic rolling again",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -14
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 0
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 1
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -2
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 2
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       4
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 3
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       10
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 4
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 5
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 6
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       0
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 7
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 8
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 9
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       -11
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 10
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       1
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 11
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       -5
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 12
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 13
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 1,
+       "collapse": 0,
+       "walls": 1,
+       "box": 1,
+       "cover": [
+        "cover",
+        0,
+        1
+       ],
+       "shaft": 0,
+       "station": 0,
+       "train": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     -2.5,
+     18
+    ],
+    "dist": 30,
+    "height": 6
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.25,
+    "from": 2,
+    "to": 9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "cover",
+     "at": "cover",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "COVER IT UP",
+     "at": "cover",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a5a2a"
+    },
+    {
+     "t": "chip",
+     "text": "ROAD BACK ✓",
+     "at": "road",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "cover",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "road",
+     "name": "carpass",
+     "gain": -10
+    },
+    {
+     "at": "happened",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -22
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Underground is dark and stuffy; a ventilation shaft and fan pull fresh air down",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -14
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 0
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 1
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -2
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 2
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       4
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 3
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       10
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 4
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 5
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 6
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       0
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 7
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 8
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 9
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       -11
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 10
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       1
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 11
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       -5
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 12
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 13
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 1,
+       "collapse": 0,
+       "walls": 1,
+       "box": 1,
+       "cover": 1,
+       "shaft": [
+        "fans",
+        0,
+        1
+       ],
+       "station": 0,
+       "train": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -5.6,
+       0.6,
+       -6
+      ],
+      "o": {
+       "n": 90,
+       "spread": [
+        0.4,
+        0.2,
+        0.4
+       ],
+       "vel": [
+        0,
+        -3.2,
+        0
+       ],
+       "g": -1,
+       "life": 1.6,
+       "size": 0.3,
+       "color": "#cfefff"
+      },
+      "call": {
+       "amount": [
+        "shafts",
+        0,
+        1
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     -3.5,
+     20
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "orbit",
+    "a": -0.25,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "fans",
+     "at": "fans",
+     "dur": 1.0
+    },
+    {
+     "e": "shafts",
+     "at": "shafts",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "DARK + STUFFY",
+     "at": "stuffy",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "FRESH AIR ↓",
+     "at": "shafts",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "stuffy",
+     "name": "gulp",
+     "gain": -12
+    },
+    {
+     "at": "fans",
+     "name": "hum",
+     "gain": -8
+    },
+    {
+     "at": "shafts",
+     "name": "wind",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "A bright station room opens out beside the tunnel, with stairs up to the street",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -14
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 0
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 1
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -2
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 2
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       4
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 3
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       10
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 4
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 5
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 6
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       0
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 7
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 8
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 9
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       -11
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 10
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       1
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 11
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       -5
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 12
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 13
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 1,
+       "collapse": 0,
+       "walls": 1,
+       "box": 1,
+       "cover": 1,
+       "shaft": 1,
+       "station": [
+        "rooms",
+        0,
+        1
+       ],
+       "train": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     -5,
+     -4,
+     16
+    ],
+    "dist": 20,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": -0.35,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "rooms",
+     "at": "rooms",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STATION",
+     "at": "rooms",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "STAIRS ↑",
+     "at": "stairs",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rooms",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "stairs",
+     "name": "footstep",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "line": 8,
+   "scene": "A train glides through the tunnel beneath the traffic jam above",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -14
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 0
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 1
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -2
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 2
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       4
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 3
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       10
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 4
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 5
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 6
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       0
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 7
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 8
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 9
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       -11
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 10
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       1
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 11
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       -5
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 12
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 13
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 1,
+       "collapse": 0,
+       "walls": 1,
+       "box": 1,
+       "cover": 1,
+       "shaft": 1,
+       "station": 1,
+       "train": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     -3,
+     18
+    ],
+    "dist": 22,
+    "height": 1
+   },
+   "cam": {
+    "type": "slide",
+    "a": 0.2,
+    "from": -1,
+    "to": 1
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BELOW THE TRAFFIC",
+     "at": "beneath",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "chip",
+     "text": "THOUSANDS OF PEOPLE",
+     "at": "thousands",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "trains",
+     "name": "car_drive",
+     "gain": -8
+    },
+    {
+     "at": "thousands",
+     "name": "murmur",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -22
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Dusk: city lights above, a lit train racing through the cutaway below",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "terrain": false,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       -9,
+       0
+      ],
+      "ry": -1.5708,
+      "s": 1.4,
+      "seed": 6,
+      "jitter": false
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 6,
+       "area": [
+        4,
+        36
+       ]
+      },
+      "at": [
+       9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 1.4,
+      "seed": 8,
+      "jitter": false
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       -14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       -14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       -14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       -14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        12,
+        5
+       ],
+       "color": "#b8a898"
+      },
+      "pos": [
+       14,
+       6.0,
+       -14
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        16,
+        5
+       ],
+       "color": "#9aa8b8"
+      },
+      "pos": [
+       14,
+       8.0,
+       -4
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        10,
+        5
+       ],
+       "color": "#c8b8a0"
+      },
+      "pos": [
+       14,
+       5.0,
+       6
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        5,
+        14,
+        5
+       ],
+       "color": "#a8a8b0"
+      },
+      "pos": [
+       14,
+       7.0,
+       15
+      ]
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -14
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 0
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 1
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       -2
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 2
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       4
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 3
+     },
+     {
+      "type": "car",
+      "pos": [
+       -4.5,
+       0.2,
+       10
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 4
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 5
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       -6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 6
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       0
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 7
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       6
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 8
+     },
+     {
+      "type": "car",
+      "pos": [
+       4.5,
+       0.2,
+       12
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 9
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       -11
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 10
+     },
+     {
+      "type": "car",
+      "pos": [
+       -1.5,
+       0.2,
+       1
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 11
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       -5
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 12
+     },
+     {
+      "type": "car",
+      "pos": [
+       1.5,
+       0.2,
+       8
+      ],
+      "ry": 0,
+      "s": 0.8,
+      "seed": 13
+     },
+     {
+      "type": "subway",
+      "call": {
+       "dig": 1,
+       "collapse": 0,
+       "walls": 1,
+       "box": 1,
+       "cover": 1,
+       "shaft": 1,
+       "station": 1,
+       "train": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     -2,
+     14
+    ],
+    "dist": 34,
+    "height": 6
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.35,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SUBWAY",
+     "at": "subway",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "subway",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -22
+   }
+  }
+ ]
+}

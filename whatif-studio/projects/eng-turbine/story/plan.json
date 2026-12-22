@@ -1,0 +1,1382 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "electricity",
+  "wind",
+  "blades",
+  "pole",
+  "slow",
+  "messy",
+  "raise",
+  "hundred",
+  "strong",
+  "smooth",
+  "flat",
+  "pushed",
+  "wings",
+  "lift",
+  "twist",
+  "tip",
+  "root",
+  "slowly",
+  "generator",
+  "gearbox",
+  "fast",
+  "storm",
+  "sideways",
+  "stops",
+  "head",
+  "face",
+  "turbine"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "playful",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Wind streaks race across an empty green field",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -22,
+       0.5,
+       0
+      ],
+      "o": {
+       "area": [
+        44,
+        10,
+        12
+       ],
+       "n": 80
+      },
+      "call": {
+       "mess": 0.2,
+       "amount": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 20,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.1,
+    "to": 0.95
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WIND → ⚡",
+     "at": "electricity",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "electricity",
+     "name": "powerup",
+     "gain": -10
+    },
+    {
+     "at": "wind",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A short pole with flat blades pops up; near the ground the wind tumbles and swirls",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 0,
+       "shape": 0,
+       "spin": 0.25,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0.5,
+      "show": "mount",
+      "pop": true
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -22,
+       0.3,
+       0
+      ],
+      "o": {
+       "area": [
+        44,
+        7,
+        12
+       ],
+       "n": 80
+      },
+      "call": {
+       "mess": [
+        "messy",
+        0,
+        1
+       ],
+       "amount": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 14,
+    "height": 1.5
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "mount",
+     "at": "mount",
+     "dur": 0.6
+    },
+    {
+     "e": "messy",
+     "at": "messy",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SLOW + MESSY",
+     "at": "messy",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "mount",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "slow",
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": "messy",
+     "name": "wind",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 2,
+   "scene": "The pole telescopes high into smooth, fast wind",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": [
+        "raise",
+        0,
+        1
+       ],
+       "shape": 0,
+       "spin": [
+        "raise",
+        0.25,
+        0.6
+       ],
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -22,
+       0.3,
+       0
+      ],
+      "o": {
+       "area": [
+        44,
+        18,
+        12
+       ],
+       "n": 80
+      },
+      "call": {
+       "mess": [
+        "smooth",
+        1,
+        0
+       ],
+       "amount": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     0
+    ],
+    "dist": 30,
+    "height": 2
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.5,
+    "from": 1.0,
+    "to": 6.0
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "raise",
+     "at": "raise",
+     "dur": 2.2
+    },
+    {
+     "e": "smooth",
+     "at": "smooth",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "100+ M UP",
+     "at": "hundred",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "STRONG + SMOOTH",
+     "at": "smooth",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "raise",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "hundred",
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": "smooth",
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Flat paddles just get shoved; they reshape into wing-like blades and lift spins them up",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": [
+        "shape",
+        0,
+        1
+       ],
+       "spin": [
+        "lift",
+        0.15,
+        1.2
+       ],
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -22,
+       7,
+       0
+      ],
+      "o": {
+       "area": [
+        44,
+        10,
+        12
+       ],
+       "n": 80
+      },
+      "call": {
+       "mess": 0,
+       "amount": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     0
+    ],
+    "dist": 14,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "orbit",
+    "a": -0.4,
+    "from": -0.2,
+    "to": 0.35
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "shape",
+     "at": "shape",
+     "dur": 1.4
+    },
+    {
+     "e": "lift",
+     "at": "lift",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "PUSHED",
+     "at": "pushed",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "WING SHAPE",
+     "at": "wings",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "LIFT!",
+     "at": "lift",
+     "align": "center",
+     "y": 0.29,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pushed",
+     "name": "punch",
+     "gain": -10
+    },
+    {
+     "at": "shape",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "lift",
+     "name": "powerup",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Close-up along one blade: wide and twisted at the root, thin and flat at the fast tip",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 0.0,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0
+     }
+    ],
+    "focus": [
+     -1.05,
+     17.6,
+     0
+    ],
+    "dist": 10,
+    "height": -0.5
+   },
+   "cam": {
+    "type": "orbit",
+    "a": -1.15,
+    "from": -0.15,
+    "to": 0.25
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TWIST",
+     "at": "twist",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "FAST TIP",
+     "at": "tip",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "SLOW ROOT",
+     "at": "root",
+     "align": "center",
+     "y": 0.29,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "twist",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "tip",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "root",
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "line": 5,
+   "scene": "The rotor turns lazily; a generator gauge barely moves",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 0.45,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0.5
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     0
+    ],
+    "dist": 16,
+    "height": 1
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.9,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TOO SLOW",
+     "at": "slowly",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "15 RPM",
+     "at": "generator",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "slowly",
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": "generator",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 6,
+   "scene": "X-ray of the nacelle: a big slow gear drives a small fast gear into the generator",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 0.45,
+       "xray": [
+        "gearbox",
+        0,
+        1
+       ],
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0.5
+     }
+    ],
+    "focus": [
+     0.6,
+     14.3,
+     0
+    ],
+    "dist": 6.5,
+    "height": 0.8
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 1.1,
+    "from": -0.1,
+    "to": 0.2
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "gearbox",
+     "at": "gearbox",
+     "dur": 0.9
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GEARBOX",
+     "at": "gearbox",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "SLOW → FAST",
+     "at": "fast",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "gearbox",
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": "fast",
+     "name": "buzz",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "line": 7,
+   "scene": "A dark storm: the blades feather sideways and the rotor stops",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 1.6,
+       "xray": 0,
+       "feather": [
+        "sideways",
+        0,
+        1
+       ],
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -22,
+       0.5,
+       0
+      ],
+      "o": {
+       "area": [
+        44,
+        22,
+        12
+       ],
+       "n": 80
+      },
+      "call": {
+       "mess": 0.5,
+       "amount": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     12,
+     0
+    ],
+    "dist": 24,
+    "height": 2,
+    "rain": true
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.0,
+    "to": 0.9,
+    "shake": [
+     {
+      "at": "storm",
+      "amp": 0.3,
+      "dur": 0.8
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "sideways",
+     "at": "sideways",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "FEATHERED",
+     "at": "sideways",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "SAFE",
+     "at": "safe",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "storm",
+     "name": "thunder",
+     "gain": -6
+    },
+    {
+     "at": "sideways",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "stops",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -16
+   }
+  },
+  {
+   "line": 8,
+   "scene": "The whole head swivels to face the shifting wind",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 1.0,
+       "xray": 0,
+       "feather": 0,
+       "yaw": [
+        "turns",
+        0,
+        1
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -22,
+       7,
+       0
+      ],
+      "o": {
+       "area": [
+        44,
+        12,
+        12
+       ],
+       "n": 80
+      },
+      "call": {
+       "mess": 0,
+       "amount": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     13,
+     0
+    ],
+    "dist": 18,
+    "height": 6
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.3,
+    "from": 0,
+    "to": 0.6
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "turns",
+     "at": "turns",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "YAW",
+     "at": "head",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "turns",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "face",
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: a long row of wind turbines turning on the hills",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 22,
+    "flat": 40,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        60,
+        30
+       ]
+      },
+      "at": [
+       0,
+       -25
+      ],
+      "seed": 4,
+      "s": 1.3
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 1.0,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 1.0,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       -16,
+       0,
+       -14
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 1.0,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       16,
+       0,
+       -14
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 1.0,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       -32,
+       0,
+       -30
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 1.0,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       32,
+       0,
+       -30
+      ],
+      "ry": 0.5
+     },
+     {
+      "type": "wturbine",
+      "call": {
+       "height": 1,
+       "shape": 1,
+       "spin": 1.0,
+       "xray": 0,
+       "feather": 0,
+       "yaw": 0
+      },
+      "pos": [
+       0,
+       0,
+       -40
+      ],
+      "ry": 0.5
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     -10
+    ],
+    "dist": 46,
+    "height": 6
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.4,
+    "from": 0.88,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WIND TURBINE",
+     "at": "turbine",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "turbine",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  }
+ ]
+}

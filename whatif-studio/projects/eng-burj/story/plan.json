@@ -1,0 +1,1084 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "tallest",
+  "desert",
+  "loose",
+  "sand",
+  "sink",
+  "two",
+  "hundred",
+  "piles",
+  "friction",
+  "build",
+  "taller",
+  "wind",
+  "swirls",
+  "shaking",
+  "Y",
+  "three",
+  "wings",
+  "spiral",
+  "organized",
+  "night",
+  "ice",
+  "spire",
+  "eight",
+  "Burj"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "epic",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "An empty golden desert; sand drifts across the dunes",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "wind",
+      "pos": [
+       -20,
+       0.3,
+       0
+      ],
+      "o": {
+       "area": [
+        40,
+        2,
+        20
+       ],
+       "n": 60,
+       "color": "#f0d8a8"
+      },
+      "call": {
+       "mess": 0.3,
+       "amount": 1
+      }
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     0
+    ],
+    "dist": 24,
+    "height": 3
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.1,
+    "to": 0.95
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TALLEST ON EARTH?",
+     "at": "tallest",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tallest",
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": "desert",
+     "name": "wind",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A tower stands on loose sand and slowly sinks into it",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": 0,
+       "soil": 0,
+       "build": 0.7,
+       "spire": 0,
+       "sink": [
+        "sink",
+        0,
+        1
+       ],
+       "sway": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     0
+    ],
+    "dist": 40,
+    "height": 3
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.0,
+    "to": 0.92,
+    "shake": [
+     {
+      "at": "sink",
+      "amp": 0.3,
+      "dur": 1.2
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "sink",
+     "at": "sink",
+     "dur": 1.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "LOOSE SAND",
+     "at": "loose",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#c89a5a"
+    },
+    {
+     "t": "stamp",
+     "text": "SINKING!",
+     "at": "sink",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ff5a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "loose",
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": "sink",
+     "name": "slide_down",
+     "gain": -6
+    },
+    {
+     "at": "heavy",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Cutaway of the ground: concrete piles drive deep into the sand",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": [
+        "piles",
+        0,
+        1
+       ],
+       "soil": 1,
+       "build": 0,
+       "spire": 0,
+       "sink": 0,
+       "sway": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     -3,
+     0
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.4,
+    "from": 1.05,
+    "to": 0.95
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "piles",
+     "at": "piles",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "~200 PILES",
+     "at": "hundred",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "FRICTION HOLDS IT",
+     "at": "friction",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "piles",
+     "name": "knock",
+     "gain": -6
+    },
+    {
+     "at": "deep",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "friction",
+     "name": "ding",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "The tower climbs floor by floor; wind starts to shove it",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": 1,
+       "soil": 0,
+       "build": [
+        "build",
+        0.05,
+        0.6
+       ],
+       "spire": 0,
+       "sink": 0,
+       "sway": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -26,
+       2,
+       0
+      ],
+      "o": {
+       "area": [
+        26,
+        24,
+        12
+       ],
+       "n": 70
+      },
+      "call": {
+       "amount": [
+        "wind",
+        0,
+        1
+       ],
+       "mess": 0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     0
+    ],
+    "dist": 40,
+    "height": 3
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.6,
+    "from": 1,
+    "to": 8
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "build",
+     "at": "build",
+     "dur": 2.4
+    },
+    {
+     "e": "wind",
+     "at": "wind",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WIND PUSHES",
+     "at": "wind",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "build",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "taller",
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": "wind",
+     "name": "wind",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Wind swirls peel off behind the tower, rocking it side to side",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": 1,
+       "soil": 0,
+       "build": 0.6,
+       "spire": 0,
+       "sink": 0,
+       "sway": [
+        "shaking",
+        0,
+        1
+       ],
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "vortex",
+      "pos": [
+       0,
+       2,
+       0
+      ],
+      "o": {
+       "h": 22,
+       "len": 24
+      },
+      "call": {
+       "amount": [
+        "swirls",
+        0,
+        1
+       ],
+       "calm": 0
+      }
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -26,
+       2,
+       0
+      ],
+      "o": {
+       "area": [
+        26,
+        24,
+        12
+       ],
+       "n": 70
+      },
+      "call": {
+       "amount": 1,
+       "mess": 0
+      }
+     }
+    ],
+    "focus": [
+     6,
+     10,
+     0
+    ],
+    "dist": 34,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.05,
+    "from": 1.0,
+    "to": 0.92,
+    "shake": [
+     {
+      "at": "shaking",
+      "amp": 0.35,
+      "dur": 1.2
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "swirls",
+     "at": "swirls",
+     "dur": 0.8
+    },
+    {
+     "e": "shaking",
+     "at": "shaking",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "VORTICES",
+     "at": "swirls",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d08a00"
+    },
+    {
+     "t": "chip",
+     "text": "SHAKING",
+     "at": "shaking",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "worse",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "swirls",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "shaking",
+     "name": "glitch",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "line": 5,
+   "scene": "Looking straight down: the floor plan is a Y of three braced wings",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": 1,
+       "soil": 0,
+       "build": 0.6,
+       "spire": 0,
+       "sink": 0,
+       "sway": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     10,
+     0
+    ],
+    "dist": 30,
+    "height": 30
+   },
+   "cam": {
+    "type": "top"
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "Y SHAPE",
+     "at": "Y",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "3 WINGS BRACE",
+     "at": "wings",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Y",
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": "three",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "brace",
+     "name": "knock",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "The tower keeps rising, wings stepping back in a spiral; the swirls break up",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": 1,
+       "soil": 0,
+       "build": [
+        "rises",
+        0.6,
+        1.0
+       ],
+       "spire": 0,
+       "sink": 0,
+       "sway": [
+        "never",
+        0.6,
+        0
+       ],
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "vortex",
+      "pos": [
+       0,
+       2,
+       0
+      ],
+      "o": {
+       "h": 22,
+       "len": 24
+      },
+      "call": {
+       "amount": 1,
+       "calm": [
+        "never",
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "type": "wind",
+      "pos": [
+       -26,
+       2,
+       0
+      ],
+      "o": {
+       "area": [
+        26,
+        24,
+        12
+       ],
+       "n": 70
+      },
+      "call": {
+       "amount": 1,
+       "mess": 0
+      }
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     0
+    ],
+    "dist": 44,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": 0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "rises",
+     "at": "rises",
+     "dur": 2.8
+    },
+    {
+     "e": "never",
+     "at": "never",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SPIRAL SETBACKS",
+     "at": "spiral",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "WIND CONFUSED",
+     "at": "organized",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rises",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "spiral",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "organized",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Night: the half-lit tower glows as concrete is pumped up after dark",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": 1,
+       "soil": 0,
+       "build": 1.0,
+       "spire": 0,
+       "sink": 0,
+       "sway": 0,
+       "lights": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     16,
+     0
+    ],
+    "dist": 40,
+    "height": 4
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.8,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "NIGHT POUR",
+     "at": "night",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a2a6a"
+    },
+    {
+     "t": "chip",
+     "text": "+ ICE ❄",
+     "at": "ice",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pumping",
+     "name": "hum",
+     "gain": -12
+    },
+    {
+     "at": "night",
+     "name": "crickets",
+     "gain": -14
+    },
+    {
+     "at": "ice",
+     "name": "glass_break",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -24
+   }
+  },
+  {
+   "line": 8,
+   "scene": "A steel spire extends from the top into the sky",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": 1,
+       "soil": 0,
+       "build": 1.0,
+       "spire": [
+        "spire",
+        0,
+        1
+       ],
+       "sink": 0,
+       "sway": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     30,
+     0
+    ],
+    "dist": 26,
+    "height": -6
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.6,
+    "from": -4,
+    "to": 4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "spire",
+     "at": "spire",
+     "dur": 1.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STEEL SPIRE",
+     "at": "spire",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "800+ M",
+     "at": "eight",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "spire",
+     "name": "slide_up",
+     "gain": -6
+    },
+    {
+     "at": "eight",
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": "sky",
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the finished needle-like tower towers over a city in the desert",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "palette": "desert",
+    "hills": 18,
+    "flat": 40,
+    "props": [
+     {
+      "type": "burj",
+      "call": {
+       "piles": 1,
+       "soil": 0,
+       "build": 1.0,
+       "spire": 1,
+       "sink": 0,
+       "sway": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     20,
+     0
+    ],
+    "dist": 70,
+    "height": 4,
+    "city": {
+     "blocks": 8,
+     "spacing": 7,
+     "height": 12,
+     "lit": 0.4
+    },
+    "cityAt": [
+     0,
+     0,
+     0
+    ]
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BURJ KHALIFA",
+     "at": "Burj",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Burj",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "title": "How Skyscrapers Stop Swaying",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "cosmic",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 49.853,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.4,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -5
+ },
+ "loudness": -14,
+ "preset": "whatif",
+ "compositor": "hyperframes",
+ "hook": null,
+ "captionStyle": {
+  "y": 0.7,
+  "max": 3,
+  "size": 92
+ },
+ "compose": {
+  "hook": false,
+  "progress": false,
+  "highlight": [
+   "tall",
+   "thin",
+   "skyscraper",
+   "windy",
+   "sways",
+   "seasick",
+   "stiffer",
+   "steel",
+   "ball",
+   "six",
+   "hundred",
+   "lags",
+   "pulls",
+   "tune",
+   "rhythm",
+   "opposite",
+   "shock",
+   "typhoon",
+   "barely",
+   "tourist",
+   "damper",
+   "Taipei"
+  ],
+  "wordsPerPage": 3
+ }
+}

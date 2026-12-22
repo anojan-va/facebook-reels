@@ -1,0 +1,1324 @@
+{
+ "title": "How Skyscrapers Stop Swaying",
+ "duration": 49.853,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.803,
+   "line": "Let's say... you build a very tall, very thin skyscraper.",
+   "scene": "A very tall, very thin skyscraper shoots up above the city",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": [
+         "skyscraper",
+         0,
+         1
+        ],
+        "sway": 0,
+        "ball": 0,
+        "xray": 0,
+        "shocks": 0,
+        "damp": 0,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      16,
+      0
+     ],
+     "dist": 52,
+     "height": 4
+    },
+    "cam": {
+     "type": "crane",
+     "a": 0.5,
+     "from": 0,
+     "to": 10
+    },
+    "events": [
+     {
+      "e": "skyscraper",
+      "at": 2.495,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TALL + THIN",
+      "at": 3.226,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.495,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 3.491,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 4.803,
+   "end": 9.877,
+   "line": "But on windy days, the top sways back and forth... and people up there feel seasick.",
+   "scene": "Wind gusts; the top of the tower sways back and forth",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": [
+         "sways",
+         0,
+         1
+        ],
+        "ball": 0,
+        "xray": 0,
+        "shocks": 0,
+        "damp": 0,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "wind",
+       "pos": [
+        -20,
+        10,
+        0
+       ],
+       "o": {
+        "area": [
+         40,
+         22,
+         10
+        ],
+        "n": 70
+       },
+       "call": {
+        "mess": 0.3,
+        "amount": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      20,
+      0
+     ],
+     "dist": 40,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.6,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "sways",
+      "at": 1.498,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SWAYS",
+      "at": 1.498,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     },
+     {
+      "t": "chip",
+      "text": "SEASICK \ud83e\udd22",
+      "at": 4.165,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.443,
+     "name": "wind",
+     "gain": -8
+    },
+    {
+     "at": 1.498,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 4.165,
+     "name": "gulp",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s03",
+   "start": 9.877,
+   "end": 12.735,
+   "line": "Making it stiffer would take tons more steel.",
+   "scene": "Stiffening it would mean piling on huge extra steel",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": 1,
+        "ball": 0,
+        "xray": 0,
+        "shocks": 0,
+        "damp": 0,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.6,
+         30,
+         0.6
+        ],
+        "color": "#8d949c"
+       },
+       "pos": [
+        -1.8,
+        15,
+        2.2
+       ],
+       "show": "steel",
+       "rnd": true,
+       "seed": 0
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.6,
+         30,
+         0.6
+        ],
+        "color": "#8d949c"
+       },
+       "pos": [
+        -0.6,
+        15,
+        2.2
+       ],
+       "show": "steel",
+       "rnd": true,
+       "seed": 1
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.6,
+         30,
+         0.6
+        ],
+        "color": "#8d949c"
+       },
+       "pos": [
+        0.6,
+        15,
+        2.2
+       ],
+       "show": "steel",
+       "rnd": true,
+       "seed": 2
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         0.6,
+         30,
+         0.6
+        ],
+        "color": "#8d949c"
+       },
+       "pos": [
+        1.8,
+        15,
+        2.2
+       ],
+       "show": "steel",
+       "rnd": true,
+       "seed": 3
+      }
+     ],
+     "focus": [
+      0,
+      14,
+      0
+     ],
+     "dist": 34,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.3,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "steel",
+      "at": 2.006,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "+ TONS OF STEEL",
+      "at": 2.006,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "stamp",
+      "text": "$$$",
+      "at": 2.006,
+      "y": 0.2,
+      "size": 110,
+      "color": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.614,
+     "name": "thinking",
+     "gain": -12
+    },
+    {
+     "at": 2.006,
+     "name": "cash",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s04",
+   "start": 12.735,
+   "end": 17.808,
+   "line": "So instead, you hang a giant steel ball near the top. Over six hundred tons.",
+   "scene": "X-ray of the top floors: a giant golden steel ball appears, hanging on cables",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": 0.4,
+        "ball": [
+         "ball",
+         0,
+         1
+        ],
+        "xray": 1,
+        "shocks": 0,
+        "damp": 0,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      26,
+      0
+     ],
+     "dist": 16,
+     "height": 1
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.7,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "ball",
+      "at": 1.978,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "STEEL BALL",
+      "at": 1.978,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     },
+     {
+      "t": "chip",
+      "text": "600+ TONS",
+      "at": 3.778,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d0302a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.978,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 3.778,
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s05",
+   "start": 17.808,
+   "end": 22.361,
+   "line": "When the building sways one way, the ball lags behind, and pulls it back.",
+   "scene": "The building leans one way, the ball lags behind and pulls it back",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": 1,
+        "ball": 1,
+        "xray": 1,
+        "shocks": 0,
+        "damp": 0,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "arrow",
+       "pos": [
+        0,
+        23,
+        0
+       ],
+       "ry": 0,
+       "o": {
+        "len": 2.2,
+        "color": "#ff5a3a",
+        "r": 0.14
+       },
+       "show": "sways",
+       "pop": true
+      },
+      {
+       "type": "arrow",
+       "pos": [
+        0,
+        23,
+        0
+       ],
+       "ry": 3.1416,
+       "o": {
+        "len": 2.2,
+        "color": "#2a9a4a",
+        "r": 0.14
+       },
+       "show": "pulls",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      26,
+      0
+     ],
+     "dist": 16,
+     "height": 1
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.0,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [
+     {
+      "e": "sways",
+      "at": 0.547,
+      "dur": 0.4
+     },
+     {
+      "e": "pulls",
+      "at": 3.625,
+      "dur": 0.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "BALL LAGS",
+      "at": 2.193,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     },
+     {
+      "t": "chip",
+      "text": "PULLS BACK",
+      "at": 3.625,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.001,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 2.193,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 3.625,
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s06",
+   "start": 22.361,
+   "end": 28.915,
+   "line": "You tune the cables, so the ball swings at the same rhythm as the building... but always opposite.",
+   "scene": "The cables are tuned so the ball swings in perfect opposite rhythm",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": 0.8,
+        "ball": 1,
+        "xray": 1,
+        "shocks": 0,
+        "damp": 0,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      25,
+      0
+     ],
+     "dist": 10,
+     "height": 0.5
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.4,
+     "from": 0,
+     "to": 0.5
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SAME RHYTHM",
+      "at": 3.041,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "OPPOSITE",
+      "at": 5.609,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d0302a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.352,
+     "name": "tick",
+     "gain": -8
+    },
+    {
+     "at": 3.041,
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": 5.609,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s07",
+   "start": 28.915,
+   "end": 33.608,
+   "line": "Then you add huge shock absorbers, to soak up the energy.",
+   "scene": "Big red hydraulic shock absorbers appear around the ball",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": 0.5,
+        "ball": 1,
+        "xray": 1,
+        "shocks": [
+         "shock",
+         0,
+         1
+        ],
+        "damp": 0,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      23,
+      0
+     ],
+     "dist": 9,
+     "height": -1
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 1.0,
+     "from": 0,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "shock",
+      "at": 1.267,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SHOCK ABSORBERS",
+      "at": 1.267,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.267,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 3.502,
+     "name": "powerup",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s08",
+   "start": 33.608,
+   "end": 38.881,
+   "line": "Now, when a typhoon hits, the ball swings... and the building barely moves.",
+   "scene": "A typhoon lashes the city; the ball swings hard while the tower barely moves",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": 1.6,
+        "ball": 1,
+        "xray": 1,
+        "shocks": 1,
+        "damp": [
+         "barely",
+         0,
+         1
+        ],
+        "ballAmp": 1.4
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "wind",
+       "pos": [
+        -20,
+        6,
+        0
+       ],
+       "o": {
+        "area": [
+         40,
+         26,
+         12
+        ],
+        "n": 90
+       },
+       "call": {
+        "mess": 0.6,
+        "amount": 1
+       }
+      }
+     ],
+     "focus": [
+      0,
+      20,
+      0
+     ],
+     "dist": 36,
+     "height": 2,
+     "rain": true
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.5,
+     "from": 1.0,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 0.99,
+       "amp": 0.3,
+       "dur": 1.0
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "barely",
+      "at": 4.23,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TYPHOON",
+      "at": 0.99,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "BARELY MOVES \u2713",
+      "at": 4.23,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.99,
+     "name": "thunder",
+     "gain": -6
+    },
+    {
+     "at": 2.46,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 4.23,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s09",
+   "start": 38.881,
+   "end": 41.178,
+   "line": "It even becomes a tourist attraction.",
+   "scene": "Inside the tower: tourists crowd round the giant golden ball",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": 0.2,
+        "ball": 1,
+        "xray": 1,
+        "shocks": 1,
+        "damp": 0,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         3.0,
+         0.15,
+         3.0
+        ],
+        "color": "#c8b890"
+       },
+       "pos": [
+        0,
+        23.3,
+        0
+       ]
+      },
+      {
+       "type": "person",
+       "rep": {
+        "n": 6,
+        "area": [
+         2.4,
+         2.4
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 23.4,
+       "s": 0.3,
+       "seed": 4
+      },
+      {
+       "type": "glow",
+       "o": {
+        "color": "#ffffff",
+        "size": 1.2,
+        "opacity": 0.9
+       },
+       "pos": [
+        0.9,
+        24.2,
+        1.2
+       ],
+       "twinkle": 3
+      }
+     ],
+     "focus": [
+      0,
+      24.6,
+      0
+     ],
+     "dist": 9,
+     "height": 0.6
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.6,
+     "from": 0,
+     "to": 0.5
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TOURIST ATTRACTION \ud83d\udcf8",
+      "at": 0.896,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.896,
+     "name": "murmur",
+     "gain": -12
+    },
+    {
+     "at": 1.244,
+     "name": "cheer",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   }
+  },
+  {
+   "id": "s10",
+   "start": 41.178,
+   "end": 49.853,
+   "line": "Congratulations! You just built a tuned mass damper, like the one inside Taipei one-oh-one.",
+   "scene": "Golden hour: the slender tower stands still over the city",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 30,
+     "flat": 60,
+     "ground": "#7a8a6a",
+     "groundSize": 200,
+     "city": {
+      "blocks": 9,
+      "spacing": 9,
+      "height": 14,
+      "lit": 0.3
+     },
+     "cityAt": [
+      0,
+      0,
+      -30
+     ],
+     "props": [
+      {
+       "type": "tmd",
+       "call": {
+        "build": 1,
+        "sway": 0.1,
+        "ball": 1,
+        "xray": 0.5,
+        "shocks": 1,
+        "damp": 1,
+        "ballAmp": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      15,
+      0
+     ],
+     "dist": 56,
+     "height": 6
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0.4,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TUNED MASS DAMPER",
+      "at": 3.949,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     },
+     {
+      "t": "chip",
+      "text": "TAIPEI 101",
+      "at": 6.209,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 3.949,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 12.735
+  },
+  {
+   "start": 12.735,
+   "mood": "tension",
+   "intensity": 0.55,
+   "end": 28.915
+  },
+  {
+   "start": 28.915,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 38.881
+  },
+  {
+   "start": 38.881,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 49.853
+  }
+ ]
+}

@@ -1,0 +1,1543 @@
+{
+ "title": "How the Netherlands Stays Dry",
+ "duration": 56.65,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.993,
+   "line": "Let's say... you live in a country where much of the land sits below the sea.",
+   "scene": "Cross-section: the sea on one side sits higher than the green farmland on the other",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "polder",
+       "call": {
+        "build": 0,
+        "high": 0,
+        "surge": 0,
+        "breach": 0,
+        "flood": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "house",
+       "pos": [
+        10,
+        -1.8,
+        -4
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "house",
+       "pos": [
+        16,
+        -1.8,
+        2
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "house",
+       "pos": [
+        22,
+        -1.8,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 2
+      },
+      {
+       "type": "house",
+       "pos": [
+        26,
+        -1.8,
+        3
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 3
+      },
+      {
+       "type": "tree",
+       "pos": [
+        8,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "tree",
+       "pos": [
+        14,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "tree",
+       "pos": [
+        20,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 2
+      },
+      {
+       "type": "arrow",
+       "pos": [
+        2,
+        -1.8,
+        11.2
+       ],
+       "rz": 1.5708,
+       "o": {
+        "len": 1.8,
+        "color": "#d0302a",
+        "r": 0.16
+       },
+       "show": "below",
+       "pop": true
+      }
+     ],
+     "focus": [
+      2,
+      -1.5,
+      0
+     ],
+     "dist": 48,
+     "height": 3
+    },
+    "cam": {
+     "type": "push",
+     "a": 0,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "below",
+      "at": 4.262,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SEA LEVEL",
+      "at": 4.407,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a8ad8"
+     },
+     {
+      "t": "chip",
+      "text": "LAND BELOW IT",
+      "at": 4.262,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d0302a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 4.262,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 4.407,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 4.993,
+   "end": 10.157,
+   "line": "So you build dikes, long walls of earth, to hold the sea back.",
+   "scene": "An earth dike rises between the sea and the land",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "polder",
+       "call": {
+        "build": [
+         "dikes",
+         0,
+         1
+        ],
+        "high": 0,
+        "surge": 0,
+        "breach": 0,
+        "flood": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "house",
+       "pos": [
+        10,
+        -1.8,
+        -4
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "house",
+       "pos": [
+        16,
+        -1.8,
+        2
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "house",
+       "pos": [
+        22,
+        -1.8,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 2
+      },
+      {
+       "type": "house",
+       "pos": [
+        26,
+        -1.8,
+        3
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 3
+      },
+      {
+       "type": "tree",
+       "pos": [
+        8,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "tree",
+       "pos": [
+        14,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "tree",
+       "pos": [
+        20,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      -1.5,
+      0
+     ],
+     "dist": 48,
+     "height": 3
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.25,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "dikes",
+      "at": 0.945,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "DIKES",
+      "at": 0.945,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.945,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 2.455,
+     "name": "knock",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s03",
+   "start": 10.157,
+   "end": 15.37,
+   "line": "But one stormy night, the waves rise higher than ever... and break right through.",
+   "scene": "A storm surge rises, breaks through the dike and floods the farmland",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "terrain": false,
+     "props": [
+      {
+       "type": "polder",
+       "call": {
+        "build": 1,
+        "high": 0,
+        "surge": [
+         "higher",
+         0,
+         1
+        ],
+        "breach": [
+         "break",
+         0,
+         1
+        ],
+        "flood": [
+         "break",
+         0,
+         1
+        ]
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "house",
+       "pos": [
+        10,
+        -1.8,
+        -4
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "house",
+       "pos": [
+        16,
+        -1.8,
+        2
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "house",
+       "pos": [
+        22,
+        -1.8,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 2
+      },
+      {
+       "type": "house",
+       "pos": [
+        26,
+        -1.8,
+        3
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 3
+      },
+      {
+       "type": "tree",
+       "pos": [
+        8,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "tree",
+       "pos": [
+        14,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "tree",
+       "pos": [
+        20,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 2
+      },
+      {
+       "type": "jet",
+       "pos": [
+        0,
+        1.2,
+        0
+       ],
+       "o": {
+        "n": 300,
+        "spread": [
+         0.5,
+         0.4,
+         7
+        ],
+        "vel": [
+         5,
+         1,
+         0
+        ],
+        "g": 7,
+        "life": 0.8,
+        "size": 0.3,
+        "color": "#bfe6ff"
+       },
+       "call": {
+        "amount": [
+         "break",
+         0,
+         1
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0,
+      -1.5,
+      0
+     ],
+     "dist": 48,
+     "height": 3,
+     "rain": true
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.3,
+     "from": 1.0,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 3.988,
+       "amp": 0.4,
+       "dur": 1.0
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "higher",
+      "at": 2.239,
+      "dur": 1.2
+     },
+     {
+      "e": "break",
+      "at": 3.988,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "STORM SURGE",
+      "at": 2.239,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "stamp",
+      "text": "BREACH!",
+      "at": 3.988,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ff5a3a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.542,
+     "name": "thunder",
+     "gain": -6
+    },
+    {
+     "at": 3.988,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 4.384,
+     "name": "whoosh",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s04",
+   "start": 15.37,
+   "end": 22.643,
+   "line": "So you rebuild them, higher and stronger. But the coast is full of river mouths. Guarding them all would take forever.",
+   "scene": "The dike is rebuilt much higher; then a map of a coast cut by river mouths",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "polder",
+       "call": {
+        "build": 1,
+        "high": [
+         "rebuild",
+         0,
+         1
+        ],
+        "surge": 0,
+        "breach": 0,
+        "flood": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "house",
+       "pos": [
+        10,
+        -1.8,
+        -4
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "house",
+       "pos": [
+        16,
+        -1.8,
+        2
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "house",
+       "pos": [
+        22,
+        -1.8,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 2
+      },
+      {
+       "type": "house",
+       "pos": [
+        26,
+        -1.8,
+        3
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 3
+      },
+      {
+       "type": "tree",
+       "pos": [
+        8,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "tree",
+       "pos": [
+        14,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "tree",
+       "pos": [
+        20,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      -1.5,
+      0
+     ],
+     "dist": 48,
+     "height": 3
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.2,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "rebuild",
+      "at": 0.417,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "HIGHER + STRONGER",
+      "at": 1.643,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a4a"
+     },
+     {
+      "t": "chip",
+      "text": "BUT: MANY RIVER MOUTHS",
+      "at": 4.114,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a8ad8"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.417,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 4.114,
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": 6.306,
+     "name": "clock",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s05",
+   "start": 22.643,
+   "end": 26.627,
+   "line": "So you shorten the coastline, by damming the river mouths.",
+   "scene": "Map: dams snap across two river mouths, shortening the coastline",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a7ab0",
+     "amp": 0.25,
+     "hills": 20,
+     "flat": 90,
+     "groundY": -6,
+     "props": [
+      {
+       "type": "coastmap",
+       "call": {
+        "barrier": 0,
+        "dams": [
+         "damming",
+         0,
+         1
+        ]
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      6
+     ],
+     "dist": 100,
+     "height": 50
+    },
+    "cam": {
+     "type": "top"
+    },
+    "events": [
+     {
+      "e": "damming",
+      "at": 1.989,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SHORTER COASTLINE",
+      "at": 0.467,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.467,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 1.989,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s06",
+   "start": 26.627,
+   "end": 30.81,
+   "line": "But sealing one completely would kill the sea life inside.",
+   "scene": "Dolphins and sea life in the last open estuary fade if it is sealed",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a7ab0",
+     "amp": 0.25,
+     "hills": 20,
+     "flat": 90,
+     "groundY": -6,
+     "props": [
+      {
+       "type": "coastmap",
+       "call": {
+        "dams": 1,
+        "barrier": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "dolphin",
+       "rep": {
+        "n": 5,
+        "area": [
+         8,
+         10
+        ]
+       },
+       "at": [
+        0,
+        -2
+       ],
+       "y": -0.2,
+       "seed": 2,
+       "hide": "kill",
+       "rnd": true,
+       "bob": 0.3
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      4
+     ],
+     "dist": 40,
+     "height": 30
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.4,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "kill",
+      "at": 2.077,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SEA LIFE WOULD DIE",
+      "at": 2.765,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.077,
+     "name": "sad_trombone",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s07",
+   "start": 30.81,
+   "end": 37.893,
+   "line": "So you build a giant barrier with huge sliding gates. Normally, they stay open, and the tides flow freely.",
+   "scene": "A storm-surge barrier of huge sliding gates; normally open, the tide flows freely through",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         100
+        ],
+        "color": "#6a9a48"
+       },
+       "pos": [
+        0,
+        -4,
+        52
+       ]
+      },
+      {
+       "type": "pool",
+       "pos": [
+        0,
+        -6,
+        -50
+       ],
+       "o": {
+        "size": [
+         200,
+         96
+        ],
+        "level": 6.6
+       }
+      },
+      {
+       "type": "sgate",
+       "pos": [
+        0,
+        -2,
+        -4
+       ],
+       "call": {
+        "gates": 0
+       }
+      },
+      {
+       "type": "stream",
+       "pos": [
+        0,
+        -1.2,
+        -4
+       ],
+       "o": {
+        "size": [
+         30,
+         12
+        ],
+        "speed": 1.2
+       },
+       "call": {
+        "amount": [
+         "tides",
+         0,
+         1
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      -4
+     ],
+     "dist": 28,
+     "height": 6
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.5,
+     "from": 0,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "tides",
+      "at": 5.579,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SLIDING GATES",
+      "at": 2.449,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "OPEN: TIDES FLOW",
+      "at": 5.579,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a8ad8"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.152,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 2.449,
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": 5.579,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s08",
+   "start": 37.893,
+   "end": 41.777,
+   "line": "But when a storm comes... the gates slam shut.",
+   "scene": "A storm hits and the gates slam shut",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "terrain": false,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         200,
+         4,
+         100
+        ],
+        "color": "#6a9a48"
+       },
+       "pos": [
+        0,
+        -4,
+        52
+       ]
+      },
+      {
+       "type": "pool",
+       "pos": [
+        0,
+        -6,
+        -50
+       ],
+       "o": {
+        "size": [
+         200,
+         96
+        ],
+        "level": 7.6
+       }
+      },
+      {
+       "type": "sgate",
+       "pos": [
+        0,
+        -2,
+        -4
+       ],
+       "call": {
+        "gates": [
+         "slam",
+         0,
+         1
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      -4
+     ],
+     "dist": 26,
+     "height": 5,
+     "rain": true
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.5,
+     "from": 1.0,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 2.708,
+       "amp": 0.45,
+       "dur": 0.7
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "slam",
+      "at": 2.708,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "SLAM!",
+      "at": 2.708,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ffd23f"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.645,
+     "name": "thunder",
+     "gain": -6
+    },
+    {
+     "at": 2.708,
+     "name": "impact",
+     "gain": -3
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s09",
+   "start": 41.777,
+   "end": 49.37,
+   "line": "And at the busiest port, two giant floating arms, each longer than two football fields, swing closed to seal the river.",
+   "scene": "At the busy port, two giant floating arms swing in from the banks to seal the river",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a7ab0",
+     "amp": 0.25,
+     "hills": 20,
+     "flat": 90,
+     "groundY": -6,
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         20,
+         2,
+         70
+        ],
+        "color": "#7a9a5a"
+       },
+       "pos": [
+        -25,
+        -0.5,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         20,
+         2,
+         70
+        ],
+        "color": "#7a9a5a"
+       },
+       "pos": [
+        25,
+        -0.5,
+        0
+       ]
+      },
+      {
+       "type": "marms",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "r": 15
+       },
+       "call": {
+        "swing": [
+         "arms",
+         0,
+         1
+        ]
+       }
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        22
+       ],
+       "ry": -1.5708,
+       "s": 0.6
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      2
+     ],
+     "dist": 40,
+     "height": 34
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.35,
+     "from": 1.0,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "arms",
+      "at": 2.589,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "FLOATING ARMS",
+      "at": 2.589,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "chip",
+      "text": "LONGER THAN 2 FOOTBALL FIELDS",
+      "at": 4.13,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.113,
+     "name": "car_horn",
+     "gain": -16
+    },
+    {
+     "at": 2.589,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 6.057,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s10",
+   "start": 49.37,
+   "end": 56.65,
+   "line": "Congratulations! You just built the Delta Works, the system that keeps the Netherlands dry.",
+   "scene": "Golden hour: the high dike guards dry farmland below the sea",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "terrain": false,
+     "props": [
+      {
+       "type": "polder",
+       "call": {
+        "build": 1,
+        "high": 1,
+        "surge": 0,
+        "breach": 0,
+        "flood": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "house",
+       "pos": [
+        10,
+        -1.8,
+        -4
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "house",
+       "pos": [
+        16,
+        -1.8,
+        2
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "house",
+       "pos": [
+        22,
+        -1.8,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 2
+      },
+      {
+       "type": "house",
+       "pos": [
+        26,
+        -1.8,
+        3
+       ],
+       "ry": 0,
+       "s": 0.8,
+       "seed": 3
+      },
+      {
+       "type": "tree",
+       "pos": [
+        8,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 0
+      },
+      {
+       "type": "tree",
+       "pos": [
+        14,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 1
+      },
+      {
+       "type": "tree",
+       "pos": [
+        20,
+        -1.8,
+        -7
+       ],
+       "s": 0.8,
+       "seed": 2
+      }
+     ],
+     "focus": [
+      2,
+      -1,
+      0
+     ],
+     "dist": 40,
+     "height": 6
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0.4,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "DELTA WORKS",
+      "at": 2.857,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     },
+     {
+      "t": "chip",
+      "text": "THE NETHERLANDS \ud83c\uddf3\ud83c\uddf1",
+      "at": 5.136,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 2.857,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 15.37
+  },
+  {
+   "start": 15.37,
+   "mood": "wonder",
+   "intensity": 0.55,
+   "end": 30.81
+  },
+  {
+   "start": 30.81,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 41.777
+  },
+  {
+   "start": 41.777,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 56.65
+  }
+ ]
+}

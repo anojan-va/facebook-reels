@@ -1,0 +1,1103 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "ocean",
+  "another",
+  "hills",
+  "digging",
+  "channel",
+  "high",
+  "sea",
+  "lift",
+  "chamber",
+  "gates",
+  "close",
+  "pour",
+  "floats",
+  "elevator",
+  "front",
+  "higher",
+  "twenty",
+  "lake",
+  "millions",
+  "dam",
+  "rain",
+  "reverse",
+  "down",
+  "Panama",
+  "continent"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A cargo ship on one ocean; green hills block the way to the other",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "cship",
+      "pos": [
+       -14,
+       0.25,
+       6
+      ],
+      "ry": 0,
+      "drive": [
+       1.5,
+       0
+      ],
+      "wrap": 50,
+      "s": 0.9
+     },
+     {
+      "type": "headland",
+      "pos": [
+       22,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        30,
+        40
+       ],
+       "h": 6.6,
+       "grass": "#5f9a3e",
+       "rock": "#7a6a52"
+      }
+     }
+    ],
+    "focus": [
+     4,
+     3,
+     0
+    ],
+    "dist": 42,
+    "height": 14
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "OCEAN → OCEAN?",
+     "at": "another",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    },
+    {
+     "t": "chip",
+     "text": "HILLS!",
+     "at": "hills",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ocean",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "hills",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A trench is cut into the hill, but the hills are far too high to dig down to sea level",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "headland",
+      "pos": [
+       22,
+       0,
+       0
+      ],
+      "o": {
+       "size": [
+        30,
+        40
+       ],
+       "h": 6.6,
+       "grass": "#5f9a3e",
+       "rock": "#7a6a52"
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        12,
+        1.5,
+        4
+       ],
+       "color": "#6a5040"
+      },
+      "pos": [
+       13,
+       6.0,
+       0
+      ],
+      "show": "channel",
+      "grow": [
+       "channel",
+       1.0
+      ]
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       14,
+       5.5,
+       3
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 1.4,
+       "color": "#ff5a3a",
+       "r": 0.14
+      },
+      "show": "high",
+      "pop": true
+     }
+    ],
+    "focus": [
+     12,
+     3,
+     0
+    ],
+    "dist": 30,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "channel",
+     "at": "digging",
+     "dur": 1.4
+    },
+    {
+     "e": "high",
+     "at": "high",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TOO HIGH",
+     "at": "high",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "digging",
+     "name": "punch",
+     "gain": -10
+    },
+    {
+     "at": "high",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "The idea: a staircase of water chambers will lift the ship over the hills",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "locks",
+      "call": {
+       "prog": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "show": "lift",
+      "pop": true
+     }
+    ],
+    "focus": [
+     14,
+     3,
+     0
+    ],
+    "dist": 40,
+    "height": 14
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": -0.1,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "lift",
+     "at": "lift",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "LIFT IT!",
+     "at": "lift",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lift",
+     "name": "idea",
+     "gain": -8
+    },
+    {
+     "at": "hills",
+     "name": "slide_up",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "The ship sails into the first concrete chamber; the gate swings shut behind it",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "locks",
+      "call": {
+       "prog": [
+        "chamber",
+        0,
+        0.42
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     3,
+     1,
+     0
+    ],
+    "dist": 18,
+    "height": 11
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.7,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "chamber",
+     "at": "sails",
+     "dur": 3.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "CHAMBER",
+     "at": "chamber",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "GATES CLOSE",
+     "at": "close",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "chamber",
+     "name": "knock",
+     "gain": -10
+    },
+    {
+     "at": "sails",
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": "close",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Water pours in; the ship floats up like an elevator",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "locks",
+      "call": {
+       "prog": [
+        "pour",
+        0.42,
+        0.86
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "jet",
+      "pos": [
+       5,
+       3.0,
+       2.0
+      ],
+      "o": {
+       "n": 160,
+       "spread": [
+        6,
+        0.2,
+        0.2
+       ],
+       "vel": [
+        0,
+        0.5,
+        -1.4
+       ],
+       "g": 6,
+       "life": 0.6,
+       "size": 0.25,
+       "color": "#bfe6ff"
+      },
+      "call": {
+       "amount": [
+        "pour",
+        0,
+        1
+       ]
+      }
+     }
+    ],
+    "focus": [
+     5,
+     2,
+     0
+    ],
+    "dist": 15,
+    "height": 9
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "pour",
+     "at": "pour",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WATER IN",
+     "at": "pour",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    },
+    {
+     "t": "chip",
+     "text": "LIKE AN ELEVATOR",
+     "at": "elevator",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pour",
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": "floats",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "elevator",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  },
+  {
+   "line": 5,
+   "scene": "The front gate opens and the ship moves into the next, higher chamber",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "locks",
+      "call": {
+       "prog": [
+        "front",
+        0.86,
+        1.4
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     10,
+     3,
+     0
+    ],
+    "dist": 20,
+    "height": 12
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "front",
+     "at": "Open",
+     "dur": 2.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "ONE STEP HIGHER",
+     "at": "higher",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Open",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "higher",
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Step by step the ship climbs to a huge man-made lake 26 metres above the sea",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "locks",
+      "call": {
+       "prog": [
+        "twenty",
+        1.4,
+        3.5
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     20,
+     4,
+     0
+    ],
+    "dist": 38,
+    "height": 12
+   },
+   "cam": {
+    "type": "slide",
+    "a": 0.5,
+    "from": -1,
+    "to": 1
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "twenty",
+     "at": "Repeat",
+     "dur": 5.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "26 M ABOVE THE SEA",
+     "at": "twenty",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "MAN-MADE LAKE",
+     "at": "lake",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Repeat",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "twenty",
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": "lake",
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Every lift drains water; rain and a dammed river refill the lake",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "locks",
+      "call": {
+       "prog": 3.6
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        3,
+        3,
+        14
+       ],
+       "color": "#c8c2b6"
+      },
+      "pos": [
+       52,
+       7.4,
+       0
+      ],
+      "show": "dam",
+      "pop": true
+     },
+     {
+      "type": "jet",
+      "pos": [
+       46,
+       14,
+       0
+      ],
+      "o": {
+       "n": 160,
+       "spread": [
+        20,
+        1,
+        20
+       ],
+       "vel": [
+        0,
+        -6,
+        0
+       ],
+       "g": 4,
+       "life": 1.0,
+       "size": 0.18,
+       "color": "#cfe8ff"
+      },
+      "call": {
+       "amount": [
+        "rain",
+        0,
+        1
+       ]
+      }
+     }
+    ],
+    "focus": [
+     40,
+     6,
+     0
+    ],
+    "dist": 34,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.4,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "dam",
+     "at": "dam",
+     "dur": 0.6
+    },
+    {
+     "e": "rain",
+     "at": "rain",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "MILLIONS OF LITERS",
+     "at": "millions",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "RAIN REFILLS IT",
+     "at": "rain",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "millions",
+     "name": "gulp",
+     "gain": -10
+    },
+    {
+     "at": "dam",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "rain",
+     "name": "rain",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -18
+   }
+  },
+  {
+   "line": 8,
+   "scene": "On the far side, a mirrored staircase steps the ship back down to the other ocean",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "locks",
+      "call": {
+       "prog": [
+        "down",
+        0.0,
+        2.6
+       ]
+      },
+      "pos": [
+       74,
+       0,
+       0
+      ],
+      "ry": 3.1416
+     }
+    ],
+    "focus": [
+     56,
+     3,
+     0
+    ],
+    "dist": 34,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": -0.6,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "down",
+     "at": "reverse",
+     "dur": 4.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "IN REVERSE ↓",
+     "at": "reverse",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "reverse",
+     "name": "record_scratch",
+     "gain": -14
+    },
+    {
+     "at": "down",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: ships cross the lake between the two lock staircases",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "water": "#2a7ab0",
+    "amp": 0.3,
+    "hills": 40,
+    "flat": 70,
+    "groundY": -3,
+    "props": [
+     {
+      "type": "locks",
+      "call": {
+       "prog": 3.9
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "locks",
+      "call": {
+       "prog": 0.2
+      },
+      "pos": [
+       74,
+       0,
+       0
+      ],
+      "ry": 3.1416
+     }
+    ],
+    "focus": [
+     37,
+     4,
+     0
+    ],
+    "dist": 70,
+    "height": 20
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.4,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "PANAMA CANAL",
+     "at": "Panama",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "NO TRIP AROUND A CONTINENT",
+     "at": "continent",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Panama",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

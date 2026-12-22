@@ -1,0 +1,1235 @@
+{
+ "title": "How the Suez Canal Was Built",
+ "duration": 50.099,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 6.543,
+   "line": "Let's say... ships want to get from Europe to Asia, but a strip of desert blocks the way.",
+   "scene": "Two seas separated by a strip of desert; a ship waits at the edge",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 0,
+        "slump": 0,
+        "banks": 0,
+        "water": 0,
+        "bypass": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        -26
+       ],
+       "ry": -1.5708,
+       "s": 0.55
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      -4
+     ],
+     "dist": 44,
+     "height": 22
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.3,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "EUROPE \u2192 ASIA",
+      "at": 3.175,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "DESERT IN THE WAY",
+      "at": 4.917,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d08a00"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.565,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 4.917,
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 6.543,
+   "end": 10.887,
+   "line": "So you dig a trench straight through the sand, from one sea to the other.",
+   "scene": "A trench is dug straight through the sand from sea to sea",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": [
+         "trench",
+         0,
+         1
+        ],
+        "slump": 0,
+        "banks": 0,
+        "water": 0,
+        "bypass": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 30,
+     "height": 16
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.25,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "trench",
+      "at": 0.736,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TRENCH",
+      "at": 0.736,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#8a5a2a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.443,
+     "name": "punch",
+     "gain": -10
+    },
+    {
+     "at": 0.736,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s03",
+   "start": 10.887,
+   "end": 14.857,
+   "line": "But the sand? It keeps sliding back into the trench.",
+   "scene": "The sand keeps sliding back into the trench",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 1,
+        "slump": [
+         "sliding",
+         0,
+         1
+        ],
+        "banks": 0,
+        "water": 0,
+        "bypass": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      2
+     ],
+     "dist": 16,
+     "height": 6
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.4,
+     "from": 1.0,
+     "to": 0.92,
+     "shake": [
+      {
+       "at": 2.028,
+       "amp": 0.25,
+       "dur": 0.8
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "sliding",
+      "at": 2.028,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "stamp",
+      "text": "SLIDING BACK!",
+      "at": 2.028,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ff5a3a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.505,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 2.028,
+     "name": "glass_break",
+     "gain": -16
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s04",
+   "start": 14.857,
+   "end": 18.421,
+   "line": "So you slope the banks gently, and line them with stone.",
+   "scene": "The banks are sloped gently and lined with stone",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 1,
+        "slump": 1,
+        "banks": [
+         "slope",
+         0,
+         1
+        ],
+        "water": 0,
+        "bypass": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      2
+     ],
+     "dist": 16,
+     "height": 6
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.3,
+     "from": 0,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "slope",
+      "at": 0.442,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "GENTLE SLOPE",
+      "at": 0.442,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "STONE LINING",
+      "at": 2.603,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#5a5a6a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.442,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 2.603,
+     "name": "knock",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s05",
+   "start": 18.421,
+   "end": 24.274,
+   "line": "Now you let the sea flow in. Both seas are almost the same height, so you don't need a single lock.",
+   "scene": "The sea flows in from both ends at the same level: no locks needed",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 1,
+        "slump": 1,
+        "banks": 1,
+        "water": [
+         "flow",
+         0,
+         1
+        ],
+        "bypass": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 30,
+     "height": 14
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.3,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "flow",
+      "at": 1.043,
+      "dur": 1.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SAME HEIGHT",
+      "at": 3.447,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a8ad8"
+     },
+     {
+      "t": "chip",
+      "text": "NO LOCKS \u2713",
+      "at": 5.03,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.043,
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": 5.03,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s06",
+   "start": 24.274,
+   "end": 29.047,
+   "line": "But the channel is narrow. Two giant ships can't pass each other.",
+   "scene": "Two big ships meet head-on in the narrow channel and can't pass",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 1,
+        "slump": 1,
+        "banks": 1,
+        "water": 1,
+        "bypass": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        -14
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "move": [
+        "narrow",
+        [
+         0,
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        14
+       ],
+       "ry": 1.5708,
+       "s": 0.55,
+       "move": [
+        "narrow",
+        [
+         0,
+         0,
+         -6
+        ]
+       ],
+       "seed": 5
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 22,
+     "height": 10
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.5,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "narrow",
+      "at": 1.044,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TOO NARROW",
+      "at": 1.044,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "stamp",
+      "text": "STUCK!",
+      "at": 3.341,
+      "y": 0.2,
+      "size": 110,
+      "color": "#ff5a3a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.044,
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": 3.341,
+     "name": "car_horn",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s07",
+   "start": 29.047,
+   "end": 34.962,
+   "line": "So you add wide passing lanes, and ships travel in convoys, one direction at a time.",
+   "scene": "A wide passing lane opens; a convoy of ships files through",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 1,
+        "slump": 1,
+        "banks": 1,
+        "water": 1,
+        "bypass": [
+         "lanes",
+         0,
+         1
+        ]
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        -22
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "drive": [
+        0,
+        0
+       ],
+       "move": [
+        "convoys",
+        [
+         0,
+         0,
+         10
+        ]
+       ],
+       "seed": 0
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        -15
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "drive": [
+        0,
+        0
+       ],
+       "move": [
+        "convoys",
+        [
+         0,
+         0,
+         10
+        ]
+       ],
+       "seed": 1
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        -8
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "drive": [
+        0,
+        0
+       ],
+       "move": [
+        "convoys",
+        [
+         0,
+         0,
+         10
+        ]
+       ],
+       "seed": 2
+      }
+     ],
+     "focus": [
+      2,
+      0,
+      0
+     ],
+     "dist": 30,
+     "height": 16
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.4,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "lanes",
+      "at": 1.354,
+      "dur": 1.4
+     },
+     {
+      "e": "convoys",
+      "at": 3.385,
+      "dur": 3.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "PASSING LANES",
+      "at": 1.354,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a4a"
+     },
+     {
+      "t": "chip",
+      "text": "CONVOYS",
+      "at": 3.385,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.354,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 3.385,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s08",
+   "start": 34.962,
+   "end": 40.206,
+   "line": "And the sand keeps drifting in... so dredgers suck it out, day and night.",
+   "scene": "A dredger sucks drifting sand from the canal bed day and night",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 1,
+        "slump": 0.25,
+        "banks": 1,
+        "water": 1,
+        "bypass": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        4
+       ],
+       "ry": -1.5708,
+       "s": 0.5,
+       "o": {
+        "color": "#d0a020"
+       }
+      },
+      {
+       "type": "jet",
+       "pos": [
+        0,
+        2.6,
+        6
+       ],
+       "o": {
+        "n": 160,
+        "spread": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "vel": [
+         3,
+         2.5,
+         0
+        ],
+        "g": 6,
+        "life": 0.9,
+        "size": 0.3,
+        "color": "#d8b878"
+       },
+       "call": {
+        "amount": [
+         "dredgers",
+         0,
+         1
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      4
+     ],
+     "dist": 16,
+     "height": 6
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.6,
+     "from": 0,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "dredgers",
+      "at": 2.736,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "DREDGERS",
+      "at": 2.736,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     },
+     {
+      "t": "chip",
+      "text": "DAY + NIGHT",
+      "at": 4.311,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a2a6a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.736,
+     "name": "hum",
+     "gain": -8
+    },
+    {
+     "at": 4.311,
+     "name": "crickets",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 40.206,
+   "end": 45.239,
+   "line": "Now ships skip a trip of thousands of kilometers, all the way around Africa.",
+   "scene": "Ships stream through the finished canal, saving a huge trip around Africa",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 1,
+        "slump": 0,
+        "banks": 1,
+        "water": 1,
+        "bypass": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        -20
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "drive": [
+        0,
+        2.2
+       ],
+       "wrap": 44,
+       "seed": 0
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        -6
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "drive": [
+        0,
+        2.2
+       ],
+       "wrap": 44,
+       "seed": 1
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        8
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "drive": [
+        0,
+        2.2
+       ],
+       "wrap": 44,
+       "seed": 2
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 40,
+     "height": 20
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.1,
+     "from": -0.2,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SKIP AFRICA",
+      "at": 3.959,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a4a"
+     },
+     {
+      "t": "chip",
+      "text": "THOUSANDS OF KM SAVED",
+      "at": 1.441,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d0a000"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.666,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 3.959,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s10",
+   "start": 45.239,
+   "end": 50.099,
+   "line": "Congratulations! You just built the Suez Canal.",
+   "scene": "Golden hour: the long straight canal slices the desert between two seas",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "sun": [
+      15,
+      60,
+      30
+     ],
+     "water": "#2a7ab0",
+     "amp": 0.3,
+     "hills": 30,
+     "flat": 80,
+     "groundY": -4,
+     "props": [
+      {
+       "type": "scanal",
+       "call": {
+        "dig": 1,
+        "slump": 0,
+        "banks": 1,
+        "water": 1,
+        "bypass": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        -16
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "drive": [
+        0,
+        2.2
+       ],
+       "wrap": 44,
+       "seed": 0
+      },
+      {
+       "type": "cship",
+       "pos": [
+        0,
+        0.25,
+        2
+       ],
+       "ry": -1.5708,
+       "s": 0.55,
+       "drive": [
+        0,
+        2.2
+       ],
+       "wrap": 44,
+       "seed": 1
+      }
+     ],
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "dist": 56,
+     "height": 26
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0.4,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SUEZ CANAL",
+      "at": 2.913,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 2.913,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 14.857
+  },
+  {
+   "start": 14.857,
+   "mood": "tension",
+   "intensity": 0.55,
+   "end": 29.047
+  },
+  {
+   "start": 29.047,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 40.206
+  },
+  {
+   "start": 40.206,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 50.099
+  }
+ ]
+}

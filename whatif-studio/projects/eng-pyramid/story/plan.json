@@ -1,0 +1,1328 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "forever",
+  "stone",
+  "copper",
+  "muscle",
+  "flat",
+  "channels",
+  "water",
+  "waterline",
+  "limestone",
+  "blocks",
+  "car",
+  "sledges",
+  "pour",
+  "slide",
+  "ramp",
+  "layer",
+  "smaller",
+  "two",
+  "million",
+  "pointed",
+  "white",
+  "shines",
+  "four",
+  "thousand",
+  "Giza"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "epic",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "An empty golden desert beside a green river strip",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        1.1,
+        1.2
+       ],
+       "color": "#d8c08a"
+      },
+      "pos": [
+       3,
+       0.55,
+       6
+      ]
+     },
+     {
+      "type": "person",
+      "row": {
+       "n": 3,
+       "dx": 0.7
+      },
+      "at": [
+       0,
+       8
+      ],
+      "s": 0.45,
+      "ry": -1.5708,
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1.5,
+     4
+    ],
+    "dist": 18,
+    "height": 4
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.1,
+    "to": 0.95
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "LAST FOREVER",
+     "at": "forever",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "STONE • COPPER • MUSCLE",
+     "at": "muscle",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#8a5a2a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "forever",
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": "stone",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "muscle",
+     "name": "punch",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A grid of water-filled channels is cut across the site to mark a perfect level",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": [
+        "channels",
+        0,
+        1
+       ],
+       "rise": 0,
+       "cap": 0,
+       "casing": 0,
+       "ramp": 0
+      },
+      "pos": [
+       0,
+       0.02,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "dist": 26,
+    "height": 16
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "channels",
+     "at": "channels",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WATER = LEVEL",
+     "at": "waterline",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "channels",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "water",
+     "name": "gulp",
+     "gain": -12
+    },
+    {
+     "at": "waterline",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Huge limestone blocks are cut and lined up in the quarry",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        1.1,
+        1.2
+       ],
+       "color": "#d8c08a"
+      },
+      "row": {
+       "n": 6,
+       "dx": 2.0
+      },
+      "pos": [
+       0,
+       0.55,
+       0
+      ],
+      "show": "limestone",
+      "rnd": true,
+      "seed": 3
+     },
+     {
+      "type": "person",
+      "row": {
+       "n": 5,
+       "dx": 0.7
+      },
+      "at": [
+       0,
+       2.5
+      ],
+      "s": 0.45,
+      "ry": -1.5708,
+      "seed": 2
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 12,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "limestone",
+     "at": "limestone",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2.5 TONS EACH",
+     "at": "car",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "limestone",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "heavier",
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": "car",
+     "name": "car_horn",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 3,
+   "scene": "A block on a wooden sledge is dragged by a team; water poured on the sand makes it slide",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "sledge",
+      "pos": [
+       -3,
+       0,
+       0
+      ],
+      "move": [
+       "sledges",
+       [
+        5,
+        0,
+        0
+       ]
+      ],
+      "call": {
+       "wet": [
+        "pour",
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "type": "person",
+      "row": {
+       "n": 6,
+       "dx": 0.7
+      },
+      "at": [
+       3,
+       0
+      ],
+      "s": 0.45,
+      "ry": -1.5708,
+      "seed": 2,
+      "move": [
+       "sledges",
+       [
+        5,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "type": "jet",
+      "pos": [
+       1.4,
+       1.2,
+       1.0
+      ],
+      "o": {
+       "n": 60,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0.6,
+        0,
+        -0.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "pour",
+        0,
+        1
+       ]
+      },
+      "move": [
+       "sledges",
+       [
+        5,
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 11,
+    "height": 3
+   },
+   "cam": {
+    "type": "slide",
+    "a": 0.2,
+    "from": -1,
+    "to": 1
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "sledges",
+     "at": "drag",
+     "dur": 4.0
+    },
+    {
+     "e": "pour",
+     "at": "pour",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WET SAND = EASY",
+     "at": "slide",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "drag",
+     "name": "slide_up",
+     "gain": -10
+    },
+    {
+     "at": "pour",
+     "name": "gulp",
+     "gain": -10
+    },
+    {
+     "at": "slide",
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 4,
+   "scene": "A long mud-brick ramp rises; blocks climb it as the first layers go down",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": 1,
+       "rise": [
+        "ramp",
+        0.02,
+        0.4
+       ],
+       "cap": 0,
+       "casing": 0,
+       "ramp": [
+        "ramp",
+        0,
+        1
+       ]
+      },
+      "pos": [
+       0,
+       0.02,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     4
+    ],
+    "dist": 34,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.7,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "ramp",
+     "at": "ramp",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "RAMP",
+     "at": "ramp",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a5a2a"
+    },
+    {
+     "t": "chip",
+     "text": "LAYER BY LAYER",
+     "at": "layer",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ramp",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "haul",
+     "name": "punch",
+     "gain": -12
+    },
+    {
+     "at": "layer",
+     "name": "knock",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 5,
+   "scene": "Layer after layer, each a little smaller, the stepped core climbs higher",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": 1,
+       "rise": [
+        "layer",
+        0.4,
+        0.8
+       ],
+       "cap": 0,
+       "casing": 0,
+       "ramp": 1
+      },
+      "pos": [
+       0,
+       0.02,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 30,
+    "height": 8
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.2,
+    "from": -0.2,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "layer",
+     "at": "layer",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SMALLER EACH LAYER",
+     "at": "smaller",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "layer",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "smaller",
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 6,
+   "scene": "The last layers go on and a golden capstone drops onto the peak",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": 1,
+       "rise": [
+        "million",
+        0.8,
+        1.0
+       ],
+       "cap": [
+        "pointed",
+        0,
+        1
+       ],
+       "casing": 0,
+       "ramp": 1
+      },
+      "pos": [
+       0,
+       0.02,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     0
+    ],
+    "dist": 24,
+    "height": 6
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.5,
+    "from": 0,
+    "to": 8
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "million",
+     "at": "million",
+     "dur": 1.4
+    },
+    {
+     "e": "pointed",
+     "at": "pointed",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2,300,000 BLOCKS",
+     "at": "million",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "CAPSTONE",
+     "at": "pointed",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "million",
+     "name": "counter",
+     "gain": -10
+    },
+    {
+     "at": "pointed",
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Polished white limestone casing slides over the steps; it gleams in the sun",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": 0,
+       "rise": 1,
+       "cap": 1,
+       "casing": [
+        "white",
+        0,
+        1
+       ],
+       "ramp": 0
+      },
+      "pos": [
+       0,
+       0.02,
+       0
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#fffbe8",
+       "size": 10,
+       "opacity": 0.5
+      },
+      "pos": [
+       0,
+       9,
+       0
+      ],
+      "show": "shines"
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     0
+    ],
+    "dist": 30,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.4,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "white",
+     "at": "white",
+     "dur": 1.8
+    },
+    {
+     "e": "shines",
+     "at": "shines",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WHITE CASING",
+     "at": "white",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a8a8a"
+    },
+    {
+     "t": "stamp",
+     "text": "✨",
+     "at": "shines",
+     "y": 0.2,
+     "size": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "white",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "shines",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Time-lapse wide: the brilliant pyramid alone on the plain as centuries pass",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": 0,
+       "rise": 1,
+       "cap": 1,
+       "casing": 1,
+       "ramp": 0
+      },
+      "pos": [
+       0,
+       0.02,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     0
+    ],
+    "dist": 60,
+    "height": 10
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.0,
+    "from": -0.6,
+    "to": 0.6
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TALLEST FOR ~3,800 YEARS",
+     "at": "thousand",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "four",
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": "thousand",
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": "Earth",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the Great Pyramid with two smaller pyramids behind it",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "sun": [
+     40,
+     40,
+     35
+    ],
+    "palette": "desert",
+    "hills": 12,
+    "flat": 60,
+    "ground": "#e0c088",
+    "groundSize": 300,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 8,
+       "area": [
+        60,
+        8
+       ]
+      },
+      "at": [
+       0,
+       -40
+      ],
+      "seed": 3,
+      "s": 1.2,
+      "o": {
+       "color": "#4a8a3a"
+      }
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": 0,
+       "rise": 1,
+       "cap": 1,
+       "casing": 1,
+       "ramp": 0
+      },
+      "pos": [
+       0,
+       0.02,
+       0
+      ]
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": 0,
+       "rise": 1,
+       "cap": 0,
+       "casing": 1,
+       "ramp": 0
+      },
+      "pos": [
+       -22,
+       0.02,
+       -24
+      ],
+      "s": 0.85
+     },
+     {
+      "type": "pyramid",
+      "call": {
+       "grid": 0,
+       "rise": 1,
+       "cap": 0,
+       "casing": 1,
+       "ramp": 0
+      },
+      "pos": [
+       -36,
+       0.02,
+       -44
+      ],
+      "s": 0.5
+     }
+    ],
+    "focus": [
+     -8,
+     5,
+     -10
+    ],
+    "dist": 62,
+    "height": 8
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GREAT PYRAMID OF GIZA",
+     "at": "Giza",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Giza",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  }
+ ]
+}

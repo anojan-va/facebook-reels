@@ -1,0 +1,4702 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "water",
+  "every",
+  "house",
+  "pressure",
+  "pumps",
+  "nonstop",
+  "rush",
+  "keep",
+  "tank",
+  "high",
+  "night",
+  "fill",
+  "morning",
+  "taps",
+  "gravity",
+  "strong",
+  "steady",
+  "ten",
+  "atmosphere",
+  "top",
+  "power",
+  "flows",
+  "thousands",
+  "tons",
+  "legs",
+  "name",
+  "tower"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A small town of houses, each waiting for water",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -13.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 0
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -13.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 1
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -8.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -8.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -3.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 4
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -3.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 5
+     },
+     {
+      "type": "jet",
+      "pos": [
+       6.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 6
+     },
+     {
+      "type": "jet",
+      "pos": [
+       6.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 7
+     },
+     {
+      "type": "jet",
+      "pos": [
+       11.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 8
+     },
+     {
+      "type": "jet",
+      "pos": [
+       11.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 9
+     },
+     {
+      "type": "jet",
+      "pos": [
+       16.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 10
+     },
+     {
+      "type": "jet",
+      "pos": [
+       16.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.2,
+        0.8
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 11
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     8
+    ],
+    "dist": 26,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.4,
+    "from": 1.1,
+    "to": 0.95
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GOOD PRESSURE",
+     "at": "pressure",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "water",
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": "house",
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": "pressure",
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A pump house strains; morning taps only dribble",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "piperun",
+      "o": {
+       "pts": [
+        [
+         22,
+         0.3,
+         -8
+        ],
+        [
+         10,
+         0.3,
+         -7
+        ],
+        [
+         1.2,
+         0.3,
+         -6
+        ],
+        [
+         0.3,
+         6,
+         -6
+        ],
+        [
+         0.3,
+         10.6,
+         -6
+        ]
+       ],
+       "r": 0.28,
+       "speed": 0.12
+      },
+      "call": {
+       "flow": 0
+      }
+     },
+     {
+      "type": "piperun",
+      "o": {
+       "pts": [
+        [
+         -0.3,
+         10.6,
+         -6
+        ],
+        [
+         -0.3,
+         0.3,
+         -6
+        ],
+        [
+         -1,
+         0.2,
+         9.5
+        ],
+        [
+         -16,
+         0.2,
+         9.5
+        ]
+       ],
+       "r": 0.28,
+       "speed": 0.2,
+       "n": 90
+      },
+      "call": {
+       "flow": [
+        "rush",
+        1,
+        0.4
+       ]
+      }
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -13.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 0
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -13.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 1
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -8.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 2
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -8.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 3
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -3.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 4
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -3.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 5
+     },
+     {
+      "type": "jet",
+      "pos": [
+       6.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 6
+     },
+     {
+      "type": "jet",
+      "pos": [
+       6.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 7
+     },
+     {
+      "type": "jet",
+      "pos": [
+       11.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 8
+     },
+     {
+      "type": "jet",
+      "pos": [
+       11.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 9
+     },
+     {
+      "type": "jet",
+      "pos": [
+       16.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 10
+     },
+     {
+      "type": "jet",
+      "pos": [
+       16.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.12,
+        0.48
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "rush",
+        1,
+        0.25
+       ]
+      },
+      "seed": 11
+     },
+     {
+      "type": "jet",
+      "pos": [
+       22,
+       3.6,
+       -8
+      ],
+      "o": {
+       "n": 30,
+       "spread": [
+        0.2,
+        0.1,
+        0.2
+       ],
+       "vel": [
+        0,
+        1.2,
+        0
+       ],
+       "g": 1,
+       "life": 0.8,
+       "size": 0.5,
+       "color": "#bbbbbb"
+      }
+     }
+    ],
+    "focus": [
+     6,
+     2,
+     2
+    ],
+    "dist": 28,
+    "height": 9
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.9,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "rush",
+     "at": "rush",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "PUMPS 24/7",
+     "at": "nonstop",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "CAN'T KEEP UP",
+     "at": "keep",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pumps",
+     "name": "hum",
+     "gain": -10
+    },
+    {
+     "at": "rush",
+     "name": "murmur",
+     "gain": -12
+    },
+    {
+     "at": "keep",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "line": 2,
+   "scene": "A steel-legged tower rises and a big tank pops onto its top",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "wtower",
+      "call": {
+       "build": [
+        "tank",
+        0,
+        1
+       ],
+       "tank": [
+        "high",
+        0,
+        1
+       ],
+       "level": 0,
+       "xray": 0,
+       "paintname": 0
+      },
+      "pos": [
+       0,
+       0,
+       -6
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     -4
+    ],
+    "dist": 30,
+    "height": 4
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.5,
+    "from": 0.5,
+    "to": 5
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "tank",
+     "at": "tank",
+     "dur": 1.6
+    },
+    {
+     "e": "high",
+     "at": "high",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TANK UP HIGH",
+     "at": "high",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tank",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "high",
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Night: the pump slowly fills the see-through tank",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       -14,
+       1.6,
+       7.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       -14,
+       1.6,
+       14.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       -9,
+       1.6,
+       7.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       -9,
+       1.6,
+       14.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       -4,
+       1.6,
+       7.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       -4,
+       1.6,
+       14.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       6,
+       1.6,
+       7.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       6,
+       1.6,
+       14.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       11,
+       1.6,
+       7.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       11,
+       1.6,
+       14.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       16,
+       1.6,
+       7.2
+      ]
+     },
+     {
+      "type": "glow",
+      "o": {
+       "color": "#ffcf7a",
+       "size": 2.4,
+       "opacity": 0.9
+      },
+      "pos": [
+       16,
+       1.6,
+       14.2
+      ]
+     },
+     {
+      "type": "wtower",
+      "call": {
+       "build": 1,
+       "tank": 1,
+       "level": [
+        "fill",
+        0.08,
+        0.92
+       ],
+       "xray": 1,
+       "paintname": 0
+      },
+      "pos": [
+       0,
+       0,
+       -6
+      ]
+     },
+     {
+      "type": "piperun",
+      "o": {
+       "pts": [
+        [
+         22,
+         0.3,
+         -8
+        ],
+        [
+         10,
+         0.3,
+         -7
+        ],
+        [
+         1.2,
+         0.3,
+         -6
+        ],
+        [
+         0.3,
+         6,
+         -6
+        ],
+        [
+         0.3,
+         10.6,
+         -6
+        ]
+       ],
+       "r": 0.28,
+       "speed": 0.12
+      },
+      "call": {
+       "flow": 1
+      }
+     }
+    ],
+    "focus": [
+     4,
+     7,
+     -5
+    ],
+    "dist": 26,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.7,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "fill",
+     "at": "fill",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "NIGHT: FILL UP",
+     "at": "night",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a2a6a"
+    },
+    {
+     "t": "chip",
+     "text": "FILLING",
+     "at": "fill",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "night",
+     "name": "crickets",
+     "gain": -12
+    },
+    {
+     "at": "pumps",
+     "name": "hum",
+     "gain": -12
+    },
+    {
+     "at": "fill",
+     "name": "slide_up",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Morning: every tap opens; gravity pushes water down the pipe and out strongly",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "wtower",
+      "call": {
+       "build": 1,
+       "tank": 1,
+       "level": [
+        "gravity",
+        0.92,
+        0.6
+       ],
+       "xray": 1,
+       "paintname": 0
+      },
+      "pos": [
+       0,
+       0,
+       -6
+      ]
+     },
+     {
+      "type": "piperun",
+      "o": {
+       "pts": [
+        [
+         -0.3,
+         10.6,
+         -6
+        ],
+        [
+         -0.3,
+         0.3,
+         -6
+        ],
+        [
+         -1,
+         0.2,
+         9.5
+        ],
+        [
+         -16,
+         0.2,
+         9.5
+        ]
+       ],
+       "r": 0.28,
+       "speed": 0.2,
+       "n": 90
+      },
+      "call": {
+       "flow": [
+        "gravity",
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "type": "piperun",
+      "o": {
+       "pts": [
+        [
+         -1,
+         0.2,
+         9.5
+        ],
+        [
+         18,
+         0.2,
+         9.5
+        ]
+       ],
+       "r": 0.24,
+       "speed": 0.2,
+       "n": 50
+      },
+      "call": {
+       "flow": [
+        "gravity",
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -13.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 0
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -13.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 1
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -8.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 2
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -8.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 3
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -3.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 4
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -3.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 5
+     },
+     {
+      "type": "jet",
+      "pos": [
+       6.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 6
+     },
+     {
+      "type": "jet",
+      "pos": [
+       6.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 7
+     },
+     {
+      "type": "jet",
+      "pos": [
+       11.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 8
+     },
+     {
+      "type": "jet",
+      "pos": [
+       11.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 9
+     },
+     {
+      "type": "jet",
+      "pos": [
+       16.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 10
+     },
+     {
+      "type": "jet",
+      "pos": [
+       16.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.4,
+        1.6
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": [
+        "taps",
+        0,
+        1
+       ]
+      },
+      "seed": 11
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     2
+    ],
+    "dist": 32,
+    "height": 11
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.3,
+    "from": 1.05,
+    "to": 0.95
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "taps",
+     "at": "taps",
+     "dur": 0.6
+    },
+    {
+     "e": "gravity",
+     "at": "gravity",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GRAVITY",
+     "at": "gravity",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "STRONG + STEADY",
+     "at": "steady",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "morning",
+     "name": "notification",
+     "gain": -14
+    },
+    {
+     "at": "taps",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "gravity",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "steady",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "Side view: the tank high above the tallest building's top floor, pressure arrows down the pipe",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "wtower",
+      "call": {
+       "build": 1,
+       "tank": 1,
+       "level": 0.8,
+       "xray": 1,
+       "paintname": 0
+      },
+      "pos": [
+       0,
+       0,
+       -6
+      ]
+     },
+     {
+      "type": "piperun",
+      "o": {
+       "pts": [
+        [
+         -0.3,
+         10.6,
+         -6
+        ],
+        [
+         -0.3,
+         0.3,
+         -6
+        ],
+        [
+         -1,
+         0.2,
+         9.5
+        ],
+        [
+         -16,
+         0.2,
+         9.5
+        ]
+       ],
+       "r": 0.28,
+       "speed": 0.2,
+       "n": 90
+      },
+      "call": {
+       "flow": 1
+      }
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       -1.4,
+       9,
+       -6
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 1.2,
+       "color": "#ffd23f",
+       "r": 0.12
+      },
+      "show": "ten",
+      "pop": true
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       -1.4,
+       6,
+       -6
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 1.2,
+       "color": "#ffa03a",
+       "r": 0.12
+      },
+      "show": "atmosphere",
+      "pop": true
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       -1.4,
+       3,
+       -6
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 1.2,
+       "color": "#ff5a3a",
+       "r": 0.12
+      },
+      "show": "atmosphere",
+      "pop": true
+     }
+    ],
+    "focus": [
+     -8,
+     6,
+     -2
+    ],
+    "dist": 26,
+    "height": 1.5
+   },
+   "cam": {
+    "type": "push",
+    "a": 1.5708,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "ten",
+     "at": "ten",
+     "dur": 0.4
+    },
+    {
+     "e": "atmosphere",
+     "at": "atmosphere",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "10 M ≈ 1 ATM",
+     "at": "atmosphere",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d08a00"
+    },
+    {
+     "t": "chip",
+     "text": "TOP FLOOR ✓",
+     "at": "top",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ten",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "atmosphere",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "top",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Blackout: the pump house goes dark, but the taps keep flowing",
+   "world": "land",
+   "w": {
+    "time": "night",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "wtower",
+      "call": {
+       "build": 1,
+       "tank": 1,
+       "level": 0.6,
+       "xray": 1,
+       "paintname": 0
+      },
+      "pos": [
+       0,
+       0,
+       -6
+      ]
+     },
+     {
+      "type": "piperun",
+      "o": {
+       "pts": [
+        [
+         -0.3,
+         10.6,
+         -6
+        ],
+        [
+         -0.3,
+         0.3,
+         -6
+        ],
+        [
+         -1,
+         0.2,
+         9.5
+        ],
+        [
+         -16,
+         0.2,
+         9.5
+        ]
+       ],
+       "r": 0.28,
+       "speed": 0.2,
+       "n": 90
+      },
+      "call": {
+       "flow": 1
+      }
+     },
+     {
+      "type": "piperun",
+      "o": {
+       "pts": [
+        [
+         -1,
+         0.2,
+         9.5
+        ],
+        [
+         18,
+         0.2,
+         9.5
+        ]
+       ],
+       "r": 0.24,
+       "speed": 0.2,
+       "n": 50
+      },
+      "call": {
+       "flow": 1
+      }
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -13.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 0
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -13.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 1
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -8.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 2
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -8.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 3
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -3.1,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 4
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -3.1,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 5
+     },
+     {
+      "type": "jet",
+      "pos": [
+       6.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 6
+     },
+     {
+      "type": "jet",
+      "pos": [
+       6.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 7
+     },
+     {
+      "type": "jet",
+      "pos": [
+       11.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 8
+     },
+     {
+      "type": "jet",
+      "pos": [
+       11.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 9
+     },
+     {
+      "type": "jet",
+      "pos": [
+       16.9,
+       0.9,
+       7.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 10
+     },
+     {
+      "type": "jet",
+      "pos": [
+       16.9,
+       0.9,
+       14.2
+      ],
+      "o": {
+       "n": 40,
+       "spread": [
+        0.1,
+        0.1,
+        0.1
+       ],
+       "vel": [
+        0,
+        0.36000000000000004,
+        1.4400000000000002
+       ],
+       "g": 6,
+       "life": 0.5,
+       "size": 0.2,
+       "color": "#7ad0ff"
+      },
+      "call": {
+       "amount": 1.0
+      },
+      "seed": 11
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     4
+    ],
+    "dist": 28,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.2,
+    "from": 1.05,
+    "to": 0.95
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "POWER OUT",
+     "at": "power",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a2a2a"
+    },
+    {
+     "t": "chip",
+     "text": "STILL FLOWS ✓",
+     "at": "flows",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "power",
+     "name": "flatline",
+     "gain": -16
+    },
+    {
+     "at": "flows",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "crickets",
+    "gain": -22
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Close on the strong steel legs and cross-bracing under the heavy tank",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "wtower",
+      "call": {
+       "build": 1,
+       "tank": 1,
+       "level": 0.8,
+       "xray": 0,
+       "paintname": 0
+      },
+      "pos": [
+       0,
+       0,
+       -6
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     -6
+    ],
+    "dist": 12,
+    "height": -2
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": 0,
+    "to": 0.6
+   },
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "THOUSANDS OF TONS",
+     "at": "thousands",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "STEEL LEGS",
+     "at": "legs",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "thousands",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "legs",
+     "name": "knock",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "The town's name is painted onto the tank",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "wtower",
+      "call": {
+       "build": 1,
+       "tank": 1,
+       "level": 0.8,
+       "xray": 0,
+       "paintname": [
+        "name",
+        0,
+        1
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       -6
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     12.5,
+     -6
+    ],
+    "dist": 12,
+    "height": 0.5
+   },
+   "cam": {
+    "type": "push",
+    "a": 0,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "name",
+     "at": "name",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [],
+   "sfx": [
+    {
+     "at": "paint",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "name",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the water tower stands over the little town",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 24,
+    "flat": 50,
+    "ground": "#6a9e48",
+    "groundSize": 260,
+    "props": [
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 0
+     },
+     {
+      "type": "house",
+      "pos": [
+       -14,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 1
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 2
+     },
+     {
+      "type": "house",
+      "pos": [
+       -9,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 3
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 4
+     },
+     {
+      "type": "house",
+      "pos": [
+       -4,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 5
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 6
+     },
+     {
+      "type": "house",
+      "pos": [
+       6,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 7
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 8
+     },
+     {
+      "type": "house",
+      "pos": [
+       11,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 9
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       6
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 10
+     },
+     {
+      "type": "house",
+      "pos": [
+       16,
+       0,
+       13
+      ],
+      "ry": 0,
+      "s": 0.9,
+      "seed": 11
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        1.6,
+        9,
+        1.6
+       ],
+       "color": "#c8c2b8"
+      },
+      "pos": [
+       -20,
+       4.5,
+       2
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        2.4,
+        3
+       ],
+       "color": "#8a7a6a"
+      },
+      "pos": [
+       22,
+       1.2,
+       -8
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        0.8,
+        1.2,
+        0.8
+       ],
+       "color": "#5a6a78"
+      },
+      "pos": [
+       22,
+       3.0,
+       -8
+      ]
+     },
+     {
+      "type": "wtower",
+      "call": {
+       "build": 1,
+       "tank": 1,
+       "level": 0.8,
+       "xray": 0,
+       "paintname": 1
+      },
+      "pos": [
+       0,
+       0,
+       -6
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 36,
+    "height": 8
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.88,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WATER TOWER",
+     "at": "tower",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "tower",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  }
+ ]
+}
