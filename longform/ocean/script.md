@@ -33,7 +33,7 @@ The deepest place in the ocean is called the Challenger Deep. It's a slot at the
 
 Eleven kilometres sounds like a number. So here's a picture. If you dropped Mount Everest into it, the summit would still be sitting under more than two kilometres of water. A passenger jet cruises at about the same height above you as the bottom of that trench is below the surface.
 
-And the water up there is heavy. At the bottom, the pressure is more than a thousand times what you feel right now. Imagine the weight of a small car, resting on every square centimetre of your body. Every bit of you, at the same time.
+And the water down there is heavy. At the bottom, the pressure is more than a thousand times what you feel right now. Imagine the weight of a small car, resting on every square centimetre of your body. Every bit of you, at the same time.
 
 Oh, and it's completely dark. Sunlight fades fast in water. By a thousand metres down, the last of it is gone. Everything below that has never seen a sunrise. Not once, in all of history.
 
@@ -55,7 +55,7 @@ Then they dropped their weights, and rose for more than three hours back to the 
 
 Here's the part that gets me. After that day, nobody went back. Not for fifty two years. People walked on the Moon. Twelve of them. And in all that time, the deepest point on our own planet had exactly two visitors.
 
-It wasn't until twenty twelve that the film director James Cameron went down alone, in a submarine he helped design himself. Since then a few more crews have made the trip. But think about that. More people have stood on the Moon than have ever touched the bottom of that trench for most of its history.
+It wasn't until twenty twelve that the film director James Cameron went down alone, in a submarine he helped design himself. Since then a few more crews have made the trip. But think about that. For most of the last sixty years, more people had walked on the Moon than had ever touched the bottom of that trench.
 
 ## Part three — the visitor nobody expected
 
@@ -109,7 +109,7 @@ Nobody made a big deal of it at the time. It sat in a database for twenty years,
 
 Let that sink in. Literally. The first people reached the bottom of the ocean in nineteen sixty. Within about forty years, a plastic bag had followed them down.
 
-And it's not just bags. In twenty nineteen, the same team that found the snailfish caught those tiny amphipods from six of the deepest trenches on Earth, and looked inside them. More than seven out of every ten had microscopic bits of plastic and synthetic fibres in their guts. Animals that live in total darkness, thousands of metres below any human being, eating our clothes and our packaging.
+And it's not just bags. In twenty nineteen, a team led by the same scientist, Alan Jamieson, caught those tiny amphipods from six of the deepest trenches on Earth, and looked inside them. More than seven out of every ten had microscopic bits of plastic and synthetic fibres in their guts. Animals that live in total darkness, thousands of metres below any human being, eating our clothes and our packaging.
 
 So here's the uncomfortable answer to the question in the title. What's really at the bottom of the ocean? A world we've barely seen. And already, a little bit of us.
 
