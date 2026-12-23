@@ -1,0 +1,1310 @@
+{
+ "title": "How the Leaning Tower Was Saved",
+ "duration": 54.756,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 6.353,
+   "line": "Let's say... you're building a tall stone bell tower, on soft, wet ground near a river.",
+   "scene": "Cut-away ground: soft wet soil layers under a green field by a river",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": 0,
+        "tilt": 0,
+        "bend": 0,
+        "cables": 0,
+        "lead": 0,
+        "drill": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         40,
+         0.1,
+         6
+        ],
+        "color": "#2a8ac0"
+       },
+       "pos": [
+        0,
+        0.2,
+        -12
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "dist": 26,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.15,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "BELL TOWER",
+      "at": 4.258,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "SOFT, WET GROUND",
+      "at": 4.692,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#8a5a2a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 4.258,
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": 4.692,
+     "name": "gulp",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 6.353,
+   "end": 9.917,
+   "line": "After just three floors... it starts to lean.",
+   "scene": "Three marble floors go up, then the whole tower starts to tip",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": [
+         "After",
+         0,
+         0.375
+        ],
+        "tilt": [
+         "lean",
+         0,
+         0.8
+        ],
+        "bend": 0,
+        "cables": 0,
+        "lead": 0,
+        "drill": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "dist": 20,
+     "height": 1.5
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.1,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "After",
+      "at": 0.15,
+      "dur": 1.6
+     },
+     {
+      "e": "lean",
+      "at": 2.689,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "3 FLOORS",
+      "at": 0.698,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "stamp",
+      "text": "LEANING!",
+      "at": 2.689,
+      "y": 0.3,
+      "size": 100,
+      "color": "#ff5a3a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.003,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 2.689,
+     "name": "slide_down",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s03",
+   "start": 9.917,
+   "end": 16.44,
+   "line": "Work stops... for almost a hundred years. And the waiting helps, because the soil slowly gets firmer.",
+   "scene": "Time-lapse: the unfinished tower waits while the soil slowly firms up",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": 0.375,
+        "tilt": 0.8,
+        "bend": 0,
+        "cables": 0,
+        "lead": 0,
+        "drill": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      0
+     ],
+     "dist": 20,
+     "height": 1.5
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.2,
+     "from": -0.2,
+     "to": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "WAIT ~100 YEARS",
+      "at": 1.734,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "SOIL GETS FIRMER",
+      "at": 5.59,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.343,
+     "name": "record_scratch",
+     "gain": -12
+    },
+    {
+     "at": 1.734,
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": 5.59,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s04",
+   "start": 16.44,
+   "end": 21.743,
+   "line": "When you start again, you build the new floors slightly bent, leaning back the other way.",
+   "scene": "Work resumes: new floors are added with a slight bend back the other way",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": [
+         "start",
+         0.375,
+         1
+        ],
+        "tilt": 0.8,
+        "bend": [
+         "bent",
+         0,
+         1
+        ],
+        "cables": 0,
+        "lead": 0,
+        "drill": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      7,
+      0
+     ],
+     "dist": 30,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.1,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "start",
+      "at": 0.563,
+      "dur": 2.6
+     },
+     {
+      "e": "bent",
+      "at": 2.982,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "BENT BACK",
+      "at": 2.982,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.563,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 2.982,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s05",
+   "start": 21.743,
+   "end": 25.503,
+   "line": "But the tower keeps tilting... a little more every year.",
+   "scene": "Year after year the tower tilts further",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": 1,
+        "tilt": [
+         "tilting",
+         0.8,
+         3.0
+        ],
+        "bend": 1,
+        "cables": 0,
+        "lead": 0,
+        "drill": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      7,
+      0
+     ],
+     "dist": 30,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.0,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "tilting",
+      "at": 1.067,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "STILL TILTING",
+      "at": 1.067,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.067,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s06",
+   "start": 25.503,
+   "end": 30.716,
+   "line": "Centuries later, the top hangs out more than four meters. It's about to fall.",
+   "scene": "Centuries later the top hangs far out over the base, on the brink of toppling",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": 1,
+        "tilt": [
+         "Centuries",
+         3.0,
+         5.5
+        ],
+        "bend": 1,
+        "cables": 0,
+        "lead": 0,
+        "drill": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "arrow",
+       "pos": [
+        -4.2,
+        17.8,
+        3
+       ],
+       "rz": 1.5708,
+       "o": {
+        "len": 3.2,
+        "color": "#ff5a3a",
+        "r": 0.14
+       },
+       "show": "four",
+       "pop": true
+      }
+     ],
+     "focus": [
+      0,
+      8,
+      0
+     ],
+     "dist": 30,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.0,
+     "from": 1.0,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 4.425,
+       "amp": 0.3,
+       "dur": 0.8
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "Centuries",
+      "at": 0.15,
+      "dur": 2.0
+     },
+     {
+      "e": "four",
+      "at": 2.437,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "4+ M OVER",
+      "at": 2.437,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "stamp",
+      "text": "ABOUT TO FALL!",
+      "at": 4.425,
+      "y": 0.3,
+      "size": 100,
+      "color": "#ff5a3a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "clock",
+     "gain": -12
+    },
+    {
+     "at": 4.425,
+     "name": "dun_dun",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s07",
+   "start": 30.716,
+   "end": 36.25,
+   "line": "So you hold it with steel cables, and stack heavy lead weights on the high side.",
+   "scene": "Steel cables pull back from the high side; lead weights stack at its foot",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": 1,
+        "tilt": 5.5,
+        "bend": 1,
+        "cables": [
+         "cables",
+         0,
+         1
+        ],
+        "lead": [
+         "lead",
+         0,
+         1
+        ],
+        "drill": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      2,
+      6,
+      0
+     ],
+     "dist": 34,
+     "height": 4
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.4,
+     "from": 0,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "cables",
+      "at": 1.568,
+      "dur": 1.2
+     },
+     {
+      "e": "lead",
+      "at": 3.127,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "STEEL CABLES",
+      "at": 1.568,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#3a3a40"
+     },
+     {
+      "t": "chip",
+      "text": "LEAD WEIGHTS",
+      "at": 3.127,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#5a5e66"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.568,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 3.127,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s08",
+   "start": 36.25,
+   "end": 43.123,
+   "line": "Then, very gently... you drill under the high side, and pull out the soil, a little at a time.",
+   "scene": "Drills slant under the high side and soil is carried out bit by bit",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": 1,
+        "tilt": 5.5,
+        "bend": 1,
+        "cables": 1,
+        "lead": 1,
+        "drill": [
+         "drill",
+         0,
+         1
+        ]
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      3,
+      0,
+      0
+     ],
+     "dist": 16,
+     "height": 0.5
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.0,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "drill",
+      "at": 2.586,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "DRILL UNDER THE HIGH SIDE",
+      "at": 2.586,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a020"
+     },
+     {
+      "t": "chip",
+      "text": "A LITTLE SOIL AT A TIME",
+      "at": 4.761,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#8a5a2a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.586,
+     "name": "buzz",
+     "gain": -8
+    },
+    {
+     "at": 4.761,
+     "name": "gulp",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 43.123,
+   "end": 49.446,
+   "line": "Slowly, the tower settles back, almost half a meter. Safe for centuries... but still leaning.",
+   "scene": "The tower slowly settles back, still clearly leaning, but safe",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": 1,
+        "tilt": [
+         "back",
+         5.5,
+         4.0
+        ],
+        "bend": 1,
+        "cables": 1,
+        "lead": 1,
+        "drill": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      7,
+      0
+     ],
+     "dist": 30,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.15,
+     "from": 1.0,
+     "to": 0.92
+    },
+    "events": [
+     {
+      "e": "back",
+      "at": 1.637,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "\u221245 CM",
+      "at": 2.442,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a4a"
+     },
+     {
+      "t": "chip",
+      "text": "SAFE \u2713  STILL LEANING",
+      "at": 4.045,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.637,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 4.045,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 5.507,
+     "name": "boing",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s10",
+   "start": 49.446,
+   "end": 54.756,
+   "line": "Congratulations! You just saved the Leaning Tower of Pisa.",
+   "scene": "Golden hour: the leaning white tower on its green lawn",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "terrain": false,
+     "props": [
+      {
+       "type": "tree",
+       "rep": {
+        "n": 8,
+        "area": [
+         30,
+         4
+        ]
+       },
+       "at": [
+        0,
+        -6
+       ],
+       "y": 0.15,
+       "seed": 4,
+       "s": 0.9
+      },
+      {
+       "type": "house",
+       "pos": [
+        -14,
+        0.15,
+        -6
+       ],
+       "ry": 0,
+       "s": 0.9
+      },
+      {
+       "type": "pisa",
+       "call": {
+        "floors": 1,
+        "tilt": 4.0,
+        "bend": 1,
+        "cables": 0,
+        "lead": 0,
+        "drill": 0
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      8,
+      0
+     ],
+     "dist": 34,
+     "height": 4
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0.5,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "LEANING TOWER OF PISA",
+      "at": 3.64,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 3.64,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "playful",
+   "intensity": 0.6,
+   "end": 16.44
+  },
+  {
+   "start": 16.44,
+   "mood": "mystery",
+   "intensity": 0.55,
+   "end": 30.716
+  },
+  {
+   "start": 30.716,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 43.123
+  },
+  {
+   "start": 43.123,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 54.756
+  }
+ ]
+}

@@ -1,0 +1,1538 @@
+{
+ "title": "How the Statue of Liberty Stands",
+ "duration": 56.61,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 7.433,
+   "line": "Let's say... you want to build a giant statue, taller than a ten-story building, standing on an island in the sea.",
+   "scene": "An empty green island in a busy harbour, a ship gliding past",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 0,
+        "skel": 0,
+        "skin": 0,
+        "xray": 0,
+        "straps": 0,
+        "flex": 0,
+        "green": 0,
+        "torch": 0,
+        "shop": 0
+       },
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      },
+      {
+       "type": "cship",
+       "pos": [
+        -30,
+        0.2,
+        20
+       ],
+       "ry": 0,
+       "s": 0.6,
+       "drive": [
+        1.5,
+        0
+       ],
+       "wrap": 90
+      }
+     ],
+     "focus": [
+      0,
+      4,
+      0
+     ],
+     "dist": 44,
+     "height": 10
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.5,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "GIANT STATUE?",
+      "at": 4.221,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "TALLER THAN 10 FLOORS",
+      "at": 5.571,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d08a00"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 4.221,
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": 6.491,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 7.433,
+   "end": 14.017,
+   "line": "Solid metal would be far too heavy. So you make the skin from thin copper sheets... barely thicker than two coins.",
+   "scene": "In a workshop, a thin curved copper sheet lies on a wooden mold",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 0,
+        "skel": 0,
+        "skin": 0,
+        "xray": 0,
+        "straps": 0,
+        "flex": 0,
+        "green": 0,
+        "torch": 0,
+        "shop": 1
+       },
+       "pos": [
+        -14,
+        0.8,
+        0
+       ],
+       "o": {
+        "shop": [
+         14,
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      0
+     ],
+     "dist": 8,
+     "height": 3
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.6,
+     "from": -0.1,
+     "to": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SOLID: TOO HEAVY \u2715",
+      "at": 1.36,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "COPPER SKIN \u2248 2 COINS THICK",
+      "at": 5.692,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#b87333"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.36,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 3.42,
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": 5.692,
+     "name": "cash",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s03",
+   "start": 14.017,
+   "end": 18.9,
+   "line": "Each sheet is hammered by hand, against wooden molds, piece by piece.",
+   "scene": "Close: a hammer beats the copper sheet against the mold, piece by piece",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 0,
+        "skel": 0,
+        "skin": 0,
+        "xray": 0,
+        "straps": 0,
+        "flex": 0,
+        "green": 0,
+        "torch": 0,
+        "shop": 1
+       },
+       "pos": [
+        -14,
+        0.8,
+        0
+       ],
+       "o": {
+        "shop": [
+         14,
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0.5,
+      2.2,
+      0
+     ],
+     "dist": 5,
+     "height": 1.2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.9,
+     "from": 1.0,
+     "to": 0.9
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "HAMMERED BY HAND",
+      "at": 0.889,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#8a5a2a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.889,
+     "name": "knock",
+     "gain": -6
+    },
+    {
+     "at": 1.561,
+     "name": "knock",
+     "gain": -6
+    },
+    {
+     "at": 3.442,
+     "name": "knock",
+     "gain": -6
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s04",
+   "start": 18.9,
+   "end": 23.353,
+   "line": "But thin copper can't stand on its own. The sea wind would crush it.",
+   "scene": "The hollow copper figure wobbles and dents in a strong sea wind",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 1,
+        "skel": 0,
+        "skin": 1,
+        "xray": 0,
+        "straps": 0,
+        "flex": [
+         "crush",
+         0,
+         3
+        ],
+        "green": 0,
+        "torch": 1,
+        "shop": 0
+       },
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      },
+      {
+       "type": "jet",
+       "pos": [
+        -14,
+        14,
+        0
+       ],
+       "o": {
+        "n": 220,
+        "spread": [
+         0.5,
+         8,
+         6
+        ],
+        "vel": [
+         12,
+         0,
+         0
+        ],
+        "g": 0,
+        "life": 2,
+        "size": 0.2,
+        "color": "#e8f4ff"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      14,
+      0
+     ],
+     "dist": 26,
+     "height": 2
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.6,
+     "from": 1.0,
+     "to": 0.9,
+     "shake": [
+      {
+       "at": 3.558,
+       "amp": 0.3,
+       "dur": 0.8
+      }
+     ]
+    },
+    "events": [
+     {
+      "e": "crush",
+      "at": 3.558,
+      "dur": 0.8
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TOO THIN",
+      "at": 0.343,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0302a"
+     },
+     {
+      "t": "stamp",
+      "text": "CRUSH!",
+      "at": 3.558,
+      "y": 0.3,
+      "size": 100,
+      "color": "#ff5a3a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 3.151,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 3.558,
+     "name": "glass_break",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "id": "s05",
+   "start": 23.353,
+   "end": 28.247,
+   "line": "So inside, you build a tall iron tower... like a skeleton.",
+   "scene": "An iron tower skeleton rises from the pedestal, bar by bar",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 1,
+        "skel": [
+         "iron",
+         0,
+         1
+        ],
+        "skin": 0,
+        "xray": 0,
+        "straps": 0,
+        "flex": 0,
+        "green": 0,
+        "torch": 0,
+        "shop": 0
+       },
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      12,
+      0
+     ],
+     "dist": 24,
+     "height": 2
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.5,
+     "from": 0,
+     "to": 0.35
+    },
+    "events": [
+     {
+      "e": "iron",
+      "at": 2.144,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "IRON SKELETON",
+      "at": 3.882,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#4a4a52"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.144,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 3.882,
+     "name": "knock",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s06",
+   "start": 28.247,
+   "end": 34.04,
+   "line": "Then you connect the skin to the skeleton with flat iron straps... that work like springs.",
+   "scene": "See-through copper skin: flat iron straps reach from the skeleton to the skin",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 1,
+        "skel": 1,
+        "skin": 1,
+        "xray": 0.85,
+        "straps": [
+         "straps",
+         0,
+         1
+        ],
+        "flex": 0,
+        "green": 0,
+        "torch": 1,
+        "shop": 0
+       },
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      13,
+      0
+     ],
+     "dist": 16,
+     "height": 1
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.8,
+     "from": 0,
+     "to": 0.4
+    },
+    "events": [
+     {
+      "e": "straps",
+      "at": 3.135,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "FLAT IRON STRAPS",
+      "at": 3.135,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#c8a040"
+     },
+     {
+      "t": "chip",
+      "text": "LIKE SPRINGS",
+      "at": 4.871,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 3.135,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 4.871,
+     "name": "boing",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s07",
+   "start": 34.04,
+   "end": 38.803,
+   "line": "Now the copper can move and stretch in the heat and the wind... without tearing.",
+   "scene": "The skin flexes gently in wind and heat but holds together",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 1,
+        "skel": 1,
+        "skin": 1,
+        "xray": [
+         "move",
+         0.85,
+         0
+        ],
+        "straps": 1,
+        "flex": [
+         "move",
+         0,
+         1
+        ],
+        "green": 0,
+        "torch": 1,
+        "shop": 0
+       },
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      },
+      {
+       "type": "jet",
+       "pos": [
+        -14,
+        14,
+        0
+       ],
+       "o": {
+        "n": 160,
+        "spread": [
+         0.5,
+         8,
+         6
+        ],
+        "vel": [
+         10,
+         0,
+         0
+        ],
+        "g": 0,
+        "life": 2,
+        "size": 0.18,
+        "color": "#e8f4ff"
+       }
+      }
+     ],
+     "focus": [
+      0,
+      13,
+      0
+     ],
+     "dist": 22,
+     "height": 2
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.3,
+     "from": -0.1,
+     "to": 0.2
+    },
+    "events": [
+     {
+      "e": "move",
+      "at": 1.065,
+      "dur": 1.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "FLEXES, NEVER TEARS \u2713",
+      "at": 3.899,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.065,
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": 3.899,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s08",
+   "start": 38.803,
+   "end": 46.687,
+   "line": "You set it on a huge stone pedestal. And over the years, the copper turns green... protecting itself from the salty air.",
+   "scene": "On its stone pedestal, the shiny copper slowly turns sea-green",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 1,
+        "skel": 1,
+        "skin": 1,
+        "xray": 0,
+        "straps": 1,
+        "flex": 0,
+        "green": [
+         "green",
+         0,
+         1
+        ],
+        "torch": 1,
+        "shop": 0
+       },
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      10,
+      0
+     ],
+     "dist": 34,
+     "height": 4
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.5,
+     "from": 1.0,
+     "to": 0.9
+    },
+    "events": [
+     {
+      "e": "green",
+      "at": 4.656,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "STONE PEDESTAL",
+      "at": 1.489,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#8a7a5a"
+     },
+     {
+      "t": "chip",
+      "text": "GREEN = PROTECTION",
+      "at": 4.656,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a7a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.489,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 4.656,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 46.687,
+   "end": 51.63,
+   "line": "Finally, a torch held high, for every ship arriving at the harbor.",
+   "scene": "Close on the raised torch blazing against the sky",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 1,
+        "skel": 1,
+        "skin": 1,
+        "xray": 0,
+        "straps": 1,
+        "flex": 0,
+        "green": 1,
+        "torch": 1,
+        "shop": 0
+       },
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      1.4,
+      20,
+      0.2
+     ],
+     "dist": 9,
+     "height": 0
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.4,
+     "from": -0.2,
+     "to": 0.3
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TORCH HELD HIGH",
+      "at": 0.994,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.994,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.681,
+     "name": "car_horn",
+     "gain": -16
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s10",
+   "start": 51.63,
+   "end": 56.61,
+   "line": "Congratulations! You just built the Statue of Liberty.",
+   "scene": "Golden hour: the green statue on its island with the city skyline behind",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "water": "#2a6a9a",
+     "amp": 0.3,
+     "hills": 20,
+     "flat": 120,
+     "groundY": -3,
+     "city": {
+      "blocks": 9,
+      "spacing": 8,
+      "height": 30,
+      "lit": 0.5
+     },
+     "cityAt": [
+      40,
+      0,
+      -110
+     ],
+     "props": [
+      {
+       "type": "box",
+       "o": {
+        "size": [
+         34,
+         1.2,
+         34
+        ],
+        "color": "#6a9e48"
+       },
+       "pos": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      {
+       "type": "tree",
+       "rep": {
+        "n": 10,
+        "area": [
+         30,
+         30
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0.8,
+       "seed": 5,
+       "s": 0.8
+      },
+      {
+       "type": "liberty",
+       "call": {
+        "ped": 1,
+        "skel": 1,
+        "skin": 1,
+        "xray": 0,
+        "straps": 1,
+        "flex": 0,
+        "green": 1,
+        "torch": 1,
+        "shop": 0
+       },
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      12,
+      0
+     ],
+     "dist": 48,
+     "height": 6
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0.5,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "STATUE OF LIBERTY",
+      "at": 3.258,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a9a7a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 3.258,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 18.9
+  },
+  {
+   "start": 18.9,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 34.04
+  },
+  {
+   "start": 34.04,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 46.687
+  },
+  {
+   "start": 46.687,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 56.61
+  }
+ ]
+}

@@ -1,0 +1,1506 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "statue",
+  "ten",
+  "island",
+  "heavy",
+  "copper",
+  "coins",
+  "hammered",
+  "hand",
+  "crush",
+  "iron",
+  "skeleton",
+  "straps",
+  "springs",
+  "move",
+  "tearing",
+  "pedestal",
+  "green",
+  "torch",
+  "Liberty"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "playful",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "An empty green island in a busy harbour, a ship gliding past",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 0,
+       "skel": 0,
+       "skin": 0,
+       "xray": 0,
+       "straps": 0,
+       "flex": 0,
+       "green": 0,
+       "torch": 0,
+       "shop": 0
+      },
+      "pos": [
+       0,
+       0.8,
+       0
+      ]
+     },
+     {
+      "type": "cship",
+      "pos": [
+       -30,
+       0.2,
+       20
+      ],
+      "ry": 0,
+      "s": 0.6,
+      "drive": [
+       1.5,
+       0
+      ],
+      "wrap": 90
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 44,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GIANT STATUE?",
+     "at": "statue",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "TALLER THAN 10 FLOORS",
+     "at": "ten",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d08a00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "statue",
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": "island",
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "In a workshop, a thin curved copper sheet lies on a wooden mold",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 0,
+       "skel": 0,
+       "skin": 0,
+       "xray": 0,
+       "straps": 0,
+       "flex": 0,
+       "green": 0,
+       "torch": 0,
+       "shop": 1
+      },
+      "pos": [
+       -14,
+       0.8,
+       0
+      ],
+      "o": {
+       "shop": [
+        14,
+        0,
+        0
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     2,
+     0
+    ],
+    "dist": 8,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": -0.1,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SOLID: TOO HEAVY ✕",
+     "at": "heavy",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "COPPER SKIN ≈ 2 COINS THICK",
+     "at": "coins",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#b87333"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "heavy",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "copper",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "coins",
+     "name": "cash",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Close: a hammer beats the copper sheet against the mold, piece by piece",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 0,
+       "skel": 0,
+       "skin": 0,
+       "xray": 0,
+       "straps": 0,
+       "flex": 0,
+       "green": 0,
+       "torch": 0,
+       "shop": 1
+      },
+      "pos": [
+       -14,
+       0.8,
+       0
+      ],
+      "o": {
+       "shop": [
+        14,
+        0,
+        0
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0.5,
+     2.2,
+     0
+    ],
+    "dist": 5,
+    "height": 1.2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.9,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "HAMMERED BY HAND",
+     "at": "hammered",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a5a2a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hammered",
+     "name": "knock",
+     "gain": -6
+    },
+    {
+     "at": "hand",
+     "name": "knock",
+     "gain": -6
+    },
+    {
+     "at": "piece",
+     "name": "knock",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "The hollow copper figure wobbles and dents in a strong sea wind",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 1,
+       "skel": 0,
+       "skin": 1,
+       "xray": 0,
+       "straps": 0,
+       "flex": [
+        "crush",
+        0,
+        3
+       ],
+       "green": 0,
+       "torch": 1,
+       "shop": 0
+      },
+      "pos": [
+       0,
+       0.8,
+       0
+      ]
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -14,
+       14,
+       0
+      ],
+      "o": {
+       "n": 220,
+       "spread": [
+        0.5,
+        8,
+        6
+       ],
+       "vel": [
+        12,
+        0,
+        0
+       ],
+       "g": 0,
+       "life": 2,
+       "size": 0.2,
+       "color": "#e8f4ff"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     0
+    ],
+    "dist": 26,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.0,
+    "to": 0.9,
+    "shake": [
+     {
+      "at": "crush",
+      "amp": 0.3,
+      "dur": 0.8
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "crush",
+     "at": "crush",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TOO THIN",
+     "at": "thin",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "stamp",
+     "text": "CRUSH!",
+     "at": "crush",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ff5a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "wind",
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": "crush",
+     "name": "glass_break",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -16
+   }
+  },
+  {
+   "line": 4,
+   "scene": "An iron tower skeleton rises from the pedestal, bar by bar",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 1,
+       "skel": [
+        "iron",
+        0,
+        1
+       ],
+       "skin": 0,
+       "xray": 0,
+       "straps": 0,
+       "flex": 0,
+       "green": 0,
+       "torch": 0,
+       "shop": 0
+      },
+      "pos": [
+       0,
+       0.8,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     12,
+     0
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.35
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "iron",
+     "at": "iron",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "IRON SKELETON",
+     "at": "skeleton",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#4a4a52"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "iron",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "skeleton",
+     "name": "knock",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "See-through copper skin: flat iron straps reach from the skeleton to the skin",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 1,
+       "skel": 1,
+       "skin": 1,
+       "xray": 0.85,
+       "straps": [
+        "straps",
+        0,
+        1
+       ],
+       "flex": 0,
+       "green": 0,
+       "torch": 1,
+       "shop": 0
+      },
+      "pos": [
+       0,
+       0.8,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     13,
+     0
+    ],
+    "dist": 16,
+    "height": 1
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.8,
+    "from": 0,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "straps",
+     "at": "straps",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "FLAT IRON STRAPS",
+     "at": "straps",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#c8a040"
+    },
+    {
+     "t": "chip",
+     "text": "LIKE SPRINGS",
+     "at": "springs",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "straps",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "springs",
+     "name": "boing",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "The skin flexes gently in wind and heat but holds together",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 1,
+       "skel": 1,
+       "skin": 1,
+       "xray": [
+        "move",
+        0.85,
+        0
+       ],
+       "straps": 1,
+       "flex": [
+        "move",
+        0,
+        1
+       ],
+       "green": 0,
+       "torch": 1,
+       "shop": 0
+      },
+      "pos": [
+       0,
+       0.8,
+       0
+      ]
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -14,
+       14,
+       0
+      ],
+      "o": {
+       "n": 160,
+       "spread": [
+        0.5,
+        8,
+        6
+       ],
+       "vel": [
+        10,
+        0,
+        0
+       ],
+       "g": 0,
+       "life": 2,
+       "size": 0.18,
+       "color": "#e8f4ff"
+      }
+     }
+    ],
+    "focus": [
+     0,
+     13,
+     0
+    ],
+    "dist": 22,
+    "height": 2
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.3,
+    "from": -0.1,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "move",
+     "at": "move",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "FLEXES, NEVER TEARS ✓",
+     "at": "tearing",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "move",
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": "tearing",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 7,
+   "scene": "On its stone pedestal, the shiny copper slowly turns sea-green",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 1,
+       "skel": 1,
+       "skin": 1,
+       "xray": 0,
+       "straps": 1,
+       "flex": 0,
+       "green": [
+        "green",
+        0,
+        1
+       ],
+       "torch": 1,
+       "shop": 0
+      },
+      "pos": [
+       0,
+       0.8,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     10,
+     0
+    ],
+    "dist": 34,
+    "height": 4
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "green",
+     "at": "green",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STONE PEDESTAL",
+     "at": "pedestal",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a7a5a"
+    },
+    {
+     "t": "chip",
+     "text": "GREEN = PROTECTION",
+     "at": "green",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a7a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pedestal",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "green",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Close on the raised torch blazing against the sky",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 1,
+       "skel": 1,
+       "skin": 1,
+       "xray": 0,
+       "straps": 1,
+       "flex": 0,
+       "green": 1,
+       "torch": 1,
+       "shop": 0
+      },
+      "pos": [
+       0,
+       0.8,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     1.4,
+     20,
+     0.2
+    ],
+    "dist": 9,
+    "height": 0
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": -0.2,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TORCH HELD HIGH",
+     "at": "torch",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d08a00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "torch",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "ship",
+     "name": "car_horn",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the green statue on its island with the city skyline behind",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "water": "#2a6a9a",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     40,
+     0,
+     -110
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        34,
+        1.2,
+        34
+       ],
+       "color": "#6a9e48"
+      },
+      "pos": [
+       0,
+       0.2,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        30,
+        30
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 0.8,
+      "seed": 5,
+      "s": 0.8
+     },
+     {
+      "type": "liberty",
+      "call": {
+       "ped": 1,
+       "skel": 1,
+       "skin": 1,
+       "xray": 0,
+       "straps": 1,
+       "flex": 0,
+       "green": 1,
+       "torch": 1,
+       "shop": 0
+      },
+      "pos": [
+       0,
+       0.8,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     12,
+     0
+    ],
+    "dist": 48,
+    "height": 6
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STATUE OF LIBERTY",
+     "at": "Liberty",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a7a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Liberty",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

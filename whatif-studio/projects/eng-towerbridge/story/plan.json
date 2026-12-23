@@ -1,0 +1,1654 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "city",
+  "ships",
+  "ramps",
+  "swallow",
+  "low",
+  "move",
+  "towers",
+  "steel",
+  "halves",
+  "pivot",
+  "counterweight",
+  "seesaw",
+  "push",
+  "swing",
+  "foot",
+  "walkways",
+  "wait",
+  "through",
+  "down",
+  "traffic",
+  "Tower"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A wide city river; a tall ship sails up toward the spot where a bridge is needed",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": 0,
+       "xray": 0,
+       "leaves": 0,
+       "weights": 0,
+       "open": 0,
+       "walk": 0,
+       "sides": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "cship",
+      "pos": [
+       0,
+       0.2,
+       -30
+      ],
+      "ry": -1.5708,
+      "s": 0.55,
+      "drive": [
+       0,
+       1.6
+      ],
+      "wrap": 80
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 40,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "NEW BRIDGE NEEDED",
+     "at": "bridge",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "BUT SHIPS MUST PASS",
+     "at": "ships",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "city",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "ships",
+     "name": "car_horn",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A ghost high bridge appears with enormously long ramps stretching deep into the city",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        60,
+        0.6,
+        3.4
+       ],
+       "color": "#d06a5a"
+      },
+      "pos": [
+       0,
+       16,
+       0
+      ],
+      "show": "high",
+      "pop": true
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        70,
+        0.6,
+        3.4
+       ],
+       "color": "#d06a5a"
+      },
+      "pos": [
+       -62,
+       8,
+       0
+      ],
+      "rz": 0.23,
+      "show": "ramps",
+      "pop": true
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        70,
+        0.6,
+        3.4
+       ],
+       "color": "#d06a5a"
+      },
+      "pos": [
+       62,
+       8,
+       0
+      ],
+      "rz": -0.23,
+      "show": "ramps",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     0
+    ],
+    "dist": 130,
+    "height": 34
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.35,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "high",
+     "at": "high",
+     "dur": 0.6
+    },
+    {
+     "e": "ramps",
+     "at": "ramps",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "RAMPS TOO LONG",
+     "at": "ramps",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "stamp",
+     "text": "✕",
+     "at": "swallow",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ff5a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "high",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "ramps",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "swallow",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "A low road across the river gives a little upward wiggle at its middle",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": 0,
+       "xray": 0,
+       "leaves": 1,
+       "weights": 0,
+       "open": [
+        "move",
+        0,
+        0.18
+       ],
+       "walk": 0,
+       "sides": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 22,
+    "height": 5
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.35
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "move",
+     "at": "move",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "KEEP IT LOW",
+     "at": "low",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "stamp",
+     "text": "MAKE IT MOVE!",
+     "at": "move",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "low",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "move",
+     "name": "idea",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Two stone towers rise from the river; the stone turns see-through to show a steel frame inside",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": [
+        "towers",
+        0,
+        1
+       ],
+       "xray": [
+        "steel",
+        0,
+        1
+       ],
+       "leaves": 0,
+       "weights": 0,
+       "open": 0,
+       "walk": 0,
+       "sides": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 28,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "towers",
+     "at": "towers",
+     "dur": 1.4
+    },
+    {
+     "e": "steel",
+     "at": "steel",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2 STONE TOWERS",
+     "at": "towers",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a7a5a"
+    },
+    {
+     "t": "chip",
+     "text": "STEEL INSIDE",
+     "at": "steel",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "towers",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "steel",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "The road deck appears in two halves, each hinged on a big pivot at its tower",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": 1,
+       "xray": 0,
+       "leaves": [
+        "halves",
+        0,
+        1
+       ],
+       "weights": 0,
+       "open": 0,
+       "walk": 0,
+       "sides": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "glow",
+      "pos": [
+       -4.3,
+       3,
+       1.8
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "size": 2.2
+      },
+      "show": "pivot"
+     },
+     {
+      "type": "glow",
+      "pos": [
+       4.3,
+       3,
+       1.8
+      ],
+      "o": {
+       "color": "#ffd23f",
+       "size": 2.2
+      },
+      "show": "pivot"
+     }
+    ],
+    "focus": [
+     0,
+     3.5,
+     0
+    ],
+    "dist": 20,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": -0.1,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "halves",
+     "at": "halves",
+     "dur": 1.2
+    },
+    {
+     "e": "pivot",
+     "at": "pivot",
+     "dur": 0.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2 HALVES",
+     "at": "halves",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "GIANT PIVOT",
+     "at": "pivot",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "halves",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "pivot",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "X-ray of a tower: a heavy counterweight sits behind the road like the far end of a seesaw",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": 1,
+       "xray": 0.85,
+       "leaves": 1,
+       "weights": [
+        "counterweight",
+        0,
+        1
+       ],
+       "open": [
+        "seesaw",
+        0,
+        0.3
+       ],
+       "walk": 0,
+       "sides": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     5,
+     3,
+     0
+    ],
+    "dist": 13,
+    "height": 1.5
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.25,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "counterweight",
+     "at": "counterweight",
+     "dur": 0.6
+    },
+    {
+     "e": "seesaw",
+     "at": "seesaw",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "COUNTERWEIGHT",
+     "at": "counterweight",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "LIKE A SEESAW",
+     "at": "seesaw",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "counterweight",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "seesaw",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "A tall ship approaches; both halves of the road swing up into the sky",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": 1,
+       "xray": 0,
+       "leaves": 1,
+       "weights": 0,
+       "open": [
+        "swing",
+        0,
+        1
+       ],
+       "walk": 0,
+       "sides": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "cship",
+      "pos": [
+       0,
+       0.2,
+       -26
+      ],
+      "ry": -1.5708,
+      "s": 0.55,
+      "move": [
+       "swing",
+       [
+        0,
+        0,
+        12
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     0
+    ],
+    "dist": 30,
+    "height": 6
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.55,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "swing",
+     "at": "swing",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "A GENTLE PUSH",
+     "at": "push",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "stamp",
+     "text": "UP!",
+     "at": "swing",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ship",
+     "name": "car_horn",
+     "gain": -12
+    },
+    {
+     "at": "push",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "swing",
+     "name": "slide_up",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "High walkways bridge the tower tops; tiny people walk across while the road is up",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": 1,
+       "xray": 0,
+       "leaves": 1,
+       "weights": 0,
+       "open": 1,
+       "walk": [
+        "walkways",
+        0,
+        1
+       ],
+       "sides": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "cship",
+      "pos": [
+       0,
+       0.2,
+       -14
+      ],
+      "ry": -1.5708,
+      "s": 0.55
+     },
+     {
+      "type": "person",
+      "row": {
+       "n": 5,
+       "dx": 1.6
+      },
+      "pos": [
+       0,
+       11.9,
+       0
+      ],
+      "ry": 1.5708,
+      "s": 0.35,
+      "show": "walkways"
+     }
+    ],
+    "focus": [
+     0,
+     10,
+     0
+    ],
+    "dist": 20,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.4,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "walkways",
+     "at": "walkways",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "ON FOOT?",
+     "at": "foot",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "HIGH WALKWAYS",
+     "at": "walkways",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "foot",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "walkways",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "wait",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 8,
+   "scene": "The ship sails through the gap, the halves lower, and cars roll across again",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": 1,
+       "xray": 0,
+       "leaves": 1,
+       "weights": 0,
+       "open": [
+        "down",
+        1,
+        0
+       ],
+       "walk": 1,
+       "sides": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "cship",
+      "pos": [
+       0,
+       0.2,
+       -12
+      ],
+      "ry": -1.5708,
+      "s": 0.55,
+      "move": [
+       "through",
+       [
+        0,
+        0,
+        30
+       ]
+      ]
+     },
+     {
+      "type": "car",
+      "rep": {
+       "n": 6,
+       "area": [
+        30,
+        1.6
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "y": 3.2,
+      "ry": 1.5708,
+      "s": 0.5,
+      "seed": 3,
+      "show": "traffic"
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 34,
+    "height": 8
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.2,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "through",
+     "at": "through",
+     "dur": 2.4
+    },
+    {
+     "e": "down",
+     "at": "down",
+     "dur": 2.0
+    },
+    {
+     "e": "traffic",
+     "at": "traffic",
+     "dur": 0.5
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SHIP THROUGH ✓",
+     "at": "through",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "chip",
+     "text": "TRAFFIC ROLLS",
+     "at": "traffic",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "through",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "down",
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": "traffic",
+     "name": "car_horn",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the twin-towered bridge over the river with the city behind",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "water": "#3a6a8a",
+    "amp": 0.15,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -2,
+    "city": {
+     "blocks": 8,
+     "spacing": 8,
+     "height": 16,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       -42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        40,
+        4,
+        60
+       ],
+       "color": "#8a8478"
+      },
+      "pos": [
+       42,
+       1,
+       0
+      ]
+     },
+     {
+      "type": "tbridge",
+      "call": {
+       "towers": 1,
+       "xray": 0,
+       "leaves": 1,
+       "weights": 0,
+       "open": 0,
+       "walk": 1,
+       "sides": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 46,
+    "height": 6
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TOWER BRIDGE",
+     "at": "Tower",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Tower",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

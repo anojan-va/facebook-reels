@@ -4,6 +4,7 @@
 import * as W from '/engine/world3d.js';
 import * as P from '/library/props.js';
 import { ENG } from '/library/eng.js';
+import { ENG2 } from '/library/eng2.js';
 import { rng, clamp, lerp, ease, E } from '/engine/core.js';
 const THREE = W.THREE;
 
@@ -131,6 +132,7 @@ const BUILD = {
   chair: (o) => { const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: o.color || '#2a2e36', roughness: 0.7 }); const seat = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.1, 0.7), m); seat.position.y = 0.45; const back = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.8, 0.08), m); back.position.set(0, 0.85, -0.33); const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.45, 8), m); leg.position.y = 0.22; g.add(seat, back, leg); g.traverse(c => { if (c.isMesh) c.castShadow = true; }); return g; },
 };
 for (const k in ENG) BUILD[k] = (o) => ENG[k](o);
+for (const k in ENG2) BUILD[k] = (o) => ENG2[k](o);
 function placeProps(st, list = [], anchors) {
   const items = [];
   for (const p of list) {

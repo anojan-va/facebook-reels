@@ -1,0 +1,965 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "house",
+  "four",
+  "pieces",
+  "rocket",
+  "sixteen",
+  "docks",
+  "slowly",
+  "Astronauts",
+  "hand",
+  "power",
+  "solar",
+  "football",
+  "boiling",
+  "freezing",
+  "radiators",
+  "ten",
+  "tons",
+  "floating",
+  "sunrises",
+  "International"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Earth glowing below the black sky; an empty orbit where a house will be built",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 2.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 0,
+       "dock": 0,
+       "more": 0,
+       "truss": 0,
+       "solar": 0,
+       "rads": 0,
+       "heat": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     44,
+     0
+    ],
+    "dist": 34,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.3,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "A HOUSE IN SPACE?",
+     "at": "house",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "400 KM UP",
+     "at": "four",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "house",
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": "four",
+     "name": "riser",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "scene": "The station's parts float apart like a kit, waiting to be joined",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 2.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 1,
+       "dock": 0.5,
+       "more": [
+        "pieces",
+        0,
+        1
+       ],
+       "truss": 0,
+       "solar": 0,
+       "rads": 0,
+       "heat": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     46,
+     -2
+    ],
+    "dist": 30,
+    "height": 6
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "pieces",
+     "at": "pieces",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TOO BIG FOR ONE ROCKET",
+     "at": "big",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "BUILD IT IN PIECES",
+     "at": "pieces",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "big",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "pieces",
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "scene": "A rocket blasts off from the launch pad carrying the first module",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 20,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a8a7a",
+    "groundSize": 200,
+    "props": [
+     {
+      "type": "rocketup",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "call": {
+       "lift": [
+        "rocket",
+        0,
+        0.5
+       ]
+      }
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        1,
+        6
+       ],
+       "color": "#5a5a60"
+      },
+      "pos": [
+       0,
+       -0.4,
+       0
+      ]
+     },
+     {
+      "type": "smoke",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "n": 200
+      }
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     0
+    ],
+    "dist": 34,
+    "height": 2
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.5,
+    "from": 2,
+    "to": 12
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "rocket",
+     "at": "rocket",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "FIRST MODULE",
+     "at": "module",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "16 ORBITS A DAY",
+     "at": "sixteen",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rocket",
+     "name": "thunder",
+     "gain": -4
+    },
+    {
+     "at": "sixteen",
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "scene": "Close: a second module glides in and docks onto the first, very slowly",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 2.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 1,
+       "dock": [
+        "docks",
+        0,
+        1
+       ],
+       "more": 0,
+       "truss": 0,
+       "solar": 0,
+       "rads": 0,
+       "heat": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     46,
+     -2
+    ],
+    "dist": 12,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.9,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "docks",
+     "at": "docks",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "DOCKING...",
+     "at": "docks",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "VERY SLOWLY",
+     "at": "slowly",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "docks",
+     "name": "hum",
+     "gain": -10
+    },
+    {
+     "at": "slowly",
+     "name": "tick",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "scene": "A spacewalking astronaut floats beside the modules, connecting cables by hand",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 2.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 1,
+       "dock": 1,
+       "more": 0.3,
+       "truss": 0,
+       "solar": 0,
+       "rads": 0,
+       "heat": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     },
+     {
+      "type": "astronaut",
+      "pos": [
+       1.6,
+       46.9,
+       -1.8
+      ],
+      "rz": 0.4,
+      "s": 0.45,
+      "bob": 0.08
+     }
+    ],
+    "focus": [
+     1,
+     46.5,
+     -1.6
+    ],
+    "dist": 7,
+    "height": 1
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.9,
+    "from": -0.1,
+    "to": 0.25
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SPACEWALK",
+     "at": "Astronauts",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "BY HAND",
+     "at": "hand",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d08a00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Astronauts",
+     "name": "hum",
+     "gain": -8
+    },
+    {
+     "at": "hand",
+     "name": "tick",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "scene": "The long truss extends and giant solar wings unfold from its ends",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 2.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 1,
+       "dock": 1,
+       "more": 0.6,
+       "truss": [
+        "power",
+        0,
+        1
+       ],
+       "solar": [
+        "unfold",
+        0,
+        1
+       ],
+       "rads": 0,
+       "heat": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     47,
+     -3
+    ],
+    "dist": 36,
+    "height": 8
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "power",
+     "at": "power",
+     "dur": 1.0
+    },
+    {
+     "e": "unfold",
+     "at": "unfold",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SOLAR WINGS",
+     "at": "solar",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a4a9a"
+    },
+    {
+     "t": "chip",
+     "text": "AS WIDE AS A FOOTBALL FIELD",
+     "at": "football",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "power",
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": "unfold",
+     "name": "slide_up",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "scene": "Glowing orange heat streams away from white radiator panels into space",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 2.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 1,
+       "dock": 1,
+       "more": 0.7,
+       "truss": 1,
+       "solar": 1,
+       "rads": 1,
+       "heat": [
+        "radiators",
+        0,
+        1
+       ],
+       "lights": 0
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     46.5,
+     -2
+    ],
+    "dist": 20,
+    "height": -3
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.3,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "radiators",
+     "at": "radiators",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "+120°C / −150°C",
+     "at": "boiling",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "RADIATORS DUMP HEAT",
+     "at": "radiators",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#ff8a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "boiling",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "freezing",
+     "name": "freeze",
+     "gain": -10
+    },
+    {
+     "at": "radiators",
+     "name": "hum",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "scene": "Module after module snaps on until the station is complete",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 2.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 1,
+       "dock": 1,
+       "more": [
+        "Piece",
+        0.4,
+        1
+       ],
+       "truss": 1,
+       "solar": 1,
+       "rads": 1,
+       "heat": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     46.5,
+     -3
+    ],
+    "dist": 40,
+    "height": 10
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": 0,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "Piece",
+     "at": "Piece",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "10+ YEARS",
+     "at": "ten",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "400+ TONS",
+     "at": "tons",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Piece",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "tons",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "scene": "Windows glow as the station sweeps over the sunrise line of the Earth",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 1.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 1,
+       "dock": 1,
+       "more": 1,
+       "truss": 1,
+       "solar": 1,
+       "rads": 1,
+       "heat": 0,
+       "lights": 1
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     45,
+     0
+    ],
+    "dist": 34,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.2,
+    "from": -0.2,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "PEOPLE LIVE HERE",
+     "at": "live",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "16 SUNRISES A DAY",
+     "at": "sunrises",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "floating",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "sunrises",
+     "name": "ding",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "scene": "The finished station gleaming above the blue planet",
+   "world": "space",
+   "w": {
+    "r": 40,
+    "sunDir": [
+     0.7,
+     0.45,
+     0.8
+    ],
+    "phase": 2.2,
+    "props": [
+     {
+      "type": "iss",
+      "call": {
+       "m1": 1,
+       "dock": 1,
+       "more": 1,
+       "truss": 1,
+       "solar": 1,
+       "rads": 1,
+       "heat": 0,
+       "lights": 1
+      },
+      "pos": [
+       0,
+       46,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     45,
+     -3
+    ],
+    "dist": 44,
+    "height": 6
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "INTERNATIONAL SPACE STATION",
+     "at": "International",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "International",
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

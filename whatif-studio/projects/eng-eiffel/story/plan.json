@@ -1,0 +1,1497 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "tallest",
+  "two",
+  "iron",
+  "eighteen",
+  "hand",
+  "tenth",
+  "legs",
+  "leaning",
+  "fall",
+  "wooden",
+  "sixty",
+  "platform",
+  "lattice",
+  "holes",
+  "through",
+  "curve",
+  "rivets",
+  "hundred",
+  "Eiffel"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "playful",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "An empty park in a big city; crowds look up at the open sky where something huge will rise",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 0,
+       "legs": 0,
+       "props": 0,
+       "plat": 0,
+       "upper": 0,
+       "solid": 0,
+       "top": 1,
+       "plan": 0,
+       "pile": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "person",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        10
+       ]
+      },
+      "at": [
+       0,
+       18
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 0.8
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     6
+    ],
+    "dist": 30,
+    "height": 3
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.4,
+    "from": 1,
+    "to": 10
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TALLEST IN THE WORLD?",
+     "at": "tallest",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "ONLY 2 YEARS",
+     "at": "two",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tallest",
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": "two",
+     "name": "clock",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A pile of thousands of small iron pieces stacks up on the empty site",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 0,
+       "legs": 0,
+       "props": 0,
+       "plat": 0,
+       "upper": 0,
+       "solid": 0,
+       "top": 1,
+       "plan": 0,
+       "pile": [
+        "iron",
+        0,
+        1
+       ],
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     1,
+     0
+    ],
+    "dist": 16,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "iron",
+     "at": "iron",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STONE: TOO HEAVY ✕",
+     "at": "heavy",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "18,000 IRON PIECES",
+     "at": "eighteen",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#8a5a2a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "heavy",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "iron",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "pieces",
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "A blueprint board: white lines of the plan draw themselves on blue paper",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 0,
+       "legs": 0,
+       "props": 0,
+       "plat": 0,
+       "upper": 0,
+       "solid": 0,
+       "top": 1,
+       "plan": [
+        "drawn",
+        0,
+        1
+       ],
+       "pile": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     9,
+     0
+    ],
+    "dist": 22,
+    "height": 0
+   },
+   "cam": {
+    "type": "push",
+    "a": 0,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "drawn",
+     "at": "drawn",
+     "dur": 3.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "DRAWN BY HAND",
+     "at": "hand",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#1d4e9e"
+    },
+    {
+     "t": "chip",
+     "text": "± 0.1 MM",
+     "at": "tenth",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "drawn",
+     "name": "tick",
+     "gain": -10
+    },
+    {
+     "at": "perfectly",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Four concrete foundations appear; four lattice legs rise from them, leaning inward",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": [
+        "First",
+        0,
+        1
+       ],
+       "legs": [
+        "legs",
+        0,
+        0.6
+       ],
+       "props": 0,
+       "plat": 0,
+       "upper": 0,
+       "solid": 0,
+       "top": 1,
+       "plan": 0,
+       "pile": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 30,
+    "height": 10
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": 0,
+    "to": 0.35
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "First",
+     "at": "First",
+     "dur": 0.6
+    },
+    {
+     "e": "legs",
+     "at": "legs",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "4 LEGS",
+     "at": "legs",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a5a2a"
+    },
+    {
+     "t": "chip",
+     "text": "LEANING IN",
+     "at": "leaning",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d08a00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "First",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "legs",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "leaning",
+     "name": "slide_down",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Wooden scaffold towers prop up the leaning legs until they reach each other",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 1,
+       "legs": [
+        "until",
+        0.6,
+        1
+       ],
+       "props": [
+        "prop",
+        0,
+        1
+       ],
+       "plat": 0,
+       "upper": 0,
+       "solid": 0,
+       "top": 1,
+       "plan": 0,
+       "pile": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 24,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.8,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "prop",
+     "at": "prop",
+     "dur": 1.4
+    },
+    {
+     "e": "until",
+     "at": "until",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "FALLING?",
+     "at": "fall",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ff5a3a"
+    },
+    {
+     "t": "chip",
+     "text": "WOODEN SUPPORTS",
+     "at": "wooden",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#a8783e"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fall",
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": "prop",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "meet",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "A giant iron platform joins the four legs together high above the park",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 1,
+       "legs": 1,
+       "props": 1,
+       "plat": [
+        "platform",
+        0,
+        1
+       ],
+       "upper": 0,
+       "solid": 0,
+       "top": 1,
+       "plan": 0,
+       "pile": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     0
+    ],
+    "dist": 26,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.3,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "platform",
+     "at": "platform",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "57 M UP",
+     "at": "sixty",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "FIRST PLATFORM",
+     "at": "platform",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sixty",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "platform",
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "The tower climbs higher; solid walls melt away into an open lattice and wind streaks straight through",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 1,
+       "legs": 1,
+       "props": 0,
+       "plat": 1,
+       "upper": [
+        "higher",
+        0,
+        0.75
+       ],
+       "solid": [
+        "lattice",
+        1,
+        0
+       ],
+       "top": 1,
+       "plan": 0,
+       "pile": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "jet",
+      "pos": [
+       -16,
+       14,
+       0
+      ],
+      "o": {
+       "n": 260,
+       "spread": [
+        0.5,
+        10,
+        6
+       ],
+       "vel": [
+        14,
+        0,
+        0
+       ],
+       "g": 0,
+       "life": 2.2,
+       "size": 0.22,
+       "color": "#e8f4ff"
+      },
+      "call": {
+       "amount": [
+        "through",
+        0,
+        1
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     13,
+     0
+    ],
+    "dist": 40,
+    "height": 4
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.6,
+    "from": 6,
+    "to": 14
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "higher",
+     "at": "higher",
+     "dur": 3.0
+    },
+    {
+     "e": "lattice",
+     "at": "lattice",
+     "dur": 1.6
+    },
+    {
+     "e": "through",
+     "at": "through",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "NOT SOLID",
+     "at": "solid",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "LATTICE = WIND GOES THROUGH",
+     "at": "lattice",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "higher",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "lattice",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "through",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Low angle up one curving leg; arrows trace the curve the wind pushes along",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 1,
+       "legs": 1,
+       "props": 0,
+       "plat": 1,
+       "upper": [
+        "curve",
+        0.75,
+        1
+       ],
+       "solid": 0,
+       "top": 1,
+       "plan": 0,
+       "pile": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       -12,
+       4,
+       6
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 2.4,
+       "color": "#ff8a3a",
+       "r": 0.16
+      },
+      "show": "push",
+      "pop": true
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       -12,
+       9,
+       6
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 2.4,
+       "color": "#ff8a3a",
+       "r": 0.16
+      },
+      "show": "push",
+      "pop": true
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       -12,
+       15,
+       6
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 2.4,
+       "color": "#ff8a3a",
+       "r": 0.16
+      },
+      "show": "push",
+      "pop": true
+     },
+     {
+      "type": "arrow",
+      "pos": [
+       -12,
+       21,
+       6
+      ],
+      "rz": -1.5708,
+      "o": {
+       "len": 2.4,
+       "color": "#ff8a3a",
+       "r": 0.16
+      },
+      "show": "push",
+      "pop": true
+     }
+    ],
+    "focus": [
+     0,
+     12,
+     0
+    ],
+    "dist": 22,
+    "height": -6
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.7,
+    "from": 0,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "curve",
+     "at": "curve",
+     "dur": 2.0
+    },
+    {
+     "e": "push",
+     "at": "push",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "THE CURVE = WIND'S SHAPE",
+     "at": "curve",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d08a00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "curve",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "push",
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": "demands",
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Camera rises up the finished tower to its tip three hundred metres above the city",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 1,
+       "legs": 1,
+       "props": 0,
+       "plat": 1,
+       "upper": 1,
+       "solid": 0,
+       "top": 1,
+       "plan": 0,
+       "pile": 0,
+       "lights": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     18,
+     0
+    ],
+    "dist": 34,
+    "height": 2
+   },
+   "cam": {
+    "type": "crane",
+    "a": 0.35,
+    "from": 0,
+    "to": 16
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2,500,000 RIVETS",
+     "at": "rivets",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "300 M · TALLEST ON EARTH",
+     "at": "hundred",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rivets",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "hundred",
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": "tallest",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Dusk: the tower glows gold over the city lights",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "city": {
+     "blocks": 9,
+     "spacing": 9,
+     "height": 14,
+     "lit": 0.5
+    },
+    "cityAt": [
+     0,
+     0,
+     -120
+    ],
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 24,
+       "area": [
+        70,
+        70
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 4,
+      "s": 1.1,
+      "jitter": true
+     },
+     {
+      "type": "eiffel",
+      "call": {
+       "found": 1,
+       "legs": 1,
+       "props": 0,
+       "plat": 1,
+       "upper": 1,
+       "solid": 0,
+       "top": 1,
+       "plan": 0,
+       "pile": 0,
+       "lights": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "person",
+      "rep": {
+       "n": 14,
+       "area": [
+        26,
+        10
+       ]
+      },
+      "at": [
+       0,
+       18
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 0.8
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     0
+    ],
+    "dist": 56,
+    "height": 4
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "EIFFEL TOWER",
+     "at": "Eiffel",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Eiffel",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

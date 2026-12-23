@@ -1,0 +1,1149 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "concert",
+  "sails",
+  "different",
+  "Nobody",
+  "years",
+  "mold",
+  "breakthrough",
+  "ball",
+  "sphere",
+  "Slice",
+  "curve",
+  "repeating",
+  "ribs",
+  "fan",
+  "tiles",
+  "rain",
+  "halls",
+  "sunset",
+  "Sydney"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "An empty stone podium on a harbour point with boats sailing by",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 0,
+       "sphere": 0,
+       "slice": 0,
+       "peel": 0,
+       "ribs": 0,
+       "tiles": 0,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "sphereAt": [
+        0,
+        22,
+        -6
+       ]
+      }
+     },
+     {
+      "type": "boat",
+      "pos": [
+       -10,
+       0.1,
+       22
+      ],
+      "ry": 0,
+      "drive": [
+       1.6,
+       0
+      ],
+      "wrap": 90,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 36,
+    "height": 8
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "CONCERT HALL",
+     "at": "concert",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "ROOF LIKE SAILS ⛵",
+     "at": "sails",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "concert",
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": "sails",
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Red wireframe sails, every one a different odd shape, hover over the podium",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 1,
+       "sphere": 0,
+       "slice": 0,
+       "peel": 0,
+       "ribs": 0,
+       "tiles": 0,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 36,
+    "height": 8
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.35
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "EVERY SHELL DIFFERENT",
+     "at": "different",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "stamp",
+     "text": "??",
+     "at": "Nobody",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ff5a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "different",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "Nobody",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "The wireframes linger as calendar years tick by",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 1,
+       "sphere": 0,
+       "slice": 0,
+       "peel": 0,
+       "ribs": 0,
+       "tiles": 0,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     0
+    ],
+    "dist": 30,
+    "height": 4
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.3,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "YEARS...",
+     "at": "years",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "1 MOLD PER SHELL ✕",
+     "at": "mold",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "years",
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": "mold",
+     "name": "sad_trombone",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "A giant glassy sphere appears over the harbour",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 0,
+       "sphere": [
+        "What",
+        0,
+        1
+       ],
+       "slice": 0,
+       "peel": 0,
+       "ribs": 0,
+       "tiles": 0,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "sphereAt": [
+        0,
+        14,
+        -4
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     12,
+     -4
+    ],
+    "dist": 34,
+    "height": 2
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": 0,
+    "to": 0.35
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "What",
+     "at": "What",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "IDEA!",
+     "at": "breakthrough",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ffd23f"
+    },
+    {
+     "t": "chip",
+     "text": "ONE BALL",
+     "at": "ball",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "breakthrough",
+     "name": "idea",
+     "gain": -6
+    },
+    {
+     "at": "ball",
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Colourful slices peel off the sphere's surface, all sharing the same curve",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 0,
+       "sphere": 1,
+       "slice": [
+        "Slice",
+        0,
+        1
+       ],
+       "peel": [
+        "curve",
+        0,
+        1
+       ],
+       "ribs": 0,
+       "tiles": 0,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "sphereAt": [
+        0,
+        14,
+        -4
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     -4
+    ],
+    "dist": 26,
+    "height": 1
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": 0,
+    "to": 0.5
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "Slice",
+     "at": "Slice",
+     "dur": 1.6
+    },
+    {
+     "e": "curve",
+     "at": "curve",
+     "dur": 1.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SLICE THE SPHERE",
+     "at": "Slice",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "SAME CURVE ✓",
+     "at": "curve",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Slice",
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": "curve",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "The peeled slices hover around the sphere like identical building blocks",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 0,
+       "sphere": 1,
+       "slice": 1,
+       "peel": 1,
+       "ribs": 0,
+       "tiles": 0,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "o": {
+       "sphereAt": [
+        0,
+        14,
+        -4
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     -4
+    ],
+    "dist": 30,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.2,
+    "from": -0.3,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "REPEATING PARTS",
+     "at": "repeating",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "repeating",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "parts",
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Concrete ribs rise one by one on the podium, fanning out into shell frames",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 0,
+       "sphere": 0,
+       "slice": 0,
+       "peel": 0,
+       "ribs": [
+        "ribs",
+        0,
+        1
+       ],
+       "tiles": 0,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     5,
+     0
+    ],
+    "dist": 34,
+    "height": 8
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "ribs",
+     "at": "ribs",
+     "dur": 4.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "CONCRETE RIBS",
+     "at": "ribs",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a8478"
+    },
+    {
+     "t": "chip",
+     "text": "LIKE A FAN",
+     "at": "fan",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d08a00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ribs",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "crane",
+     "name": "slide_down",
+     "gain": -10
+    },
+    {
+     "at": "fan",
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Gleaming white tiles sweep over the shells while rain washes them clean",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 0,
+       "sphere": 0,
+       "slice": 0,
+       "peel": 0,
+       "ribs": 1,
+       "tiles": [
+        "tiles",
+        0,
+        1
+       ],
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 30,
+    "height": 6,
+    "rain": true
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.7,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "tiles",
+     "at": "tiles",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "1,000,000+ TILES",
+     "at": "tiles",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "SELF-CLEANING IN RAIN",
+     "at": "rain",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tiles",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "rain",
+     "name": "rain",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -20
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Sunset: the sails glow warm over the water",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 0,
+       "sphere": 0,
+       "slice": 0,
+       "peel": 0,
+       "ribs": 1,
+       "tiles": 1,
+       "glow": [
+        "sunset",
+        0,
+        1
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 40,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": 0.3,
+    "to": 0.0
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "sunset",
+     "at": "sunset",
+     "dur": 1.2
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2 GREAT HALLS",
+     "at": "halls",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "halls",
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": "sunset",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the sail-roofed concert hall on its harbour point",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "water": "#1a7ab0",
+    "amp": 0.3,
+    "hills": 20,
+    "flat": 120,
+    "groundY": -3,
+    "city": {
+     "blocks": 9,
+     "spacing": 8,
+     "height": 30,
+     "lit": 0.5
+    },
+    "cityAt": [
+     -30,
+     0,
+     -90
+    ],
+    "props": [
+     {
+      "type": "opera",
+      "call": {
+       "podium": 1,
+       "wire": 0,
+       "sphere": 0,
+       "slice": 0,
+       "peel": 0,
+       "ribs": 1,
+       "tiles": 1,
+       "glow": 0.6
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "boat",
+      "pos": [
+       -10,
+       0.1,
+       20
+      ],
+      "ry": 0,
+      "drive": [
+       1.4,
+       0
+      ],
+      "wrap": 90,
+      "s": 1.4
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 48,
+    "height": 8
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "SYDNEY OPERA HOUSE",
+     "at": "Sydney",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Sydney",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

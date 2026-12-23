@@ -1,0 +1,1295 @@
+{
+ "title": "How the Colosseum Was Built",
+ "duration": 53.635,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 7.283,
+   "line": "Let's say... you want a stadium for fifty thousand people, two thousand years ago... with no steel at all.",
+   "scene": "An open plain of an ancient city; a crowd waits at an empty building site",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 0,
+        "tier2": 0,
+        "tier3": 0,
+        "inner": 0,
+        "seats": 0,
+        "gates": 0,
+        "hypo": 0,
+        "lifts": 0,
+        "vel": 0,
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "person",
+       "rep": {
+        "n": 20,
+        "area": [
+         30,
+         8
+        ]
+       },
+       "at": [
+        0,
+        24
+       ],
+       "ry": 3.1416,
+       "seed": 3,
+       "s": 0.7
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      10
+     ],
+     "dist": 36,
+     "height": 8
+    },
+    "cam": {
+     "type": "push",
+     "a": 0.4,
+     "from": 1.05,
+     "to": 0.92
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "50,000 PEOPLE",
+      "at": 2.807,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#2a6aff"
+     },
+     {
+      "t": "chip",
+      "text": "NO STEEL",
+      "at": 5.994,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#d0302a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.525,
+     "name": "murmur",
+     "gain": -12
+    },
+    {
+     "at": 5.994,
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 7.283,
+   "end": 12.937,
+   "line": "So you use arches. An arch carries weight around an opening, and down into the ground.",
+   "scene": "A single stone arch; glowing dots flow around its curve and down into the ground",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 0,
+        "tier2": 0,
+        "tier3": 0,
+        "inner": 0,
+        "seats": 0,
+        "gates": 0,
+        "hypo": 0,
+        "lifts": 0,
+        "vel": 0,
+        "demo": 1,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "o": {
+        "demoAt": [
+         0,
+         0,
+         26
+        ]
+       }
+      }
+     ],
+     "focus": [
+      0,
+      3.5,
+      26
+     ],
+     "dist": 12,
+     "height": 1
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.5,
+     "from": -0.1,
+     "to": 0.2
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "ARCH",
+      "at": 0.616,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     },
+     {
+      "t": "chip",
+      "text": "WEIGHT \u2192 GROUND",
+      "at": 4.706,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.616,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 4.706,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "zoom"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s03",
+   "start": 12.937,
+   "end": 17.73,
+   "line": "You stack them in rings... three floors of arches, one on top of another.",
+   "scene": "Rings of arches stack up: one tier, two, three",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": [
+         "stack",
+         0,
+         1
+        ],
+        "tier2": [
+         "three",
+         0,
+         1
+        ],
+        "tier3": [
+         "top",
+         0,
+         1
+        ],
+        "inner": 0,
+        "seats": 0,
+        "gates": 0,
+        "hypo": 0,
+        "lifts": 0,
+        "vel": 0,
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      5,
+      0
+     ],
+     "dist": 44,
+     "height": 12
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.6,
+     "from": 0,
+     "to": 0.35
+    },
+    "events": [
+     {
+      "e": "stack",
+      "at": 0.293,
+      "dur": 1.4
+     },
+     {
+      "e": "three",
+      "at": 1.83,
+      "dur": 1.4
+     },
+     {
+      "e": "top",
+      "at": 3.437,
+      "dur": 1.2
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "RINGS OF ARCHES",
+      "at": 0.293,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     },
+     {
+      "t": "chip",
+      "text": "3 FLOORS",
+      "at": 1.83,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.293,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 1.83,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 3.437,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s04",
+   "start": 17.73,
+   "end": 23.243,
+   "line": "For the inside, you use a secret weapon: Roman concrete, poured between stone walls.",
+   "scene": "Inside the ring, radial concrete walls fill in toward the arena",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "tier3": 1,
+        "inner": [
+         "concrete",
+         0,
+         1
+        ],
+        "seats": 0,
+        "gates": 0,
+        "hypo": 0,
+        "lifts": 0,
+        "vel": 0,
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "dist": 36,
+     "height": 26
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.3,
+     "from": 0,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "concrete",
+      "at": 2.977,
+      "dur": 2.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SECRET WEAPON",
+      "at": 1.458,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "ROMAN CONCRETE",
+      "at": 2.977,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#8a7a62"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.458,
+     "name": "dun_dun",
+     "gain": -10
+    },
+    {
+     "at": 2.977,
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s05",
+   "start": 23.243,
+   "end": 27.617,
+   "line": "Then you build the seats on sloping vaults, so everyone can see the arena.",
+   "scene": "Tiered seating slopes down toward the oval arena",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "tier3": 1,
+        "inner": 1,
+        "seats": [
+         "seats",
+         0,
+         1
+        ],
+        "gates": 0,
+        "hypo": 0,
+        "lifts": 0,
+        "vel": 0,
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "dist": 34,
+     "height": 22
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.6,
+     "from": 0,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "seats",
+      "at": 1.027,
+      "dur": 1.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "SLOPING SEATS",
+      "at": 1.027,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     },
+     {
+      "t": "chip",
+      "text": "EVERYONE CAN SEE",
+      "at": 3.132,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.027,
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": 3.132,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s06",
+   "start": 27.617,
+   "end": 33.79,
+   "line": "But how do fifty thousand people get in and out? Eighty numbered entrances. The whole crowd leaves in minutes.",
+   "scene": "Ground-floor archways light up all around: dozens of numbered entrances",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "tier3": 1,
+        "inner": 1,
+        "seats": 1,
+        "gates": [
+         "Eighty",
+         0,
+         1
+        ],
+        "hypo": 0,
+        "lifts": 0,
+        "vel": 0,
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "person",
+       "rep": {
+        "n": 26,
+        "area": [
+         44,
+         36
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "y": 0,
+       "seed": 8,
+       "s": 0.6,
+       "show": "minutes",
+       "rnd": true
+      }
+     ],
+     "focus": [
+      0,
+      2,
+      0
+     ],
+     "dist": 40,
+     "height": 10
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.4,
+     "from": 0,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "Eighty",
+      "at": 2.74,
+      "dur": 1.0
+     },
+     {
+      "e": "minutes",
+      "at": 5.157,
+      "dur": 1.0
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "80 ENTRANCES",
+      "at": 2.74,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     },
+     {
+      "t": "chip",
+      "text": "EMPTY IN MINUTES",
+      "at": 5.157,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.848,
+     "name": "murmur",
+     "gain": -12
+    },
+    {
+     "at": 2.74,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 5.157,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s07",
+   "start": 33.79,
+   "end": 40.243,
+   "line": "Under the floor, a maze of tunnels... with lifts pulled by ropes, to send animals up into the arena.",
+   "scene": "The arena floor vanishes to reveal a maze of tunnels; rope lifts rise toward the arena",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "tier3": 1,
+        "inner": 1,
+        "seats": 1,
+        "gates": 0,
+        "hypo": [
+         "tunnels",
+         0,
+         1
+        ],
+        "lifts": 1,
+        "vel": 0,
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      -1,
+      0
+     ],
+     "dist": 8,
+     "height": 16
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.4,
+     "from": 0,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "tunnels",
+      "at": 1.463,
+      "dur": 0.6
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "TUNNELS UNDER THE FLOOR",
+      "at": 1.463,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "ROPE LIFTS",
+      "at": 2.494,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#8a5a2a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 1.463,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 2.494,
+     "name": "slide_down",
+     "gain": -8
+    },
+    {
+     "at": 4.345,
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s08",
+   "start": 40.243,
+   "end": 45.087,
+   "line": "And for the hot sun? A giant cloth roof, pulled across by sailors.",
+   "scene": "A huge cloth awning stretches in from the top ring over the seats",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "day",
+     "skyCols": [
+      "#0a3a9a",
+      "#2a6ae0",
+      "#8ab8f0"
+     ],
+     "fogColor": "#8ab8f0",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "tier3": 1,
+        "inner": 1,
+        "seats": 1,
+        "gates": 0,
+        "hypo": 0,
+        "lifts": 0,
+        "vel": [
+         "cloth",
+         0,
+         1
+        ],
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      6,
+      0
+     ],
+     "dist": 40,
+     "height": 20
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.3,
+     "from": 0,
+     "to": 0.3
+    },
+    "events": [
+     {
+      "e": "cloth",
+      "at": 2.192,
+      "dur": 2.4
+     }
+    ],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "CLOTH ROOF",
+      "at": 2.192,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d08a00"
+     },
+     {
+      "t": "chip",
+      "text": "PULLED BY SAILORS",
+      "at": 3.794,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a6aff"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 2.192,
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": 3.794,
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 45.087,
+   "end": 49.15,
+   "line": "Almost two thousand years later... it's still standing.",
+   "scene": "Time sweeps: the great oval still stands under a moving sky",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "dusk",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "tier3": 1,
+        "inner": 1,
+        "seats": 1,
+        "gates": 0,
+        "hypo": 0,
+        "lifts": 0,
+        "vel": 0,
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      5,
+      0
+     ],
+     "dist": 48,
+     "height": 10
+    },
+    "cam": {
+     "type": "orbit",
+     "a": 0.2,
+     "from": -0.4,
+     "to": 0.4
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "~2,000 YEARS LATER",
+      "at": 0.15,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#5a5a6a"
+     },
+     {
+      "t": "chip",
+      "text": "STILL STANDING",
+      "at": 3.072,
+      "align": "center",
+      "y": 0.22,
+      "bg": "#2a9a4a"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": 3.072,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s10",
+   "start": 49.15,
+   "end": 53.635,
+   "line": "Congratulations! You just built the Colosseum.",
+   "scene": "Golden hour: the three-tiered amphitheatre glowing warm",
+   "params": {
+    "world": "land",
+    "w": {
+     "time": "golden",
+     "hills": 30,
+     "flat": 120,
+     "groundY": -0.6,
+     "ground": "#b8a878",
+     "groundSize": 240,
+     "props": [
+      {
+       "type": "pine",
+       "rep": {
+        "n": 14,
+        "area": [
+         90,
+         90
+        ]
+       },
+       "at": [
+        0,
+        0
+       ],
+       "seed": 4,
+       "s": 1.0
+      },
+      {
+       "type": "colosseum",
+       "call": {
+        "tier1": 1,
+        "tier2": 1,
+        "tier3": 1,
+        "inner": 1,
+        "seats": 1,
+        "gates": 0,
+        "hypo": 0,
+        "lifts": 0,
+        "vel": 0,
+        "demo": 0,
+        "attic": 1
+       },
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      5,
+      0
+     ],
+     "dist": 50,
+     "height": 10
+    },
+    "cam": {
+     "type": "pull",
+     "a": 0.5,
+     "from": 0.85,
+     "to": 1.0
+    },
+    "events": [],
+    "gfx": [
+     {
+      "t": "chip",
+      "text": "COLOSSEUM",
+      "at": 2.667,
+      "align": "center",
+      "y": 0.15,
+      "bg": "#d0a000"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": 2.667,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.6,
+   "end": 17.73
+  },
+  {
+   "start": 17.73,
+   "mood": "playful",
+   "intensity": 0.55,
+   "end": 33.79
+  },
+  {
+   "start": 33.79,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 45.087
+  },
+  {
+   "start": 45.087,
+   "mood": "triumph",
+   "intensity": 0.65,
+   "end": 53.635
+  }
+ ]
+}

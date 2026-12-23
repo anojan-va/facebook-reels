@@ -1,0 +1,1546 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "taller",
+  "light",
+  "walls",
+  "windows",
+  "weaker",
+  "roof",
+  "outward",
+  "fall",
+  "pointed",
+  "less",
+  "ribs",
+  "pillars",
+  "still",
+  "arms",
+  "back",
+  "Flying",
+  "stained-glass",
+  "floods",
+  "color",
+  "towers",
+  "Gothic",
+  "Notre-Dame"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A medieval town square with an empty plot in the middle",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 0,
+       "roof": 0,
+       "push": 0,
+       "arches": 0,
+       "vault": 0,
+       "butt": 0,
+       "windows": 0,
+       "towers": 0,
+       "arrows": 0,
+       "light": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     4,
+     0
+    ],
+    "dist": 40,
+    "height": 12
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TALLER THAN EVERYTHING",
+     "at": "taller",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "FULL OF LIGHT ☀",
+     "at": "light",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "taller",
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": "light",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Tall stone walls rise with pillars; they are thick and nearly windowless",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": [
+        "walls",
+        0,
+        1
+       ],
+       "roof": 0,
+       "push": 0,
+       "arches": 0,
+       "vault": 0,
+       "butt": 0,
+       "windows": 0,
+       "towers": 0,
+       "arrows": 0,
+       "light": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 34,
+    "height": 6
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": 0,
+    "to": 0.35
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "walls",
+     "at": "walls",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STONE WALLS",
+     "at": "walls",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a7a5a"
+    },
+    {
+     "t": "chip",
+     "text": "BIG WINDOWS = WEAKER",
+     "at": "weaker",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "walls",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "weaker",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "A heavy roof lands; red arrows show it shoving the wall tops outward as they lean",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 1,
+       "roof": 1,
+       "push": [
+        "outward",
+        0,
+        1
+       ],
+       "arches": 0,
+       "vault": 0,
+       "butt": 0,
+       "windows": 0,
+       "towers": 0,
+       "arrows": 1,
+       "light": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     0
+    ],
+    "dist": 40,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 1.5708,
+    "from": 1.0,
+    "to": 0.92,
+    "shake": [
+     {
+      "at": "fall",
+      "amp": 0.3,
+      "dur": 0.8
+     }
+    ]
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "outward",
+     "at": "outward",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "ROOF PUSHES OUT",
+     "at": "outward",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "stamp",
+     "text": "FALLING!",
+     "at": "fall",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ff5a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "roof",
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": "outward",
+     "name": "slide_down",
+     "gain": -6
+    },
+    {
+     "at": "fall",
+     "name": "dun_dun",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Pointed arches outline every bay of the walls",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 1,
+       "roof": 1,
+       "push": 0,
+       "arches": [
+        "pointed",
+        0,
+        1
+       ],
+       "vault": 0,
+       "butt": 0,
+       "windows": 0,
+       "towers": 0,
+       "arrows": 0,
+       "light": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     4
+    ],
+    "dist": 22,
+    "height": 2
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.4,
+    "from": -0.1,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "pointed",
+     "at": "pointed",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "POINTED ARCHES",
+     "at": "pointed",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "PUSH DOWN, NOT OUT",
+     "at": "less",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "pointed",
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": "less",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Roof lifted away: stone ribs criss-cross the ceiling and run down into the pillars",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 1,
+       "roof": 0,
+       "push": 0,
+       "arches": 1,
+       "vault": [
+        "ribs",
+        0,
+        1
+       ],
+       "butt": 0,
+       "windows": 0,
+       "towers": 0,
+       "arrows": 0,
+       "light": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     0
+    ],
+    "dist": 22,
+    "height": 16
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.4
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "ribs",
+     "at": "ribs",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "RIB VAULT",
+     "at": "ribs",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d08a00"
+    },
+    {
+     "t": "chip",
+     "text": "WEIGHT → PILLARS",
+     "at": "pillars",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ribs",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "pillars",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "With the roof back on, arrows still push the walls outward",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 1,
+       "roof": 1,
+       "push": [
+        "still",
+        0,
+        0.6
+       ],
+       "arches": 1,
+       "vault": 1,
+       "butt": 0,
+       "windows": 0,
+       "towers": 0,
+       "arrows": 1,
+       "light": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     0
+    ],
+    "dist": 40,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 1.5708,
+    "from": 1.0,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "still",
+     "at": "still",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STILL PUSHED OUT",
+     "at": "still",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "still",
+     "name": "slide_down",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Flying buttresses spring up outside, stone arms bracing the walls back in",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 1,
+       "roof": 1,
+       "push": 0,
+       "arches": 1,
+       "vault": 1,
+       "butt": [
+        "arms",
+        0,
+        1
+       ],
+       "windows": 0,
+       "towers": 0,
+       "arrows": 0,
+       "light": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     0
+    ],
+    "dist": 34,
+    "height": 10
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.7,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "arms",
+     "at": "arms",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "STONE ARMS PUSH BACK",
+     "at": "back",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "stamp",
+     "text": "FLYING BUTTRESSES",
+     "at": "Flying",
+     "y": 0.3,
+     "size": 84,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "arms",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "back",
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "Flying",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "The stone panels become giant stained-glass windows",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 1,
+       "roof": 1,
+       "push": 0,
+       "arches": 1,
+       "vault": 1,
+       "butt": 1,
+       "windows": [
+        "stained-glass",
+        0,
+        1
+       ],
+       "towers": 0,
+       "arrows": 0,
+       "light": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     6,
+     2
+    ],
+    "dist": 24,
+    "height": 2
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "stained-glass",
+     "at": "stained-glass",
+     "dur": 0.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WALLS FREE OF WEIGHT",
+     "at": "weight",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "STAINED GLASS",
+     "at": "stained-glass",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#8a3ad0"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "weight",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "stained-glass",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Coloured light glows in the windows; two tall towers rise at the front",
+   "world": "land",
+   "w": {
+    "time": "dusk",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 1,
+       "roof": 1,
+       "push": 0,
+       "arches": 1,
+       "vault": 1,
+       "butt": 1,
+       "windows": 1,
+       "towers": [
+        "towers",
+        0,
+        1
+       ],
+       "arrows": 0,
+       "light": [
+        "floods",
+        0,
+        1
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     -6,
+     8,
+     0
+    ],
+    "dist": 38,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": -0.9,
+    "from": 0,
+    "to": -0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "floods",
+     "at": "floods",
+     "dur": 1.2
+    },
+    {
+     "e": "towers",
+     "at": "towers",
+     "dur": 1.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "LIGHT IN EVERY COLOR",
+     "at": "color",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "2 FRONT TOWERS",
+     "at": "towers",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#8a7a5a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "floods",
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": "towers",
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the finished cathedral towering over the town",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#8a9a6a",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "house",
+      "rep": {
+       "n": 14,
+       "area": [
+        80,
+        20
+       ]
+      },
+      "at": [
+       0,
+       26
+      ],
+      "ry": 3.1416,
+      "seed": 3,
+      "s": 1.2
+     },
+     {
+      "type": "house",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        14
+       ]
+      },
+      "at": [
+       0,
+       -28
+      ],
+      "ry": 0,
+      "seed": 6,
+      "s": 1.2
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 10,
+       "area": [
+        80,
+        60
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 2
+     },
+     {
+      "type": "cathedral",
+      "call": {
+       "walls": 1,
+       "roof": 1,
+       "push": 0,
+       "arches": 1,
+       "vault": 1,
+       "butt": 1,
+       "windows": 1,
+       "towers": 1,
+       "arrows": 0,
+       "light": 0.6
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     8,
+     0
+    ],
+    "dist": 52,
+    "height": 8
+   },
+   "cam": {
+    "type": "pull",
+    "a": -0.8,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "GOTHIC CATHEDRAL",
+     "at": "Gothic",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "LIKE NOTRE-DAME",
+     "at": "Notre-Dame",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Gothic",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

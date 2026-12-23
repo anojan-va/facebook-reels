@@ -1,0 +1,1670 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "highway",
+  "valley",
+  "kilometers",
+  "traffic",
+  "straight",
+  "seven",
+  "Eiffel",
+  "lift",
+  "push",
+  "jacks",
+  "sixty",
+  "temporary",
+  "meet",
+  "mast",
+  "harp",
+  "screens",
+  "seventy",
+  "Millau"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "wonder",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "A deep green valley with a river; a highway ends at the cliff edge on each side",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 0,
+       "temps": 0,
+       "launch": 0,
+       "jacks": 0,
+       "masts": 0,
+       "cables": 0,
+       "screens": 0,
+       "cars": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     0
+    ],
+    "dist": 64,
+    "height": 14
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.4,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "HIGHWAY ACROSS?",
+     "at": "highway",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "2+ KM WIDE",
+     "at": "kilometers",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "highway",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "valley",
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "Cars crawl in a traffic jam along the valley floor",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 0,
+       "temps": 0,
+       "launch": 0,
+       "jacks": 0,
+       "masts": 0,
+       "cables": 0,
+       "screens": 0,
+       "cars": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        4,
+        0.06,
+        60
+       ],
+       "color": "#3a3c40"
+      },
+      "pos": [
+       -6,
+       0.06,
+       0
+      ]
+     },
+     {
+      "type": "car",
+      "row": {
+       "n": 9,
+       "dz": 2.4
+      },
+      "pos": [
+       -6,
+       0.1,
+       0
+      ],
+      "ry": 0,
+      "s": 0.6,
+      "seed": 2
+     }
+    ],
+    "focus": [
+     -6,
+     1,
+     0
+    ],
+    "dist": 20,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "HOURS OF TRAFFIC",
+     "at": "traffic",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    },
+    {
+     "t": "chip",
+     "text": "GO STRAIGHT ACROSS ➜",
+     "at": "straight",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "traffic",
+     "name": "car_horn",
+     "gain": -12
+    },
+    {
+     "at": "straight",
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Seven slender concrete piers rise from the valley floor",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": [
+        "seven",
+        0,
+        1
+       ],
+       "temps": 0,
+       "launch": 0,
+       "jacks": 0,
+       "masts": 0,
+       "cables": 0,
+       "screens": 0,
+       "cars": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     7,
+     0
+    ],
+    "dist": 56,
+    "height": 8
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "seven",
+     "at": "seven",
+     "dur": 2.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "7 PIERS",
+     "at": "seven",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#8a8478"
+    },
+    {
+     "t": "chip",
+     "text": "TALLEST > EIFFEL TOWER",
+     "at": "Eiffel",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d08a00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "seven",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "Eiffel",
+     "name": "riser",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Looking up from the river at the bare piers towering overhead",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 1,
+       "temps": 0,
+       "launch": 0,
+       "jacks": 0,
+       "masts": 0,
+       "cables": 0,
+       "screens": 0,
+       "cars": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     10,
+     0
+    ],
+    "dist": 16,
+    "height": -8
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": -0.2,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "CAN'T LIFT IT ✕",
+     "at": "lift",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "road",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "lift",
+     "name": "dun_dun",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "The steel deck starts sliding out over the gap from the cliff edge",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 1,
+       "temps": 0,
+       "launch": [
+        "push",
+        0,
+        0.3
+       ],
+       "jacks": 1,
+       "masts": 0,
+       "cables": 0,
+       "screens": 0,
+       "cars": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     -18,
+     13,
+     0
+    ],
+    "dist": 34,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "push",
+     "at": "push",
+     "dur": 2.4
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BUILT ON LAND",
+     "at": "land",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "PUSHED OUT",
+     "at": "push",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "land",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "push",
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "Yellow jacks pulse on the piers; temporary towers support the deck as it inches out",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 1,
+       "temps": [
+        "temporary",
+        0,
+        1
+       ],
+       "launch": [
+        "Giant",
+        0.3,
+        0.7
+       ],
+       "jacks": 1,
+       "masts": 0,
+       "cables": 0,
+       "screens": 0,
+       "cars": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     -8,
+     12,
+     0
+    ],
+    "dist": 24,
+    "height": 3
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.6,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "Giant",
+     "at": "Giant",
+     "dur": 4.0
+    },
+    {
+     "e": "temporary",
+     "at": "temporary",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "60 CM AT A TIME",
+     "at": "sixty",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    },
+    {
+     "t": "chip",
+     "text": "TEMPORARY TOWERS",
+     "at": "temporary",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a020"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "jacks",
+     "name": "knock",
+     "gain": -8
+    },
+    {
+     "at": "sixty",
+     "name": "tick",
+     "gain": -8
+    },
+    {
+     "at": "temporary",
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "The two halves creep toward each other and meet in the middle",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 1,
+       "temps": 1,
+       "launch": [
+        "halves",
+        0.7,
+        1
+       ],
+       "jacks": 1,
+       "masts": 0,
+       "cables": 0,
+       "screens": 0,
+       "cars": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     14,
+     0
+    ],
+    "dist": 30,
+    "height": 4
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.4,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "halves",
+     "at": "meet",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "MEET!",
+     "at": "meet",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "halves",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "meet",
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Tall white masts rise on every pier; cables fan down to the deck like harp strings",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 1,
+       "temps": 0,
+       "launch": 1,
+       "jacks": 0,
+       "masts": [
+        "mast",
+        0,
+        1
+       ],
+       "cables": [
+        "cables",
+        0,
+        1
+       ],
+       "screens": 0,
+       "cars": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     16,
+     0
+    ],
+    "dist": 40,
+    "height": 6
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.5,
+    "from": 0,
+    "to": 0.3
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "mast",
+     "at": "mast",
+     "dur": 1.4
+    },
+    {
+     "e": "cables",
+     "at": "cables",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "MASTS",
+     "at": "mast",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "LIKE A HARP",
+     "at": "harp",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "mast",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "cables",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 8,
+   "scene": "Glass wind screens line the deck as cars glide across high above the river",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 1,
+       "temps": 0,
+       "launch": 1,
+       "jacks": 0,
+       "masts": 1,
+       "cables": 1,
+       "screens": [
+        "screens",
+        0,
+        1
+       ],
+       "cars": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     4,
+     14.5,
+     0
+    ],
+    "dist": 12,
+    "height": 1.5
+   },
+   "cam": {
+    "type": "slide",
+    "a": 0.9,
+    "from": -1,
+    "to": 1
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "screens",
+     "at": "screens",
+     "dur": 1.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WIND SCREENS",
+     "at": "screens",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    },
+    {
+     "t": "chip",
+     "text": "270 M ABOVE THE RIVER",
+     "at": "seventy",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "screens",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "cars",
+     "name": "car_drive",
+     "gain": -10
+    },
+    {
+     "at": "seventy",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the cable-stayed bridge skimming over the valley",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 50,
+    "flat": 110,
+    "groundY": -2,
+    "terrain": true,
+    "props": [
+     {
+      "type": "box",
+      "o": {
+       "size": [
+        6,
+        0.1,
+        40
+       ],
+       "color": "#2a8ac0"
+      },
+      "pos": [
+       4,
+       0.05,
+       0
+      ]
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 18,
+       "area": [
+        40,
+        36
+       ]
+      },
+      "at": [
+       0,
+       0
+      ],
+      "seed": 3,
+      "s": 0.8
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       -38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 5
+     },
+     {
+      "type": "tree",
+      "rep": {
+       "n": 14,
+       "area": [
+        24,
+        36
+       ]
+      },
+      "at": [
+       38,
+       0
+      ],
+      "y": 14.2,
+      "seed": 6
+     },
+     {
+      "type": "millau",
+      "call": {
+       "piers": 1,
+       "temps": 0,
+       "launch": 1,
+       "jacks": 0,
+       "masts": 1,
+       "cables": 1,
+       "screens": 1,
+       "cars": 1
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     12,
+     0
+    ],
+    "dist": 70,
+    "height": 10
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "MILLAU VIADUCT",
+     "at": "Millau",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#d0a000"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Millau",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

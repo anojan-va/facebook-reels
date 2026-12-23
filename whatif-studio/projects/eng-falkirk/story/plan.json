@@ -1,0 +1,1137 @@
+{
+ "hook": null,
+ "progress": false,
+ "style": "cosmic",
+ "highlight": [
+  "canals",
+  "higher",
+  "eleven",
+  "day",
+  "new",
+  "arms",
+  "axe",
+  "axle",
+  "tank",
+  "boats",
+  "bottom",
+  "top",
+  "clever",
+  "weight",
+  "same",
+  "balanced",
+  "kettles",
+  "level",
+  "swap",
+  "Falkirk"
+ ],
+ "music": [
+  {
+   "at": 0,
+   "mood": "playful",
+   "intensity": 0.6
+  },
+  {
+   "at": 3,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "at": 6,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "at": 8,
+   "mood": "triumph",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "scene": "Two canals: a high aqueduct ending in mid-air above a low basin",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": 0,
+       "tanks": 0,
+       "boats": 0,
+       "turn": 0,
+       "aq": 1,
+       "basin": 1,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     10,
+     8,
+     0
+    ],
+    "dist": 50,
+    "height": 6
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.3,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2 CANALS",
+     "at": "canals",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    },
+    {
+     "t": "chip",
+     "text": "24 M HIGHER",
+     "at": "higher",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "canals",
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": "higher",
+     "name": "slide_up",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 1,
+   "scene": "A long staircase of locks, a boat inching up step by step",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "locks",
+      "pos": [
+       -16,
+       0,
+       0
+      ],
+      "call": {
+       "prog": [
+        "staircase",
+        0,
+        3.4
+       ]
+      }
+     }
+    ],
+    "focus": [
+     0,
+     3,
+     0
+    ],
+    "dist": 34,
+    "height": 10
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.5,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "staircase",
+     "at": "staircase",
+     "dur": 4.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "11 LOCKS",
+     "at": "eleven",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#5a5a6a"
+    },
+    {
+     "t": "chip",
+     "text": "ALMOST A WHOLE DAY",
+     "at": "day",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "staircase",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "day",
+     "name": "clock",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 2,
+   "scene": "Back at the gap between the canals; an idea sparks",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": 0,
+       "tanks": 0,
+       "boats": 0,
+       "turn": 0,
+       "aq": 1,
+       "basin": 1,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     4,
+     8,
+     0
+    ],
+    "dist": 34,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.15,
+    "from": -0.1,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "stamp",
+     "text": "SOMETHING NEW!",
+     "at": "new",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "new",
+     "name": "idea",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 3,
+   "scene": "Two giant curved steel arms rise on a single huge axle",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": [
+        "arms",
+        0,
+        1
+       ],
+       "tanks": 0,
+       "boats": 0,
+       "turn": 0,
+       "aq": 1,
+       "basin": 1,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     3,
+     10,
+     0
+    ],
+    "dist": 46,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.15,
+    "from": -0.1,
+    "to": 0.25
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "arms",
+     "at": "arms",
+     "dur": 2.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "2 ARMS",
+     "at": "arms",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "chip",
+     "text": "ONE AXLE",
+     "at": "axle",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#5a5a6a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "arms",
+     "name": "slide_up",
+     "gain": -8
+    },
+    {
+     "at": "axle",
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 4,
+   "scene": "Water tanks pop on at both ends of the arms",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": 1,
+       "tanks": [
+        "tank",
+        0,
+        1
+       ],
+       "boats": 0,
+       "turn": 0,
+       "aq": 1,
+       "basin": 1,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     3,
+     10,
+     0
+    ],
+    "dist": 44,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.25,
+    "from": 0.1,
+    "to": -0.1
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "tank",
+     "at": "tank",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "WATER TANKS",
+     "at": "tank",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tank",
+     "name": "pop",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 5,
+   "scene": "One boat sails into the bottom tank as another sails into the top",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": 1,
+       "tanks": 1,
+       "boats": [
+        "boat",
+        0,
+        1
+       ],
+       "turn": 0,
+       "aq": 1,
+       "basin": 1,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     3,
+     10,
+     0
+    ],
+    "dist": 44,
+    "height": 4
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.2,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "boat",
+     "at": "boat",
+     "dur": 3.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BOTTOM ⬇",
+     "at": "bottom",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "chip",
+     "text": "TOP ⬆",
+     "at": "top",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d0302a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "boat",
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": "top",
+     "name": "car_horn",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 6,
+   "scene": "Close on a tank: the water glows; balance scales show both tanks weigh the same",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": 1,
+       "tanks": 1,
+       "boats": 1,
+       "turn": 0,
+       "aq": 1,
+       "basin": 1,
+       "glow": [
+        "clever",
+        0,
+        1
+       ]
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     0,
+     19,
+     0
+    ],
+    "dist": 16,
+    "height": 5
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.6,
+    "from": 1.0,
+    "to": 0.9
+   },
+   "in": {
+    "type": "zoom"
+   },
+   "events": [
+    {
+     "e": "clever",
+     "at": "clever",
+     "dur": 0.8
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BOAT PUSHES OUT ITS OWN WEIGHT",
+     "at": "weight",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a8ad8"
+    },
+    {
+     "t": "chip",
+     "text": "⚖ ALWAYS THE SAME",
+     "at": "same",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#2a9a4a"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "clever",
+     "name": "idea",
+     "gain": -8
+    },
+    {
+     "at": "weight",
+     "name": "gulp",
+     "gain": -10
+    },
+    {
+     "at": "same",
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 7,
+   "scene": "Perfectly balanced, the wheel starts to turn",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": 1,
+       "tanks": 1,
+       "boats": 1,
+       "turn": [
+        "turns",
+        0,
+        0.5
+       ],
+       "aq": 1,
+       "basin": 1,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     3,
+     10,
+     0
+    ],
+    "dist": 46,
+    "height": 4
+   },
+   "cam": {
+    "type": "orbit",
+    "a": 0.2,
+    "from": -0.15,
+    "to": 0.2
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "turns",
+     "at": "turns",
+     "dur": 3.6
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "BALANCED",
+     "at": "balanced",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a9a4a"
+    },
+    {
+     "t": "chip",
+     "text": "≈ A FEW KETTLES OF POWER",
+     "at": "kettles",
+     "align": "center",
+     "y": 0.22,
+     "bg": "#d08a00"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "balanced",
+     "name": "blip",
+     "gain": -8
+    },
+    {
+     "at": "turns",
+     "name": "hum",
+     "gain": -8
+    },
+    {
+     "at": "kettles",
+     "name": "whistle",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 8,
+   "scene": "The wheel completes its half-turn; tanks stay level and the boats swap places",
+   "world": "land",
+   "w": {
+    "time": "day",
+    "skyCols": [
+     "#0a3a9a",
+     "#2a6ae0",
+     "#8ab8f0"
+    ],
+    "fogColor": "#8ab8f0",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": 1,
+       "tanks": 1,
+       "boats": 1,
+       "turn": [
+        "Gears",
+        0.5,
+        1
+       ],
+       "aq": 1,
+       "basin": 1,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     4,
+     9,
+     0
+    ],
+    "dist": 48,
+    "height": 5
+   },
+   "cam": {
+    "type": "push",
+    "a": 0.2,
+    "from": 1.05,
+    "to": 0.92
+   },
+   "in": {
+    "type": "cut"
+   },
+   "events": [
+    {
+     "e": "Gears",
+     "at": "Gears",
+     "dur": 4.0
+    }
+   ],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "TANKS STAY LEVEL",
+     "at": "level",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    },
+    {
+     "t": "stamp",
+     "text": "SWAP!",
+     "at": "swap",
+     "y": 0.3,
+     "size": 100,
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Gears",
+     "name": "hum",
+     "gain": -8
+    },
+    {
+     "at": "swap",
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "line": 9,
+   "scene": "Golden hour: the elegant wheel between the two canals",
+   "world": "land",
+   "w": {
+    "time": "golden",
+    "hills": 30,
+    "flat": 120,
+    "groundY": -0.6,
+    "ground": "#6a9e48",
+    "groundSize": 240,
+    "props": [
+     {
+      "type": "tree",
+      "rep": {
+       "n": 16,
+       "area": [
+        60,
+        20
+       ]
+      },
+      "at": [
+       -10,
+       -24
+      ],
+      "seed": 4,
+      "s": 1.0
+     },
+     {
+      "type": "falkirk",
+      "call": {
+       "arms": 1,
+       "tanks": 1,
+       "boats": 1,
+       "turn": 1,
+       "aq": 1,
+       "basin": 1,
+       "glow": 0
+      },
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "focus": [
+     8,
+     9,
+     0
+    ],
+    "dist": 52,
+    "height": 6
+   },
+   "cam": {
+    "type": "pull",
+    "a": 0.5,
+    "from": 0.85,
+    "to": 1.0
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "events": [],
+   "gfx": [
+    {
+     "t": "chip",
+     "text": "FALKIRK WHEEL",
+     "at": "Falkirk",
+     "align": "center",
+     "y": 0.15,
+     "bg": "#2a6aff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "congratulations",
+     "name": "applause",
+     "gain": -12
+    },
+    {
+     "at": "Falkirk",
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}
