@@ -1,0 +1,197 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/trieste-sinking.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a 1950s bathyscaphe submarine with a long grey float hull and a small steel sphere hanging underneath, sinking into dark blue water, a few lights glowing",
+   "seed": 81000
+  },
+  {
+   "out": "img/trieste-surface.jpg",
+   "prompt": "1960 archival documentary look, slightly grainy film, muted colours, photorealistic, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces, people only from behind or in silhouette. a 1950s bathyscaphe with a long grey float hull bobbing on a rough grey Pacific ocean, navy ship in the distance, overcast sky",
+   "seed": 81007
+  },
+  {
+   "out": "img/sphere-inside.jpg",
+   "prompt": "1960 archival documentary look, slightly grainy film, muted colours, photorealistic, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces, people only from behind or in silhouette. inside a tiny cramped steel sphere cabin of a 1950s deep-sea submarine, two men seen from behind hunched over gauges and a small round window, dim yellow light",
+   "seed": 81014
+  },
+  {
+   "out": "img/window-crack.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. close-up of a thick round acrylic porthole window with a fresh crack spreading across it, darkness and particles outside, tense",
+   "seed": 81021
+  },
+  {
+   "out": "img/porthole-dark.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. view from inside a submarine through a small round porthole into total black water with a few drifting particles lit by a weak beam",
+   "seed": 81028
+  },
+  {
+   "out": "img/sediment-cloud.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a cloud of fine pale sediment billowing up from the sea floor in a submarine's lights, like fog, almost nothing visible",
+   "seed": 81035
+  },
+  {
+   "out": "img/trench-depth.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. looking down into a vast dark ocean trench, steep rock walls fading into black, tiny submarine light far below, sense of enormous depth",
+   "seed": 81042
+  },
+  {
+   "out": "img/everest-water.jpg",
+   "prompt": "Epic photorealistic illustration, horizontal 16:9, no text, letters, numbers or logos. A snowy Himalayan mountain peak sitting entirely underwater at the bottom of a deep ocean, the whole mountain submerged far below the bright surface, thick blue water above its summit, fish swimming high above it",
+   "seed": 81549
+  },
+  {
+   "out": "img/pressure-hull.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a steel deep-sea submersible sphere in total darkness, condensation and stress, tiny bubbles, crushing pressure mood",
+   "seed": 81056
+  },
+  {
+   "out": "img/cameron-sub.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a tall thin vertical green deep-sea submersible descending through dark blue water, bright lights at its base, no people visible",
+   "seed": 81063
+  },
+  {
+   "out": "img/alvin-1977.jpg",
+   "prompt": "1960 archival documentary look, slightly grainy film, muted colours, photorealistic, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces, people only from behind or in silhouette. a small white deep-sea submersible with bright lights and a robotic arm hovering over volcanic black rock on the seafloor",
+   "seed": 81070
+  },
+  {
+   "out": "img/vent-city.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a hydrothermal vent field with giant white tube worms with blood red plumes, crabs and clams crowded around shimmering warm water, deep sea",
+   "seed": 81077
+  },
+  {
+   "out": "img/tubeworm-close.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, horizontal 16:9, no text or logos. A dense cluster of giant tube worms at a hydrothermal vent: long white tubes as tall as a person topped with bright blood red plumes, shimmering water, crabs at their base",
+   "seed": 81584
+  },
+  {
+   "out": "img/europa.jpg",
+   "prompt": "Space photography, photorealistic, horizontal 16:9. No text or logos. Jupiter's icy moon Europa with cracked white and brown ice surface, Jupiter large in the black sky behind",
+   "seed": 81091
+  },
+  {
+   "out": "img/marine-snow-fall.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. marine snow, countless tiny white flakes slowly falling through dark blue water toward the deep sea floor",
+   "seed": 81098
+  },
+  {
+   "out": "img/whale-sinking.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. the body of a dead grey whale slowly sinking through dark blue water, rays of faint light from above, peaceful and eerie",
+   "seed": 81105
+  },
+  {
+   "out": "img/whale-fall.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a whale skeleton lying on the dark deep sea floor surrounded by hagfish, crabs and small creatures, lit by a submersible's lights",
+   "seed": 81112
+  },
+  {
+   "out": "img/whale-bones.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. close-up of white whale bones on the deep sea floor covered in tiny red fuzzy worms, extreme macro, deep sea lights",
+   "seed": 81119
+  },
+  {
+   "out": "img/osedax-macro.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. extreme macro of tiny red feathery bone-eating worms rooted into white bone, glowing red plumes, black background",
+   "seed": 81126
+  },
+  {
+   "out": "img/sleeper-shark.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a large slow grey sleeper shark gliding over a whale carcass in the dark deep sea, submersible lights",
+   "seed": 81133
+  },
+  {
+   "out": "img/whale-island.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. wide view of a deep sea floor at night with a single glowing island of life around a whale skeleton in the darkness",
+   "seed": 81140
+  },
+  {
+   "out": "img/trench-camera.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a deep-sea camera lander with lights and a bait cage resting on the trench floor in total darkness, small pale fish approaching",
+   "seed": 81147
+  },
+  {
+   "out": "img/snailfish-ghost.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a small pale pink translucent snailfish with a soft jelly-like body hovering near a deep sea camera, dark background",
+   "seed": 81154
+  },
+  {
+   "out": "img/amphipods.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a swarm of pale shrimp-like amphipods crowding on the dark mud of a deep ocean trench in a camera light",
+   "seed": 81161
+  },
+  {
+   "out": "img/rov-dark.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a deep-sea robot ROV with powerful lights descending in total darkness, cable trailing above",
+   "seed": 81168
+  },
+  {
+   "out": "img/plastic-bag-deep.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a single crumpled clear plastic bag lying on grey mud at the bottom of a deep ocean trench, lit by a robot's spotlight, darkness all around, plain bag with no printing",
+   "seed": 81175
+  },
+  {
+   "out": "img/plastic-drifting.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a plain clear plastic bag drifting down through dark blue water like a ghost, slowly sinking into the deep, plain bag with no printing",
+   "seed": 81182
+  },
+  {
+   "out": "img/amphipod-plastic.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. extreme macro of a pale translucent amphipod with tiny colourful plastic fibres visible inside its body, black background",
+   "seed": 81189
+  },
+  {
+   "out": "img/fibres-water.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. tiny colourful microplastic fibres and fragments floating in dark blue water, macro",
+   "seed": 81196
+  },
+  {
+   "out": "img/sonar-map.jpg",
+   "prompt": "Scientific 3D seafloor visualisation, horizontal 16:9, clean render on a plain dark background, absolutely no text, numbers, labels, interface or logos. A sonar map of an undersea mountain range in rainbow depth colours, the rest of the seafloor a flat dark unmapped grey",
+   "seed": 81703
+  },
+  {
+   "out": "img/mars-surface.jpg",
+   "prompt": "Space photography, photorealistic, horizontal 16:9. No text or logos. the rusty red surface of Mars with craters and canyons seen from orbit, crisp detail",
+   "seed": 81210
+  },
+  {
+   "out": "img/seamount-dark.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a huge unexplored undersea mountain rising out of the darkness, faint light on its slopes, sense of mystery",
+   "seed": 81217
+  },
+  {
+   "out": "img/new-species.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. a strange translucent never-before-seen deep sea creature with glowing blue spots drifting in the dark",
+   "seed": 81224
+  },
+  {
+   "out": "img/bioluminescence.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. deep sea creatures glowing with blue and green bioluminescent light in total darkness, jellyfish and tiny fish lights",
+   "seed": 81231
+  },
+  {
+   "out": "img/submersible-window.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, deep blue-black water, soft light beams, floating particles, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces. view from inside a modern deep-sea submersible through a round window, a small pale fish drifting calmly in the lights outside, darkness beyond",
+   "seed": 81238
+  },
+  {
+   "out": "img/surface-sunset.jpg",
+   "prompt": "Cinematic photography, photorealistic, horizontal 16:9. No text or logos. the calm open Pacific Ocean at sunset seen from just above the water, endless horizon",
+   "seed": 81245
+  },
+  {
+   "out": "img/ocean-cross.jpg",
+   "prompt": "Epic illustration, photorealistic, horizontal 16:9. No text, letters, numbers or logos. cross-section of the ocean from the bright blue surface down through twilight to the black trench floor, a tiny submarine at the bottom",
+   "seed": 81252
+  },
+  {
+   "out": "img/send-down.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, horizontal 16:9, no text or logos. A scientific deep-sea camera lander, a metal frame with lights and glass spheres, sinking down into the black depths, seen from above, bright lights shining downward",
+   "seed": 81759
+  }
+ ]
+}

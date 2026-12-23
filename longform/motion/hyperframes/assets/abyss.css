@@ -1,0 +1,9 @@
+/* deep-sea look (ocean video): navy-black water, cyan bioluminescent accent, faint sonar rings */
+#root { background: radial-gradient(ellipse at 50% 30%, #0b2236 0%, #04101b 55%, #01060b 100%); color: #eef8fb; }
+.cy { color: #3cf0c8; text-shadow: 0 0 30px #3cf0c888; }
+.lab2 { font-family: Mont; font-weight: 800; text-transform: uppercase; letter-spacing: 7px; color: #7fb6c8; }
+.motes { position: absolute; inset: 0; background-image:
+  radial-gradient(1.6px 1.6px at 10% 20%, #9fe 50%, transparent 51%), radial-gradient(1px 1px at 30% 70%, #9fe8 50%, transparent 51%),
+  radial-gradient(1.4px 1.4px at 55% 15%, #9fe9 50%, transparent 51%), radial-gradient(1px 1px at 80% 45%, #9fe7 50%, transparent 51%),
+  radial-gradient(2px 2px at 90% 80%, #9fe6 50%, transparent 51%), radial-gradient(1px 1px at 6% 60%, #9fe6 50%, transparent 51%);
+  background-size: 520px 300px; opacity: .55; }

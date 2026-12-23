@@ -11,7 +11,7 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "music_duck_db": 7.5, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape" | "sonar", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
           # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice | archive
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -90,6 +90,10 @@ SFX.update({
     "zap":        (LS / "electric-glitch.mp3", 0.3, 0.3, 0.6, 0.6),
     "thunder":    (LS / "thunder-rumble.mp3", 0.96, 0.9, 7.0, 0.7),
     "thunder-deep": (LS / "thunder-deep.mp3", 0.43, 0.4, 5.0, 0.7),
+    "hull-crack": (LS / "hull-crack.mp3", 0.83, 0.8, 5.0, 0.8),
+    "bubbles":    (LS / "bubbles.mp3", 0.13, 0.1, 4.0, 0.5),
+    "ping":       (LS / "ping.mp3", 0.13, 0.1, 1.1, 0.9),
+    "sinking":    (LS / "sinking.mp3", 3.16, 3.0, 9.0, 0.5),
 })
 AMB = {"crowd-murmur": LS / "crowd-murmur.mp3"}
 # real-world beds (rumble, geiger, seismograph, rain, paper rustle...): drop an mp3 into sfx/amb/, use "amb": {"name": stem}
@@ -799,6 +803,35 @@ def caption_tape_layer(words, active, accent=(150, 220, 60)):
     return np.asarray(im)
 
 
+@lru_cache(maxsize=96)
+def caption_sonar_layer(words, active, ping, accent=(60, 240, 200)):
+    """Alternate caption look 'sonar': clean white words with a soft cyan glow, the active word in the accent colour,
+    and a sonar ping (dot + expanding ring, `ping` 0..9) to the left of the phrase."""
+    f = ImageFont.truetype(INTER if Path(INTER).exists() else ANTON, 54)
+    sp = f.getlength(" ")
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    pad = 96
+    im = Image.new("RGBA", (tw + pad + 40, asc + desc + 60), (0, 0, 0, 0))
+    gl = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d, dg = ImageDraw.Draw(im), ImageDraw.Draw(gl)
+    cy = 30 + (asc + desc) / 2
+    r = 6 + ping * 3.2
+    a = int(220 * (1 - ping / 10))
+    d.ellipse([40 - r, cy - r, 40 + r, cy + r], outline=(*accent, a), width=3)
+    d.ellipse([34, cy - 6, 46, cy + 6], fill=(*accent, 255))
+    x = pad
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        col = (*accent, 255) if k == active else (245, 250, 252, 255)
+        dg.text((x, 30), w, font=f, fill=(*accent, 150) if k == active else (0, 30, 40, 220), stroke_width=6,
+                stroke_fill=(*accent, 90) if k == active else (0, 20, 30, 200))
+        d.text((x, 30), w, font=f, fill=col)
+        x += wl + sp
+    gl = gl.filter(ImageFilter.GaussianBlur(8))
+    return np.asarray(Image.alpha_composite(gl, im))
+
+
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
 
 
@@ -836,7 +869,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -982,10 +1015,16 @@ def main():
         fo = int(2.0 * SR)
         gain[-fo:] *= np.linspace(1, 0, fo)
         mix += music * gain[:, None] * spec.get("music_volume", 0.35)
+    runs = []                                       # consecutive shots with the same bed play as one continuous segment
     for si, sh in enumerate(shots):
         amb = sh.get("amb")
-        if amb:
-            a, b = int(starts[si] * SR), int(ends[si] * SR)
+        if amb and runs and runs[-1][2] == amb and runs[-1][1] == si - 1:
+            runs[-1][1] = si
+        elif amb:
+            runs.append([si, si, amb])
+    for si, sj, amb in runs:
+        if True:
+            a, b = int(starts[si] * SR), int(ends[sj] * SR)
             need = (b - a) / SR + 0.1
             alen = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                                   str(AMB[amb["name"]])]))
@@ -1198,6 +1237,23 @@ def main():
                     cx = 1.15 - 1.3 * p
                     glow = np.exp(-(((xs - cx) * 1.6) ** 2 + ((ys - 0.45) * 1.1) ** 2) / (0.08 + 0.25 * w))[..., None]
                     fr = np.clip(mix * (1 - 0.25 * w) + glow * np.array([255, 170, 80], np.float32) * (1.4 * w), 0, 255).astype(np.uint8)
+                elif kind == "sink":
+                    # descent: A drifts up and away, B rises from below through a burst of rising bubbles
+                    e_ = ease_io(p)
+                    off = int(H * e_)
+                    fr = np.vstack([A[off:], B[:off]]) if 0 < off < H else (A if off <= 0 else B)
+                    w = math.sin(math.pi * p)
+                    if w > 0.02:
+                        img = Image.fromarray(fr).convert("RGBA")
+                        ov = Image.new("RGBA", img.size, (0, 0, 0, 0))
+                        dd = ImageDraw.Draw(ov)
+                        rng = np.random.default_rng(cut * 7919)
+                        for bx, by0, br, sp_ in zip(rng.uniform(0, W, 70), rng.uniform(0, 1, 70), rng.uniform(4, 26, 70), rng.uniform(0.6, 1.4, 70)):
+                            by = H * (1.1 - ((by0 + p * sp_ * 1.6) % 1.3))
+                            bx2 = bx + 14 * math.sin(by / 60 + bx)
+                            dd.ellipse([bx2 - br, by - br, bx2 + br, by + br], outline=(220, 245, 255, int(170 * w)), width=2)
+                            dd.ellipse([bx2 - br * 0.45, by - br * 0.6, bx2 - br * 0.1, by - br * 0.25], fill=(255, 255, 255, int(120 * w)))
+                        fr = np.asarray(Image.alpha_composite(img, ov).convert("RGB"))
                 elif kind == "ripple":
                     # water-drop impact: concentric ripples push out from the centre while B shows through the rings
                     w = math.sin(math.pi * p)
@@ -1278,6 +1334,11 @@ def main():
                         k_in = ease_out((T - s) / 0.10)
                         lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
                         blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "sonar":
+                        k_in = ease_out((T - s) / 0.14)
+                        ping = int(min(9, (T - s) / 0.08))
+                        blit(fr, caption_sonar_layer(wds, act, ping, tuple(look.get("accent", (60, 240, 200)))), W / 2,
+                             H * 0.86 - bar_h * 0.3 + 10 * (1 - k_in), alpha=k_in)
                     elif look.get("captions") == "tape":
                         k_in = ease_out((T - s) / 0.12)
                         blit(fr, caption_tape_layer(wds, act, tuple(look.get("accent", (150, 220, 60)))), W / 2,

@@ -23,7 +23,7 @@ renders in `longform/output/`. Sample to copy from: `longform/spotlight-effect/`
 | — | "high user retention edit in audio and visuals" | Every cut has a transition SFX; every reveal has a graphic + hit |
 | 1 | "duration not exceeding 20 minutes, 10–20 is good" | Aim for ~12–14 min (≈1,900–2,200 words at this voice's ~2.8 w/s); check the total before rendering |
 | What-if thumbnail | "do not add human or realistic person in thumbnail" | Thumbnails: no people or realistic faces. Use the subject itself (e.g. fireball over a city) (e.g. fireball over a city). Rotate thumbnail styles (see Anti-template rules); the dark-art + huge words + red arrow formula (`asteroid-full/thumb/make_thumb.py`) is only one of them |
-| Oil thumbnails | "do not follow the same pattern, give me a totally different which we never used" | Thumbnail style must differ from the previous video's. A tiny human figure counts as a person: keep it out of thumbnails (ant video used an ant instead). Styles so far: dark art + huge condensed words + arrow/tag (asteroid…oil v1, sun); clean studio minimal, crossed-out 2×2 grid, magnifier zoom bubble (`oil/thumb2/make_thumb.py`); evidence board, data chart, split cross-section (`yellowstone/thumb`); podium ranking, collectible trading cards, ten-item ranking grid (`planets/thumb`); waterline ruler, before/after real map, melting ice-cube Earth (`ice/thumb`); broadsheet front page, then-vs-now split, NASA flare + warning tape (`carrington/thumb`); macro + measuring ruler, macro + countdown timer, field-notebook page with taped photo (`ant/thumb`) |
+| Oil thumbnails | "do not follow the same pattern, give me a totally different which we never used" | Thumbnail style must differ from the previous video's. A tiny human figure counts as a person: keep it out of thumbnails (ant video used an ant instead). Styles so far: dark art + huge condensed words + arrow/tag (asteroid…oil v1, sun); clean studio minimal, crossed-out 2×2 grid, magnifier zoom bubble (`oil/thumb2/make_thumb.py`); evidence board, data chart, split cross-section (`yellowstone/thumb`); podium ranking, collectible trading cards, ten-item ranking grid (`planets/thumb`); waterline ruler, before/after real map, melting ice-cube Earth (`ice/thumb`); broadsheet front page, then-vs-now split, NASA flare + warning tape (`carrington/thumb`); macro + measuring ruler, macro + countdown timer, field-notebook page with taped photo (`ant/thumb`); sonar lock-on over real footage, true-scale depth ruler, object in red circle, face-on real creature (`ocean/thumb`) |
 | Sun video | "do not follow the same templated editing … so it will not show as templated video" | Every video gets a different look (captions, accent colour, chapter cards, transitions, grade). See Anti-template rules |
 | Channel review | asked whether we are "doing in template way" after a video on YouTube's inauthentic-content demonetisation | Follow the Anti-template rules below on every video, and log each video in `longform/variety-log.md` |
 | What-if timeline graphics | "when the narrator says +1 month or +1000 years the motion graphics not show it correctly" | Every on-screen time stop must match the spoken jump exactly: the timeline card (`motion/hyperframes/timeline.html`, vars stop/from/label/dur) needs a stop for every narrated jump, full labels with units, a big "+ N UNIT" readout, and the highlight landing while the line is spoken. Never reuse a card for a different time. QA: grab a frame at each time-jump shot. |
@@ -51,8 +51,8 @@ Before writing a script, read `longform/variety-log.md` (one row per video) and 
    comment. Mark it in the script (`[HOST TAKE]`) and tell the user it is there; offer that they record it themselves
    (their own voice is the strongest authenticity signal). Never present an AI persona as a real expert.
 3. **Look.** Rotate visual looks; never reuse the previous video's combination of caption style, accent colour,
-   chapter-card design, transition mix and colour grade. Building blocks in `make_long.py` "look" (box / mono / pill / line / serif / tape captions,
-   letterbox bars, sticky HUD, per-shot grade incl. doc / lava / space / ice / archive (sepia) / macro, iris/slide/leak/blur/push/warp/wave/burn/ripple transitions) and the classic look; new cards are
+   chapter-card design, transition mix and colour grade. Building blocks in `make_long.py` "look" (box / mono / pill / line / serif / tape / sonar captions,
+   letterbox bars, sticky HUD, per-shot grade incl. doc / lava / space / ice / archive (sepia) / macro / abyss, iris/slide/leak/blur/push/warp/wave/burn/ripple/sink transitions) and the classic look; new cards are
    welcome (each video should add at least one topic-specific graphic nobody has seen on the channel).
 4. **Voice delivery.** Same narrator is fine (series identity), but change the delivery brief per video
    (urgent / awe-struck / playful / calm investigative) and the pace; consider the user's own voice for the host take.
@@ -100,7 +100,18 @@ Separate channel (YouTube policies, monetization, step-by-step skill guides for 
   - Each video keeps a `motion.sh` that rebuilds its layers (renders are git-ignored).
   - **Voice takes**: Gemini sometimes returns a broken take (ant take6: 655 s, pitch 77 Hz) — check every take's length
     against ~2.6–3 words/s and its pitch before building. Long pauses (> 0.9 s) and trailing silence make static
-    shots: tighten them to 0.6 s (`ant/` pause-trim step keeps originals in `chapters/orig/`).
+    shots: tighten them to 0.6 s with `python3 longform/trim_pauses.py <project>` (keeps originals in `chapters/orig/`).
+    Never ask Gemini TTS for a "hushed"/"whispering" delivery: it whispers (2.0 w/s, unstable pitch); use "warm, full voice,
+    never whispering". Transcribe every take with faster-whisper (decode with ffmpeg to float32 yourself; the bundled
+    av is broken) and listen for mangled words (ocean take 2 said "sun or face" for "sunrise"); re-record those.
+    If the full-mix transcription drops a phrase (whisper.json gap → a 0 s shot in the stills log), patch the cached
+    words from a single-take transcription shifted by the take's offset.
+  - Public-domain deep-sea footage: NOAA Ocean Exploration WP API
+    `https://oceanexplorer.noaa.gov/wp-json/wp/v2/media?media_type=video&per_page=30&search=Q` (old pages 404). Many clips
+    carry a burned-in "OCEAN EXPLORATION" logo for the whole clip, title cards or software UI: check corner sheets of
+    every cut and crop (`ocean/stock/*-crop.mp4`). Real Mixkit underwater ambience / sonar / hull-crack SFX are in
+    `longform/sfx` (`deep`, `sonar` beds; `hull-crack`, `bubbles`, `ping`, `sinking`). Consecutive shots with the same
+    `amb` now play as one continuous bed (no pumping on every cut).
   - **Real ambience beds**: any mp3 in `longform/sfx/amb/` (rain, breeze, crickets…) is usable as `"amb"`; short beds
     loop. Mixkit sound effects: `https://mixkit.co/free-sound-effects/<query>/` lists ids; the file is
     `https://assets.mixkit.co/active_storage/sfx/<id>/<id>-preview.mp3` (titles on the page sit one item off).

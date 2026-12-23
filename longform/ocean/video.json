@@ -1,0 +1,5584 @@
+{
+ "out": "../output/ocean-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav",
+  "chapters/take9.wav",
+  "chapters/take10.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "start": 0.0,
+   "volume": 0.62
+  },
+  {
+   "shot": 16,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 27,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 31,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 57,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 85,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 98,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 111,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  },
+  {
+   "shot": 131,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62
+  },
+  {
+   "shot": 162,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 186,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62
+  },
+  {
+   "shot": 213,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 224,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15
+  },
+  {
+   "shot": 245,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  }
+ ],
+ "music_volume": 0.36,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "sonar",
+  "accent": [
+   60,
+   240,
+   200
+  ],
+  "grade": "abyss"
+ },
+ "shots": [
+  {
+   "text": "At about nine thousand metres below the Pacific Ocean,",
+   "v": {
+    "img": "img/trieste-sinking.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "two men heard a crack.",
+   "v": {
+    "img": "img/trieste-sinking.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "punch": {
+    "at": "@crack"
+   },
+   "sfx": [
+    {
+     "name": "hull-crack",
+     "at": "@crack"
+    }
+   ],
+   "shake": [
+    "@crack"
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Not a creak.",
+   "v": {
+    "img": "img/sphere-inside.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Not a groan.",
+   "v": {
+    "img": "img/porthole-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "A crack, loud enough to shake the whole cabin around them.",
+   "v": {
+    "img": "img/window-crack.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "hull-crack",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "shake": [
+    0.15
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "It was January the twenty third, nineteen sixty.",
+   "v": {
+    "img": "img/trieste-surface.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/trieste",
+     "at": "@january"
+    }
+   ],
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "Jacques Piccard and Don Walsh were sealed inside a steel sphere about two metres wide,",
+   "v": {
+    "img": "img/sphere-inside.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "hanging under a submarine called the Trieste,",
+   "v": {
+    "img": "img/trieste-sinking.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.55
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "sinking toward the deepest point on Earth.",
+   "v": {
+    "img": "img/trieste-sinking.jpg",
+    "focus": [
+     0.38,
+     0.6
+    ],
+    "zoom": 1.75,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.6
+    ],
+    "to_zoom": 2.0
+   },
+   "sfx": [
+    {
+     "name": "sinking",
+     "at": "@sinking"
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Outside the walls,",
+   "v": {
+    "img": "img/pressure-hull.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "the water was pushing in with a force",
+   "v": {
+    "img": "img/pressure-hull.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "no human body could survive for a single second.",
+   "v": {
+    "img": "img/pressure-hull.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They had just under two kilometres still to go.",
+   "v": {
+    "video": "stock/marine-snow-lift.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And something had just broken.",
+   "v": {
+    "img": "img/window-crack.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.7
+   },
+   "music_fx": "drop",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@broken"
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They looked at each other.",
+   "v": {
+    "img": "img/porthole-dark.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And they kept going.",
+   "v": {
+    "video": "stock/bubbles.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "bubbles",
+     "at": 0.1
+    }
+   ],
+   "in": "whip",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "I want to tell you why.",
+   "v": {
+    "video": "stock/anglerfish.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Because what they found at the bottom,",
+   "v": {
+    "video": "stock/whiplash.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and what's been found there since,",
+   "v": {
+    "video": "stock/whiplash.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "is stranger than almost anything you'll see in a science fiction film.",
+   "v": {
+    "video": "stock/whiplash.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Here's how I want to tell it.",
+   "v": {
+    "video": "stock/rov.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Of all the things that have ever sunk,",
+   "v": {
+    "video": "stock/whiplash.mp4",
+    "start": 30.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "dived or drifted to the bottom of the ocean,",
+   "v": {
+    "video": "stock/whiplash.mp4",
+    "start": 33.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "three visitors tell you almost everything about the place.",
+   "v": {
+    "video": "stock/nodules.mp4",
+    "start": 80.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "A handful of people in steel balls.",
+   "v": {
+    "img": "img/trieste-surface.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "ping",
+     "at": 0.1
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "A dead whale.",
+   "v": {
+    "img": "img/whale-sinking.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "ping",
+     "at": 0.1
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And a plastic bag.",
+   "v": {
+    "img": "img/plastic-drifting.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "ping",
+     "at": 0.1
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "That's the story of this video.",
+   "v": {
+    "video": "stock/sun-rays.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "Three visitors.",
+   "v": {
+    "video": "stock/under-surface.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.05
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "And by the end,",
+   "v": {
+    "img": "img/plastic-bag-deep.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "muffle",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "I think the last one will bother you more than the crack did.",
+   "v": {
+    "img": "img/plastic-bag-deep.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Before we go down, let's get the size of this thing in our heads, because I honestly didn't have it right.",
+   "v": {
+    "video": "motion/c_size.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "sink",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.45,
+     "gain": 0.7
+    },
+    {
+     "name": "ping",
+     "at": 2.45,
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The deepest place in the ocean is called the Challenger Deep.",
+   "v": {
+    "video": "stock/nodules.mp4",
+    "start": 45.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "It's a slot at the bottom of the Mariana Trench,",
+   "v": {
+    "video": "stock/sonar-crop.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "sonar",
+    "gain": 0.1
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "in the western Pacific,",
+   "v": {
+    "video": "stock/sonar-crop.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and it's about eleven kilometres down.",
+   "v": {
+    "video": "stock/sonar-crop.mp4",
+    "start": 7.0,
+    "zoom": 1.4,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Eleven kilometres sounds like a number.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "11 KM",
+      "white"
+     ],
+     [
+      "JUST A NUMBER?",
+      [
+       60,
+       240,
+       200
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@number"
+    ],
+    "size": 170
+   },
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@number"
+    }
+   ],
+   "in": "sink",
+   "captions": false,
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "So here's a picture.",
+   "v": {
+    "video": "stock/open-ocean.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "If you dropped Mount Everest into it, the summit would still be sitting under more than two kilometres of water.",
+   "v": {
+    "video": "motion/d_everest.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "sink",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "A passenger jet cruises at about the same height above",
+   "v": {
+    "video": "stock/above-clouds.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "you as the bottom of that trench is below the surface.",
+   "v": {
+    "video": "stock/above-clouds.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "And the water down there is heavy.",
+   "v": {
+    "video": "stock/dumbo.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "At the bottom, the pressure is more than a thousand times what you feel right now.",
+   "v": {
+    "video": "motion/pressure.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "sink",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Imagine the weight of a small car,",
+   "v": {
+    "img": "img/pressure-hull.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "boom",
+     "at": "@car",
+     "gain": 0.6
+    }
+   ],
+   "in": "blur",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "resting on every square centimetre of your body.",
+   "v": {
+    "img": "img/pressure-hull.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Every bit of you, at the same time.",
+   "v": {
+    "video": "stock/seacucumber.mp4",
+    "start": 55.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Oh, and it's completely dark.",
+   "v": {
+    "video": "stock/jelly-dark.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Sunlight fades fast in water.",
+   "v": {
+    "video": "stock/sun-rays2.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "By a thousand metres down,",
+   "v": {
+    "video": "stock/jelly2.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "the last of it is gone.",
+   "v": {
+    "video": "stock/jelly2.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Everything below that has never seen a sunrise.",
+   "v": {
+    "video": "stock/anglerfish.mp4",
+    "start": 22.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Not once, in all of history.",
+   "v": {
+    "video": "stock/anglerfish.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "So the obvious question is,",
+   "v": {
+    "video": "stock/auv-lower.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "why would anyone go there?",
+   "v": {
+    "video": "stock/auv-lower.mp4",
+    "start": 9.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And for a long time,",
+   "v": {
+    "img": "img/trieste-surface.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "the honest answer was,",
+   "v": {
+    "img": "img/trieste-surface.jpg",
+    "focus": [
+     0.5700000000000001,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5700000000000001,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "to prove that you could.",
+   "v": {
+    "img": "img/trieste-surface.jpg",
+    "focus": [
+     0.6900000000000001,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.6900000000000001,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "The Trieste wasn't really a submarine. It was more like an underwater balloon.",
+   "v": {
+    "video": "motion/c_v1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "sink",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.45,
+     "gain": 0.7
+    },
+    {
+     "name": "ping",
+     "at": 2.45,
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "A huge float on top, full of petrol,",
+   "v": {
+    "img": "img/trieste-surface.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "because petrol is lighter than water and barely squeezes under pressure.",
+   "v": {
+    "img": "img/trieste-surface.jpg",
+    "focus": [
+     0.62,
+     0.4
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.4
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "And hanging under it, that small steel sphere,",
+   "v": {
+    "img": "img/sphere-inside.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "with two men folded up inside.",
+   "v": {
+    "img": "img/sphere-inside.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "To go down, they let it sink.",
+   "v": {
+    "img": "img/trieste-sinking.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "bubbles",
+     "at": "@sink"
+    }
+   ],
+   "in": "blur",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "To come back up,",
+   "v": {
+    "video": "stock/bubbles2.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "they dropped tonnes of iron pellets.",
+   "v": {
+    "video": "stock/bubbles2.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "That was the whole plan.",
+   "v": {
+    "video": "stock/bubbles2.mp4",
+    "start": 30.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "No engine to drive them home.",
+   "v": {
+    "video": "stock/rov.mp4",
+    "start": 5.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Just, let go of the weight, and hope.",
+   "v": {
+    "video": "stock/bubbles.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The trip down took nearly five hours.",
+   "v": {
+    "video": "motion/trip.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "sink",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Somewhere past nine thousand metres came the crack.",
+   "v": {
+    "img": "img/window-crack.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "hull-crack",
+     "at": "@crack"
+    }
+   ],
+   "shake": [
+    "@crack"
+   ],
+   "in": "blur",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They later found out it was a window in the entrance tunnel,",
+   "v": {
+    "img": "img/pressure-hull.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "a flooded section outside their cabin,",
+   "v": {
+    "img": "img/pressure-hull.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "separated from them by a thick steel hatch.",
+   "v": {
+    "img": "img/pressure-hull.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "If it had been their window,",
+   "v": {
+    "img": "img/submersible-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "you wouldn't be watching this video about them.",
+   "v": {
+    "img": "img/submersible-window.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And then they landed.",
+   "v": {
+    "img": "img/sediment-cloud.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.4
+   },
+   "music_fx": "muffle",
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@landed",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They had twenty minutes at the bottom of the world.",
+   "v": {
+    "video": "stock/seacucumber.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And when they touched down,",
+   "v": {
+    "img": "img/sediment-cloud.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "the submarine kicked up a cloud of soft sediment,",
+   "v": {
+    "img": "img/sediment-cloud.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "a fine pale ooze that hung in the water like smoke.",
+   "v": {
+    "img": "img/sediment-cloud.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They could barely see anything.",
+   "v": {
+    "video": "stock/marine-snow-lift.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The deepest view any human had ever had,",
+   "v": {
+    "video": "stock/seacucumber.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and it was mostly fog.",
+   "v": {
+    "video": "stock/seacucumber.mp4",
+    "start": 13.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Then they dropped their weights,",
+   "v": {
+    "video": "stock/sun-rays.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "and rose for more than three hours back to the light.",
+   "v": {
+    "video": "stock/sun-rays.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "Here's the part that gets me.",
+   "v": {
+    "video": "stock/open-ocean.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "After that day, nobody went back.",
+   "v": {
+    "video": "stock/dogfish.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Not for fifty two years.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "52",
+      "white"
+     ],
+     [
+      "YEARS",
+      [
+       60,
+       240,
+       200
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@years"
+    ],
+    "size": 200
+   },
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@fifty"
+    }
+   ],
+   "in": "sink",
+   "captions": false,
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "People walked on the Moon.",
+   "v": {
+    "video": "stock/moon.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "Twelve of them.",
+   "v": {
+    "video": "stock/moon.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "And in all that time, the deepest point on our own planet had exactly two visitors.",
+   "v": {
+    "video": "motion/moon.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "sink",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "It wasn't until twenty twelve that the film director James Cameron went down alone,",
+   "v": {
+    "img": "img/cameron-sub.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/cameron",
+     "at": "@twenty"
+    }
+   ],
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "in a submarine he helped design himself.",
+   "v": {
+    "img": "img/cameron-sub.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Since then a few more crews have made the trip.",
+   "v": {
+    "video": "stock/auv-lower.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "But think about that.",
+   "v": {
+    "video": "stock/rov-arm.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "For most of the last sixty years,",
+   "v": {
+    "video": "stock/moon.mp4",
+    "start": 2.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "more people had walked on the Moon",
+   "v": {
+    "video": "stock/moon.mp4",
+    "start": 5.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "than had ever touched the bottom of that trench.",
+   "v": {
+    "img": "img/trench-camera.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "So what lives down there? For most of history, scientists assumed the answer was, basically nothing.",
+   "v": {
+    "video": "motion/c_city.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "sink",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.45,
+     "gain": 0.7
+    },
+    {
+     "name": "ping",
+     "at": 2.45,
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "No light means no plants.",
+   "v": {
+    "video": "stock/jelly-dark.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "No plants means no food.",
+   "v": {
+    "video": "stock/marine-snow-lift.mp4",
+    "start": 2.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The deep sea was supposed to be a desert.",
+   "v": {
+    "video": "stock/nodules.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Then in nineteen seventy seven,",
+   "v": {
+    "img": "img/alvin-1977.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "a team took a small submarine called Alvin to a volcanic ridge near the Galapagos Islands,",
+   "v": {
+    "img": "img/alvin-1977.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/alvin",
+     "at": "@alvin"
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "more than two kilometres down.",
+   "v": {
+    "img": "img/alvin-1977.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They were geologists.",
+   "v": {
+    "video": "stock/rov.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They were looking for hot water seeping out of the seafloor.",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "There wasn't a single biologist on the ship,",
+   "v": {
+    "video": "stock/ship-deck.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "because why would you need one in a desert?",
+   "v": {
+    "video": "stock/ship-deck.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "They found the hot water.",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They also found a city.",
+   "v": {
+    "img": "img/vent-city.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "drop",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "reveal",
+     "at": "@city"
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Giant tube worms, some taller than a person,",
+   "v": {
+    "img": "img/tubeworm-close.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "with blood red tips.",
+   "v": {
+    "img": "img/tubeworm-close.jpg",
+    "focus": [
+     0.62,
+     0.6
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.6
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Clams the size of dinner plates.",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 36.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Crabs, shrimp, fish.",
+   "v": {
+    "video": "stock/ventshrimp.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "All crowded around cracks in the rock where warm,",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "shimmering water was seeping out of the Earth.",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 23.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "A few years later,",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 30.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "explorers found vents nearby blasting out water hotter than a kitchen oven,",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 33.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "with life packed around those too.",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 33.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And none of it ran on sunlight.",
+   "v": {
+    "video": "stock/vents.mp4",
+    "start": 40.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Bacteria were living off the chemicals in that hot water,",
+   "v": {
+    "video": "stock/ventshrimp.mp4",
+    "start": 7.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "turning them into food.",
+   "v": {
+    "video": "stock/ventshrimp.mp4",
+    "start": 10.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The tube worms don't even have a mouth or a stomach.",
+   "v": {
+    "img": "img/tubeworm-close.jpg",
+    "focus": [
+     0.4,
+     0.4
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They carry the bacteria inside their bodies,",
+   "v": {
+    "video": "stock/ventshrimp.mp4",
+    "start": 10.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and the bacteria feed them from the inside.",
+   "v": {
+    "video": "stock/ventshrimp.mp4",
+    "start": 12.84,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "That discovery didn't just change ocean science.",
+   "v": {
+    "video": "stock/rov-arm.mp4",
+    "start": 5.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "It changed what we think life needs.",
+   "v": {
+    "video": "stock/glass-squid.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "If life can live on chemistry in the dark, on Earth,",
+   "v": {
+    "img": "img/europa.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "then maybe it can on a frozen moon somewhere too.",
+   "v": {
+    "img": "img/europa.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "That's a big reason NASA gets excited about places like Europa today.",
+   "v": {
+    "img": "img/europa.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "music_fx": "muffle",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "But vents are rare. Most of the deep seafloor really is a quiet, cold plain of mud.",
+   "v": {
+    "video": "motion/c_v2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "sink",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.45,
+     "gain": 0.7
+    },
+    {
+     "name": "ping",
+     "at": 2.45,
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Food arrives slowly, drifting down from above.",
+   "v": {
+    "video": "stock/marine-snow-lift.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Scientists call it marine snow.",
+   "v": {
+    "img": "img/marine-snow-fall.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "MARINE SNOW",
+       [
+        60,
+        240,
+        200
+       ]
+      ]
+     ],
+     "times": [
+      "@marine"
+     ],
+     "size": 110,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Little flakes of dead plankton, droppings and dust,",
+   "v": {
+    "video": "stock/marine-snow-lift.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "falling for weeks before they reach the bottom.",
+   "v": {
+    "video": "stock/marine-snow-lift.mp4",
+    "start": 6.13,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And then, every so often, the sky falls.",
+   "v": {
+    "img": "img/whale-sinking.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "sinking",
+     "at": "@sky"
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "When a great whale dies, it usually sinks.",
+   "v": {
+    "img": "img/whale-sinking.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Tens of tonnes of food,",
+   "v": {
+    "img": "img/whale-fall.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "landing on a seafloor that normally gets crumbs.",
+   "v": {
+    "img": "img/whale-fall.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@landing",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Scientists call it a whale fall,",
+   "v": {
+    "img": "img/whale-fall.jpg",
+    "focus": [
+     0.4,
+     0.55
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.55
+    ],
+    "to_zoom": 1.55
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "WHALE FALL",
+       [
+        60,
+        240,
+        200
+       ]
+      ]
+     ],
+     "times": [
+      "@whale"
+     ],
+     "size": 110,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and it turns into a feast that can keep going for years.",
+   "v": {
+    "img": "img/whale-fall.jpg",
+    "focus": [
+     0.52,
+     0.55
+    ],
+    "zoom": 1.75,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.55
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Sometimes decades.",
+   "v": {
+    "img": "img/whale-bones.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "First come the scavengers.",
+   "v": {
+    "video": "stock/hagfish-crop.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Hagfish,",
+   "v": {
+    "video": "stock/hagfish-crop.mp4",
+    "start": 10.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "sleeper sharks, crabs, stripping the soft tissue.",
+   "v": {
+    "img": "img/sleeper-shark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Then crowds of smaller animals moving into the bones and the mud around them.",
+   "v": {
+    "video": "stock/isopod.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And then come the strangest ones.",
+   "v": {
+    "img": "img/whale-bones.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "In two thousand and two,",
+   "v": {
+    "video": "stock/rov.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "researchers in Monterey Canyon,",
+   "v": {
+    "video": "stock/rov.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/mbari",
+     "at": "@monterey"
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "off California, sent a robot down to a dead grey whale",
+   "v": {
+    "video": "stock/rov.mp4",
+    "start": 4.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and found the bones covered in something that looked like red fuzz.",
+   "v": {
+    "img": "img/osedax-macro.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They were worms.",
+   "v": {
+    "img": "img/osedax-macro.jpg",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Tiny ones, with no mouth and no gut.",
+   "v": {
+    "img": "img/osedax-macro.jpg",
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.55
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They push roots into the bone and dissolve it,",
+   "v": {
+    "img": "img/whale-bones.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "with help from bacteria living inside them.",
+   "v": {
+    "img": "img/whale-bones.jpg",
+    "focus": [
+     0.67,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.67,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The scientists named them Osedax. It's Latin for bone devourer.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "OSEDAX",
+      "white"
+     ],
+     [
+      "= BONE DEVOURER",
+      [
+       60,
+       240,
+       200
+      ]
+     ]
+    ],
+    "times": [
+     "@osedax",
+     "@bone"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "pop",
+     "at": "@osedax"
+    },
+    {
+     "name": "bass",
+     "at": "@bone"
+    }
+   ],
+   "in": "sink",
+   "captions": false,
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "So when you think about the bottom of the ocean,",
+   "v": {
+    "video": "stock/seacucumber.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "don't just picture empty dark mud.",
+   "v": {
+    "video": "stock/seacucumber.mp4",
+    "start": 23.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Picture a place where a single death can feed a whole community for a generation.",
+   "v": {
+    "video": "stock/shark.mp4",
+    "start": 5.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "There are probably thousands of whale skeletons down there right now,",
+   "v": {
+    "video": "stock/octopus.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "each one its own little island of life.",
+   "v": {
+    "video": "stock/octopus.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "So life gets everywhere. But is there a limit?",
+   "v": {
+    "video": "motion/c_limit.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "sink",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.45,
+     "gain": 0.7
+    },
+    {
+     "name": "ping",
+     "at": 2.45,
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "For fish, it looks like there is.",
+   "v": {
+    "video": "stock/fangtooth-crop.mp4",
+    "start": 0.5,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "In twenty twenty two,",
+   "v": {
+    "img": "img/trench-camera.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "a team led by the deep sea scientist Alan",
+   "v": {
+    "img": "img/trench-camera.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/jamieson",
+     "at": "@alan"
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Jamieson dropped cameras into a trench south of Japan.",
+   "v": {
+    "img": "img/trench-camera.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "At eight thousand three hundred and thirty six metres,",
+   "v": {
+    "img": "img/snailfish-ghost.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "a small, pale,",
+   "v": {
+    "img": "img/snailfish-ghost.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "slightly see-through fish drifted into view.",
+   "v": {
+    "img": "img/snailfish-ghost.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "A snailfish.",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "It's the deepest fish ever filmed.",
+   "v": {
+    "video": "motion/snail.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "sink",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Snailfish are not what you'd imagine.",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 3.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "No armour, no giant teeth.",
+   "v": {
+    "video": "stock/fangtooth-crop.mp4",
+    "start": 3.5,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "They look soft and almost cute,",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 7.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "like a tadpole that went to the gym.",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 7.28,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Their bodies are full of jelly and their bones are barely bones,",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 5.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "which helps them cope with the pressure.",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 7.52,
+    "zoom": 1.35,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And scientists think that's about as deep as any fish can go.",
+   "v": {
+    "video": "motion/d_life.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "sink",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Below roughly eight thousand two hundred metres,",
+   "v": {
+    "video": "stock/isopod.mp4",
+    "start": 5.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "the chemistry inside a fish's body starts to fail.",
+   "v": {
+    "video": "stock/isopod.mp4",
+    "start": 8.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "So the last three kilometres of the trench belong to other animals.",
+   "v": {
+    "video": "stock/isopod.mp4",
+    "start": 15.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Shrimp-like creatures called amphipods.",
+   "v": {
+    "img": "img/amphipods.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Sea cucumbers.",
+   "v": {
+    "video": "stock/seacucumber.mp4",
+    "start": 40.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Bacteria living inside the rock itself.",
+   "v": {
+    "video": "stock/nodules.mp4",
+    "start": 30.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Which brings us to our third visitor.",
+   "v": {
+    "img": "img/plastic-drifting.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "muffle",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "In nineteen ninety eight, a Japanese research robot was filming the bottom of the Mariana Trench, at about ten thousand nine hundred metres.",
+   "v": {
+    "video": "motion/c_v3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "sink",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.45,
+     "gain": 0.7
+    },
+    {
+     "name": "ping",
+     "at": 2.45,
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Almost as deep as it gets.",
+   "v": {
+    "img": "img/rov-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "amb": {
+    "name": "sonar",
+    "gain": 0.1
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "And on the video,",
+   "v": {
+    "img": "img/plastic-bag-deep.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "music_fx": "drop",
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "lying on the mud, was a plastic bag.",
+   "v": {
+    "img": "img/plastic-bag-deep.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@bag"
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Nobody made a big deal of it at the time.",
+   "v": {
+    "video": "stock/nodules.mp4",
+    "start": 60.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "It sat in a database for twenty years,",
+   "v": {
+    "video": "stock/sonar-crop.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "sonar",
+    "gain": 0.1
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "until a group of scientists went back through thousands of deep sea dives in twenty eighteen,",
+   "v": {
+    "video": "stock/sonar-crop.mp4",
+    "start": 15.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/chiba",
+     "at": "@group"
+    }
+   ],
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "counting every bit of rubbish they could find.",
+   "v": {
+    "video": "stock/sonar-crop.mp4",
+    "start": 18.0,
+    "zoom": 1.4,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And that bag was the deepest piece of plastic ever recorded.",
+   "v": {
+    "video": "motion/bag.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "sink",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Let that sink in.",
+   "v": {
+    "img": "img/plastic-bag-deep.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Literally.",
+   "v": {
+    "video": "stock/trash.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The first people reached the bottom of the ocean in nineteen sixty.",
+   "v": {
+    "img": "img/trieste-sinking.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Within about forty years,",
+   "v": {
+    "img": "img/plastic-drifting.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "a plastic bag had followed them down.",
+   "v": {
+    "img": "img/plastic-drifting.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.65,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And it's not just bags.",
+   "v": {
+    "video": "stock/trash.mp4",
+    "start": 5.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "In twenty nineteen,",
+   "v": {
+    "img": "img/amphipods.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "a team led by the same scientist, Alan Jamieson,",
+   "v": {
+    "img": "img/amphipods.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "caught those tiny amphipods from six of the deepest trenches on Earth,",
+   "v": {
+    "img": "img/amphipods.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and looked inside them.",
+   "v": {
+    "img": "img/amphipods.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "More than seven out of every ten had microscopic bits of plastic and synthetic fibres in their guts.",
+   "v": {
+    "video": "motion/amph.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "sink",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Animals that live in total darkness,",
+   "v": {
+    "img": "img/amphipod-plastic.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "thousands of metres below any human being,",
+   "v": {
+    "img": "img/amphipod-plastic.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "eating our clothes and our packaging.",
+   "v": {
+    "img": "img/fibres-water.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "So here's the uncomfortable answer to the question in the title.",
+   "v": {
+    "video": "stock/under-surface.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "What's really at the bottom of the ocean?",
+   "v": {
+    "video": "stock/dumbo.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "A world we've barely seen.",
+   "v": {
+    "video": "stock/whiplash.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And already, a little bit of us.",
+   "v": {
+    "img": "img/plastic-bag-deep.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "music_fx": "muffle",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The craziest part of all this? We still don't really know what's down there.",
+   "v": {
+    "video": "motion/c_map.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "sink",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.45,
+     "gain": 0.7
+    },
+    {
+     "name": "ping",
+     "at": 2.45,
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Only around a quarter of the seafloor has been mapped in proper detail with modern sonar.",
+   "v": {
+    "video": "motion/mapped.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "We have better maps of the surface of Mars",
+   "v": {
+    "img": "img/mars-surface.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "than of the bottom of our own ocean.",
+   "v": {
+    "img": "img/sonar-map.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "amb": {
+    "name": "sonar",
+    "gain": 0.1
+   },
+   "grade": "abyss"
+  },
+  {
+   "text": "There are mountains down there that nobody has ever seen.",
+   "v": {
+    "img": "img/seamount-dark.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Every year, expeditions find new ones.",
+   "v": {
+    "video": "stock/sonar-crop.mp4",
+    "start": 20.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "amb": {
+    "name": "sonar",
+    "gain": 0.1
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "And every deep dive still brings back animals nobody has named yet.",
+   "v": {
+    "video": "stock/dumbo.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Some estimates say most of the species living",
+   "v": {
+    "video": "stock/whiplash.mp4",
+    "start": 40.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "in the deep sea are still unknown to science.",
+   "v": {
+    "video": "stock/whiplash.mp4",
+    "start": 43.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "It's the biggest living space on Earth,",
+   "v": {
+    "video": "stock/glass-squid.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and it's mostly blank.",
+   "v": {
+    "video": "stock/glass-squid.mp4",
+    "start": 3.5,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "So, would I go down there, if someone offered me a seat?",
+   "v": {
+    "video": "motion/c_host.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "sink",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "bubbles",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.45,
+     "gain": 0.7
+    },
+    {
+     "name": "ping",
+     "at": 2.45,
+     "gain": 0.45
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Honestly, I've gone back and forth on this.",
+   "v": {
+    "video": "stock/surface.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "The crack at nine thousand metres would have been the end of me,",
+   "v": {
+    "img": "img/window-crack.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "emotionally if not physically.",
+   "v": {
+    "img": "img/window-crack.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Five hours sinking in the dark,",
+   "v": {
+    "img": "img/sphere-inside.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "inside a ball the size of a car,",
+   "v": {
+    "img": "img/sphere-inside.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "with water trying to crush you from every side.",
+   "v": {
+    "img": "img/sphere-inside.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "No thank you.",
+   "v": {
+    "video": "stock/bubbles.mp4",
+    "start": 35.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "But then I watched the snailfish footage again.",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "This little pale fish,",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "drifting past the camera eight kilometres down,",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "perfectly calm, in a place that would flatten me instantly.",
+   "v": {
+    "video": "stock/snailfish.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And I thought,",
+   "v": {
+    "img": "img/submersible-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "I would sit in that ball for a lot longer",
+   "v": {
+    "img": "img/submersible-window.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "than five hours to see that with my own eyes.",
+   "v": {
+    "img": "img/submersible-window.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 2.05,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "What stuck with me most, though,",
+   "v": {
+    "img": "img/osedax-macro.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "wasn't the fish or the worms.",
+   "v": {
+    "img": "img/osedax-macro.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "It was the bag.",
+   "v": {
+    "img": "img/plastic-bag-deep.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "We spent thousands of years wondering what was at the bottom of the sea.",
+   "v": {
+    "video": "stock/ship-far.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "And by the time we got there,",
+   "v": {
+    "video": "stock/trash.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "our rubbish had already arrived.",
+   "v": {
+    "video": "stock/trash.mp4",
+    "start": 7.92,
+    "zoom": 1.45,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The good news is,",
+   "v": {
+    "video": "stock/surface.mp4",
+    "start": 15.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "it's the one visitor we actually control.",
+   "v": {
+    "video": "stock/surface.mp4",
+    "start": 18.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "Now I want to hear from you.",
+   "v": {
+    "video": "stock/sun-rays2.mp4",
+    "start": 5.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "abyss"
+  },
+  {
+   "text": "If you could send just one thing down to the bottom of the Mariana Trench,",
+   "v": {
+    "img": "img/send-down.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss"
+  },
+  {
+   "text": "a camera, a robot, a message,",
+   "v": {
+    "img": "img/trench-camera.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "or yourself, what would it be?",
+   "v": {
+    "img": "img/trench-camera.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "abyss",
+   "amb": {
+    "name": "deep",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Tell me in the comments.",
+   "v": {
+    "video": "stock/open-ocean.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "ping",
+     "at": 0.2
+    }
+   ],
+   "in": "zoom",
+   "grade": "abyss"
+  }
+ ]
+}

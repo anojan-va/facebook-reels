@@ -1,0 +1,27 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 4,
+ "jobs": [
+  {
+   "out": "img/everest-water.jpg",
+   "prompt": "Epic photorealistic illustration, horizontal 16:9, no text, letters, numbers or logos. A snowy Himalayan mountain peak sitting entirely underwater at the bottom of a deep ocean, the whole mountain submerged far below the bright surface, thick blue water above its summit, fish swimming high above it",
+   "seed": 81549
+  },
+  {
+   "out": "img/tubeworm-close.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, horizontal 16:9, no text or logos. A dense cluster of giant tube worms at a hydrothermal vent: long white tubes as tall as a person topped with bright blood red plumes, shimmering water, crabs at their base",
+   "seed": 81584
+  },
+  {
+   "out": "img/sonar-map.jpg",
+   "prompt": "Scientific 3D seafloor visualisation, horizontal 16:9, clean render on a plain dark background, absolutely no text, numbers, labels, interface or logos. A sonar map of an undersea mountain range in rainbow depth colours, the rest of the seafloor a flat dark unmapped grey",
+   "seed": 81703
+  },
+  {
+   "out": "img/send-down.jpg",
+   "prompt": "Cinematic deep-sea photography, photorealistic, horizontal 16:9, no text or logos. A scientific deep-sea camera lander, a metal frame with lights and glass spheres, sinking down into the black depths, seen from above, bright lights shining downward",
+   "seed": 81759
+  }
+ ]
+}
