@@ -112,6 +112,8 @@ Separate channel (YouTube policies, monetization, step-by-step skill guides for 
     every cut and crop (`ocean/stock/*-crop.mp4`). Real Mixkit underwater ambience / sonar / hull-crack SFX are in
     `longform/sfx` (`deep`, `sonar` beds; `hull-crack`, `bubbles`, `ping`, `sinking`). Consecutive shots with the same
     `amb` now play as one continuous bed (no pumping on every cut).
+  - Patch re-renders (`--from/--to`): pass `--jobs 1`. A short range auto-split into 4 parallel jobs stalled for an hour
+    on the ocean video; the same range rendered in 3 minutes as one job.
   - **Real ambience beds**: any mp3 in `longform/sfx/amb/` (rain, breeze, crickets…) is usable as `"amb"`; short beds
     loop. Mixkit sound effects: `https://mixkit.co/free-sound-effects/<query>/` lists ids; the file is
     `https://assets.mixkit.co/active_storage/sfx/<id>/<id>-preview.mp3` (titles on the page sit one item off).

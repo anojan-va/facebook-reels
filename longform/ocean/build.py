@@ -79,7 +79,7 @@ CH1 = [
     ("hanging under a submarine called the Trieste, sinking toward the deepest point on Earth.", I("trieste-sinking", (.5, .6), 1.3, tz=1.55),
      {"sfx": [{"name": "sinking", "at": "@sinking"}]}),
     ("Outside the walls, the water was pushing in with a force no human body could survive for a single second.", I("pressure-hull", (.5, .5), 1.0, tz=1.35), {}),
-    ("They had just under two kilometres still to go.", V("marine-snow-lift", 1.0, 1.1), {}),
+    ("They had just under two kilometres still to go.", I("trieste-sinking", (.5, .7), 1.4, tz=1.65), {}),
     ("And something had just broken.", I("window-crack", (.5, .45), 1.4, tz=1.7), {**DROP, "in": "cut", "sfx": [{"name": "bass", "at": "@broken"}]}),
     ("They looked at each other.", I("porthole-dark", (.45, .5), 1.2, tz=1.4), {}),
     ("And they kept going.", V("bubbles", 2.0, 1.1), {"sfx": [{"name": "bubbles", "at": 0.1}]}),
@@ -137,7 +137,7 @@ CH3 = [
     ("They had twenty minutes at the bottom of the world.", V("seacucumber", 2.0, 1.1), {}),
     ("And when they touched down, the submarine kicked up a cloud of soft sediment, a fine pale ooze that hung in the water like smoke.",
      I("sediment-cloud", (.5, .5), 1.0, tz=1.3), {}),
-    ("They could barely see anything.", V("marine-snow-lift", 6.0, 1.2), {}),
+    ("They could barely see anything.", I("sediment-cloud", (.3, .5), 1.4, tz=1.6), {}),
     ("The deepest view any human had ever had, and it was mostly fog.", V("seacucumber", 10.0, 1.15), {}),
     ("Then they dropped their weights, and rose for more than three hours back to the light.", V("sun-rays", 4.0, 1.1), {}),
     ("Here's the part that gets me.", V("open-ocean", 12.0, 1.1), {"music": "intrigue"}),
@@ -157,7 +157,7 @@ CH3 = [
 CH4 = [
     ("So what lives down there? For most of history, scientists assumed the answer was, basically nothing.", HF("c_city"), CHAP({"music": "intrigue"})),
     ("No light means no plants.", V("jelly-dark", 6.0, 1.1), {}),
-    ("No plants means no food.", V("marine-snow-lift", 2.0, 1.2), {}),
+    ("No plants means no food.", V("nodules", 100.0, 1.1), {}),
     ("The deep sea was supposed to be a desert.", V("nodules", 10.0, 1.1), {}),
     ("Then in nineteen seventy seven, a team took a small submarine called Alvin to a volcanic ridge near the Galapagos Islands, more than two kilometres down.",
      I("alvin-1977", (.5, .5), 1.0, tz=1.3), {"overlays": [RM("alvin", "@alvin")]}),
@@ -183,9 +183,9 @@ CH4 = [
 
 CH5 = [
     ("But vents are rare. Most of the deep seafloor really is a quiet, cold plain of mud.", HF("c_v2"), CHAP({"music": "sad"})),
-    ("Food arrives slowly, drifting down from above.", V("marine-snow-lift", 1.0, 1.1), {}),
+    ("Food arrives slowly, drifting down from above.", V("sun-rays2", 8.0, 1.15), {}),
     ("Scientists call it marine snow.", I("marine-snow-fall", (.5, .5), 1.0, tz=1.3), {"overlays": [KO(("MARINE SNOW", "accent"), times=["@marine"], size=110, dy=-330)]}),
-    ("Little flakes of dead plankton, droppings and dust, falling for weeks before they reach the bottom.", V("marine-snow-lift", 4.0, 1.2), {}),
+    ("Little flakes of dead plankton, droppings and dust, falling for weeks before they reach the bottom.", I("marine-snow-fall", (.5, .65), 1.3, tz=1.6), {}),
     ("And then, every so often, the sky falls.", I("whale-sinking", (.5, .4), 1.0, tz=1.3), {"sfx": [{"name": "sinking", "at": "@sky"}]}),
     ("When a great whale dies, it usually sinks.", I("whale-sinking", (.5, .6), 1.3, tz=1.5), {}),
     ("Tens of tonnes of food, landing on a seafloor that normally gets crumbs.", I("whale-fall", (.5, .5), 1.0, tz=1.3), {"sfx": [{"name": "boom", "at": "@landing", "gain": 0.5}]}),
