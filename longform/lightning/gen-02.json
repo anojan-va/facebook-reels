@@ -1,0 +1,47 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/return-stroke.jpg",
+   "prompt": "Cinematic storm photography, photorealistic, dramatic natural light, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces, people only from behind or in silhouette. a blinding white lightning bolt striking the top of an American football goalpost (a single tall yellow metal post rising from the ground, a horizontal crossbar on top, two tall yellow uprights forming a Y shape, NO net, NOT a soccer goal) on an empty grass field, the whole wet field lit up bright white, rain",
+   "seed": 92000
+  },
+  {
+   "out": "img/current-ground.jpg",
+   "prompt": "Scientific visualisation, photoreal render, dark background, glowing electric violet and white light, horizontal 16:9. No text, letters, numbers, labels, arrows or watermarks anywhere. bright electric current rippling outward through wet grass in glowing blue-white veins from the base of an American football goalpost (a single tall yellow metal post rising from the ground, a horizontal crossbar on top, two tall yellow uprights forming a Y shape, NO net, NOT a soccer goal) at night",
+   "seed": 92011
+  },
+  {
+   "out": "img/knocked-down.jpg",
+   "prompt": "Cinematic storm photography, photorealistic, dramatic natural light, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces, people only from behind or in silhouette. a man seen from behind sitting stunned in wet grass on an empty football field in heavy rain, his black umbrella lying beside him, an American football goalpost (a single tall yellow metal post rising from the ground, a horizontal crossbar on top, two tall yellow uprights forming a Y shape, NO net, NOT a soccer goal) in the distance with a wisp of smoke, storm overhead",
+   "seed": 92022
+  },
+  {
+   "out": "img/field-after.jpg",
+   "prompt": "Photorealistic, horizontal 16:9, no people at all. No text, letters, numbers, logos or watermarks anywhere. an empty wet American football field just after a thunderstorm, golden evening light breaking through the clouds, puddles, an American football goalpost (a single tall yellow metal post rising from the ground, a horizontal crossbar on top, two tall yellow uprights forming a Y shape, NO net, NOT a soccer goal) at the end of the field, calm sky",
+   "seed": 92033
+  },
+  {
+   "out": "img/scorch.jpg",
+   "prompt": "Photorealistic, horizontal 16:9, no people at all. No text, letters, numbers, logos or watermarks anywhere. close-up of a black scorch mark and burnt grass at the base of the single yellow metal post of an American football goalpost (a single tall yellow metal post rising from the ground, a horizontal crossbar on top, two tall yellow uprights forming a Y shape, NO net, NOT a soccer goal) after a lightning strike, wet grass, overcast",
+   "seed": 92044
+  },
+  {
+   "out": "img/streamer-goalpost.jpg",
+   "prompt": "Scientific visualisation, photoreal render, dark background, glowing electric violet and white light, horizontal 16:9. No text, letters, numbers, labels, arrows or watermarks anywhere. tiny pale blue electric sparks rising upward from the tips of the uprights of an American football goalpost (a single tall yellow metal post rising from the ground, a horizontal crossbar on top, two tall yellow uprights forming a Y shape, NO net, NOT a soccer goal) under a very dark storm sky, quiet and eerie, night",
+   "seed": 92055
+  },
+  {
+   "out": "img/sun-surface.jpg",
+   "prompt": "Photorealistic, horizontal 16:9, no people at all. No text, letters, numbers, logos or watermarks anywhere. extreme close-up of the surface of the Sun filling the frame, glowing orange granulation and swirling plasma, space telescope image",
+   "seed": 92066
+  },
+  {
+   "out": "img/flicker.jpg",
+   "prompt": "Cinematic storm photography, photorealistic, dramatic natural light, high detail, horizontal 16:9. No text, letters, numbers, logos, flags or watermarks anywhere. No visible human faces, people only from behind or in silhouette. one single photograph, not a collage: a bright lightning bolt hitting a distant dark field at night, its channel doubled by a second stroke a moment later, blue night sky",
+   "seed": 92077
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"cap","type":"string","label":"Caption","default":"A TYPICAL STROKE"},{"id":"big","type":"string","label":"Big number","default":"30,000 A"},{"id":"sub","type":"string","label":"Sub line","default":"OF CURRENT"},{"id":"note","type":"string","label":"Note","default":""},{"id":"wave","type":"string","label":"Trace: spike | steps | strokes | heat | pulses | heart","default":"spike"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/volt.css" />
+<style>
+  #cap { left: 0; width: 1920px; top: 130px; text-align: center; font-size: 34px; }
+  #big { left: 100px; width: 1720px; top: 190px; text-align: center; font-size: 230px; white-space: nowrap; }
+  #sub { left: 0; width: 1920px; top: 470px; text-align: center; font-size: 36px; color: #e9e4ff; }
+  #trace { left: 0; top: 600px; width: 1920px; height: 340px; }
+  #note { left: 0; width: 1920px; top: 975px; text-align: center; font-size: 22px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+  <div class="grid"></div><div class="scan"></div>
+  <div id="cap" class="abs lab3"></div>
+  <div id="big" class="abs anton vi"></div>
+  <div id="sub" class="abs mont"></div>
+  <svg id="trace" class="abs" viewBox="0 0 1920 340">
+    <defs><filter id="gl"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+    <line x1="0" y1="300" x2="1920" y2="300" stroke="#5b4b9a88" stroke-width="2"/>
+    <path id="p" d="" fill="none" stroke="#c7a8ff" stroke-width="5" filter="url(#gl)" stroke-linejoin="round"/>
+    <circle id="dotp" r="9" fill="#fff" filter="url(#gl)"/>
+  </svg>
+  <div id="note" class="abs lab3"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  for (const k of ["cap", "big", "sub", "note"]) document.getElementById(k).textContent = V[k];
+  const big = document.getElementById("big");
+  let fs = 230; while (big.scrollWidth > big.clientWidth && fs > 90) { fs -= 10; big.style.fontSize = fs + "px"; }
+  // build the trace (x 60..1860, baseline y 300, peaks up to y 20)
+  const pts = [];
+  const B = 300, X0 = 60, X1 = 1860, N = 360;
+  for (let i = 0; i <= N; i++) {
+    const t = i / N, x = X0 + (X1 - X0) * t;
+    let y = B;
+    const noise = Math.sin(i * 1.7) * 3 + Math.sin(i * 0.37) * 2;
+    if (V.wave === "spike") { const d = t - 0.42; y = B - (d > 0 ? 270 * Math.exp(-d * 28) : 270 * Math.exp(d * 400)); }
+    else if (V.wave === "steps") { const k = Math.floor(t * 9); y = B - 250 * (1 - k / 9) * (t * 9 - k < 0.18 ? 1 : 0.15) - 20; }
+    else if (V.wave === "strokes") { for (const c of [0.15, 0.37, 0.58, 0.8]) { const d = t - c; y -= d > 0 ? 250 * (c === 0.15 ? 1 : 0.75) * Math.exp(-d * 60) : 250 * Math.exp(d * 900); } }
+    else if (V.wave === "heat") { y = B - 260 * Math.min(1, Math.max(0, (t - 0.2) * 12)) * Math.exp(-Math.max(0, t - 0.28) * 4); }
+    else if (V.wave === "pulses") { for (let c = 0.05; c < 1; c += 0.0222) { const d = t - c; y -= d > 0 ? 120 * Math.abs(Math.sin(c * 91)) * Math.exp(-d * 400) : 0; } }
+    else if (V.wave === "heart") { const ph = (t * 4) % 1; y = B - (ph > 0.3 && ph < 0.34 ? 220 : ph > 0.34 && ph < 0.37 ? -40 : ph > 0.5 && ph < 0.6 ? 40 * Math.sin((ph - 0.5) * 31) : 0); }
+    pts.push([x, Math.min(B + 30, y + noise)]);
+  }
+  const path = document.getElementById("p");
+  path.setAttribute("d", "M" + pts.map(p => p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" L"));
+  const L = path.getTotalLength();
+  path.style.strokeDasharray = L; path.style.strokeDashoffset = L;
+  const dot = document.getElementById("dotp");
+  const pr = { v: 0 };
+  const place = () => { const q = path.getPointAtLength(L * pr.v); dot.setAttribute("cx", q.x); dot.setAttribute("cy", q.y); path.style.strokeDashoffset = L * (1 - pr.v); };
+  place();
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#cap", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.3 }, 0.1)
+    .fromTo("#big", { opacity: 0, scale: 0.9, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, 0.25)
+    .fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.35 }, 0.75)
+    .to(pr, { v: 1, duration: 3.2, ease: "none", onUpdate: place }, 0.5)
+    .fromTo("#note", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.4)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 10, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

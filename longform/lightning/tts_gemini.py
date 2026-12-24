@@ -7,8 +7,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "reels"))
 import tts  # noqa: E402
 
-STYLE = ("as an excited, slightly nerdy friend who just found out something amazing and can't wait to tell you, "
-         "full warm deep voice, never whispering, energetic natural pace, a little tension in the build-ups, "
+STYLE = ("as a curious, enthusiastic friend telling an amazing true story, with a deep, low, steady voice, "
+         "relaxed unhurried pace, full voice, never whispering, never shouting, quiet excitement rather than hype, "
          "short pauses before each surprise, a smile on the funny lines")
 HOST = ("as yourself, the channel host, speaking honestly and personally to one viewer, relaxed and warm, "
         "conversational, a little smile in the voice")

@@ -11,7 +11,7 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "music_duck_db": 7.5, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape" | "sonar", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape" | "sonar" | "volt", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
           # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice | archive
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink" | "strike",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -94,6 +94,11 @@ SFX.update({
     "bubbles":    (LS / "bubbles.mp3", 0.13, 0.1, 4.0, 0.5),
     "ping":       (LS / "ping.mp3", 0.13, 0.1, 1.1, 0.9),
     "sinking":    (LS / "sinking.mp3", 3.16, 3.0, 9.0, 0.5),
+    "thunder-close": (LS / "thunder-close.mp3", 1.17, 0.75, 7.0, 0.9),
+    "thunder-far": (LS / "thunder-far.mp3", 1.4, 1.3, 9.0, 0.6),
+    "thunder-mid": (LS / "thunder-mid.mp3", 1.4, 0.95, 8.0, 0.8),
+    "crackle":    (LS / "crackle.mp3", 0.3, 0.28, 1.6, 0.9),
+    "charge-up":  (LS / "charge-up.mp3", 0.7, 0.45, 1.8, 0.6),
 })
 AMB = {"crowd-murmur": LS / "crowd-murmur.mp3"}
 # real-world beds (rumble, geiger, seismograph, rain, paper rustle...): drop an mp3 into sfx/amb/, use "amb": {"name": stem}
@@ -832,6 +837,48 @@ def caption_sonar_layer(words, active, ping, accent=(60, 240, 200)):
     return np.asarray(Image.alpha_composite(gl, im))
 
 
+VOLT_FONT = str(HERE / "motion" / "hyperframes" / "assets" / "fonts" / "Montserrat-Black.ttf")
+
+
+def _bolt_points(x0, x1, y, seed, amp=7, n=7):
+    rng = np.random.default_rng(seed)
+    xs = np.linspace(x0, x1, n)
+    return [(float(x), float(y + (rng.uniform(-amp, amp) if 0 < i < n - 1 else 0))) for i, x in enumerate(xs)]
+
+
+@lru_cache(maxsize=64)
+def caption_volt_layer(words, active, accent=(178, 132, 255)):
+    """Alternate caption look 'volt': heavy white caps with a dark soft shadow; the active word in electric violet
+    with a glow and a small jagged bolt underline."""
+    f = ImageFont.truetype(VOLT_FONT if Path(VOLT_FONT).exists() else ANTON, 52)
+    try:
+        f.set_variation_by_name("Black")      # variable font: defaults to Thin otherwise
+    except Exception:
+        pass
+    words = tuple(w.upper() for w in words)
+    sp = f.getlength(" ") * 1.1
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    im = Image.new("RGBA", (tw + 60, asc + desc + 64), (0, 0, 0, 0))
+    gl = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d, dg = ImageDraw.Draw(im), ImageDraw.Draw(gl)
+    x = 30
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        on = k == active
+        dg.text((x, 22), w, font=f, fill=(*accent, 210) if on else (0, 0, 10, 230), stroke_width=8,
+                stroke_fill=(*accent, 120) if on else (0, 0, 10, 200))
+        d.text((x, 22), w, font=f, fill=(*accent, 255) if on else (250, 250, 255, 255))
+        if on:
+            pts = _bolt_points(x + 2, x + wl - 2, 22 + asc + 12, sum(map(ord, w)), amp=6, n=6)
+            dg.line(pts, fill=(*accent, 255), width=12)
+            d.line(pts, fill=(*accent, 255), width=6)
+            d.line(pts, fill=(255, 255, 255, 255), width=2)
+        x += wl + sp
+    gl = gl.filter(ImageFilter.GaussianBlur(9))
+    return np.asarray(Image.alpha_composite(gl, im))
+
+
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
 
 
@@ -869,7 +916,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "storm": (0.97, 0.96, 1.07, -3, 0.82), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1237,6 +1284,34 @@ def main():
                     cx = 1.15 - 1.3 * p
                     glow = np.exp(-(((xs - cx) * 1.6) ** 2 + ((ys - 0.45) * 1.1) ** 2) / (0.08 + 0.25 * w))[..., None]
                     fr = np.clip(mix * (1 - 0.25 * w) + glow * np.array([255, 170, 80], np.float32) * (1.4 * w), 0, 255).astype(np.uint8)
+                elif kind == "strike":
+                    # a jagged lightning bolt cracks across the frame; a white flash hides the cut at its peak
+                    fr = (A if p < 0.5 else B).copy()
+                    w = math.sin(math.pi * p)
+                    rng = np.random.default_rng(cut * 104729)
+                    x = rng.uniform(W * 0.25, W * 0.75)
+                    pts, y = [], -20.0
+                    while y < H + 20:
+                        pts.append((x, y))
+                        y += rng.uniform(40, 110)
+                        x += rng.uniform(-90, 90)
+                    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                    dd = ImageDraw.Draw(ov)
+                    dd.line(pts, fill=(190, 150, 255, int(255 * w)), width=26)
+                    for k_ in range(2):                             # two side branches
+                        j = int(rng.integers(1, max(2, len(pts) - 2)))
+                        bx, by = pts[j]
+                        br = [(bx, by)]
+                        for _ in range(3):
+                            bx += rng.uniform(-120, 120); by += rng.uniform(40, 90); br.append((bx, by))
+                        dd.line(br, fill=(190, 150, 255, int(200 * w)), width=14)
+                    glow = ov.filter(ImageFilter.GaussianBlur(18))
+                    core = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                    ImageDraw.Draw(core).line(pts, fill=(255, 255, 255, int(255 * w)), width=6)
+                    img = Image.alpha_composite(Image.alpha_composite(Image.fromarray(fr).convert("RGBA"), glow), core)
+                    fr = np.asarray(img.convert("RGB")).astype(np.float32)
+                    flash = max(0.0, 1 - abs(p - 0.5) / 0.18) * 0.75
+                    fr = np.clip(fr * (1 - flash) + np.array([235, 228, 255], np.float32) * flash, 0, 255).astype(np.uint8)
                 elif kind == "sink":
                     # descent: A drifts up and away, B rises from below through a burst of rising bubbles
                     e_ = ease_io(p)
@@ -1334,6 +1409,11 @@ def main():
                         k_in = ease_out((T - s) / 0.10)
                         lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
                         blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "volt":
+                        k_in = ease_out((T - s) / 0.10)
+                        fl = (1.0, 0.35, 1.0, 0.7)[min(3, int((T - s) * FPS))] if T - s < 4 / FPS else 1.0   # electric flicker-in
+                        blit(fr, caption_volt_layer(wds, act, tuple(look.get("accent", (178, 132, 255)))), W / 2,
+                             H * 0.855 - bar_h * 0.3 + 8 * (1 - k_in), alpha=k_in * fl)
                     elif look.get("captions") == "sonar":
                         k_in = ease_out((T - s) / 0.14)
                         ping = int(min(9, (T - s) / 0.08))

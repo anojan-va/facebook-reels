@@ -1,0 +1,6930 @@
+{
+ "out": "../output/lightning-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav",
+  "chapters/take9.wav",
+  "chapters/take10.wav",
+  "chapters/take11.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "start": 117.26,
+   "volume": 1.0
+  },
+  {
+   "shot": 25,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 51,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 77,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 100,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 125,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 144,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 165,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  },
+  {
+   "shot": 196,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 225,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 248,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15
+  }
+ ],
+ "music_volume": 0.36,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "volt",
+  "accent": [
+   178,
+   132,
+   255
+  ],
+  "grade": "storm"
+ },
+ "shots": [
+  {
+   "text": "Somewhere on Earth,",
+   "v": {
+    "video": "stock/bolt-big.mp4",
+    "start": 0.2,
+    "zoom": 1.05,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "punch": true,
+   "sfx": [
+    {
+     "name": "thunder-close",
+     "at": 0.25
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "lightning is hitting the ground right now.",
+   "v": {
+    "video": "stock/bolt-city.mp4",
+    "start": 2.6,
+    "zoom": 1.08,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "And again.",
+   "v": {
+    "video": "stock/bolt-branch.mp4",
+    "start": 2.4,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "thunder-mid",
+     "at": 0.3,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "And again.",
+   "v": {
+    "video": "stock/bolt-rain.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "thunder-far",
+     "at": 0.3,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "About forty five flashes every single second, all day, every day.",
+   "v": {
+    "video": "motion/flashes.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Each one is over in less than a blink.",
+   "v": {
+    "video": "stock/bolt-flash.mp4",
+    "start": 0.25,
+    "zoom": 1.05,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "So you've never actually seen one.",
+   "v": {
+    "video": "stock/bolt-cloud.mp4",
+    "start": 0.8,
+    "zoom": 1.1,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Not properly.",
+   "v": {
+    "img": "img/leader-branches.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "You've seen the after image your brain stitched together.",
+   "v": {
+    "video": "stock/bolt-branch.mp4",
+    "start": 2.6,
+    "zoom": 1.12,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "So let's do something different.",
+   "v": {
+    "video": "stock/storm-roll.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Let's take one bolt, just one,",
+   "v": {
+    "video": "stock/storm-purple.mp4",
+    "start": 8.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": "@one"
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "and slow it down until a fraction of a second fills this whole video.",
+   "v": {
+    "video": "stock/storm-purple.mp4",
+    "start": 11.0,
+    "zoom": 1.23,
+    "drift": 0.06
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Let's say it's a hot afternoon in late July, in Florida,",
+   "v": {
+    "img": "img/florida-field.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "which gets more lightning than almost anywhere else in the United States.",
+   "v": {
+    "img": "img/florida-field.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "A groundskeeper is finishing his rounds on an empty football field.",
+   "v": {
+    "img": "img/groundskeeper-back.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "There's a tall metal goalpost at each end.",
+   "v": {
+    "img": "img/goalpost-storm.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "A big oak by the car park.",
+   "v": {
+    "img": "img/oak-storm.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "And a storm cloud he hasn't really looked at yet.",
+   "v": {
+    "video": "stock/cumulus-tower.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "In about twenty minutes,",
+   "v": {
+    "video": "stock/storm-blue.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "something is going to come out of that cloud,",
+   "v": {
+    "video": "stock/storm-blue.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "and it's going to pick one of those things to hit.",
+   "v": {
+    "video": "stock/storm-blue.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Maybe the goalpost.",
+   "v": {
+    "img": "img/goalpost-storm.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Maybe the tree.",
+   "v": {
+    "img": "img/oak-storm.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Maybe him.",
+   "v": {
+    "img": "img/groundskeeper-back.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@him"
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Let's start the clock.",
+   "v": {
+    "video": "stock/clouds-dark.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "The cloud above the field is about ten kilometres tall.",
+   "v": {
+    "video": "motion/c_battery.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "From down here it looks soft.",
+   "v": {
+    "video": "stock/cumulus-soft.mp4",
+    "start": 4.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Inside, it's a blender.",
+   "v": {
+    "video": "stock/cloud-inside.mp4",
+    "start": 0.2,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Warm, wet air is rushing upward,",
+   "v": {
+    "img": "img/cloud-cutaway.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "freezing into tiny ice crystals and soft little pellets of hail called graupel.",
+   "v": {
+    "img": "img/cloud-cutaway.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "GRAUPEL",
+       [
+        178,
+        132,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@graupel"
+     ],
+     "size": 110,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "They crash into each other millions of times a second.",
+   "v": {
+    "img": "img/graupel-macro.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "crackle",
+     "at": "@crash",
+     "gain": 0.5
+    }
+   ],
+   "in": "blur",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "And every time they collide,",
+   "v": {
+    "video": "stock/cloud-inside.mp4",
+    "start": 1.11,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "they swap a tiny bit of electric charge.",
+   "v": {
+    "video": "stock/cloud-inside.mp4",
+    "start": 0.0,
+    "zoom": 1.25,
+    "drift": 0.06,
+    "rate": 0.883
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "The light ice crystals get carried up to the top of the cloud,",
+   "v": {
+    "img": "img/ice-crystals.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "and they take a positive charge with them.",
+   "v": {
+    "img": "img/ice-crystals.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "+",
+       [
+        178,
+        132,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@positive"
+     ],
+     "size": 180,
+     "dy": -300,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "The heavier graupel sinks toward the middle and the bottom,",
+   "v": {
+    "img": "img/cloud-cutaway.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "and it goes negative.",
+   "v": {
+    "img": "img/cloud-cutaway.jpg",
+    "focus": [
+     0.38,
+     0.7
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.7
+    ],
+    "to_zoom": 2.15
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "−",
+       [
+        235,
+        70,
+        60
+       ]
+      ]
+     ],
+     "times": [
+      "@negative"
+     ],
+     "size": 180,
+     "dy": -300,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "So without anyone noticing,",
+   "v": {
+    "video": "stock/cumulus-sun.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "the cloud has turned itself into a giant battery.",
+   "v": {
+    "video": "stock/cumulus-sun.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Hundreds of millions of volts between the top and the bottom.",
+   "v": {
+    "video": "motion/cloudv.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "And the ground notices.",
+   "v": {
+    "video": "stock/storm-valley.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Underneath the storm,",
+   "v": {
+    "img": "img/ground-glow.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "positive charge gathers in the grass,",
+   "v": {
+    "img": "img/ground-glow.jpg",
+    "focus": [
+     0.62,
+     0.55
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.55
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "in the trees, in the goalposts,",
+   "v": {
+    "img": "img/ground-glow.jpg",
+    "focus": [
+     0.38,
+     0.55
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.55
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "and in the groundskeeper.",
+   "v": {
+    "img": "img/ground-glow.jpg",
+    "focus": [
+     0.26,
+     0.55
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.55
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "It follows the cloud across the land like a shadow.",
+   "v": {
+    "video": "stock/rain-shaft.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "If he took his cap off right now,",
+   "v": {
+    "img": "img/hair-lift.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "he might feel his hair start to lift.",
+   "v": {
+    "img": "img/hair-lift.jpg",
+    "focus": [
+     0.62,
+     0.4
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.4
+    ],
+    "to_zoom": 1.8
+   },
+   "sfx": [
+    {
+     "name": "charge-up",
+     "at": "@lift"
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "That's not a cool party trick.",
+   "v": {
+    "img": "img/hair-lift.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.65
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "That's one of the very few warnings you ever get.",
+   "v": {
+    "video": "stock/storm-pylons.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "He doesn't take his cap off.",
+   "v": {
+    "video": "stock/field-line.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Here's the problem the cloud has.",
+   "v": {
+    "video": "motion/c_leader.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Air is an amazing insulator.",
+   "v": {
+    "video": "stock/clouds-grey.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "To push a spark through just one metre of dry air, you need around three million volts.",
+   "v": {
+    "video": "motion/volts.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "And the cloud is three kilometres up.",
+   "v": {
+    "video": "stock/storm-roll.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "So it doesn't try to do it in one go.",
+   "v": {
+    "video": "stock/storm-roll.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "It cheats.",
+   "v": {
+    "img": "img/stepped-leader.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.35
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": 0.05,
+     "gain": 0.8
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "From the bottom of the cloud,",
+   "v": {
+    "img": "img/stepped-leader.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "a thin finger of charged air pushes out about fifty metres.",
+   "v": {
+    "img": "img/stepped-leader.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": "@pushes",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Then it stops.",
+   "v": {
+    "img": "img/leader-branches.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "music_fx": "muffle",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "For roughly fifty millionths of a second, nothing.",
+   "v": {
+    "video": "motion/leader.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Then it jumps another fifty metres in a slightly different direction.",
+   "v": {
+    "img": "img/leader-branches.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    },
+    {
+     "name": "crackle",
+     "at": "@jumps",
+     "gain": 0.6
+    }
+   ],
+   "in": "zoom",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Stop.",
+   "v": {
+    "img": "img/roots-sky.jpg",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.45
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Jump.",
+   "v": {
+    "img": "img/roots-sky.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": 0.05,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Stop.",
+   "v": {
+    "img": "img/roots-sky.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "Scientists call this the stepped leader.",
+   "v": {
+    "img": "img/roots-sky.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "THE",
+       "white"
+      ],
+      [
+       "STEPPED LEADER",
+       [
+        178,
+        132,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@stepped",
+      "@stepped"
+     ],
+     "size": 100,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "And it's not one finger, it's dozens.",
+   "v": {
+    "img": "img/leader-branches.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "They branch and split and wander,",
+   "v": {
+    "video": "stock/bolt-branch.mp4",
+    "start": 2.3,
+    "zoom": 1.1,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "like the cloud is feeling its way down a dark staircase,",
+   "v": {
+    "img": "img/stepped-leader.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "trying every route at once.",
+   "v": {
+    "img": "img/stepped-leader.jpg",
+    "focus": [
+     0.38,
+     0.55
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.55
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "You can't see any of this.",
+   "v": {
+    "video": "stock/clouds-dark.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "It glows, but faintly,",
+   "v": {
+    "video": "stock/cloud-flash.mp4",
+    "start": 2.4,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "and it's far too fast.",
+   "v": {
+    "video": "stock/cloud-flash.mp4",
+    "start": 5.4,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "The whole journey down takes about a fiftieth of a second.",
+   "v": {
+    "img": "img/roots-sky.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "To a high speed camera, though, it looks exactly like roots growing down from the sky.",
+   "v": {
+    "video": "stock/bolt-branch.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06,
+    "rate": 0.5,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "And the closer those roots get,",
+   "v": {
+    "video": "stock/storm-pole.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "the more the ground starts to answer.",
+   "v": {
+    "video": "stock/storm-pole.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "This is the part that genuinely surprised me.",
+   "v": {
+    "video": "motion/c_ground.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "When the leader gets within about fifty metres of the field,",
+   "v": {
+    "img": "img/connection.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "the ground doesn't wait any more.",
+   "v": {
+    "img": "img/connection.jpg",
+    "focus": [
+     0.62,
+     0.3
+    ],
+    "zoom": 1.65,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.3
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Tiny sparks start climbing up off the tallest, sharpest things below.",
+   "v": {
+    "img": "img/streamer-goalpost.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": "@sparks",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Scientists call them streamers.",
+   "v": {
+    "img": "img/streamer-goalpost.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.7
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "STREAMERS",
+       [
+        178,
+        132,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@streamers"
+     ],
+     "size": 110,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "They rise from the top of the goalpost.",
+   "v": {
+    "img": "img/streamer-goalpost.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.35
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "From the highest branches of the oak.",
+   "v": {
+    "img": "img/streamer-tree.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "From the grass itself.",
+   "v": {
+    "img": "img/current-ground.jpg",
+    "focus": [
+     0.5,
+     0.8
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.8
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "And from the groundskeeper.",
+   "v": {
+    "img": "img/streamer-umbrella.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@groundskeeper"
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "From his shoulders, his head,",
+   "v": {
+    "img": "img/streamer-umbrella.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.35
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "the umbrella he's just put up.",
+   "v": {
+    "img": "img/streamer-umbrella.jpg",
+    "focus": [
+     0.38,
+     0.35
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.35
+    ],
+    "to_zoom": 2.15
+   },
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": "@umbrella",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Think about that.",
+   "v": {
+    "video": "stock/storm-blue.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Lightning isn't just something that falls on you.",
+   "v": {
+    "video": "stock/bolt-cloud.mp4",
+    "start": 0.8,
+    "zoom": 1.12,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Everything under the storm is reaching up to meet it,",
+   "v": {
+    "video": "stock/storm-purple.mp4",
+    "start": 1.5,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "and you're taking part,",
+   "v": {
+    "video": "stock/storm-purple.mp4",
+    "start": 4.5,
+    "zoom": 1.23,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "whether you like it or not.",
+   "v": {
+    "video": "stock/storm-purple.mp4",
+    "start": 7.5,
+    "zoom": 1.38,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Somewhere above the field,",
+   "v": {
+    "img": "img/connection.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "one branch of the leader and one streamer find each other.",
+   "v": {
+    "img": "img/connection.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Whichever pair touches first wins the race.",
+   "v": {
+    "video": "stock/bolt-rain.mp4",
+    "start": 2.6,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Every other branch is abandoned instantly.",
+   "v": {
+    "video": "stock/bolt-branch.mp4",
+    "start": 2.6,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "This time, it's the goalpost.",
+   "v": {
+    "img": "img/goalpost-storm.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.35
+    ],
+    "to_zoom": 1.5
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "glitch-hit",
+     "at": "@goalpost",
+     "gain": 0.5
+    }
+   ],
+   "in": "blur",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Forty metres from where he's standing.",
+   "v": {
+    "img": "img/knocked-down.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.1
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "The circuit is closed.",
+   "v": {
+    "img": "img/connection.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.9
+   },
+   "music_fx": "drop",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "crackle",
+     "at": "@closed",
+     "gain": 1.0
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "What happens next is the flash.",
+   "v": {
+    "video": "motion/c_stroke.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    },
+    {
+     "name": "thunder-close",
+     "at": 0.6
+    }
+   ],
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "A pulse of current rushes up the channel the leader just built,",
+   "v": {
+    "img": "img/return-stroke.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "shake": [
+    "@pulse"
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "from the ground back into the cloud,",
+   "v": {
+    "img": "img/return-stroke.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "at up to a third of the speed of light.",
+   "v": {
+    "img": "img/return-stroke.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "That's the bright bolt you see, and it's actually travelling upward, not down.",
+   "v": {
+    "video": "stock/bolt-big.mp4",
+    "start": 0.3,
+    "zoom": 1.1,
+    "drift": 0.06,
+    "rate": 0.45,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "It carries around thirty thousand amps.",
+   "v": {
+    "video": "motion/amps.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Some strokes carry ten times that.",
+   "v": {
+    "video": "stock/bolt-flash.mp4",
+    "start": 0.25,
+    "zoom": 1.12,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The channel it travels through is only about as wide as your thumb,",
+   "v": {
+    "img": "img/channel-close.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and in a few millionths of a second",
+   "v": {
+    "img": "img/channel-close.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "it heats up to around thirty thousand degrees.",
+   "v": {
+    "img": "img/channel-close.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "That's roughly five times hotter than the surface of the Sun.",
+   "v": {
+    "video": "motion/temp.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "For a moment, a line of air three kilometres long,",
+   "v": {
+    "img": "img/sun-surface.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "as thin as a finger,",
+   "v": {
+    "img": "img/sun-surface.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "is the hottest thing for hundreds of kilometres in any direction.",
+   "v": {
+    "img": "img/sun-surface.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The goalpost doesn't explode,",
+   "v": {
+    "video": "stock/rain-sidewalk.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "because steel carries current well,",
+   "v": {
+    "video": "stock/rain-sidewalk.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "and most of it pours straight into the wet ground.",
+   "v": {
+    "video": "stock/rain-sidewalk.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "But the ground around it now has a lot of current spreading out through it.",
+   "v": {
+    "img": "img/current-ground.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "crackle",
+     "at": "@spreading",
+     "gain": 0.7
+    }
+   ],
+   "in": "whip",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "That's how many people actually get hurt by lightning.",
+   "v": {
+    "video": "stock/rain-puddle.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Not a direct hit,",
+   "v": {
+    "video": "stock/rain-puddle2.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "but standing nearby when the current spreads through the earth.",
+   "v": {
+    "video": "stock/rain-puddle2.mp4",
+    "start": 6.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "The groundskeeper feels a jolt through his feet.",
+   "v": {
+    "img": "img/knocked-down.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.6
+   },
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "@jolt"
+    }
+   ],
+   "shake": [
+    "@jolt"
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "He's knocked down.",
+   "v": {
+    "img": "img/knocked-down.jpg",
+    "focus": [
+     0.55,
+     0.6
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.6
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "But he's alive.",
+   "v": {
+    "video": "stock/rain-leaf.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "And the bolt isn't finished.",
+   "v": {
+    "video": "stock/bolt-cloud.mp4",
+    "start": 0.8,
+    "zoom": 1.12,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "music_fx": "drop",
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@finished"
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.11
+   }
+  },
+  {
+   "text": "Lightning almost never strikes just once.",
+   "v": {
+    "video": "motion/c_again.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "The first stroke has drained one pocket of charge from the cloud.",
+   "v": {
+    "video": "stock/storm-sea.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "But there are others.",
+   "v": {
+    "img": "img/cloud-cutaway.jpg",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.45
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "A few hundredths of a second later,",
+   "v": {
+    "img": "img/flicker.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "a new leader comes racing down the exact same path.",
+   "v": {
+    "img": "img/flicker.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "This one doesn't need to step or search.",
+   "v": {
+    "video": "stock/bolt-cloud.mp4",
+    "start": 0.8,
+    "zoom": 1.15,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "The channel is still hot and still open,",
+   "v": {
+    "img": "img/return-stroke.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "so it shoots straight down,",
+   "v": {
+    "img": "img/return-stroke.jpg",
+    "focus": [
+     0.38,
+     0.45
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.45
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "and the ground lights up again.",
+   "v": {
+    "img": "img/return-stroke.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 2.05,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 2.3
+   },
+   "sfx": [
+    {
+     "name": "thunder-mid",
+     "at": "@again",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Then again.",
+   "v": {
+    "video": "stock/bolt-flash.mp4",
+    "start": 0.2,
+    "zoom": 1.15,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "And sometimes again.",
+   "v": {
+    "video": "stock/bolt-big.mp4",
+    "start": 0.25,
+    "zoom": 1.2,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "An average bolt is made of three or four of these strokes, each one a few hundredths of a second apart.",
+   "v": {
+    "video": "motion/strokes.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "That's why lightning seems to flicker.",
+   "v": {
+    "video": "stock/bolt-city.mp4",
+    "start": 2.6,
+    "zoom": 1.08,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "It's not your eyes.",
+   "v": {
+    "video": "stock/bolt-trees.mp4",
+    "start": 3.65,
+    "zoom": 1.15,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "It really is flashing on and off.",
+   "v": {
+    "video": "stock/cloud-flash.mp4",
+    "start": 0.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "The whole thing, every stroke,",
+   "v": {
+    "video": "stock/bolt-branch.mp4",
+    "start": 2.3,
+    "zoom": 1.12,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "is usually over in less than half a second.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "UNDER",
+      "white"
+     ],
+     [
+      "HALF A SECOND",
+      [
+       178,
+       132,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@half"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@half"
+    }
+   ],
+   "in": "strike",
+   "captions": false,
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Which means we've now spent about six minutes",
+   "v": {
+    "video": "stock/clouds-dark.mp4",
+    "start": 18.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "of this video on something shorter than a blink.",
+   "v": {
+    "video": "stock/clouds-dark.mp4",
+    "start": 21.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain",
+    "gain": 0.09
+   }
+  },
+  {
+   "text": "Now, the thunder. And this bit is simple, but I love it.",
+   "v": {
+    "video": "motion/c_sound.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Remember that channel jumping to thirty thousand degrees in millionths of a second?",
+   "v": {
+    "img": "img/channel-close.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Air can't get out of the way that fast.",
+   "v": {
+    "img": "img/shockwave.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "It's heated so suddenly that it blasts outward faster than the speed of sound,",
+   "v": {
+    "img": "img/shockwave.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "and that shock wave is the thunder.",
+   "v": {
+    "img": "img/shockwave.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "sfx": [
+    {
+     "name": "thunder-close",
+     "at": "@thunder"
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "The groundskeeper hears it as a single deafening crack,",
+   "v": {
+    "img": "img/knocked-down.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@crack"
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "because the goalpost was so close.",
+   "v": {
+    "img": "img/knocked-down.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "But someone a few kilometres away hears it completely differently.",
+   "v": {
+    "video": "stock/storm-pole.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Sound takes about three seconds to travel one kilometre.",
+   "v": {
+    "video": "stock/storm-valley.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "The bottom of the bolt is closer to them than the top,",
+   "v": {
+    "video": "stock/storm-sea.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "so the sound from different parts of the",
+   "v": {
+    "video": "stock/storm-sea.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "channel arrives at different times, all smeared together.",
+   "v": {
+    "video": "stock/storm-sea.mp4",
+    "start": 8.81,
+    "zoom": 1.4,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "That's the long rolling rumble.",
+   "v": {
+    "video": "stock/storm-roll.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "sfx": [
+    {
+     "name": "thunder-far",
+     "at": "@rolling"
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Which gives you a free tool.",
+   "v": {
+    "video": "stock/clouds-sunset.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Count the seconds between the flash and the thunder, and divide by three.",
+   "v": {
+    "video": "motion/flashbang.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.5,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 2.0,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 2.5,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 3.0,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 3.5,
+     "gain": 0.6
+    }
+   ],
+   "in": "strike",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "That's roughly how many kilometres away it was.",
+   "v": {
+    "video": "motion/flashbang.mp4",
+    "start": 4.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "If you hear thunder at all,",
+   "v": {
+    "video": "stock/bolt-rain.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "you're close enough to be hit.",
+   "v": {
+    "video": "stock/bolt-rain.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "Lightning can strike more than ten kilometres from the storm itself.",
+   "v": {
+    "video": "stock/rain-shaft.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "The old saying is right.",
+   "v": {
+    "video": "stock/window-drops.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "When thunder roars, go indoors.",
+   "v": {
+    "video": "stock/window-trees.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/nws",
+     "at": "@thunder"
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-long",
+    "gain": 0.08
+   }
+  },
+  {
+   "text": "So the bolt is gone. But it's left things behind.",
+   "v": {
+    "video": "motion/c_after.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "At the base of the goalpost,",
+   "v": {
+    "img": "img/scorch.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "the current spread through the sandy Florida soil,",
+   "v": {
+    "img": "img/scorch.jpg",
+    "focus": [
+     0.62,
+     0.7
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.7
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and where it was hot enough,",
+   "v": {
+    "img": "img/scorch.jpg",
+    "focus": [
+     0.62,
+     0.7
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.7
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "it melted the sand into glass.",
+   "v": {
+    "img": "img/scorch.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "If you dug carefully,",
+   "v": {
+    "img": "img/fulgurite-dig.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "you might find a hollow,",
+   "v": {
+    "img": "img/fulgurite-dig.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "branching tube of glass in the ground,",
+   "v": {
+    "img": "img/fulgurite-dig.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "shaped exactly like the path the current took.",
+   "v": {
+    "img": "img/fulgurite-dig.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "They're called fulgurites.",
+   "v": {
+    "img": "img/fulgurite.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "FULGURITE",
+       [
+        178,
+        132,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@fulgurites"
+     ],
+     "size": 110,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Lightning, frozen in place.",
+   "v": {
+    "video": "stock/sand-dunes.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Up in the air,",
+   "v": {
+    "video": "stock/cloud-tops.mp4",
+    "start": 0.2,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "the heat of the bolt has done something quietly useful.",
+   "v": {
+    "video": "stock/cloud-tops.mp4",
+    "start": 0.0,
+    "zoom": 1.2,
+    "drift": 0.06,
+    "rate": 0.921
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "It ripped apart nitrogen in the air,",
+   "v": {
+    "video": "stock/storm-blue.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and some of it combined with oxygen.",
+   "v": {
+    "video": "stock/storm-blue.mp4",
+    "start": 9.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The rain will carry it down into the soil,",
+   "v": {
+    "video": "stock/rain-plants.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "where plants can use it.",
+   "v": {
+    "video": "stock/rain-plants.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Every storm is a little bit of free fertiliser.",
+   "v": {
+    "video": "stock/rain-leaf.mp4",
+    "start": 14.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "And on the groundskeeper's leg,",
+   "v": {
+    "img": "img/lichtenberg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "there might be a strange red pattern.",
+   "v": {
+    "img": "img/lichtenberg.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Branching, feathery, like a fern drawn on his skin.",
+   "v": {
+    "img": "img/lichtenberg.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.85
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Doctors call it a Lichtenberg figure.",
+   "v": {
+    "img": "img/lichtenberg.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "LICHTENBERG FIGURE",
+       [
+        178,
+        132,
+        255
+       ]
+      ]
+     ],
+     "times": [
+      "@lichtenberg"
+     ],
+     "size": 96,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "It's where the current burst tiny blood vessels on its way through.",
+   "v": {
+    "video": "stock/rain-plants.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "It usually fades in a few days.",
+   "v": {
+    "video": "stock/rain-leaf.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The good news is that about nine out of every ten people struck by lightning survive.",
+   "v": {
+    "video": "motion/survive.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Often with injuries they feel for years, but they survive.",
+   "v": {
+    "video": "stock/rain-puddle.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "One man took that to the extreme.",
+   "v": {
+    "video": "stock/storm-valley.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Roy Sullivan, a park ranger in Virginia, was struck by lightning seven different times between nineteen forty two and nineteen seventy seven.",
+   "v": {
+    "video": "motion/sullivan.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "He survived all seven.",
+   "v": {
+    "img": "img/ranger-hat.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "His hat caught fire at least twice.",
+   "v": {
+    "img": "img/ranger-hat.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "I genuinely don't know if he was the unluckiest man alive or the luckiest.",
+   "v": {
+    "video": "stock/clouds-sunset.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Now, there's a part of this bolt that the groundskeeper can't see, and that scientists didn't believe in for a long time.",
+   "v": {
+    "video": "motion/c_above.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm"
+  },
+  {
+   "text": "For decades, airline pilots told stories about strange red",
+   "v": {
+    "img": "img/cockpit-storm.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm"
+  },
+  {
+   "text": "flashes shooting up from the tops of storm clouds,",
+   "v": {
+    "img": "img/cockpit-storm.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "way above them, into space.",
+   "v": {
+    "img": "img/cockpit-storm.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "Most scientists filed it under tired pilots.",
+   "v": {
+    "video": "stock/cloud-tops.mp4",
+    "start": 0.03,
+    "zoom": 1.15,
+    "drift": 0.06,
+    "rate": 0.955
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "Then in nineteen eighty nine,",
+   "v": {
+    "video": "stock/orbit-storm.mp4",
+    "start": 0.0,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm"
+  },
+  {
+   "text": "a team from the University of Minnesota was testing a special low light camera,",
+   "v": {
+    "video": "stock/orbit-storm.mp4",
+    "start": 3.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/minnesota",
+     "at": "@university"
+    }
+   ],
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "and they caught one by accident.",
+   "v": {
+    "video": "stock/orbit-storm.mp4",
+    "start": 3.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "A giant red flash,",
+   "v": {
+    "img": "img/red-sprite.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "fifty to ninety kilometres above a storm,",
+   "v": {
+    "img": "img/red-sprite.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "shaped like a jellyfish, with tendrils hanging down.",
+   "v": {
+    "img": "img/red-sprite.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "Gone in a few thousandths of a second.",
+   "v": {
+    "video": "motion/sprite.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm"
+  },
+  {
+   "text": "They're called sprites.",
+   "v": {
+    "img": "img/red-sprite.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.35
+    ],
+    "to_zoom": 1.7
+   },
+   "overlays": [
+    {
+     "mg": "kinetic",
+     "lines": [
+      [
+       "SPRITES",
+       [
+        235,
+        70,
+        60
+       ]
+      ]
+     ],
+     "times": [
+      "@sprites"
+     ],
+     "size": 110,
+     "dy": -330,
+     "at": 0.0
+    }
+   ],
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "Since then, we've found blue jets that shoot up out of cloud tops,",
+   "v": {
+    "img": "img/blue-jet.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm"
+  },
+  {
+   "text": "and huge expanding rings of light called elves.",
+   "v": {
+    "img": "img/blue-jet.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "Astronauts on the International Space Station film them regularly.",
+   "v": {
+    "video": "stock/orbit-night.mp4",
+    "start": 0.0,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "And then it gets even stranger.",
+   "v": {
+    "video": "stock/anvil-gamma.mp4",
+    "start": 0.2,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm"
+  },
+  {
+   "text": "In the nineteen nineties,",
+   "v": {
+    "img": "img/space-telescope.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "a space telescope built to watch distant exploding",
+   "v": {
+    "img": "img/space-telescope.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/compton",
+     "at": "@space"
+    }
+   ],
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "stars kept picking up short bursts of gamma rays.",
+   "v": {
+    "img": "img/space-telescope.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "They weren't coming from deep space.",
+   "v": {
+    "video": "stock/gamma-cloud.mp4",
+    "start": 1.0,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm"
+  },
+  {
+   "text": "They were coming from thunderstorms on Earth.",
+   "v": {
+    "video": "stock/orbit-night.mp4",
+    "start": 3.0,
+    "zoom": 1.15,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "Then in twenty eleven,",
+   "v": {
+    "video": "stock/firefly-gamma.mp4",
+    "start": 0.0,
+    "zoom": 1.05,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm"
+  },
+  {
+   "text": "NASA's Fermi telescope found that some of those bursts contained antimatter.",
+   "v": {
+    "video": "stock/firefly-gamma.mp4",
+    "start": 3.0,
+    "zoom": 1.2,
+    "drift": 0.06
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/fermi",
+     "at": "@nasa's"
+    }
+   ],
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "Beams of positrons,",
+   "v": {
+    "img": "img/antimatter-beam.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "the antimatter twin of the electron,",
+   "v": {
+    "img": "img/antimatter-beam.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "fired out of the tops of storms.",
+   "v": {
+    "img": "img/antimatter-beam.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "Thunderstorms make antimatter.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THUNDERSTORMS",
+      "white"
+     ],
+     [
+      "MAKE ANTIMATTER.",
+      [
+       178,
+       132,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@antimatter"
+    ],
+    "size": 150
+   },
+   "music_fx": "drop",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "bass",
+     "at": "@antimatter"
+    }
+   ],
+   "in": "strike",
+   "captions": false,
+   "grade": "storm"
+  },
+  {
+   "text": "I had to read that sentence three times.",
+   "v": {
+    "video": "stock/orbit-storm.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm"
+  },
+  {
+   "text": "And then there's ball lightning.",
+   "v": {
+    "video": "motion/c_ball.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "A glowing ball that drifts through the air during a storm,",
+   "v": {
+    "img": "img/ball-lightning.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    },
+    {
+     "name": "crackle",
+     "at": "@glowing",
+     "gain": 0.4
+    }
+   ],
+   "in": "blur",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "sometimes for several seconds.",
+   "v": {
+    "img": "img/ball-lightning.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "People have described it for centuries.",
+   "v": {
+    "video": "stock/storm-sea.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Floating through windows, rolling along fences,",
+   "v": {
+    "img": "img/ball-close.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "then vanishing, sometimes with a bang.",
+   "v": {
+    "img": "img/ball-close.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@bang",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "For a long time it sat in the same drawer as ghost stories,",
+   "v": {
+    "video": "stock/clouds-grey.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "because nobody could ever measure one.",
+   "v": {
+    "video": "stock/clouds-grey.mp4",
+    "start": 15.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Then in twenty twelve,",
+   "v": {
+    "img": "img/tibet-plateau.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "a team of Chinese scientists were filming ordinary lightning on the Tibetan Plateau,",
+   "v": {
+    "img": "img/tibet-plateau.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "with cameras that split light into its colours.",
+   "v": {
+    "img": "img/tibet-plateau.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "And a ball of light appeared right where a bolt had hit the ground.",
+   "v": {
+    "img": "img/ball-lightning.jpg",
+    "focus": [
+     0.55,
+     0.55
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.55
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "It lasted about a second and a half.",
+   "v": {
+    "video": "motion/ball.mp4",
+    "start": 0.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "strike",
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "For the first time ever,",
+   "v": {
+    "img": "img/ball-close.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "they had its colours on record.",
+   "v": {
+    "img": "img/ball-close.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "And those colours showed silicon, iron and calcium.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SILICON",
+      "white"
+     ],
+     [
+      "IRON",
+      "white"
+     ],
+     [
+      "CALCIUM",
+      [
+       178,
+       132,
+       255
+      ]
+     ]
+    ],
+    "times": [
+     "@silicon",
+     "@iron",
+     "@calcium"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "pop",
+     "at": "@silicon"
+    },
+    {
+     "name": "pop",
+     "at": "@iron"
+    },
+    {
+     "name": "pop",
+     "at": "@calcium"
+    }
+   ],
+   "in": "strike",
+   "captions": false,
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The same elements that are in soil.",
+   "v": {
+    "video": "stock/sand-rock.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Which supports one idea about what ball lightning is: dirt,",
+   "v": {
+    "img": "img/ball-close.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.55
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "blasted into a glowing cloud of vapour by the strike,",
+   "v": {
+    "img": "img/ball-close.jpg",
+    "focus": [
+     0.33,
+     0.55
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.33,
+     0.55
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "slowly burning as it drifts.",
+   "v": {
+    "img": "img/ball-close.jpg",
+    "focus": [
+     0.21000000000000002,
+     0.55
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.21000000000000002,
+     0.55
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "We're still not completely sure.",
+   "v": {
+    "video": "stock/storm-roll.mp4",
+    "start": 15.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "But after centuries of stories,",
+   "v": {
+    "video": "stock/storm-blue.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "music_fx": "muffle",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "somebody finally caught one on camera.",
+   "v": {
+    "video": "stock/storm-blue.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "So, back to the football field.",
+   "v": {
+    "video": "motion/c_back.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "strike",
+   "pause_before": 0.3,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "crackle",
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.62,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.74,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.86,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.98,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.1,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.22,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.3399999999999999,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.46,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.58,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.7,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 1.8199999999999998,
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Total time since the leader left the cloud,",
+   "v": {
+    "video": "stock/field-top.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "about a third of a second.",
+   "v": {
+    "video": "stock/field-top.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The groundskeeper is sitting in the wet grass, ears ringing,",
+   "v": {
+    "img": "img/knocked-down.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "with a story he'll tell for the rest of his life.",
+   "v": {
+    "img": "img/knocked-down.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The goalpost has a scorch mark.",
+   "v": {
+    "img": "img/scorch.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And somewhere underneath it,",
+   "v": {
+    "img": "img/fulgurite-dig.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.55
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "there's a new piece of glass in the sand.",
+   "v": {
+    "img": "img/fulgurite-dig.jpg",
+    "focus": [
+     0.62,
+     0.6
+    ],
+    "zoom": 1.75,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.6
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Honestly, making this video changed how I think about storms.",
+   "v": {
+    "video": "stock/field-wide.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "I used to imagine lightning as something that just",
+   "v": {
+    "img": "img/return-stroke.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "falls out of the sky and hits whatever's unlucky.",
+   "v": {
+    "img": "img/return-stroke.jpg",
+    "focus": [
+     0.38,
+     0.4
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.4
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It's not.",
+   "v": {
+    "video": "stock/bolt-cloud.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It's the sky and the ground reaching for each other, and whatever's tallest,",
+   "v": {
+    "img": "img/connection.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "closest, or simply standing in the way,",
+   "v": {
+    "img": "img/connection.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "becomes part of the circuit.",
+   "v": {
+    "img": "img/connection.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So here's what I actually do now.",
+   "v": {
+    "video": "stock/rain-puddle.mp4",
+    "start": 16.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "If I can hear thunder, I go inside.",
+   "v": {
+    "video": "stock/window-drops.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.06
+   },
+   "in": "whip",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "A proper building,",
+   "v": {
+    "video": "stock/windshield2.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "or a car with a metal roof.",
+   "v": {
+    "video": "stock/windshield2.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Not under a tree,",
+   "v": {
+    "img": "img/streamer-umbrella.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and not in an open field holding an umbrella like our groundskeeper.",
+   "v": {
+    "img": "img/streamer-umbrella.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Now I'm curious.",
+   "v": {
+    "video": "stock/storm-sea.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Have you ever been close to a lightning strike? How close was it?",
+   "v": {
+    "video": "stock/bolt-big.mp4",
+    "start": 0.3,
+    "zoom": 1.08,
+    "drift": 0.06,
+    "nosplit": true
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.55
+    }
+   ],
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Tell me in the comments.",
+   "v": {
+    "video": "stock/clouds-sunset.mp4",
+    "start": 25.0,
+    "zoom": 1.1,
+    "drift": 0.06
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thunder-far",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "rain-light",
+    "gain": 0.05
+   }
+  }
+ ]
+}
