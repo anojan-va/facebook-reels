@@ -66,12 +66,12 @@
    "volume": 1.0
   },
   {
-   "shot": 226,
+   "shot": 224,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0
   },
   {
-   "shot": 249,
+   "shot": 247,
    "music": "../../reels/audio/music/fifth-of-february.mp3",
    "volume": 1.15
   }
@@ -5210,20 +5210,13 @@
    "grade": "storm"
   },
   {
-   "text": "For decades, airline pilots told stories about strange red",
+   "text": "For decades, airline pilots told stories about strange red flashes shooting up from the tops of storm clouds, way above them, into space.",
    "v": {
-    "img": "img/cockpit-storm.jpg",
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "zoom": 1.0,
-    "drift": 0,
-    "to": [
-     0.5,
-     0.5
-    ],
-    "to_zoom": 1.3
+    "video": "stock/storm-sea.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.06,
+    "nosplit": true
    },
    "in": "blur",
    "sfx": [
@@ -5232,44 +5225,6 @@
      "gain": 0.55
     }
    ],
-   "grade": "storm"
-  },
-  {
-   "text": "flashes shooting up from the tops of storm clouds,",
-   "v": {
-    "img": "img/cockpit-storm.jpg",
-    "focus": [
-     0.62,
-     0.5
-    ],
-    "zoom": 1.5,
-    "drift": 0,
-    "to": [
-     0.62,
-     0.5
-    ],
-    "to_zoom": 1.75
-   },
-   "in": "cut",
-   "grade": "storm"
-  },
-  {
-   "text": "way above them, into space.",
-   "v": {
-    "img": "img/cockpit-storm.jpg",
-    "focus": [
-     0.62,
-     0.5
-    ],
-    "zoom": 1.5,
-    "drift": 0,
-    "to": [
-     0.62,
-     0.5
-    ],
-    "to_zoom": 1.75
-   },
-   "in": "cut",
    "grade": "storm"
   },
   {
@@ -5354,13 +5309,13 @@
    "v": {
     "img": "img/red-sprite.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.45
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.45
     ],
     "to_zoom": 1.75
@@ -5373,13 +5328,13 @@
    "v": {
     "img": "img/red-sprite.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.45
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.45
     ],
     "to_zoom": 1.75
@@ -5476,13 +5431,13 @@
    "v": {
     "img": "img/blue-jet.jpg",
     "focus": [
-     0.38,
+     0.62,
      0.5
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.38,
+     0.62,
      0.5
     ],
     "to_zoom": 1.75
@@ -5542,13 +5497,13 @@
    "v": {
     "img": "img/space-telescope.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.5
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.5
     ],
     "to_zoom": 1.75
@@ -5669,13 +5624,13 @@
    "v": {
     "img": "img/antimatter-beam.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.5
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.5
     ],
     "to_zoom": 1.75
@@ -5688,13 +5643,13 @@
    "v": {
     "img": "img/antimatter-beam.jpg",
     "focus": [
-     0.62,
+     0.38,
      0.5
     ],
     "zoom": 1.5,
     "drift": 0,
     "to": [
-     0.62,
+     0.38,
      0.5
     ],
     "to_zoom": 1.75

@@ -1,8 +1,8 @@
 # Edit evidence — lightning
 
-Built 2026-12-24 20:50 from `video.json` and the render's timeline.
+Built 2026-12-24 22:05 from `video.json` and the render's timeline.
 
-- Runtime 13.0 min, 273 shots: 132 original AI stills, 115 stock/public-domain clips, 23 custom motion-card shots, 3 kinetic-text shots, 14 shots with animated overlays
+- Runtime 13.0 min, 271 shots: 129 original AI stills, 116 stock/public-domain clips, 23 custom motion-card shots, 3 kinetic-text shots, 14 shots with animated overlays
 - 267 placed sound effects, 11 music cues, 3 music drops, word-timed captions (`volt` style)
 - Look: `{"captions": "volt", "accent": [178, 132, 255], "grade": "storm"}`
 

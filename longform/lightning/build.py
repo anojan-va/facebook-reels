@@ -257,7 +257,7 @@ CH8 = [
 CH9 = [
     ("Now, there's a part of this bolt that the groundskeeper can't see, and that scientists didn't believe in for a long time.", HF("c_above"), CHAP({"music": "intrigue"})),
     ("For decades, airline pilots told stories about strange red flashes shooting up from the tops of storm clouds, way above them, into space.",
-     I("cockpit-storm", (.5, .5), 1.0, tz=1.3), {}),
+     V("storm-sea", 0.5, 1.1, nosplit=True), {}),
     ("Most scientists filed it under tired pilots.", V("cloud-tops", 0.5, 1.15), {}),
     ("Then in nineteen eighty nine, a team from the University of Minnesota was testing a special low light camera, and they caught one by accident.",
      V("orbit-storm", 0.0, 1.05), {"overlays": [RM("minnesota", "@university")]}),
