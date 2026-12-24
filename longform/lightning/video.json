@@ -34,44 +34,44 @@
    "volume": 1.0
   },
   {
-   "shot": 77,
+   "shot": 78,
    "music": "../../reels/audio/music/echoes.mp3",
    "volume": 1.0
   },
   {
-   "shot": 100,
+   "shot": 101,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0
   },
   {
-   "shot": 125,
+   "shot": 126,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0
   },
   {
-   "shot": 144,
+   "shot": 145,
    "music": "../../reels/audio/music/unforgiven.mp3",
    "volume": 1.0,
    "start": 13.63
   },
   {
-   "shot": 165,
+   "shot": 166,
    "music": "../../reels/audio/music/fifth-of-february.mp3",
    "volume": 1.15,
    "start": 1.6
   },
   {
-   "shot": 196,
+   "shot": 197,
    "music": "../../reels/audio/music/echoes.mp3",
    "volume": 1.0
   },
   {
-   "shot": 225,
+   "shot": 226,
    "music": "../../reels/audio/music/out-of-this-world.mp3",
    "volume": 1.0
   },
   {
-   "shot": 248,
+   "shot": 249,
    "music": "../../reels/audio/music/fifth-of-february.mp3",
    "volume": 1.15
   }
@@ -1973,14 +1973,43 @@
    }
   },
   {
-   "text": "To a high speed camera, though, it looks exactly like roots growing down from the sky.",
+   "text": "To a high speed camera, though,",
    "v": {
-    "video": "stock/bolt-branch.mp4",
-    "start": 1.0,
-    "zoom": 1.1,
-    "drift": 0.06,
-    "rate": 0.5,
-    "nosplit": true
+    "img": "img/stepped-leader.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "storm",
+   "amb": {
+    "name": "storm",
+    "gain": 0.07
+   }
+  },
+  {
+   "text": "it looks exactly like roots growing down from the sky.",
+   "v": {
+    "img": "img/stepped-leader.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 2.05
    },
    "in": "cut",
    "grade": "storm",

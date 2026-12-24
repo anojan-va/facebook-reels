@@ -105,6 +105,15 @@ AMB = {"crowd-murmur": LS / "crowd-murmur.mp3"}
 AMB.update({p.stem: p for p in sorted((LS / "amb").glob("*.mp3"))})
 
 
+def _movavg(x, n):
+    """Same result as np.convolve(x, np.ones(n) / n, "same") but O(len(x)) (cumulative sum), for long audio envelopes."""
+    n = max(1, int(n))
+    c = np.concatenate([[0.0], np.cumsum(x, dtype=np.float64)])
+    lo = np.clip(np.arange(len(x)) - n // 2, 0, len(x))
+    hi = np.clip(np.arange(len(x)) - n // 2 + n, 0, len(x))
+    return ((c[hi] - c[lo]) / n).astype(np.float32)
+
+
 # ---------------------------------------------------------------- drawing helpers
 def ease_out(x):
     x = min(max(x, 0.0), 1.0)
@@ -1034,7 +1043,7 @@ def main():
                 mf[a:b] = 1
         if mf.any():
             ramp = int(0.15 * SR)
-            mf = np.convolve(mf, np.ones(ramp) / ramp, "same")
+            mf = _movavg(mf, ramp)
             muff = sosfilt(butter(4, 450, fs=SR, output="sos"), music, axis=0)
             music = music * (1 - mf[:, None]) + muff * mf[:, None] * 1.4
         # "music_fx": "drop" — cut the music out completely for a twist/reveal shot (0.25 s ramps), it comes back after
@@ -1044,7 +1053,7 @@ def main():
                 md[int(starts[si] * SR): int(ends[si] * SR)] = 1
         if md.any():
             ramp = int(0.25 * SR)
-            md = np.clip(np.convolve(md, np.ones(ramp) / ramp, "same"), 0, 1)
+            md = np.clip(_movavg(md, ramp), 0, 1)
             music = music * (1 - md[:, None])
         if not args.part:
             write_wav(work / "music.wav", music)

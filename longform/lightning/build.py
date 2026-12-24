@@ -141,7 +141,7 @@ CH3 = [
     ("You can't see any of this.", V("clouds-dark", 10.0, 1.1), {}),
     ("It glows, but faintly, and it's far too fast.", V("cloud-flash", 2.4, 1.1), {}),
     ("The whole journey down takes about a fiftieth of a second.", I("roots-sky", (.5, .5), 1.2, tz=1.45), {}),
-    ("To a high speed camera, though, it looks exactly like roots growing down from the sky.", V("bolt-branch", 1.0, 1.1, rate=0.5, nosplit=True), {}),
+    ("To a high speed camera, though, it looks exactly like roots growing down from the sky.", I("stepped-leader", (.5, .45), 1.25, tz=1.6), {}),
     ("And the closer those roots get, the more the ground starts to answer.", V("storm-pole", 2.0, 1.08), MUFFLE),
 ]
 

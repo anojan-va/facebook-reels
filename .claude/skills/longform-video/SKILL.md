@@ -112,6 +112,19 @@ Separate channel (YouTube policies, monetization, step-by-step skill guides for 
     every cut and crop (`ocean/stock/*-crop.mp4`). Real Mixkit underwater ambience / sonar / hull-crack SFX are in
     `longform/sfx` (`deep`, `sonar` beds; `hull-crack`, `bubbles`, `ping`, `sinking`). Consecutive shots with the same
     `amb` now play as one continuous bed (no pumping on every cut).
+  - Lightning video additions: `volt` captions, `storm` grade, `strike` transition; cards `stopwatch.html`, `scope.html`,
+    `flashbang.html` (assets/volt.css, JetBrains Mono). Montserrat-Black.ttf is a VARIABLE font: in PIL call
+    `font.set_variation_by_name("Black")` or it renders Thin. Night lightning stock is black between flashes: measure each
+    clip's visible windows (signalstats YAVG), start shots just before the flash, mark short bright clips
+    `nosplit=True` (build.py split_long honours it) and never slow them down. NASA images API
+    (`images-api.nasa.gov/search?q=…&media_type=video`) has public-domain ISS lightning; crop corner bugs/labels and skip
+    segments credited to third parties (ESA, photographers). An "excited" TTS brief raised Algenib's pitch to 150–200 Hz:
+    keep "deep, low, steady voice, quiet excitement". When Gemini keeps flipping a phrase ("stops waiting" → "starts
+    waiting"), rephrase the line instead of re-rolling.
+  - Render speed: the music muffle/drop envelopes used `np.convolve` with a 0.15–0.25 s kernel over the whole track
+    (hundreds of billions of operations, repeated in every `--jobs` child before the first frame: no part files for an
+    hour). They now use `_movavg` (cumulative sum). If a render shows no `part*.mp4` after a few minutes, `py-spy dump
+    --pid <child>` shows where it is stuck.
   - Patch re-renders (`--from/--to`): pass `--jobs 1`. A short range auto-split into 4 parallel jobs stalled for an hour
     on the ocean video; the same range rendered in 3 minutes as one job.
   - **Real ambience beds**: any mp3 in `longform/sfx/amb/` (rain, breeze, crickets…) is usable as `"amb"`; short beds
