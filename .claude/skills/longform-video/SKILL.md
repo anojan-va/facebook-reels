@@ -121,6 +121,24 @@ Separate channel (YouTube policies, monetization, step-by-step skill guides for 
     segments credited to third parties (ESA, photographers). An "excited" TTS brief raised Algenib's pitch to 150–200 Hz:
     keep "deep, low, steady voice, quiet excitement". When Gemini keeps flipping a phrase ("stops waiting" → "starts
     waiting"), rephrase the line instead of re-rolling.
+  - Background commands are stopped after 30 minutes unless given a longer `timeout`: always start full renders (and long
+    `rec2.py` / `motion.sh` runs) with run_in_background + timeout 7200000, or the render dies at ~75% and its part
+    files are unusable (no moov atom). A full 13-minute render takes ~45 min while other jobs share the 4 cores.
+  - When pollinations (402) and Gemini image models (free-tier 429) are both unavailable, build footage-first: Mixkit
+    single-word searches (multi-word queries often return nothing; space searches ≥25 s apart or Mixkit returns 429),
+    NASA/NOAA public domain, and more custom HyperFrames cards (cross-sections, charts, fact-check). Zero-AI videos are
+    the safest for monetization anyway.
+  - Moon-night video additions: `hud` captions (mono caps, active word in corner brackets), `apollo` grade, `flare`
+    transition (anamorphic lens flare); cards `decision.html` (num override for the last card), `pick.html` (A/B/C +
+    3-2-1 countdown) and `readout.html` (telemetry value + optional °C scale with marks "v:label;…"; end labels only
+    without marks), assets/lunar.css. A real "pause and pick": the pick card's shot is the spoken line and the NEXT shot
+    gets `pause_before` 2.6 s (silence before a cut extends the previous shot). Remotion Stamp / Callout / TitleSlam take
+    an optional `color`. HyperFrames cards must be at least as long as the longest line they sit under (a short card
+    loops back to frame 0 mid-shot: make decision cards 8 s, readouts 10 s). When pollinations returns HTTP 402 (balance
+    spent) it does not refill within hours: plan footage-heavy and use NASA stills (images-assets.nasa.gov, follow
+    redirects with `curl -L`; `~orig.jpg`) for thumbnails. NASA explainer videos carry caption boxes and logo
+    animations: sample a 1 s contact sheet and cut only clean windows; `-ss` before `-i` with `-to` is NOT a duration
+    (use `-t`). Clip ends often fade to black: check the last second's luma and trim.
   - Render speed: the music muffle/drop envelopes used `np.convolve` with a 0.15–0.25 s kernel over the whole track
     (hundreds of billions of operations, repeated in every `--jobs` child before the first frame: no part files for an
     hour). They now use `_movavg` (cumulative sum). If a render shows no `part*.mp4` after a few minutes, `py-spy dump

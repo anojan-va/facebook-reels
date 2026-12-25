@@ -1,0 +1,9 @@
+/* case-file look (sleep video): desk at night, cream paper, typed log entries, yellow highlighter accent */
+@font-face { font-family: JBM; src: url(fonts/JetBrainsMono-ExtraBold.ttf); }
+#root { background: radial-gradient(ellipse at 40% 30%, #3a2e1e 0%, #1a140c 55%, #0a0806 100%); color: #2a241c; }
+.paper { position: absolute; background: #efe6d2; box-shadow: 0 30px 70px #000c, inset 0 0 80px #c9b99644; }
+.paper::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0 51px, #9fb6c955 51px 53px); }
+.hl { background: linear-gradient(100deg, transparent 2%, #ffe25acc 4%, #ffe25aee 96%, transparent 98%); padding: 0 8px; }
+.typ { font-family: JBM; color: #2a241c; }
+.stamp { font-family: Anton; color: #b8322a; border: 8px solid #b8322a; padding: 4px 24px; display: inline-block; opacity: .85; }
+.lamp { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 10%, #ffd79a33 0%, transparent 55%); pointer-events: none; }

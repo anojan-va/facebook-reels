@@ -1,0 +1,14 @@
+/* ember look (Kola video): basalt black with a warm under-glow, ember-red + amber accents, rock-strata bands */
+@font-face { font-family: JBM; src: url(fonts/JetBrainsMono-ExtraBold.ttf); }
+#root { background: radial-gradient(ellipse at 50% 115%, #3a1a0e 0%, #170d09 45%, #070505 100%); color: #f6eee6; }
+.em { color: #ff5a2a; text-shadow: 0 0 26px #ff5a2a77; }
+.am { color: #ffb23e; text-shadow: 0 0 22px #ffb23e55; }
+.wh { color: #fff7ef; }
+.lab { font-family: Mont; font-weight: 800; text-transform: uppercase; letter-spacing: 7px; color: #b59c8a; }
+.jbm { font-family: JBM; letter-spacing: 2px; }
+.grain { position: absolute; inset: 0; opacity: .18; mix-blend-mode: screen;
+  background-image: radial-gradient(1px 1px at 13% 27%, #ffd9b0 50%, transparent 51%), radial-gradient(1px 1px at 63% 71%, #ffd9b0 50%, transparent 51%),
+  radial-gradient(1.4px 1.4px at 41% 83%, #ffd9b0 50%, transparent 51%), radial-gradient(1px 1px at 87% 12%, #ffd9b0 50%, transparent 51%);
+  background-size: 360px 260px; }
+.strata { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; opacity: .55;
+  background: repeating-linear-gradient(178deg, #2a1810 0 14px, #3b2216 14px 22px, #1d120c 22px 37px, #4a2a1a 37px 41px); }

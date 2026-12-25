@@ -21,7 +21,7 @@ const useOut = (frames = 8) => {
 };
 
 // Two-line title: top word slams down, bottom line types in letter by letter with a glitch offset.
-export const TitleSlam: React.FC<{ top: string; bottom: string }> = ({ top, bottom }) => {
+export const TitleSlam: React.FC<{ top: string; bottom: string; color?: string }> = ({ top, bottom, color = YELLOW }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const out = useOut();
@@ -34,8 +34,8 @@ export const TitleSlam: React.FC<{ top: string; bottom: string }> = ({ top, bott
       <div style={{ ...anton, fontSize: 230, color: "white", letterSpacing: 10, textShadow: shadow,
         transform: `scale(${interpolate(s, [0, 1], [2.4, 1])})`, opacity: interpolate(f, [0, 3], [0, 1], clamp),
         marginTop: -160 }}>{top}</div>
-      <div style={{ ...anton, fontSize: 104, color: YELLOW, letterSpacing: 4, marginTop: 10,
-        textShadow: `${shadow}, 0 0 24px rgba(255,214,10,0.55)`, transform: `translateX(${jitter}px)` }}>
+      <div style={{ ...anton, fontSize: 104, color, letterSpacing: 4, marginTop: 10,
+        textShadow: `${shadow}, 0 0 24px ${color}88`, transform: `translateX(${jitter}px)` }}>
         {bottom.slice(0, n)}
       </div>
     </AbsoluteFill>
@@ -123,7 +123,7 @@ export const Countdown: React.FC<{ from: number; label: string; rate?: number }>
 };
 
 // Red rubber stamp slamming in at an angle, sub line under it.
-export const Stamp: React.FC<{ text: string; sub?: string }> = ({ text, sub }) => {
+export const Stamp: React.FC<{ text: string; sub?: string; color?: string }> = ({ text, sub, color = RED }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const out = useOut();
@@ -132,9 +132,9 @@ export const Stamp: React.FC<{ text: string; sub?: string }> = ({ text, sub }) =
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: out }}>
       <Fonts />
       <div style={{ transform: `rotate(-7deg) scale(${interpolate(s, [0, 1], [3, 1])})`, opacity: interpolate(f, [0, 3], [0, 1], clamp),
-        border: `12px solid ${RED}`, padding: "18px 50px", borderRadius: 14, marginTop: -120,
-        background: "rgba(0,0,0,0.35)", boxShadow: `0 0 40px rgba(235,50,50,0.5)` }}>
-        <div style={{ ...anton, fontSize: 150, color: RED, letterSpacing: 6 }}>{text}</div>
+        border: `12px solid ${color}`, padding: "18px 50px", borderRadius: 14, marginTop: -120,
+        background: "rgba(0,0,0,0.35)", boxShadow: `0 0 40px ${color}88` }}>
+        <div style={{ ...anton, fontSize: 150, color, letterSpacing: 6 }}>{text}</div>
       </div>
       {sub && <div style={{ ...mont, fontSize: 42, color: "white", marginTop: 40, textShadow: shadow,
         opacity: interpolate(f, [12, 20], [0, 1], clamp) }}>{sub}</div>}
@@ -181,7 +181,7 @@ export const Reticle: React.FC<{ label: string; value: string; x?: number; y?: n
 };
 
 // Lower-left callout with a sliding yellow bar, title and typed sub line.
-export const Callout: React.FC<{ title: string; sub: string }> = ({ title, sub }) => {
+export const Callout: React.FC<{ title: string; sub: string; color?: string }> = ({ title, sub, color = YELLOW }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const out = useOut(10);
@@ -192,10 +192,10 @@ export const Callout: React.FC<{ title: string; sub: string }> = ({ title, sub }
       <Fonts />
       <div style={{ position: "absolute", left: 110, top: 560, transform: `translateX(${interpolate(s, [0, 1], [-900, 0])}px)`,
         display: "flex" }}>
-        <div style={{ width: 14, background: YELLOW, boxShadow: `0 0 18px ${YELLOW}` }} />
+        <div style={{ width: 14, background: color, boxShadow: `0 0 18px ${color}` }} />
         <div style={{ background: "rgba(0,0,0,0.62)", padding: "20px 36px 24px" }}>
           <div style={{ ...anton, fontSize: 84, color: "white", letterSpacing: 3 }}>{title}</div>
-          <div style={{ ...mont, fontSize: 30, color: YELLOW, marginTop: 10, minHeight: 36, letterSpacing: 3 }}>{sub.slice(0, n)}</div>
+          <div style={{ ...mont, fontSize: 30, color, marginTop: 10, minHeight: 36, letterSpacing: 3 }}>{sub.slice(0, n)}</div>
         </div>
       </div>
     </AbsoluteFill>

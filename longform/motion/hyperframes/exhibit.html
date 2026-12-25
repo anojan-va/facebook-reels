@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"n","type":"string","label":"Exhibit number","default":"2"},{"id":"title","type":"string","label":"Title","default":"THE ROCK THAT WASN&apos;T THERE"},{"id":"depth","type":"string","label":"Depth tag","default":"≈ 7 KM"},{"id":"kicker","type":"string","label":"Kicker","default":"EXHIBIT"},{"id":"rock","type":"string","label":"Rock colour","default":"#8a7a6e"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/ember.css" />
+<style>
+  #box { left: 260px; top: 520px; width: 1400px; height: 250px; border-radius: 10px;
+    background: linear-gradient(180deg, #6b4428, #4a2d18); box-shadow: inset 0 0 0 14px #3a2212, 0 30px 60px #000a; }
+  #tray { position: absolute; left: 40px; right: 40px; top: 55px; height: 140px; background: #24150c; border-radius: 6px; }
+  #core { position: absolute; left: 70px; top: 80px; height: 90px; width: 1260px; border-radius: 45px; transform-origin: 0 50%;
+    background: linear-gradient(180deg, #fff3 0%, transparent 30%, transparent 70%, #0006 100%), var(--rock);
+    box-shadow: 0 6px 18px #000c; overflow: hidden; }
+  #core i { position: absolute; top: 0; bottom: 0; width: 3px; background: #0007; }
+  #tag { left: 1340px; top: 470px; padding: 10px 22px; background: #f3e7d3; color: #2a1a10; font-family: JBM; font-size: 34px; transform: rotate(4deg); box-shadow: 0 8px 18px #0008; }
+  #k { left: 0; width: 1920px; top: 150px; text-align: center; font-size: 36px; }
+  #num { left: 0; width: 1920px; top: 200px; text-align: center; font-size: 120px; }
+  #t { left: 160px; width: 1600px; top: 350px; text-align: center; font-size: 100px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+  <div class="grain"></div><div class="strata"></div>
+  <div id="k" class="abs lab"></div>
+  <div id="num" class="abs anton em"></div>
+  <div id="t" class="abs anton wh"></div>
+  <div id="box" class="abs"><div id="tray"></div><div id="core"></div></div>
+  <div id="tag" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("k").textContent = V.kicker || "EXHIBIT";
+  document.getElementById("num").textContent = V.n ? "Nº " + V.n : "";
+  document.getElementById("t").textContent = V.title;
+  document.getElementById("tag").textContent = V.depth;
+  const core = document.getElementById("core");
+  core.style.setProperty("--rock", V.rock || "#8a7a6e");
+  // breaks and veins along the core
+  let x = 0, seed = (V.title || "x").length * 7;
+  const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  while (x < 1260) { x += 120 + rnd() * 220; const b = document.createElement("i"); b.style.left = x + "px"; b.style.transform = "skewX(" + (rnd() * 30 - 15) + "deg)"; core.appendChild(b); }
+  for (let k = 0; k < 18; k++) { const v = document.createElement("i"); v.style.left = rnd() * 1260 + "px"; v.style.width = "1px"; v.style.background = "#fff3"; core.appendChild(v); }
+  const t = document.getElementById("t");
+  let fs = 100; while (t.scrollWidth > t.clientWidth && fs > 44) { fs -= 4; t.style.fontSize = fs + "px"; }
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#box", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 0)
+    .fromTo("#core", { scaleX: 0 }, { scaleX: 1, duration: 1.1, ease: "power2.out" }, 0.35)
+    .fromTo("#k", { opacity: 0, letterSpacing: "30px" }, { opacity: 1, letterSpacing: "7px", duration: 0.6 }, 0.1)
+    .fromTo("#num", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 0.3)
+    .fromTo("#t", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 0.6)
+    .fromTo("#tag", { opacity: 0, y: -60, rotation: -10 }, { opacity: 1, y: 0, rotation: 4, duration: 0.5, ease: "bounce.out" }, 1.3)
+    .fromTo("#root", { scale: 1 }, { scale: 1.035, duration: 8, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

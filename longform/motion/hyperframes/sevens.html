@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"title","type":"string","label":"Title","default":"DAY 11 · SUBTRACT SEVEN FROM 100"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/casefile.css" />
+<style>
+  #pg { left: 260px; top: 130px; width: 1400px; height: 820px; transform: rotate(-0.8deg); }
+  #ti { position: absolute; left: 80px; top: 60px; font-family: JBM; font-size: 32px; color: #6b5d48; letter-spacing: 3px; }
+  #nums { position: absolute; left: 80px; top: 170px; display: flex; gap: 46px; font-family: Anton; font-size: 150px; color: #1e1a14; }
+  #nums span { opacity: 0; }
+  #stop { position: absolute; left: 80px; top: 420px; }
+  #q { position: absolute; left: 80px; top: 600px; right: 80px; font-family: JBM; font-size: 44px; color: #2a241c; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1920" data-height="1080">
+  <div id="pg" class="paper">
+    <div id="ti"></div>
+    <div id="nums"><span>100</span><span>93</span><span>86</span><span>79</span><span>72</span><span>65</span><span style="color:#b8322a">…</span></div>
+    <div id="stop"><span class="stamp" style="font-size:110px">STOPPED</span></div>
+    <div id="q"></div>
+  </div>
+  <div class="lamp"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("ti").textContent = V.title;
+  const q = document.getElementById("q"), full = "\u201CI FORGOT WHAT I WAS DOING.\u201D";
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#pg", { y: 900 }, { y: 0, duration: 0.6, ease: "power3.out" }, 0)
+    .fromTo("#ti", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.5);
+  document.querySelectorAll("#nums span").forEach((s, i) => tl.to(s, { opacity: 1, duration: 0.15 }, 0.8 + i * 0.45));
+  tl.fromTo("#stop", { opacity: 0, scale: 2.4, rotation: -8 }, { opacity: 1, scale: 1, rotation: -4, duration: 0.35, ease: "back.out(1.6)" }, 4.0);
+  for (let i = 0; i <= full.length; i++) tl.call(() => { q.textContent = full.slice(0, i); }, null, 4.6 + i * 0.04);
+  tl.fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 9, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

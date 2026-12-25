@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"title","type":"string","label":"Title","default":"KOLA SG-3 · DEPTH BY YEAR"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/ember.css" />
+<style> svg text { font-family: JBM; } #title { left: 0; width: 1920px; top: 70px; text-align: center; font-size: 34px; } </style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+  <div class="grain"></div>
+  <div id="title" class="abs lab"></div>
+  <svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+    <!-- x: 1970 -> 260, 1992 -> 1700 ; y: depth 0 -> 200 (top), 15 km -> 950 (down = deeper) -->
+    <g stroke="#3a2a20" stroke-width="2">
+      <line x1="260" y1="200" x2="1700" y2="200"/><line x1="260" y1="450" x2="1700" y2="450"/><line x1="260" y1="700" x2="1700" y2="700"/><line x1="260" y1="950" x2="1700" y2="950"/>
+    </g>
+    <g font-size="22" fill="#b59c8a">
+      <text x="240" y="208" text-anchor="end">0 KM</text><text x="240" y="458" text-anchor="end">5 KM</text><text x="240" y="708" text-anchor="end">10 KM</text><text x="240" y="958" text-anchor="end">15 KM</text>
+      <text x="260" y="1000" text-anchor="middle">1970</text><text x="587" y="1000" text-anchor="middle">1975</text><text x="915" y="1000" text-anchor="middle">1980</text><text x="1242" y="1000" text-anchor="middle">1985</text><text x="1569" y="1000" text-anchor="middle">1990</text>
+    </g>
+    <line id="goal" x1="260" y1="950" x2="1700" y2="950" stroke="#ff5a2a" stroke-width="4" stroke-dasharray="14 10"/>
+    <text id="goalT" x="1690" y="935" text-anchor="end" font-size="26" fill="#ff5a2a">TARGET · 15 KM</text>
+    <!-- 1970 0 ; 1979 9.58 km ; 1983 12.0 km ; 1984 12.07 km -->
+    <polyline id="p1" points="260,200 849,679 1111,800 1177,803" fill="none" stroke="#ffb23e" stroke-width="7" stroke-linejoin="round"/>
+    <g id="m79"><circle cx="849" cy="679" r="10" fill="#ffb23e"/><text x="830" y="650" text-anchor="end" font-size="24" fill="#fff7ef">1979 · 9.6 KM · WORLD RECORD</text></g>
+    <g id="m84"><circle cx="1177" cy="803" r="12" fill="#ff5a2a"/><text x="1150" y="860" text-anchor="end" font-size="24" fill="#ff5a2a">1984 · PIPE LOST AT 12.07 KM</text></g>
+    <!-- 1989 12.26 km reached again on a new branch -->
+    <path id="p2" d="M1177 803 C 1260 720 1400 700 1504 813" fill="none" stroke="#ffb23e" stroke-width="5" stroke-dasharray="12 8"/>
+    <g id="m89"><circle cx="1504" cy="813" r="12" fill="#00e5ff"/><text x="1520" y="790" font-size="26" fill="#00e5ff">1989 · 12,262 M</text><text x="1520" y="822" font-size="20" fill="#b59c8a">NEW BRANCH, DRILLED AGAIN</text></g>
+    <g id="m92"><line x1="1635" y1="200" x2="1635" y2="950" stroke="#7d6a5c" stroke-width="3" stroke-dasharray="6 8"/><text x="1625" y="240" text-anchor="end" font-size="22" fill="#b59c8a">1992 · DRILLING STOPS</text></g>
+  </svg>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("title").textContent = V.title;
+  const p1 = document.getElementById("p1"), L1 = p1.getTotalLength();
+  p1.style.strokeDasharray = L1; 
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#title", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0)
+    .fromTo(["#goal", "#goalT"], { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3)
+    .fromTo(p1, { strokeDashoffset: L1 }, { strokeDashoffset: 0, duration: 2.4, ease: "power1.inOut" }, 0.6)
+    .fromTo("#m79", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.9)
+    .fromTo("#m84", { opacity: 0, scale: 1.6, transformOrigin: "1177px 803px" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 3.0)
+    .fromTo("#p2", { opacity: 0 }, { opacity: 1, duration: 1.0 }, 3.8)
+    .fromTo("#m89", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 4.6)
+    .fromTo("#m92", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 5.4)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 10, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

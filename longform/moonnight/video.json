@@ -1,0 +1,6939 @@
+{
+ "out": "../output/moonnight-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2a.wav",
+  "chapters/take2b.wav",
+  "chapters/take3a.wav",
+  "chapters/take3b.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "start": 0.0,
+   "volume": 0.62
+  },
+  {
+   "shot": 27,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 69,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 115,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 149,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 185,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  },
+  {
+   "shot": 223,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 251,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15
+  }
+ ],
+ "music_volume": 0.34,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "hud",
+  "accent": [
+   255,
+   140,
+   40
+  ],
+  "grade": "apollo"
+ },
+ "shots": [
+  {
+   "text": "The Sun is going down on the Moon.",
+   "v": {
+    "img": "img/sunset-lander.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "punch": true,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Slowly.",
+   "v": {
+    "video": "stock/moon-turn.mp4",
+    "start": 0.5,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Painfully slowly.",
+   "v": {
+    "img": "img/long-shadows.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.15,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "A day here lasts about a month, so a sunset doesn't take twenty minutes.",
+   "v": {
+    "video": "motion/r_day.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It takes hours.",
+   "v": {
+    "video": "stock/a14-shadow.mp4",
+    "start": 0.2,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The shadows of every rock stretch out across",
+   "v": {
+    "img": "img/long-shadows.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the grey ground like they're trying to escape.",
+   "v": {
+    "img": "img/long-shadows.jpg",
+    "focus": [
+     0.62,
+     0.6
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.6
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And when the Sun finally disappears,",
+   "v": {
+    "video": "stock/scarp.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "it won't come back for fourteen days.",
+   "v": {
+    "video": "stock/scarp.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "You're standing next to a small lander,",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "in a spacesuit, on your own.",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Your ride home has a problem and can't reach you until morning.",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Lunar morning.",
+   "v": {
+    "video": "stock/a11-horizon.mp4",
+    "start": 2.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Two weeks from now.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "TWO WEEKS",
+      "white"
+     ],
+     [
+      "FROM NOW.",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@from"
+    ],
+    "size": 150
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@from"
+    }
+   ],
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Nobody has ever done this.",
+   "v": {
+    "video": "stock/a11-lander.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Every Apollo crew landed just after sunrise and left long before dark.",
+   "v": {
+    "video": "stock/a15-rover.mp4",
+    "start": 0.49,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The longest anyone has stayed on the Moon is about three days.",
+   "v": {
+    "video": "motion/r_apollo.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "You're going to try for fourteen.",
+   "v": {
+    "img": "img/sunset-lander.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "impact",
+     "at": 0.1,
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So here's how this works.",
+   "v": {
+    "video": "stock/a14-walk.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "I'm going to give you six decisions.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SIX",
+      "white"
+     ],
+     [
+      "DECISIONS",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@decisions"
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Before each one,",
+   "v": {
+    "video": "stock/a15-walk2.mp4",
+    "start": 0.3,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "pause the video, pick your answer,",
+   "v": {
+    "video": "stock/a15-walk2.mp4",
+    "start": 2.77,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and then see if you're still alive.",
+   "v": {
+    "video": "stock/a15-walk2.mp4",
+    "start": 3.3,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Be honest.",
+   "v": {
+    "video": "stock/dust-astro.mp4",
+    "start": 0.2,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "No changing your mind after.",
+   "v": {
+    "video": "stock/hl-astro.mp4",
+    "start": 0.2,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Ready?",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.4
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "music_fx": "muffle",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Your first problem is already beeping.",
+   "v": {
+    "img": "img/airlock.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "suit-alarm",
+     "at": "@beeping",
+     "gain": 0.45
+    }
+   ],
+   "in": "slide",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The alarm in your helmet is your oxygen.",
+   "v": {
+    "video": "motion/d1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "radio-static",
+     "at": 0.05,
+     "gain": 0.25
+    },
+    {
+     "name": "impact",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.07,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.1400000000000001,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.21,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.28,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.35,
+     "gain": 0.45
+    },
+    {
+     "name": "suit-alarm",
+     "at": 0.2,
+     "gain": 0.35
+    }
+   ],
+   "in": "flare",
+   "pause_before": 0.35,
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "The main tank in your suit has a fault,",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "and your backup bottle is sitting on the lander's ladder,",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "about ten metres away.",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.74,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "You've got two options.",
+   "v": {
+    "video": "stock/a11-flag.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Option A.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "THE AIRLOCK",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "The airlock door is right here.",
+   "v": {
+    "img": "img/airlock.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Pop inside, get out of the suit,",
+   "v": {
+    "img": "img/cabin-dust.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "grab a fresh helmet and a new tank,",
+   "v": {
+    "img": "img/cabin-dust.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "then suit up again.",
+   "v": {
+    "img": "img/cabin-dust.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "That takes about twenty minutes,",
+   "v": {
+    "img": "img/airlock.jpg",
+    "focus": [
+     0.35,
+     0.4
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.35,
+     0.4
+    ],
+    "to_zoom": 1.65
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "and the alarm is getting louder.",
+   "v": {
+    "img": "img/airlock.jpg",
+    "focus": [
+     0.47,
+     0.4
+    ],
+    "zoom": 1.85,
+    "drift": 0,
+    "to": [
+     0.47,
+     0.4
+    ],
+    "to_zoom": 2.1
+   },
+   "sfx": [
+    {
+     "name": "beep-rise",
+     "at": "@louder",
+     "gain": 0.45
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Option B.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "B",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "RUN FOR IT",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "The bottle is only ten metres away.",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.6
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Take a deep breath, unclip your helmet, run,",
+   "v": {
+    "video": "stock/a14-walk.mp4",
+    "start": 0.5,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "grab it, and get back in the airlock.",
+   "v": {
+    "video": "stock/a14-walk.mp4",
+    "start": 3.5,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Fifteen seconds, tops.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "FIFTEEN SECONDS.",
+      "white"
+     ],
+     [
+      "TOPS.",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@tops"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Pause now and pick.",
+   "v": {
+    "video": "motion/p1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 1.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 2.9,
+     "gain": 0.7
+    },
+    {
+     "name": "beep-rise",
+     "at": 3.85,
+     "gain": 0.35
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "If you picked B, I'm sorry.",
+   "v": {
+    "video": "stock/a11-horizon.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "pause_before": 2.6,
+   "in": "cut",
+   "music_fx": "drop",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/dead",
+     "at": "@sorry"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "@sorry",
+     "gain": 0.6
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Let's talk about what just happened to you.",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.5
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "rewind",
+     "at": 0.0,
+     "gain": 0.6
+    }
+   ],
+   "in": "slide",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "First, that deep breath was the worst part.",
+   "v": {
+    "video": "stock/a11-pan.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "In a vacuum, the air in your lungs has nowhere to go but out, and it tears its way through your lung tissue on the way.",
+   "v": {
+    "video": "stock/hl-astro.mp4",
+    "start": 0.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true,
+    "rate": 0.497
+   },
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    },
+    {
+     "name": "vacuum-hiss",
+     "at": "@vacuum",
+     "gain": 0.5
+    }
+   ],
+   "in": "dip",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "So, rule one, never hold your breath in space.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "RULE ONE:",
+      "white"
+     ],
+     [
+      "NEVER HOLD",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "YOUR BREATH",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@never",
+     "@breath"
+    ],
+    "size": 140
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Breathe out.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "BREATHE OUT.",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "air-vacuum",
+     "at": 0.05,
+     "gain": 0.5
+    }
+   ],
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Second, you've got about fifteen seconds of useful consciousness.",
+   "v": {
+    "video": "motion/r_vacuum.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "That's not a guess.",
+   "v": {
+    "video": "stock/a11-lander.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "In nineteen sixty six,",
+   "v": {
+    "img": "img/vacuum-chamber-clean.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.25,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.0
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "a NASA engineer called Jim LeBlanc was testing a suit",
+   "v": {
+    "img": "img/vacuum-chamber-clean.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/leblanc",
+     "at": "@nasa"
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "in a vacuum chamber in Houston when a hose came loose.",
+   "v": {
+    "img": "img/vacuum-chamber-clean.jpg",
+    "focus": [
+     0.74,
+     0.45
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.74,
+     0.45
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "He stayed conscious for about fourteen seconds.",
+   "v": {
+    "img": "img/vacuum-chamber-clean.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.8
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.1,
+     "gain": 0.6
+    }
+   ],
+   "in": "slide",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "The last thing he remembered was feeling the saliva on his tongue start to bubble,",
+   "v": {
+    "video": "stock/a11-pan.mp4",
+    "start": 14.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "because without air pressure, water boils at body temperature.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WATER BOILS",
+      "white"
+     ],
+     [
+      "AT BODY",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "TEMPERATURE",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@body",
+     "@body"
+    ],
+    "size": 140
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "They got air back into the chamber in under a minute, and he survived.",
+   "v": {
+    "img": "img/vacuum-chamber-clean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.15
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "You won't.",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": 0.05
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "You're not exploding, by the way,",
+   "v": {
+    "video": "stock/a15-walk2.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "that's a movie thing.",
+   "v": {
+    "video": "stock/a15-walk2.mp4",
+    "start": 4.25,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "You're just swelling, going quiet,",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.0
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "and not making it to the ladder.",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "So, A. The boring answer.",
+   "v": {
+    "img": "img/airlock.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/alive1",
+     "at": "@a"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "correct",
+     "at": "@a",
+     "gain": 0.6
+    }
+   ],
+   "in": "leak",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Twenty minutes of beeping, and you're alive.",
+   "v": {
+    "video": "stock/a11-flag.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Get used to that.",
+   "v": {
+    "video": "stock/dust-slope.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "On the Moon, boring usually wins.",
+   "v": {
+    "video": "stock/a11-horizon.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "You've got air, you've got a small pressurised rover, and the Sun is almost gone.",
+   "v": {
+    "video": "motion/d2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "flare",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "radio-static",
+     "at": 0.05,
+     "gain": 0.25
+    },
+    {
+     "name": "impact",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.07,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.1400000000000001,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.21,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.28,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.35,
+     "gain": 0.45
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Now the big one.",
+   "v": {
+    "video": "stock/rad-rover.mp4",
+    "start": 0.2,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Where do you wait out fourteen days of darkness?",
+   "v": {
+    "video": "stock/moon-phase.mp4",
+    "start": 0.5,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Option A.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "THE OPEN PLAIN",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Stay right here, in the open,",
+   "v": {
+    "img": "img/sunset-lander.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "next to the lander.",
+   "v": {
+    "img": "img/sunset-lander.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "You've got batteries, a heater, and a view.",
+   "v": {
+    "video": "stock/a11-pan.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Option B.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "B",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "THE SOUTH POLE",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Drive to the south pole.",
+   "v": {
+    "video": "stock/pole-terrain.mp4",
+    "start": 0.5,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "There's water ice in the craters down there,",
+   "v": {
+    "img": "img/polar-crater.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and water means drinking, oxygen and fuel.",
+   "v": {
+    "img": "img/polar-crater.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Option C.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "C",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "THE PIT",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "There's a deep hole in the ground about two days' drive away.",
+   "v": {
+    "video": "stock/pit-zoom.mp4",
+    "start": 0.0,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "nosplit": true,
+    "rate": 0.877
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "A pit, where the roof of an old lava tube collapsed.",
+   "v": {
+    "img": "img/pit-aerial.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Pause, and pick.",
+   "v": {
+    "video": "motion/p2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 1.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 2.9,
+     "gain": 0.7
+    },
+    {
+     "name": "beep-rise",
+     "at": 3.85,
+     "gain": 0.35
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Here's what you're up against.",
+   "v": {
+    "video": "stock/moon-turn.mp4",
+    "start": 0.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "pause_before": 2.6,
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "At night, the ground on the Moon drops to around minus one hundred and seventy degrees Celsius.",
+   "v": {
+    "video": "motion/r_night.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "There's no air to hold any warmth,",
+   "v": {
+    "img": "img/frost-window-clean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "so the second the Sun goes,",
+   "v": {
+    "img": "img/frost-window-clean.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the heat just radiates away into space.",
+   "v": {
+    "img": "img/frost-window-clean.jpg",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.26,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Option A means running a heater against that for fourteen days,",
+   "v": {
+    "img": "img/night-plain.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "with batteries that have to last the whole time.",
+   "v": {
+    "img": "img/night-plain.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.52,
+     0.5
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Solar panels are useless.",
+   "v": {
+    "video": "stock/solar-panels.mp4",
+    "start": 0.5,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "That's exactly what kills robot landers.",
+   "v": {
+    "img": "img/dead-lander.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.45
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Plenty of them go quiet on their first night and never wake up again.",
+   "v": {
+    "img": "img/dead-lander.jpg",
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "music_fx": "muffle",
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The Chinese rovers that do survive carry little nuclear heaters,",
+   "v": {
+    "video": "stock/moon-turn.mp4",
+    "start": 1.93,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "just to stay warm enough not to crack.",
+   "v": {
+    "video": "stock/moon-turn.mp4",
+    "start": 2.99,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Option B sounds clever,",
+   "v": {
+    "video": "stock/pole-crater.mp4",
+    "start": 0.3,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and the ice is real.",
+   "v": {
+    "video": "stock/pole-crater.mp4",
+    "start": 2.44,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "But those craters at the pole haven't seen sunlight in billions of years.",
+   "v": {
+    "video": "stock/pole-terrain.mp4",
+    "start": 3.43,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "NASA's Lunar Reconnaissance Orbiter measured some of them at around minus two hundred and forty degrees.",
+   "v": {
+    "img": "img/polar-crater.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "nosplit": true,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.25
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/lro",
+     "at": "@lunar"
+    }
+   ],
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "That's colder than the surface of Pluto.",
+   "v": {
+    "video": "motion/r_pole.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "You'd be parking in the coldest place we've ever measured in the Solar System.",
+   "v": {
+    "video": "stock/pole-terrain.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Option C is the one I'd never have guessed.",
+   "v": {
+    "video": "stock/pit-fly.mp4",
+    "start": 0.0,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "rate": 0.323,
+    "nosplit": true
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "In twenty twenty two,",
+   "v": {
+    "img": "img/pit-aerial.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "scientists looked at temperature data from the shaded parts",
+   "v": {
+    "img": "img/pit-aerial.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.45
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/horvath",
+     "at": "@scientists"
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "of one of these pits and found something amazing.",
+   "v": {
+    "img": "img/pit-aerial.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "While the surface swings from boiling to brutally cold, the shadows inside the pit stay at around seventeen degrees.",
+   "v": {
+    "video": "motion/r_pit.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "All day, all night.",
+   "v": {
+    "img": "img/pit-inside.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Basically room temperature.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "BASICALLY",
+      "white"
+     ],
+     [
+      "ROOM TEMPERATURE.",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@room"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And in twenty twenty four,",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "radar data confirmed that at least one of these pits opens into a real cave,",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/carrer",
+     "at": "@radar"
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "a tunnel under the surface.",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So, C.",
+   "v": {
+    "img": "img/cave-shelter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.05,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.15
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/alive2",
+     "at": "@c"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "@c",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Drive to the hole.",
+   "v": {
+    "video": "stock/pit-zoom.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Honestly, this is the most hopeful fact I found making this video.",
+   "v": {
+    "img": "img/cave-shelter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "You made it to the pit.",
+   "v": {
+    "video": "motion/d3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "flare",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "radio-static",
+     "at": 0.05,
+     "gain": 0.25
+    },
+    {
+     "name": "impact",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.07,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.1400000000000001,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.21,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.28,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.35,
+     "gain": 0.45
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "You've parked in the shadow of the rim,",
+   "v": {
+    "img": "img/rover-pit-edge.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "and before you climb back into the rover, you look down.",
+   "v": {
+    "img": "img/rover-pit-edge.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Your whole suit is grey.",
+   "v": {
+    "img": "img/dusty-suit.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Covered in dust, up to your knees.",
+   "v": {
+    "video": "stock/dust-ground.mp4",
+    "start": 0.19,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Option A.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "BRUSH OFF, CLIMB IN",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Brush off what you can and climb in.",
+   "v": {
+    "video": "stock/dust-fall.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "It's just dust.",
+   "v": {
+    "video": "stock/dust-closeup.mp4",
+    "start": 0.3,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Option B.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "B",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "SUIT STAYS OUTSIDE",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Leave the suit outside,",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "plugged into the back of the rover,",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "and crawl in through a hatch without bringing a single grain inside.",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Pause, and pick.",
+   "v": {
+    "video": "motion/p3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 1.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 2.9,
+     "gain": 0.7
+    },
+    {
+     "name": "beep-rise",
+     "at": 3.85,
+     "gain": 0.35
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "The Apollo astronauts would tell you, it is not just dust.",
+   "v": {
+    "video": "stock/dust-flag.mp4",
+    "start": 0.0,
+    "zoom": 1.08,
+    "drift": 0.05,
+    "nosplit": true,
+    "rate": 0.437
+   },
+   "pause_before": 2.6,
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "On Earth, wind and water have been rounding off sand grains for billions of years.",
+   "v": {
+    "video": "stock/sand-dunes.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "On the Moon, nothing has.",
+   "v": {
+    "video": "stock/dust-slope.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "So lunar dust is made of tiny jagged fragments of rock and glass,",
+   "v": {
+    "img": "img/dust-macro.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "sharp as broken bottles.",
+   "v": {
+    "img": "img/dust-macro.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "sfx": [
+    {
+     "name": "glass",
+     "at": "@broken",
+     "gain": 0.35
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "It's also charged with static,",
+   "v": {
+    "video": "stock/dust-rover.mp4",
+    "start": 0.3,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "zap",
+     "at": "@static",
+     "gain": 0.35
+    }
+   ],
+   "in": "slide",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "so it clings to everything.",
+   "v": {
+    "video": "stock/dust-rover.mp4",
+    "start": 3.13,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "It scratched their visors.",
+   "v": {
+    "video": "stock/dust-astro.mp4",
+    "start": 0.2,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "It wore through the outer layers of their boots.",
+   "v": {
+    "img": "img/dusty-suit.jpg",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.7
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "When they climbed back into the lunar module and took their helmets off,",
+   "v": {
+    "img": "img/cabin-dust.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "they said it smelled like spent gunpowder.",
+   "v": {
+    "img": "img/cabin-dust.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "And on Apollo seventeen, Harrison Schmitt sneezed, his eyes watered and his throat got sore.",
+   "v": {
+    "video": "stock/a15-walk2.mp4",
+    "start": 0.0,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "nosplit": true,
+    "rate": 0.943
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/schmitt",
+     "at": "@harrison"
+    }
+   ],
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "He called it lunar hay fever.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "LUNAR",
+      "white"
+     ],
+     [
+      "HAY FEVER.",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@hay"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Those men had dust exposure for three days.",
+   "v": {
+    "video": "stock/dust-flag.mp4",
+    "start": 0.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "rate": 0.612
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "You've got fourteen,",
+   "v": {
+    "img": "img/cabin-dust.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "in a small cabin, breathing it in.",
+   "v": {
+    "img": "img/cabin-dust.jpg",
+    "focus": [
+     0.5700000000000001,
+     0.5
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.5700000000000001,
+     0.5
+    ],
+    "to_zoom": 2.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "B.",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/alive3",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "correct",
+     "at": 0.0,
+     "gain": 0.6
+    }
+   ],
+   "in": "slide",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Keep the suit outside.",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "It's actually how some of the newest moon rover designs work.",
+   "v": {
+    "video": "stock/dust-rover.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/suitport",
+     "at": "@newest"
+    }
+   ],
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "You climb in through the back of the suit,",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.45
+    ],
+    "to_zoom": 1.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "and the dust stays where it belongs.",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.5700000000000001,
+     0.45
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.5700000000000001,
+     0.45
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "cabin-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Day six.",
+   "v": {
+    "video": "motion/d4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "radio-static",
+     "at": 0.05,
+     "gain": 0.25
+    },
+    {
+     "name": "impact",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.07,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.1400000000000001,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.21,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.28,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.35,
+     "gain": 0.45
+    },
+    {
+     "name": "radio-static",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "in": "flare",
+   "pause_before": 0.35,
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Somewhere in the middle of your night,",
+   "v": {
+    "img": "img/frost-window-clean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "an alarm goes off again.",
+   "v": {
+    "img": "img/frost-window-clean.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "sfx": [
+    {
+     "name": "suit-alarm",
+     "at": "@alarm",
+     "gain": 0.45
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Not your air this time.",
+   "v": {
+    "img": "img/cabin-dust.jpg",
+    "focus": [
+     0.4,
+     0.4
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.4
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Your radiation sensor.",
+   "v": {
+    "img": "img/particles-moon.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "beep-rise",
+     "at": 0.1,
+     "gain": 0.45
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The Sun, hidden below your horizon,",
+   "v": {
+    "img": "img/solar-flare.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "has just thrown out a massive solar flare.",
+   "v": {
+    "img": "img/solar-flare.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "A flood of high energy particles is on its way.",
+   "v": {
+    "video": "stock/rad-sun.mp4",
+    "start": 0.0,
+    "zoom": 1.08,
+    "drift": 0.05,
+    "rate": 0.752
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "You've got maybe half an hour.",
+   "v": {
+    "img": "img/particles-moon.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.6
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Option A.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "STAY IN THE ROVER",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Stay in the rover,",
+   "v": {
+    "img": "img/rover-pit-edge.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "parked at the edge of the pit,",
+   "v": {
+    "img": "img/rover-pit-edge.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "where you can see Earth and keep your radio contact.",
+   "v": {
+    "img": "img/rover-pit-edge.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "sfx": [
+    {
+     "name": "radio-static",
+     "at": "@radio",
+     "gain": 0.35
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Option B.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "B",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "INTO THE CAVE",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Walk down into the cave,",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.35
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "as far under the rock as you can go,",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and lose contact for a while.",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.55,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Pause, and pick.",
+   "v": {
+    "video": "motion/p4.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 1.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 2.9,
+     "gain": 0.7
+    },
+    {
+     "name": "beep-rise",
+     "at": 3.85,
+     "gain": 0.35
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "On Earth, you're protected from this kind of",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "pause_before": 2.6,
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "thing by a thick atmosphere and a magnetic field.",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 11.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The Moon has neither.",
+   "v": {
+    "video": "stock/moon-phase.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Even on a quiet day, a Chinese lander measured the radiation on the surface at about two hundred times what we get on the ground on Earth.",
+   "v": {
+    "video": "motion/r_dose.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "And on a bad day, it's much worse.",
+   "v": {
+    "img": "img/particles-moon.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "In August nineteen seventy two, between the last two Apollo missions,",
+   "v": {
+    "video": "stock/rad-sun.mp4",
+    "start": 0.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true,
+    "rate": 0.689
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/aug72",
+     "at": "@august"
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "the Sun produced one of the biggest particle storms of the space age.",
+   "v": {
+    "img": "img/solar-flare.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.55,
+     0.5
+    ],
+    "to_zoom": 1.65
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Experts later worked out that an astronaut caught on",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "the surface could have been seriously ill, or worse.",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Nobody was there.",
+   "v": {
+    "video": "stock/a11-horizon.mp4",
+    "start": 15.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "music_fx": "drop",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The timing was just luck.",
+   "v": {
+    "img": "img/night-plain.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.55
+   },
+   "music_fx": "muffle",
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The thin metal walls of a rover don't stop much of it.",
+   "v": {
+    "img": "img/rover-pit-edge.jpg",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.55
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "A few metres of solid rock does.",
+   "v": {
+    "img": "img/cave-shelter.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.4
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "So, B.",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/alive4",
+     "at": "@b"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "@b",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Go underground and wait.",
+   "v": {
+    "img": "img/pit-inside.jpg",
+    "focus": [
+     0.5,
+     0.28
+    ],
+    "zoom": 1.75,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.28
+    ],
+    "to_zoom": 1.55
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Earth can stay out of sight for a few hours.",
+   "v": {
+    "img": "img/earth-in-sky.jpg",
+    "focus": [
+     0.5,
+     0.2
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.2
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Every future moon base plan I read had the same idea in it.",
+   "v": {
+    "img": "img/cave-shelter.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.4,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Hide under the ground.",
+   "v": {
+    "video": "stock/pit-zoom.mp4",
+    "start": 0.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Day seven.",
+   "v": {
+    "video": "motion/d5.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "flare",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "radio-static",
+     "at": 0.05,
+     "gain": 0.25
+    },
+    {
+     "name": "impact",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.07,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.1400000000000001,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.21,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.28,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.35,
+     "gain": 0.45
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The middle of the night.",
+   "v": {
+    "img": "img/night-plain.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.2
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The storm has passed,",
+   "v": {
+    "img": "img/pit-aerial.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.0
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "and you climb back up to the mouth of the pit to look around.",
+   "v": {
+    "img": "img/pit-aerial.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "You'd expect total blackness.",
+   "v": {
+    "img": "img/night-plain.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "But it isn't.",
+   "v": {
+    "img": "img/earth-in-sky.jpg",
+    "focus": [
+     0.5,
+     0.22
+    ],
+    "zoom": 1.8,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.22
+    ],
+    "to_zoom": 1.9
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Hanging in the sky,",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 3.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "in exactly the same spot it was a week ago, is the Earth.",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 6.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "It doesn't rise or set from here.",
+   "v": {
+    "img": "img/earthlit-walk.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "It just hangs there.",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "And it's nearly full,",
+   "v": {
+    "img": "img/footprints-earthlight.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "so it's lighting up the grey ground in a soft blue glow.",
+   "v": {
+    "img": "img/footprints-earthlight.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Dozens of times brighter than a full moon looks to us.",
+   "v": {
+    "video": "stock/moon-phase.mp4",
+    "start": 3.87,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Option A.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "WALK BY EARTHLIGHT",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Use the earthlight to go for a walk.",
+   "v": {
+    "img": "img/earthlit-walk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "You've been in a cave for a day.",
+   "v": {
+    "img": "img/cave-shelter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "You need it.",
+   "v": {
+    "video": "stock/a14-walk.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Option B.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "B",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "STAY PUT",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Stay put and save your suit's battery.",
+   "v": {
+    "img": "img/cave-shelter.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.45,
+     0.5
+    ],
+    "to_zoom": 1.65
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Pause, and pick.",
+   "v": {
+    "video": "motion/p5.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 1.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 2.9,
+     "gain": 0.7
+    },
+    {
+     "name": "beep-rise",
+     "at": 3.85,
+     "gain": 0.35
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Honestly?",
+   "v": {
+    "video": "stock/a11-pan.mp4",
+    "start": 15.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "pause_before": 2.6,
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "There's no wrong answer here.",
+   "v": {
+    "img": "img/earthlit-walk.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.45
+    ],
+    "to_zoom": 1.5
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/free5",
+     "at": "@no"
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "I just wanted you to have one decision that isn't trying to kill you.",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "But a short walk is fine,",
+   "v": {
+    "img": "img/footprints-earthlight.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.6
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "if you stay close.",
+   "v": {
+    "img": "img/footprints-earthlight.jpg",
+    "focus": [
+     0.62,
+     0.6
+    ],
+    "zoom": 1.7,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.6
+    ],
+    "to_zoom": 1.95
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The ground is frozen, the silence is total, and you can see your own footprints in earthlight.",
+   "v": {
+    "video": "stock/a14-shadow.mp4",
+    "start": 0.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true,
+    "rate": 0.562
+   },
+   "music_fx": "muffle",
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Somewhere down there under the clouds,",
+   "v": {
+    "img": "img/earth-in-sky.jpg",
+    "focus": [
+     0.5,
+     0.22
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.22
+    ],
+    "to_zoom": 1.8
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "everyone you know is getting on with their day.",
+   "v": {
+    "img": "img/earth-in-sky.jpg",
+    "focus": [
+     0.38,
+     0.22
+    ],
+    "zoom": 2.0,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.22
+    ],
+    "to_zoom": 2.25
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The Moon does have one surprise for you, though.",
+   "v": {
+    "video": "stock/scarp.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "As you walk, the ground trembles.",
+   "v": {
+    "img": "img/moonquake.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "shake": [
+    "@trembles"
+   ],
+   "sfx": [
+    {
+     "name": "thunder-deep",
+     "at": "@trembles",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The Apollo crews left seismometers behind,",
+   "v": {
+    "img": "img/seismometer.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/seismo",
+     "at": "@seismometers"
+    }
+   ],
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "and they picked up shallow moonquakes,",
+   "v": {
+    "img": "img/seismometer.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "some strong enough to keep shaking for minutes.",
+   "v": {
+    "img": "img/seismometer.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "On Earth, a quake fades out quickly.",
+   "v": {
+    "img": "img/moonquake.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": 1.35,
+    "drift": 0,
+    "to": [
+     0.6,
+     0.5
+    ],
+    "to_zoom": 1.5
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "On the dry, rigid Moon,",
+   "v": {
+    "video": "stock/scarp.mp4",
+    "start": 18.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "it just keeps ringing like a bell.",
+   "v": {
+    "video": "stock/scarp.mp4",
+    "start": 21.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "shake": [
+    "@ringing"
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "So you go back inside.",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.4,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.6
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Carefully.",
+   "v": {
+    "video": "stock/pit-zoom.mp4",
+    "start": 1.2,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "music_fx": "muffle",
+   "grade": "apollo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Day fourteen.",
+   "v": {
+    "video": "motion/d6.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "flare",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "radio-static",
+     "at": 0.05,
+     "gain": 0.25
+    },
+    {
+     "name": "impact",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.07,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.1400000000000001,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.21,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.28,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.35,
+     "gain": 0.45
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "You've made it to morning.",
+   "v": {
+    "video": "stock/moon-turn.mp4",
+    "start": 0.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "On Earth, sunrise starts with a slow blue glow.",
+   "v": {
+    "video": "stock/clouds-sunset.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "On the Moon,",
+   "v": {
+    "video": "stock/a14-shadow.mp4",
+    "start": 0.5,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "there's no air to scatter light,",
+   "v": {
+    "video": "stock/a14-shadow.mp4",
+    "start": 2.25,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "so there is no dawn.",
+   "v": {
+    "video": "stock/a14-shadow.mp4",
+    "start": 2.25,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The sky stays black, and then the Sun just appears, a blinding white disc on the horizon.",
+   "v": {
+    "video": "stock/a11-lander.mp4",
+    "start": 0.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "reveal",
+     "at": "@appears",
+     "gain": 0.6
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Option A.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "GO OUT NOW",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Get out there right away and set up your solar panels.",
+   "v": {
+    "video": "stock/solar-panels.mp4",
+    "start": 0.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Your batteries are almost empty.",
+   "v": {
+    "img": "img/frost-window-clean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.3,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "beep-rise",
+     "at": "@empty",
+     "gain": 0.3
+    }
+   ],
+   "in": "leak",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Option B.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "B",
+      [
+       255,
+       140,
+       40
+      ]
+     ],
+     [
+      "WAIT A FEW HOURS",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.15
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Wait a few hours in the pit before heading out.",
+   "v": {
+    "img": "img/cave-shelter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Pause, and pick.",
+   "v": {
+    "video": "motion/p6.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "flare",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 1.9,
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 2.9,
+     "gain": 0.7
+    },
+    {
+     "name": "beep-rise",
+     "at": 3.85,
+     "gain": 0.35
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The ground around you is about to go from minus one hundred and seventy to over one hundred degrees by the middle of the lunar day.",
+   "v": {
+    "video": "motion/r_noon.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "pause_before": 2.6,
+   "in": "flare",
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "That doesn't happen instantly, so early morning is actually the gentlest time of the whole cycle.",
+   "v": {
+    "video": "stock/hl-surface.mp4",
+    "start": 0.0,
+    "zoom": 1.08,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "It's exactly why every Apollo mission landed at sunrise.",
+   "v": {
+    "video": "stock/a11-flag.mp4",
+    "start": 20.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "But there's one more strange thing about this moment.",
+   "v": {
+    "video": "stock/moon-turn.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Back in the nineteen sixties,",
+   "v": {
+    "img": "img/long-shadows.jpg",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.35
+    ],
+    "to_zoom": 1.4
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "robotic landers photographed a faint glow along the horizon right around sunset,",
+   "v": {
+    "img": "img/long-shadows.jpg",
+    "focus": [
+     0.38,
+     0.35
+    ],
+    "zoom": 1.6,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.35
+    ],
+    "to_zoom": 1.85
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/surveyor",
+     "at": "@robotic"
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "and astronauts in orbit described seeing streamers of light too.",
+   "v": {
+    "video": "stock/a14-orbit.mp4",
+    "start": 1.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Many scientists think it was dust, lifted off the ground by static electricity where daylight meets shadow, floating like a mist.",
+   "v": {
+    "video": "stock/moon-turn.mp4",
+    "start": 0.0,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "nosplit": true,
+    "rate": 0.61
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "So, A.",
+   "v": {
+    "video": "stock/solar-panels.mp4",
+    "start": 3.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/alive6",
+     "at": "@a"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "correct",
+     "at": "@a",
+     "gain": 0.6
+    }
+   ],
+   "in": "leak",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Go now, while it's still cool,",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "set up the panels and call home.",
+   "v": {
+    "img": "img/lone-astronaut.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "sfx": [
+    {
+     "name": "radio-static",
+     "at": "@call",
+     "gain": 0.35
+    }
+   ],
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Your ride is on its way.",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 16.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "You did it.",
+   "v": {
+    "video": "stock/a11-flag.mp4",
+    "start": 5.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Fourteen days.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "FOURTEEN DAYS.",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": 0.05
+    }
+   ],
+   "captions": false,
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The first human to survive a night on the Moon.",
+   "v": {
+    "video": "stock/a11-horizon.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "So how did you do?",
+   "v": {
+    "video": "motion/d7.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "flare",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "radio-static",
+     "at": 0.05,
+     "gain": 0.25
+    },
+    {
+     "name": "impact",
+     "at": 0.35,
+     "gain": 0.55
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.07,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.1400000000000001,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.21,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.28,
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "at": 1.35,
+     "gain": 0.45
+    }
+   ],
+   "grade": "apollo"
+  },
+  {
+   "text": "Be honest.",
+   "v": {
+    "video": "stock/a14-walk.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo"
+  },
+  {
+   "text": "I'm guessing a lot of you died in",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "the first two minutes trying to save twenty minutes,",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "which, honestly, is very human.",
+   "v": {
+    "img": "img/ladder-bottle.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "When I started making this video,",
+   "v": {
+    "video": "stock/moon-phase.mp4",
+    "start": 0.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo"
+  },
+  {
+   "text": "I thought the Moon would be dangerous in one big dramatic way.",
+   "v": {
+    "video": "stock/moon-phase.mp4",
+    "start": 3.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "It's not.",
+   "v": {
+    "video": "stock/a11-pan.mp4",
+    "start": 20.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "It's dangerous in a hundred quiet ways.",
+   "v": {
+    "video": "stock/scarp.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "The cold, the dust, the radiation, the air you can't afford to lose for fifteen seconds.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE COLD",
+      "white"
+     ],
+     [
+      "THE DUST",
+      "white"
+     ],
+     [
+      "THE RADIATION",
+      "white"
+     ],
+     [
+      "THE AIR",
+      [
+       255,
+       140,
+       40
+      ]
+     ]
+    ],
+    "times": [
+     "@cold",
+     "@dust",
+     "@radiation",
+     "@air"
+    ],
+    "size": 120
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "apollo"
+  },
+  {
+   "text": "Every single answer that kept you alive was the patient, slightly boring one.",
+   "v": {
+    "video": "stock/dust-astro.mp4",
+    "start": 0.0,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "rate": 0.62
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "What I didn't expect was how much hope there is in those pits.",
+   "v": {
+    "video": "stock/pit-zoom.mp4",
+    "start": 0.0,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "rate": 0.782
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo"
+  },
+  {
+   "text": "A hole in the ground that stays at room temperature,",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "under metres of rock,",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "to": [
+     0.62,
+     0.5
+    ],
+    "to_zoom": 1.75
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "with a cave running off it.",
+   "v": {
+    "img": "img/cave-tunnel.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.95,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 2.2
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "If people ever live on the Moon, I think there's a good chance their first homes won't be domes on the surface.",
+   "v": {
+    "img": "img/pit-inside.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.5,
+    "drift": 0,
+    "nosplit": true,
+    "to": [
+     0.5,
+     0.3
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo"
+  },
+  {
+   "text": "They'll be caves.",
+   "v": {
+    "img": "img/cave-shelter.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.25,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.45
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "Would I go?",
+   "v": {
+    "video": "stock/orion-earth.mp4",
+    "start": 18.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "For a night?",
+   "v": {
+    "img": "img/earthlit-walk.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.2,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.3
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "Yes.",
+   "v": {
+    "img": "img/earth-in-sky.jpg",
+    "focus": [
+     0.5,
+     0.2
+    ],
+    "zoom": 1.9,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.2
+    ],
+    "to_zoom": 2.0
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "In the pit, with my suit left outside,",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.0,
+    "drift": 0,
+    "to": [
+     0.5,
+     0.5
+    ],
+    "to_zoom": 1.25
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo"
+  },
+  {
+   "text": "and absolutely no running to the ladder.",
+   "v": {
+    "img": "img/suitport-clean.jpg",
+    "focus": [
+     0.38,
+     0.5
+    ],
+    "zoom": 1.45,
+    "drift": 0,
+    "to": [
+     0.38,
+     0.5
+    ],
+    "to_zoom": 1.7
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "Now tell me in the comments how many of the six you got right.",
+   "v": {
+    "video": "stock/a11-horizon.mp4",
+    "start": 17.63,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "apollo"
+  },
+  {
+   "text": "And be honest about decision one.",
+   "v": {
+    "video": "stock/moon-turn.mp4",
+    "start": 0.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.05
+    }
+   ],
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "apollo"
+  }
+ ]
+}

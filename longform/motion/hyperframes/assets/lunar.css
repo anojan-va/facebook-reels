@@ -1,0 +1,21 @@
+/* lunar look (moon-night video): charcoal regolith black, NASA orange accent, thin mission-control hairlines + corner brackets */
+@font-face { font-family: JBM; src: url(fonts/JetBrainsMono-ExtraBold.ttf); }
+#root { background: radial-gradient(ellipse at 50% 120%, #2a2826 0%, #121212 45%, #050506 100%); color: #f3f1ec; }
+.or { color: #ff8c28; text-shadow: 0 0 24px #ff8c2866; }
+.wh { color: #ffffff; }
+.lab { font-family: Mont; font-weight: 800; text-transform: uppercase; letter-spacing: 7px; color: #a8a49b; }
+.jbm { font-family: JBM; letter-spacing: 2px; }
+.dust { position: absolute; inset: 0; opacity: .22;
+  background-image: radial-gradient(1px 1px at 20% 30%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 70% 60%, #fff 50%, transparent 51%),
+  radial-gradient(1.5px 1.5px at 45% 80%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 85% 15%, #fff 50%, transparent 51%);
+  background-size: 420px 300px; }
+.frame { position: absolute; left: 70px; top: 60px; right: 70px; bottom: 60px; }
+.frame i { position: absolute; width: 46px; height: 46px; border-color: #ff8c28; border-style: solid; border-width: 0; }
+.frame i:nth-child(1) { left: 0; top: 0; border-left-width: 3px; border-top-width: 3px; }
+.frame i:nth-child(2) { right: 0; top: 0; border-right-width: 3px; border-top-width: 3px; }
+.frame i:nth-child(3) { left: 0; bottom: 0; border-left-width: 3px; border-bottom-width: 3px; }
+.frame i:nth-child(4) { right: 0; bottom: 0; border-right-width: 3px; border-bottom-width: 3px; }
+.horizon { position: absolute; left: 0; right: 0; bottom: 0; height: 260px;
+  background: radial-gradient(ellipse at 50% 140%, #4a4743 0%, #26241f 45%, transparent 70%); }
+.tele { position: absolute; left: 110px; right: 110px; top: 90px; display: flex; justify-content: space-between;
+  font-family: JBM; font-size: 22px; letter-spacing: 3px; color: #7d7a73; }

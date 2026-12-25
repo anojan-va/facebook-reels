@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"claim","type":"string","label":"Claim","default":"&quot;SCREAMS RECORDED 14 KM DOWN&quot;"},{"id":"verdict","type":"string","label":"Verdict","default":"MYTH"},{"id":"truth","type":"string","label":"Truth","default":"THE AUDIO: SOUND EFFECTS FROM A 1972 HORROR FILM"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/ember.css" />
+<style>
+  #claim { left: 160px; width: 1600px; top: 170px; text-align: center; font-size: 74px; white-space: nowrap; }
+  #wave { left: 260px; top: 360px; width: 1400px; height: 300px; }
+  #stamp { left: 0; width: 1920px; top: 380px; text-align: center; }
+  #stamp span { display: inline-block; border: 14px solid #ff3b2a; color: #ff3b2a; font-family: Anton; font-size: 200px; padding: 0 60px; transform: rotate(-8deg); background: #0007; }
+  #truth { left: 160px; width: 1600px; top: 800px; text-align: center; font-size: 38px; letter-spacing: 3px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+  <div class="grain"></div>
+  <div id="claim" class="abs anton wh"></div>
+  <svg id="wave" class="abs" viewBox="0 0 1400 300"><path id="wp" fill="none" stroke="#ffb23e" stroke-width="4"/></svg>
+  <div id="stamp" class="abs"><span id="sv"></span></div>
+  <div id="truth" class="abs mont am"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("claim").textContent = V.claim;
+  document.getElementById("sv").textContent = V.verdict;
+  document.getElementById("truth").textContent = V.truth;
+  const c = document.getElementById("claim"); let fs = 74; while (c.scrollWidth > c.clientWidth && fs > 36) { fs -= 4; c.style.fontSize = fs + "px"; }
+  const wp = document.getElementById("wp");
+  const draw = (ph) => { let d = "M0 150"; for (let x = 0; x <= 1400; x += 6) { const a = 110 * Math.abs(Math.sin(x / 90 + ph)) * Math.sin(x / 7 + ph * 3) * (0.5 + 0.5 * Math.sin(x / 230)); d += " L" + x + " " + (150 + a).toFixed(1); } wp.setAttribute("d", d); };
+  const tl = gsap.timeline({ paused: true });
+  const st = { p: 0 };
+  tl.fromTo("#claim", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 0.1)
+    .fromTo("#wave", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3)
+    .to(st, { p: 30, duration: 8, ease: "none", onUpdate: () => draw(st.p) }, 0)
+    .fromTo("#stamp span", { opacity: 0, scale: 2.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.6)" }, 1.6)
+    .to("#wave", { opacity: 0.25, duration: 0.3 }, 1.6)
+    .fromTo("#truth", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 2.3)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 8, ease: "none" }, 0);
+  draw(0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+{
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "size": "2048x1152",
+ "workers": 7,
+ "jobs": [
+  {
+   "out": "img/sunset-lander.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a small modern lunar lander on a flat grey plain at a very long lunar sunset, the sun touching the horizon, every rock casting an extremely long shadow",
+   "seed": 93000
+  },
+  {
+   "out": "img/long-shadows.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. low angle across the lunar ground at sunset, boulders casting shadows tens of metres long across the grey dust",
+   "seed": 93007
+  },
+  {
+   "out": "img/lone-astronaut.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a lone astronaut in a white spacesuit standing beside a small lander, seen from behind, the sun low on the horizon, deep black sky",
+   "seed": 93014
+  },
+  {
+   "out": "img/earth-in-sky.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. the blue and white Earth hanging high in a black sky above a grey lunar horizon, stars faint",
+   "seed": 93021
+  },
+  {
+   "out": "img/helmet-alarm.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. view from inside a spacesuit helmet, red warning light reflecting on the curved visor, the lunar surface outside, tense",
+   "seed": 93028
+  },
+  {
+   "out": "img/ladder-bottle.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a white oxygen bottle clipped to the ladder of a lunar lander, seen from ten metres away across grey dust, low sun",
+   "seed": 93035
+  },
+  {
+   "out": "img/vacuum-chamber.jpg",
+   "prompt": "Photoreal scientific visualisation, horizontal 16:9. No text, letters, numbers, labels or watermarks anywhere. 1960s NASA vacuum test chamber, a huge round steel chamber with a heavy door and a man in an early pressure suit seen from behind inside it, archival film look, grainy",
+   "seed": 93042
+  },
+  {
+   "out": "img/airlock.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. close-up of a small round airlock hatch on the side of a white lunar habitat module, dust on the hull, low sun",
+   "seed": 93049
+  },
+  {
+   "out": "img/rover-dusk.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a small pressurised lunar rover with large windows and six wheels driving across a grey plain at dusk, headlights on, long shadows",
+   "seed": 93056
+  },
+  {
+   "out": "img/night-plain.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. the lunar surface at night lit only by faint blue earthlight, frozen grey plain, black sky full of stars",
+   "seed": 93063
+  },
+  {
+   "out": "img/frost-window.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. inside a small cold habitat module at night, frost forming on a round window, the dark lunar surface outside, a dim orange heater glow",
+   "seed": 93070
+  },
+  {
+   "out": "img/dead-lander.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a small robotic lunar lander sitting dark and dormant on the surface at night, a thin rim of frost, its solar panels useless, stars above",
+   "seed": 93077
+  },
+  {
+   "out": "img/polar-crater.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a huge crater at the lunar south pole, the rim lit gold by a sun skimming the horizon, the inside of the crater completely black, permanent shadow",
+   "seed": 93084
+  },
+  {
+   "out": "img/pit-aerial.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. aerial view straight down into a large round pit in the lunar mare, a skylight into a collapsed lava tube, steep walls, boulders on the floor, part in shadow",
+   "seed": 93091
+  },
+  {
+   "out": "img/pit-inside.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. view from the shaded floor of a deep lunar pit looking up at the bright round opening and black sky, rock walls around, a cave mouth leading off",
+   "seed": 93098
+  },
+  {
+   "out": "img/cave-tunnel.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. inside a vast lava tube cave on the Moon, an astronaut seen from behind with a helmet lamp lighting the smooth rock tunnel ahead",
+   "seed": 93105
+  },
+  {
+   "out": "img/dusty-suit.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. close-up of spacesuit legs and boots completely coated in grey lunar dust up to the knees",
+   "seed": 93112
+  },
+  {
+   "out": "img/dust-macro.jpg",
+   "prompt": "Photoreal scientific visualisation, horizontal 16:9. No text, letters, numbers, labels or watermarks anywhere. scanning electron microscope image of lunar dust grains, sharp jagged shards of rock and glass, greyscale, no scale bar",
+   "seed": 93119
+  },
+  {
+   "out": "img/cabin-dust.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. inside a cramped lunar module cabin, a spacesuit helmet resting on a panel, fine grey dust floating in a beam of sunlight from a small triangular window, no people",
+   "seed": 93126
+  },
+  {
+   "out": "img/suitport.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. the back of a pressurised lunar rover with two white spacesuits docked into hatches on its rear wall, dust everywhere, low sun",
+   "seed": 93133
+  },
+  {
+   "out": "img/solar-flare.jpg",
+   "prompt": "Photoreal scientific visualisation, horizontal 16:9. No text, letters, numbers, labels or watermarks anywhere. a massive solar flare erupting from the surface of the Sun, a huge loop of glowing plasma, space telescope look",
+   "seed": 93140
+  },
+  {
+   "out": "img/particles-moon.jpg",
+   "prompt": "Photoreal scientific visualisation, horizontal 16:9. No text, letters, numbers, labels or watermarks anywhere. streams of high energy particles from the Sun raining onto the grey lunar surface, faint glowing streaks, black sky",
+   "seed": 93147
+  },
+  {
+   "out": "img/rover-pit-edge.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a small lunar rover parked at the edge of a deep pit, the half-lit Earth hanging in the black sky above, night, faint earthlight",
+   "seed": 93154
+  },
+  {
+   "out": "img/cave-shelter.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. an astronaut sitting deep inside a lunar lava tube cave, a small lantern, thick rock ceiling overhead, safe and quiet, seen from behind",
+   "seed": 93161
+  },
+  {
+   "out": "img/earthlit-walk.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. an astronaut walking across the lunar surface at night, the ground lit in soft blue earthlight from a nearly full Earth overhead, footprints behind, seen from behind",
+   "seed": 93168
+  },
+  {
+   "out": "img/footprints-earthlight.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. close-up of fresh boot prints in fine lunar dust lit by soft blue earthlight at night",
+   "seed": 93175
+  },
+  {
+   "out": "img/moonquake.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. the lunar surface trembling, small rocks and dust jumping off the ground, a boulder rolling, slight motion blur",
+   "seed": 93182
+  },
+  {
+   "out": "img/seismometer.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a small silver 1970s scientific seismometer instrument covered with gold foil sitting on the lunar surface, cables, no writing",
+   "seed": 93189
+  },
+  {
+   "out": "img/sunrise-moon.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a blinding white sun appearing suddenly on a black lunar horizon, no glow in the sky, sky stays black, long shadows starting",
+   "seed": 93196
+  },
+  {
+   "out": "img/horizon-glow.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a faint pale glow of floating dust along the lunar horizon just after sunset, the sky black above, eerie",
+   "seed": 93203
+  },
+  {
+   "out": "img/solar-panels.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. an astronaut unfolding a large solar panel array on the grey surface at lunar dawn, seen from behind, low sun",
+   "seed": 93210
+  },
+  {
+   "out": "img/cave-base.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a future moon base built inside a huge lava tube cave, warm lights, inflatable habitat modules, a rover parked, rock ceiling above",
+   "seed": 93217
+  },
+  {
+   "out": "img/apollo-dawn.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. an Apollo era lunar module with gold foil standing on the surface in the early lunar morning, long shadows, black sky",
+   "seed": 93224
+  },
+  {
+   "out": "img/earth-crescent.jpg",
+   "prompt": "Photorealistic lunar surface photography in the style of Apollo Hasselblad photos, harsh sunlight, pitch black sky, grey regolith, high detail, horizontal 16:9. No text, letters, numbers, logos, flags, patches or watermarks anywhere. No visible human faces: astronauts only in suits with a reflective gold visor or seen from behind. a thin crescent Earth low above the lunar horizon, the grey ground in the foreground, deep black sky",
+   "seed": 93231
+  },
+  {
+   "out": "img/lungs.jpg",
+   "prompt": "Photoreal scientific visualisation, horizontal 16:9. No text, letters, numbers, labels or watermarks anywhere. medical visualisation of human lungs glowing softly inside a translucent chest, dark background, clinical",
+   "seed": 93238
+  }
+ ]
+}

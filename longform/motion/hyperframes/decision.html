@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"n","type":"string","label":"Decision number","default":"1"},{"id":"title","type":"string","label":"Title","default":"THE DASH"},{"id":"day","type":"string","label":"Mission clock","default":"DAY 0 · SUNSET"},{"id":"kicker","type":"string","label":"Kicker","default":"DECISION"},{"id":"num","type":"string","label":"Big number override","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/lunar.css" />
+<style>
+  #k { left: 0; width: 1920px; top: 300px; text-align: center; font-size: 34px; }
+  #num { left: 0; width: 1920px; top: 340px; text-align: center; font-size: 300px; }
+  #of { left: 0; width: 1920px; top: 650px; text-align: center; font-size: 30px; }
+  #t { left: 160px; width: 1600px; top: 720px; text-align: center; font-size: 96px; white-space: nowrap; }
+  #bar { left: 760px; width: 400px; top: 700px; height: 3px; background: #ff8c28; transform-origin: 50% 50%; }
+  #dots { left: 0; width: 1920px; top: 880px; display: flex; justify-content: center; gap: 22px; }
+  #dots b { width: 16px; height: 16px; border: 2px solid #ff8c28; border-radius: 50%; display: block; }
+  #dots b.on { background: #ff8c28; box-shadow: 0 0 14px #ff8c28; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+  <div class="dust"></div><div class="horizon"></div>
+  <div class="frame"><i></i><i></i><i></i><i></i></div>
+  <div class="tele"><span id="day"></span><span>SOLO SURFACE STAY · LIFE SUPPORT NOMINAL</span></div>
+  <div id="k" class="abs lab"></div>
+  <div id="num" class="abs anton or"></div>
+  <div id="bar" class="abs"></div>
+  <div id="t" class="abs anton wh"></div>
+  <div id="dots" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  const n = parseInt(V.n || "1");
+  document.getElementById("k").textContent = V.kicker || "DECISION";
+  document.getElementById("num").textContent = V.num || String(n).padStart(2, "0");
+  document.getElementById("t").textContent = V.title;
+  document.getElementById("day").textContent = V.day;
+  const dots = document.getElementById("dots");
+  for (let i = 1; i <= 6; i++) { const b = document.createElement("b"); if (i <= n) b.className = "on"; dots.appendChild(b); }
+  const t = document.getElementById("t");
+  let fs = 96; while (t.scrollWidth > t.clientWidth && fs > 40) { fs -= 4; t.style.fontSize = fs + "px"; }
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(".frame", { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0)
+    .fromTo(".tele", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.2)
+    .fromTo("#k", { opacity: 0, letterSpacing: "30px" }, { opacity: 1, letterSpacing: "7px", duration: 0.6, ease: "power3.out" }, 0.15)
+    .fromTo("#num", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.3)
+    .fromTo("#bar", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 0.6)
+    .fromTo("#t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.75)
+    .fromTo("#dots b", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, stagger: 0.07 }, 1.0)
+    .fromTo("#root", { scale: 1 }, { scale: 1.035, duration: 8, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

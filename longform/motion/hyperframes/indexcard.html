@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"cap","type":"string","label":"Caption","default":"THE RECORD TO BEAT · 1963"},{"id":"big","type":"string","label":"Big value","default":"260 HOURS"},{"id":"sub","type":"string","label":"Sub","default":""},{"id":"note","type":"string","label":"Source","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/casefile.css" />
+<style>
+  #pg { left: 330px; top: 190px; width: 1260px; height: 700px; transform: rotate(1.2deg); }
+  #pg::after { content: ""; position: absolute; left: 0; right: 0; top: 110px; height: 3px; background: #c95b52aa; }
+  #cap { position: absolute; left: 70px; top: 45px; right: 70px; font-family: JBM; font-size: 30px; color: #6b5d48; letter-spacing: 3px; }
+  #big { position: absolute; left: 40px; right: 40px; top: 170px; text-align: center; font-family: Anton; font-size: 210px; color: #1e1a14; white-space: nowrap; }
+  #big span { padding: 0 14px; background-repeat: no-repeat; }
+  #sub { position: absolute; left: 70px; right: 70px; top: 470px; text-align: center; font-family: JBM; font-size: 38px; color: #2a241c; }
+  #note { position: absolute; left: 70px; right: 70px; bottom: 40px; text-align: center; font-family: JBM; font-size: 20px; color: #7a6b54; letter-spacing: 2px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+  <div id="pg" class="paper">
+    <div id="cap"></div>
+    <div id="big"><span class="hl" id="bv"></span></div>
+    <div id="sub"></div>
+    <div id="note"></div>
+  </div>
+  <div class="lamp"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("cap").textContent = V.cap;
+  document.getElementById("bv").textContent = V.big;
+  document.getElementById("sub").textContent = V.sub || "";
+  document.getElementById("note").textContent = V.note || "";
+  const b = document.getElementById("big"); let fs = 210; while (b.scrollWidth > b.clientWidth && fs > 70) { fs -= 10; b.style.fontSize = fs + "px"; }
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#pg", { y: 900, rotation: -6 }, { y: 0, rotation: 1.2, duration: 0.6, ease: "power3.out" }, 0)
+    .fromTo("#cap", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.5)
+    .fromTo("#big", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4 }, 0.7)
+    .fromTo("#bv", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.5 }, 1.0)
+    .fromTo(["#sub", "#note"], { opacity: 0 }, { opacity: 1, duration: 0.4, stagger: 0.2 }, 1.3)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 10, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

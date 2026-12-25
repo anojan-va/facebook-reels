@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"n","type":"string","label":"Decision","default":"1"},{"id":"a","type":"string","label":"Option A","default":"AIRLOCK · 20 MIN"},{"id":"b","type":"string","label":"Option B","default":"HOLD BREATH · RUN"},{"id":"c","type":"string","label":"Option C (optional)","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/lunar.css" />
+<style>
+  #hd { left: 0; width: 1920px; top: 150px; text-align: center; font-size: 30px; }
+  #opts { left: 160px; width: 1600px; top: 240px; display: flex; justify-content: center; gap: 40px; }
+  .opt { flex: 1; max-width: 500px; height: 330px; border: 2px solid #5d5a54; background: #0c0c0dcc; position: relative; padding: 36px 30px; }
+  .opt .L { font-family: Anton; font-size: 150px; line-height: 1; color: #ff8c28; }
+  .opt .T { font-family: Mont; font-weight: 800; font-size: 34px; letter-spacing: 2px; line-height: 1.25; text-transform: uppercase; margin-top: 22px; color: #f3f1ec; }
+  #pp { left: 0; width: 1920px; top: 650px; text-align: center; font-size: 96px; }
+  #ring { left: 885px; top: 790px; width: 150px; height: 150px; }
+  #cd { left: 885px; top: 790px; width: 150px; height: 150px; line-height: 150px; text-align: center; font-size: 76px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="6" data-width="1920" data-height="1080">
+  <div class="dust"></div>
+  <div class="frame"><i></i><i></i><i></i><i></i></div>
+  <div id="hd" class="abs lab"></div>
+  <div id="opts" class="abs"></div>
+  <div id="pp" class="abs anton wh">PAUSE AND PICK</div>
+  <svg id="ring" class="abs" viewBox="0 0 150 150"><circle cx="75" cy="75" r="66" fill="none" stroke="#3a3833" stroke-width="8"/>
+    <circle id="arc" cx="75" cy="75" r="66" fill="none" stroke="#ff8c28" stroke-width="8" stroke-dasharray="415 415" transform="rotate(-90 75 75)"/></svg>
+  <div id="cd" class="abs jbm or">3</div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("hd").textContent = "DECISION " + V.n + " OF 6";
+  const opts = document.getElementById("opts");
+  ["a", "b", "c"].forEach((k) => { if (!V[k]) return; const d = document.createElement("div"); d.className = "opt";
+    d.innerHTML = '<div class="L">' + k.toUpperCase() + '</div><div class="T"></div>'; d.querySelector(".T").textContent = V[k]; opts.appendChild(d); });
+  const cd = document.getElementById("cd");
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(".frame", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0)
+    .fromTo("#hd", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.05)
+    .fromTo(".opt", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.12, ease: "power3.out" }, 0.1)
+    .fromTo("#pp", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 0.55)
+    .fromTo(["#ring", "#cd"], { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.8)
+    .fromTo("#arc", { strokeDashoffset: 0 }, { strokeDashoffset: 415, duration: 3.0, ease: "none" }, 0.9);
+  [3, 2, 1].forEach((v, i) => tl.call(() => { cd.textContent = v; }, null, 0.9 + i).fromTo("#cd", { scale: 1.3 }, { scale: 1, duration: 0.3 }, 0.9 + i));
+  tl.call(() => { cd.textContent = "0"; }, null, 3.9)
+    .to(".opt", { borderColor: "#ff8c28", duration: 0.3 }, 3.9)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 6, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

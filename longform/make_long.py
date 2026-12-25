@@ -11,7 +11,7 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "music_duck_db": 7.5, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape" | "sonar" | "volt", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape" | "sonar" | "volt" | "hud" | "slab" | "marker", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
           # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice | archive
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink" | "strike",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink" | "strike" | "flare" | "heat" | "page",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -98,6 +98,15 @@ SFX.update({
     "thunder-far": (LS / "thunder-far.mp3", 1.4, 1.3, 9.0, 0.6),
     "thunder-mid": (LS / "thunder-mid.mp3", 1.4, 0.95, 8.0, 0.8),
     "crackle":    (LS / "crackle.mp3", 0.3, 0.28, 1.6, 0.9),
+    "suit-alarm": (LS / "suit-alarm.mp3", 0.25, 0.2, 2.9, 0.45),
+    "beep-rise":  (LS / "beep-rise.mp3", 0.3, 0.1, 1.9, 0.5),
+    "radio-static": (LS / "radio-static.mp3", 0.2, 0.15, 3.0, 0.5),
+    "vacuum-hiss": (LS / "vacuum-hiss.mp3", 0.4, 0.3, 4.0, 0.6),
+    "air-vacuum": (LS / "air-vacuum.mp3", 0.5, 0.4, 3.0, 0.6),
+    "drill":      (LS / "drill-electric.mp3", 4.0, 0.6, 3.0, 0.5),
+    "rock-collapse": (LS / "rock-collapse.mp3", 0.45, 0.35, 0.85, 0.7),
+    "metal-hit":  (LS / "metal-hit.mp3", 0.35, 0.3, 0.75, 0.7),
+    "metal-plate": (LS / "metal-plate.mp3", 0.25, 0.2, 2.3, 0.6),
     "charge-up":  (LS / "charge-up.mp3", 0.7, 0.45, 1.8, 0.6),
 })
 AMB = {"crowd-murmur": LS / "crowd-murmur.mp3"}
@@ -891,6 +900,99 @@ def caption_volt_layer(words, active, accent=(178, 132, 255)):
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
 
 
+@lru_cache(maxsize=64)
+def caption_marker_layer(words, active, accent=(255, 226, 90)):
+    """Alternate caption look 'marker': clean white Inter words with a soft shadow; the active word gets a slightly
+    uneven yellow highlighter swipe behind it, as if marked in a case file."""
+    f = ImageFont.truetype(INTER, 50)
+    sp = f.getlength(" ")
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    im = Image.new("RGBA", (tw + 80, asc + desc + 50), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d, ds = ImageDraw.Draw(im), ImageDraw.Draw(sh)
+    x = 40
+    rng = np.random.default_rng(sum(map(ord, "".join(words))) % 7919)
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        on = k == active
+        if on:
+            y0, y1 = 22 + asc * 0.30, 22 + asc + desc * 0.35
+            sk = float(rng.uniform(-3, 3))
+            d.polygon([(x - 10, y0 + sk), (x + wl + 12, y0 - sk), (x + wl + 8, y1 - sk), (x - 6, y1 + sk)], fill=(*accent, 225))
+        ds.text((x, 22), w, font=f, fill=(0, 0, 0, 230), stroke_width=6, stroke_fill=(0, 0, 0, 200))
+        x += wl + sp
+    sh = sh.filter(ImageFilter.GaussianBlur(7))
+    d2 = ImageDraw.Draw(im)
+    x = 40
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        d2.text((x, 22), w, font=f, fill=(30, 26, 20, 255) if k == active else (250, 248, 242, 255))
+        x += wl + sp
+    return np.asarray(Image.alpha_composite(sh, im))
+
+
+@lru_cache(maxsize=64)
+def caption_slab_layer(words, active, accent=(255, 90, 42)):
+    """Alternate caption look 'slab': heavy warm-white caps sitting on a dark basalt slab with a jagged rock top edge
+    and thin strata lines; the active word glows ember-red like hot rock."""
+    f = ImageFont.truetype(ANTON, 58)
+    words = tuple(w.upper() for w in words)
+    sp = f.getlength(" ") * 1.2
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    Wd, Hd = tw + 90, asc + desc + 34
+    im = Image.new("RGBA", (Wd, Hd + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    rng = np.random.default_rng(sum(map(ord, "".join(words))) % 9973)
+    top = [(0, 22)] + [(x, 12 + float(rng.uniform(0, 12))) for x in range(18, Wd - 10, 26)] + [(Wd, 20)]
+    d.polygon(top + [(Wd, Hd + 8), (0, Hd + 8)], fill=(18, 11, 8, 215))
+    for k in range(2):
+        y = Hd - 2 + k * 7
+        d.line([(8, y), (Wd - 8, y + int(rng.uniform(-3, 3)))], fill=(120, 62, 32, 170), width=2)
+    gl = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    dg = ImageDraw.Draw(gl)
+    x = 45
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        on = k == active
+        if on:
+            dg.text((x, 22), w, font=f, fill=(*accent, 255), stroke_width=12, stroke_fill=(*accent, 230))
+        d.text((x, 22), w, font=f, fill=(255, 196, 120, 255) if on else (250, 240, 228, 255))
+        x += wl + sp
+    gl = gl.filter(ImageFilter.GaussianBlur(10))
+    return np.asarray(Image.alpha_composite(gl, im))
+
+
+@lru_cache(maxsize=64)
+def caption_hud_layer(words, active, accent=(255, 140, 40)):
+    """Alternate caption look 'hud': clean condensed white caps like a helmet readout, the active word in NASA orange
+    framed by thin corner brackets; a small orange tick leads the line."""
+    f = ImageFont.truetype(MONO if Path(MONO).exists() else INTER, 46)
+    words = tuple(w.upper() for w in words)
+    sp = f.getlength(" ") * 0.9
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    im = Image.new("RGBA", (tw + 110, asc + desc + 60), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d, ds = ImageDraw.Draw(im), ImageDraw.Draw(sh)
+    y0 = 28
+    d.rectangle([14, y0 + 8, 22, y0 + asc - 6], fill=(*accent, 255))
+    x = 44
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        on = k == active
+        ds.text((x, y0), w, font=f, fill=(0, 0, 0, 220), stroke_width=6, stroke_fill=(0, 0, 0, 200))
+        d.text((x, y0), w, font=f, fill=(*accent, 255) if on else (245, 245, 240, 255))
+        if on:
+            x0, x1, t0, t1, L = x - 10, x + wl + 10, y0 - 6, y0 + asc + desc - 2, 12
+            for (ax, ay, bx, by) in ((x0, t0, x0 + L, t0), (x0, t0, x0, t0 + L), (x1, t0, x1 - L, t0), (x1, t0, x1, t0 + L),
+                                     (x0, t1, x0 + L, t1), (x0, t1, x0, t1 - L), (x1, t1, x1 - L, t1), (x1, t1, x1, t1 - L)):
+                d.line([(ax, ay), (bx, by)], fill=(*accent, 255), width=3)
+        x += wl + sp
+    sh = sh.filter(ImageFilter.GaussianBlur(6))
+    return np.asarray(Image.alpha_composite(sh, im))
+
+
 @lru_cache(maxsize=48)
 def caption_mono_layer(words, active, accent=(46, 196, 182)):
     """Alternate caption look 'mono': typewriter words on a dark strip, left-aligned; the active word in the accent
@@ -925,7 +1027,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "storm": (0.97, 0.96, 1.07, -3, 0.82), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "storm": (0.97, 0.96, 1.07, -3, 0.82), "apollo": (1.05, 1.0, 0.93, 3, 0.86), "ember": (1.08, 0.98, 0.88, 2, 0.92), "tungsten": (1.06, 0.99, 0.87, -3, 0.82), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1293,6 +1395,44 @@ def main():
                     cx = 1.15 - 1.3 * p
                     glow = np.exp(-(((xs - cx) * 1.6) ** 2 + ((ys - 0.45) * 1.1) ** 2) / (0.08 + 0.25 * w))[..., None]
                     fr = np.clip(mix * (1 - 0.25 * w) + glow * np.array([255, 170, 80], np.float32) * (1.4 * w), 0, 255).astype(np.uint8)
+                elif kind == "page":
+                    # paper page: the next shot slides in from the right like a sheet laid on a desk, with a soft shadow
+                    e = ease_io(p)
+                    off = int(W * (1 - e))
+                    fr = A.astype(np.float32) * (1 - 0.35 * e)
+                    if off < W:
+                        fr[:, off:] = B[:, :W - off]
+                        sw = min(60, off)
+                        if sw > 0:
+                            fr[:, off - sw:off] *= np.linspace(1.0, 0.45, sw, dtype=np.float32)[None, :, None]
+                    fr = np.clip(fr, 0, 255).astype(np.uint8)
+                elif kind == "heat":
+                    # heat haze: the frame shimmers and bends upward through a rising ember glow; cut hidden at the peak
+                    w = math.sin(math.pi * p)
+                    base_fr = A if p < 0.5 else B
+                    ys = np.arange(H, dtype=np.float32)[:, None]
+                    xs = np.arange(W, dtype=np.float32)[None, :]
+                    amp = 26 * w
+                    mx = (xs + amp * np.sin(ys / 23.0 + p * 40)).astype(np.float32)
+                    my = (ys + amp * 0.6 * np.sin(xs / 31.0 + p * 30) - 90 * w).astype(np.float32)
+                    fr = cv2.remap(base_fr, np.broadcast_to(mx, (H, W)).copy(), np.broadcast_to(my, (H, W)).copy(), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+                    glow = np.clip((ys / H - (1.0 - 1.4 * p)) * 2.2, 0, 1) * w
+                    fr = np.clip(fr.astype(np.float32) + glow[..., None] * np.array([255, 90, 30], np.float32) * 0.9, 0, 255).astype(np.uint8)
+                elif kind == "flare":
+                    # a warm anamorphic lens flare sweeps across; the shots cross-fade under its brightest moment
+                    w = math.sin(math.pi * p)
+                    q = min(1.0, max(0.0, (p - 0.35) / 0.3))
+                    mix = A.astype(np.float32) * (1 - q) + B.astype(np.float32) * q
+                    xs = np.linspace(0, 1, W, dtype=np.float32)[None, :]
+                    ys = np.linspace(0, 1, H, dtype=np.float32)[:, None]
+                    cx, cy = -0.1 + 1.2 * ease_io(p), 0.42
+                    core = np.exp(-(((xs - cx) * 3.0) ** 2 + ((ys - cy) * 5.3) ** 2) / 0.02)
+                    streak = np.exp(-((ys - cy) * 60) ** 2) * np.exp(-((xs - cx) * 1.1) ** 2)
+                    ghost = np.exp(-(((xs - (1 - cx)) * 7) ** 2 + ((ys - (1 - cy * 0.8)) * 12) ** 2) / 0.05)
+                    glow = (core[..., None] * np.array([255, 205, 140], np.float32) * 1.6 +
+                            streak[..., None] * np.array([255, 170, 90], np.float32) * 1.2 +
+                            ghost[..., None] * np.array([255, 140, 60], np.float32) * 0.35)
+                    fr = np.clip(mix + glow * w + 40 * w * w, 0, 255).astype(np.uint8)
                 elif kind == "strike":
                     # a jagged lightning bolt cracks across the frame; a white flash hides the cut at its peak
                     fr = (A if p < 0.5 else B).copy()
@@ -1418,6 +1558,18 @@ def main():
                         k_in = ease_out((T - s) / 0.10)
                         lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
                         blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "marker":
+                        k_in = ease_out((T - s) / 0.10)
+                        blit(fr, caption_marker_layer(wds, act, tuple(look.get("accent", (255, 226, 90)))), W / 2,
+                             H * 0.86 - bar_h * 0.3 + 6 * (1 - k_in), alpha=k_in)
+                    elif look.get("captions") == "slab":
+                        k_in = ease_out((T - s) / 0.12)
+                        blit(fr, caption_slab_layer(wds, act, tuple(look.get("accent", (255, 90, 42)))), W / 2,
+                             H * 0.86 - bar_h * 0.3 + 30 * (1 - k_in), alpha=k_in)
+                    elif look.get("captions") == "hud":
+                        k_in = ease_out((T - s) / 0.10)
+                        blit(fr, caption_hud_layer(wds, act, tuple(look.get("accent", (255, 140, 40)))), W / 2,
+                             H * 0.86 - bar_h * 0.3, alpha=k_in * (0.6 + 0.4 * min(1.0, (T - s) * 20)))
                     elif look.get("captions") == "volt":
                         k_in = ease_out((T - s) / 0.10)
                         fl = (1.0, 0.35, 1.0, 0.7)[min(3, int((T - s) * FPS))] if T - s < 4 / FPS else 1.0   # electric flicker-in
