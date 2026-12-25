@@ -2710,10 +2710,13 @@
     "zoom": 1.12,
     "drift": 0.05
    },
-   "amb": {
-    "name": "radio-static",
-    "gain": 0.06
-   },
+   "sfx": [
+    {
+     "name": "radio-static",
+     "at": "@hiss",
+     "gain": 0.35
+    }
+   ],
    "in": "cut",
    "grade": "indigo"
   },

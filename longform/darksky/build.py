@@ -212,7 +212,7 @@ CH9 = [
     ("But in the thirteen billion years that light has been travelling towards us, the universe has stretched it by about a thousand times.", HF("stretch"), {"captions": False, "in": "twinkle"}),
     ("What left as bright, hot light arrives as faint microwaves, far beyond what your eyes can see.", V("radio-telescope2", 2.0, 1.08), {}),
     ("In nineteen sixty four, two radio engineers in New Jersey, Arno Penzias and Robert Wilson,", V("radio-telescope", 1.0, 1.08), {"overlays": [RM("c_pw", "@Arno")]}),
-    ("picked up a faint hiss in their antenna that wouldn't go away, whichever way they pointed it.", V("radio-telescope", 8.0, 1.12), {"amb": {"name": "radio-static", "gain": 0.06}}),
+    ("picked up a faint hiss in their antenna that wouldn't go away, whichever way they pointed it.", V("radio-telescope", 8.0, 1.12), {"sfx": [{"name": "radio-static", "at": "@hiss", "gain": 0.35}]}),
     ("They even cleaned out pigeon droppings, in case that was causing it. It wasn't.", V("radio-telescope2", 10.0, 1.15), {}),
     ("They had found the afterglow of the Big Bang, the cosmic microwave background, and it won them a Nobel Prize.", HF("k_hiss"), {"captions": False, "in": "twinkle"}),
     ("The night sky isn't dark. It's glowing, everywhere, in every direction.", V("stars-timelapse", 4.0, 1.1), {**DROP}),
