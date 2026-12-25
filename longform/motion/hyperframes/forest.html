@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
 <style>
   #sv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
-  #lab { position: absolute; left: 0; right: 0; bottom: 70px; text-align: center; font-size: 64px; }
+  #lab { position: absolute; left: 50%; transform: translateX(-50%); bottom: 60px; text-align: center; font-size: 64px; white-space: nowrap; padding: 6px 34px; background: #1c2726e8; border-radius: 18px; }
   .tree { fill: none; stroke: #eef0ea; stroke-width: 4; filter: url(#rough); }
   .ray { stroke: #ffe7a0; stroke-width: 4; stroke-linecap: round; fill: none; }
   .hit { fill: #ffa8c8; }
@@ -26,8 +26,8 @@
   const mode = V.mode || "small";
   if (mode === "small") { for (let i = 0; i < 26; i++) { const a = rnd() * 6.283, r = 90 + rnd() * 230; T.push([cx + Math.cos(a) * r * 1.5, cy + Math.sin(a) * r, 20]); } }
   else if (mode === "big") { for (let i = 0; i < 520; i++) { const x = 60 + rnd() * 1800, y = 50 + rnd() * 900; if (Math.hypot(x - cx, y - cy) > 70) T.push([x, y, 15]); } }
-  else { const C = []; for (let i = 0; i < 26; i++) { const x = 80 + rnd() * 1760, y = 60 + rnd() * 880; if (Math.hypot(x - cx, y - cy) > 200) C.push([x, y]); }
-         C.forEach(([x0, y0]) => { for (let k = 0; k < 22; k++) { const a = rnd() * 6.283, r = rnd() * 85; T.push([x0 + Math.cos(a) * r, y0 + Math.sin(a) * r, 12]); } }); }
+  else { const C = []; for (let gx = 0; gx < 9; gx++) for (let gy = 0; gy < 5; gy++) { const x = 110 + gx * 212 + (rnd() - 0.5) * 120, y = 90 + gy * 205 + (rnd() - 0.5) * 110; if (Math.hypot(x - cx, y - cy) > 230) C.push([x, y]); }
+         C.forEach(([x0, y0]) => { for (let k = 0; k < 22; k++) { const a = rnd() * 6.283, r = rnd() * 95; T.push([x0 + Math.cos(a) * r, y0 + Math.sin(a) * r, 12]); } }); }
   const g = document.getElementById("trees"), rg = document.getElementById("rays");
   T.forEach(([x, y, r]) => { const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", r); c.setAttribute("class", "tree"); g.appendChild(c); });
   const rays = [], hits = [], NR = mode === "small" ? 14 : 18;
