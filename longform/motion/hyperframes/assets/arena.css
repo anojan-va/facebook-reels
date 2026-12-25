@@ -1,0 +1,10 @@
+/* arena look (animals video): sports-broadcast navy, neon green + hot magenta, slanted panels */
+@font-face { font-family: JBM; src: url(fonts/JetBrainsMono-ExtraBold.ttf); }
+#root { background: radial-gradient(ellipse at 50% 30%, #18244f 0%, #0a1030 55%, #04061a 100%); color: #f6f8ff; }
+.ng { color: #50ff8c; text-shadow: 0 0 24px #50ff8c66; }
+.mg { color: #ff3d8b; text-shadow: 0 0 24px #ff3d8b66; }
+.lab { font-family: Mont; font-weight: 800; text-transform: uppercase; letter-spacing: 6px; color: #9aa6d6; }
+.jbm { font-family: JBM; }
+.beams { position: absolute; inset: 0; opacity: .25; background: repeating-linear-gradient(115deg, transparent 0 140px, #50ff8c22 140px 150px, transparent 150px 300px); }
+.slant { transform: skewX(-12deg); }
+.slant > * { transform: skewX(12deg); }

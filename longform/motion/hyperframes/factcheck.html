@@ -13,7 +13,7 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="11" data-width="1920" data-height="1080">
   <div class="grain"></div>
   <div id="claim" class="abs anton wh"></div>
   <svg id="wave" class="abs" viewBox="0 0 1400 300"><path id="wp" fill="none" stroke="#ffb23e" stroke-width="4"/></svg>
@@ -32,11 +32,11 @@
   const st = { p: 0 };
   tl.fromTo("#claim", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 0.1)
     .fromTo("#wave", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3)
-    .to(st, { p: 30, duration: 8, ease: "none", onUpdate: () => draw(st.p) }, 0)
+    .to(st, { p: 30, duration: 11, ease: "none", onUpdate: () => draw(st.p) }, 0)
     .fromTo("#stamp span", { opacity: 0, scale: 2.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.6)" }, 1.6)
     .to("#wave", { opacity: 0.25, duration: 0.3 }, 1.6)
     .fromTo("#truth", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 2.3)
-    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 8, ease: "none" }, 0);
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 11, ease: "none" }, 0);
   draw(0);
   window.__timelines["main"] = tl;
   tl.seek(0);

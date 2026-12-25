@@ -17,7 +17,7 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1920" data-height="1080">
   <div class="grain"></div><div class="strata"></div>
   <div id="cap" class="abs lab"></div>
   <div id="big" class="abs anton em"></div>
@@ -46,7 +46,7 @@
     .fromTo(".row .bar", { scaleX: 0 }, { scaleX: 1, duration: 1.0, stagger: 0.5, ease: "power2.out" }, 1.0)
     .fromTo([".row .L", ".row .v"], { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.25 }, 1.1)
     .fromTo("#note", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.2)
-    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 10, ease: "none" }, 0);
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 13, ease: "none" }, 0);
   window.__timelines["main"] = tl;
   tl.seek(0);
 </script>

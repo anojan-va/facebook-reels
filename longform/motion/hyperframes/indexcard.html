@@ -15,7 +15,7 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1920" data-height="1080">
   <div id="pg" class="paper">
     <div id="cap"></div>
     <div id="big"><span class="hl" id="bv"></span></div>
@@ -37,7 +37,7 @@
     .fromTo("#big", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4 }, 0.7)
     .fromTo("#bv", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.5 }, 1.0)
     .fromTo(["#sub", "#note"], { opacity: 0 }, { opacity: 1, duration: 0.4, stagger: 0.2 }, 1.3)
-    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 10, ease: "none" }, 0);
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 13, ease: "none" }, 0);
   window.__timelines["main"] = tl;
   tl.seek(0);
 </script>

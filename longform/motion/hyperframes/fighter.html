@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"who","type":"string","label":"tardigrade|cockroach|molerat|microbe","default":"tardigrade"},{"id":"name","type":"string","label":"Name","default":"THE TARDIGRADE"},{"id":"tag","type":"string","label":"Tagline","default":"SMALLER THAN A GRAIN OF SALT"},{"id":"stats","type":"string","label":"label:0-100;...","default":"RADIATION:98;COLD:96;HEAT:60;STARVATION:90"},{"id":"seed","type":"string","label":"Seed","default":"SEED · 1"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script><script src="assets/critters.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/arena.css" />
+<style>
+  #panel { left: 120px; top: 170px; width: 820px; height: 720px; background: linear-gradient(160deg, #1d2c66, #0c1440); border: 4px solid #50ff8c; }
+  #art { position: absolute; left: 60px; top: 150px; width: 700px; height: 455px; }
+  #seed { position: absolute; left: 40px; top: 30px; font-family: JBM; font-size: 30px; color: #50ff8c; letter-spacing: 4px; }
+  #name { left: 1010px; top: 190px; width: 820px; font-family: Anton; font-size: 120px; line-height: 1; white-space: nowrap; }
+  #tag { left: 1014px; top: 330px; width: 820px; font-size: 30px; }
+  #stats { left: 1014px; top: 430px; width: 780px; }
+  .st { margin-bottom: 34px; }
+  .st .l { font-family: Mont; font-weight: 800; font-size: 28px; letter-spacing: 4px; color: #c7cff0; }
+  .st .b { margin-top: 10px; height: 30px; background: #1b2550; position: relative; transform: skewX(-12deg); }
+  .st .f { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, #50ff8c, #c8ff5a); transform-origin: 0 50%; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <div class="beams"></div>
+  <div id="panel" class="abs"><div id="seed"></div><div id="art"></div></div>
+  <div id="name" class="abs wh"></div>
+  <div id="tag" class="abs lab"></div>
+  <div id="stats" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("art").innerHTML = window.CRITTERS[V.who] || "";
+  document.getElementById("art").firstChild.setAttribute("width", "700");
+  document.getElementById("name").textContent = V.name;
+  document.getElementById("tag").textContent = V.tag;
+  document.getElementById("seed").textContent = V.seed;
+  const n = document.getElementById("name"); let fs = 120; while (n.scrollWidth > n.clientWidth && fs > 60) { fs -= 6; n.style.fontSize = fs + "px"; }
+  const st = document.getElementById("stats");
+  (V.stats || "").split(";").filter(Boolean).forEach((s) => { const [l, v] = s.split(":"); const d = document.createElement("div"); d.className = "st";
+    d.innerHTML = '<div class="l"></div><div class="b"><div class="f" style="width:' + v + '%"></div></div>'; d.querySelector(".l").textContent = l; st.appendChild(d); });
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#panel", { x: -900 }, { x: 0, duration: 0.5, ease: "power3.out" }, 0)
+    .fromTo("#art", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.6)" }, 0.35)
+    .fromTo("#name", { x: 200, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.3)
+    .fromTo("#tag", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.6)
+    .fromTo(".st .f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, stagger: 0.2, ease: "power2.out" }, 0.8)
+    .fromTo(".st .l", { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.2 }, 0.75)
+    .fromTo("#art", { y: 0 }, { y: -12, duration: 1.2, yoyo: true, repeat: 8, ease: "sine.inOut" }, 1.0)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,4119 @@
+{
+ "out": "../output/kola-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3a.wav",
+  "chapters/take3b.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6a.wav",
+  "chapters/take6b.wav",
+  "chapters/take7.wav",
+  "chapters/take8a.wav",
+  "chapters/take8b.wav",
+  "chapters/take9.wav",
+  "chapters/take10.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "start": 162.865,
+   "volume": 1.0
+  },
+  {
+   "shot": 17,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 36,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 64,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 88,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 102,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 130,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62,
+   "start": 95.0
+  },
+  {
+   "shot": 146,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 172,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 189,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  }
+ ],
+ "music_volume": 0.34,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "slab",
+  "accent": [
+   255,
+   90,
+   42
+  ],
+  "grade": "ember"
+ },
+ "shots": [
+  {
+   "text": "In the far north of Russia,",
+   "v": {
+    "video": "stock/snow-hills.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "punch": true,
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "close to the border with Norway,",
+   "v": {
+    "video": "stock/snow-hills.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "there's an abandoned building with no roof,",
+   "v": {
+    "video": "stock/ruin-building.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "and in the floor of that building there's a rusty metal cap.",
+   "v": {
+    "video": "stock/rust-stairs.mp4",
+    "start": 3.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "It's about the size of a dinner plate.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE SIZE OF",
+      "white"
+     ],
+     [
+      "A DINNER PLATE",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@dinner"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "Somebody bolted it shut, a long time ago.",
+   "v": {
+    "video": "stock/mine-interior.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "metal-plate",
+     "at": "@shut",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "Under that cap is the deepest hole humans have ever made.",
+   "v": {
+    "video": "motion/e_kola.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "It goes straight down for more than twelve kilometres.",
+   "v": {
+    "video": "motion/e_kola.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "If you dropped a coin in, and somehow nothing stopped it, it would fall for about fifty seconds before it hit the bottom.",
+   "v": {
+    "video": "motion/s_coin.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "And then it stops.",
+   "v": {
+    "video": "stock/cave-dark.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "music_fx": "muffle",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "Not because anyone ran out of money,",
+   "v": {
+    "video": "stock/ruin-forest.mp4",
+    "start": 0.2,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "at least not at first.",
+   "v": {
+    "video": "stock/ruin-forest.mp4",
+    "start": 3.2,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "Something down there beat them.",
+   "v": {
+    "video": "stock/cave-light.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "bass",
+     "at": "@beat"
+    }
+   ],
+   "in": "slide",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "I wanted to find out what.",
+   "v": {
+    "video": "stock/rock-texture.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "Because the obvious answer,",
+   "v": {
+    "video": "stock/lava-molten.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.1,
+     "gain": 0.6
+    }
+   ],
+   "in": "slide",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "that it just got too hot,",
+   "v": {
+    "video": "stock/lava-molten.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "turns out to be only part of it.",
+   "v": {
+    "video": "stock/lava-molten.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.1
+   }
+  },
+  {
+   "text": "Here's something that surprised me when I started reading.",
+   "v": {
+    "video": "motion/x_case.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "We've sent probes past Pluto.",
+   "v": {
+    "video": "stock/earth-3d.mp4",
+    "start": 0.5,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "We've landed on comets.",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "But the ground under your feet is one of the least explored places there is.",
+   "v": {
+    "video": "stock/cracked-earth.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "Everything we think we know about the inside of the Earth, the crust, the mantle, the iron core, comes from listening to earthquakes.",
+   "v": {
+    "video": "motion/e_layers.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "Seismic waves bend and bounce as they travel through different kinds of rock,",
+   "v": {
+    "video": "stock/cracked-earth.mp4",
+    "start": 5.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "and from the echoes, scientists drew the layers.",
+   "v": {
+    "video": "motion/e_layers.mp4",
+    "start": 4.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "Nobody had ever actually been there to check.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOBODY HAD EVER",
+      "white"
+     ],
+     [
+      "BEEN THERE TO CHECK.",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@there"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "So in the nineteen sixties,",
+   "v": {
+    "video": "stock/radio-dial.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "during the space race,",
+   "v": {
+    "video": "stock/radio-dial.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "there was another, quieter race.",
+   "v": {
+    "video": "stock/radio-dial.mp4",
+    "start": 7.0,
+    "zoom": 1.4,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "A race down.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A RACE DOWN.",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": 0.05
+    }
+   ],
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "The Americans tried first,",
+   "v": {
+    "video": "stock/ships-aerial.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "drilling through the sea floor off Mexico.",
+   "v": {
+    "video": "stock/ships-aerial.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "They got less than two hundred metres into the rock before the project was cancelled.",
+   "v": {
+    "video": "motion/s_mohole.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "The Soviet Union chose a spot on the Kola Peninsula,",
+   "v": {
+    "video": "stock/snow-sunset.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_kola",
+     "at": "@kola"
+    }
+   ],
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "where some of the oldest rock in Europe sits right at the surface.",
+   "v": {
+    "video": "stock/snow-sunset.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "And in May nineteen seventy, they started drilling.",
+   "v": {
+    "video": "stock/drill-metal.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "drill",
+     "at": "@drilling",
+     "gain": 0.35
+    }
+   ],
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "Their target was fifteen kilometres.",
+   "v": {
+    "video": "motion/s_target.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.035
+   }
+  },
+  {
+   "text": "Before we look at what went wrong, you need to picture what they were actually doing, because it's not a big pit with people at the bottom.",
+   "v": {
+    "video": "motion/x_hole.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The hole is narrow.",
+   "v": {
+    "video": "stock/drill-steel.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "About twenty three centimetres across.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "23 CM",
+      "white"
+     ],
+     [
+      "ACROSS",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@across"
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Roughly the width of a dinner plate,",
+   "v": {
+    "video": "stock/rust-stairs.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "which is why that cap is so small.",
+   "v": {
+    "video": "stock/rust-stairs.mp4",
+    "start": 15.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "At the bottom of it is a drill bit,",
+   "v": {
+    "video": "stock/drill-machine.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and above that bit is a string of steel pipe,",
+   "v": {
+    "video": "stock/drill-machine.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "screwed together section by section, kilometres long.",
+   "v": {
+    "video": "stock/drill-machine.mp4",
+    "start": 7.0,
+    "zoom": 1.4,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "metal-hit",
+     "at": "@screwed",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Spinning a pipe that long from the top would just twist it like a noodle,",
+   "v": {
+    "video": "stock/pipeline.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "so the engineers did something clever.",
+   "v": {
+    "video": "stock/pipeline.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "They pumped thick drilling mud down the pipe,",
+   "v": {
+    "video": "stock/drill-factory.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and the mud drove a little turbine at the bottom,",
+   "v": {
+    "video": "stock/drill-factory.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "drill",
+     "at": "@turbine",
+     "gain": 0.3
+    }
+   ],
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "so only the drill bit itself turned.",
+   "v": {
+    "video": "stock/drill-factory.mp4",
+    "start": 7.0,
+    "zoom": 1.4,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Every time a bit wore out,",
+   "v": {
+    "video": "stock/heavy-machinery.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "they had to pull the entire pipe back up,",
+   "v": {
+    "video": "stock/heavy-machinery.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "unscrew it section by section, change the bit,",
+   "v": {
+    "video": "stock/heavy-machinery.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and lower it all back down.",
+   "v": {
+    "video": "stock/heavy-machinery.mp4",
+    "start": 7.0,
+    "zoom": 1.4,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "From the deepest parts of the hole, a single round trip could take most of a day.",
+   "v": {
+    "video": "motion/s_trip.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Hold on to that, because it matters later.",
+   "v": {
+    "video": "stock/drill-metal.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "As they went, they pulled up cores.",
+   "v": {
+    "video": "motion/x_cores.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Long cylinders of rock,",
+   "v": {
+    "video": "stock/rock-grey.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "cut out of the bottom of the hole,",
+   "v": {
+    "video": "stock/rock-grey.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "the only real samples anyone has ever touched from that deep.",
+   "v": {
+    "video": "stock/rock-grey.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "They were laid out in wooden boxes,",
+   "v": {
+    "video": "stock/rock-red.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "metre after metre, and labelled with their depth.",
+   "v": {
+    "video": "stock/rock-red.mp4",
+    "start": 5.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Kilometres of them.",
+   "v": {
+    "video": "stock/quarry-aerial.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Think of every box as a page in the Earth's diary,",
+   "v": {
+    "video": "stock/rock-arid.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and nobody had ever read past the first few pages.",
+   "v": {
+    "video": "stock/rock-arid.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The first surprise came at around seven kilometres down.",
+   "v": {
+    "video": "motion/x_rock.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "The earthquake data had always shown a sharp boundary at about that depth.",
+   "v": {
+    "video": "motion/e_layers.mp4",
+    "start": 2.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Geologists were fairly sure what it was.",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Granite on top, and underneath, a layer of heavier basalt.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "GRANITE",
+      "white"
+     ],
+     [
+      "THEN BASALT?",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@basalt"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "The drill went straight through that boundary.",
+   "v": {
+    "video": "stock/drill-steel.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    },
+    {
+     "name": "drill",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ],
+   "in": "dip",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "And there was no basalt.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NO",
+      "white"
+     ],
+     [
+      "BASALT.",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@basalt"
+    ],
+    "size": 170
+   },
+   "music_fx": "drop",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@basalt"
+    }
+   ],
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "It was more granite.",
+   "v": {
+    "video": "stock/rock-texture.mp4",
+    "start": 3.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "But granite that had been crushed and changed by heat and pressure,",
+   "v": {
+    "video": "stock/rock-grey.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "and full of tiny cracks.",
+   "v": {
+    "video": "stock/rock-grey.mp4",
+    "start": 9.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "And in those cracks, there was water.",
+   "v": {
+    "video": "stock/cave-under.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Not water that had soaked down from the surface.",
+   "v": {
+    "video": "stock/snow-pines.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "This was water that had been squeezed out of the",
+   "v": {
+    "video": "stock/cave-light.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "minerals themselves and trapped under a lid of solid rock,",
+   "v": {
+    "video": "stock/cave-light.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "kilometres down, where nobody thought free water could exist.",
+   "v": {
+    "video": "stock/cave-light.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "The textbook layer turned out to be cracked,",
+   "v": {
+    "video": "stock/cracked-earth.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "wet rock bouncing the seismic waves back.",
+   "v": {
+    "video": "stock/cracked-earth.mp4",
+    "start": 6.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "And it got stranger.",
+   "v": {
+    "video": "stock/cave-dark.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Russian scientists reported finding microscopic fossils of plankton,",
+   "v": {
+    "video": "stock/plankton.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "around six kilometres down,",
+   "v": {
+    "video": "stock/plankton.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "preserved in rock that was billions of years old.",
+   "v": {
+    "video": "stock/plankton.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "They also hit gas.",
+   "v": {
+    "video": "stock/steam.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "At some depths the mud came back up boiling with hydrogen.",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "Honestly, this was my favourite part of the whole story.",
+   "v": {
+    "video": "stock/snow-walk.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "They drilled down to check the map, and the map was wrong.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE MAP",
+      "white"
+     ],
+     [
+      "WAS WRONG.",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@wrong"
+    ],
+    "size": 150
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.03
+   }
+  },
+  {
+   "text": "So, the obvious suspect.",
+   "v": {
+    "video": "motion/x_heat.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Heat.",
+   "v": {
+    "video": "stock/lava-night.mp4",
+    "start": 5.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The deeper you go,",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "the hotter the rock gets.",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Everyone knew that.",
+   "v": {
+    "video": "stock/furnace.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Based on the first few kilometres, the team expected about one hundred degrees Celsius at the bottom.",
+   "v": {
+    "video": "motion/s_heat.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "They got about one hundred and eighty.",
+   "v": {
+    "video": "motion/s_heat.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@eighty"
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "That's hot enough to wreck the electronics in the measuring tools,",
+   "v": {
+    "video": "stock/liquid-metal.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "and to cook the drilling mud.",
+   "v": {
+    "video": "stock/liquid-metal.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "But here's the thing.",
+   "v": {
+    "video": "stock/oil-pump.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Oil companies drill into rock that hot all the time.",
+   "v": {
+    "video": "stock/plant-night.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "On its own, heat isn't what stopped them.",
+   "v": {
+    "video": "stock/oil-pump.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Heat was the accomplice.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HEAT WAS THE",
+      "white"
+     ],
+     [
+      "ACCOMPLICE.",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@accomplice"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The real problem is what heat does to rock.",
+   "v": {
+    "video": "stock/lava-molten.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machine-hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "At one hundred and eighty degrees, and under the weight of twelve kilometres of stone above it, granite stops behaving like the granite on your kitchen counter.",
+   "v": {
+    "video": "motion/x_flow.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It gets soft.",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Not runny, not like lava,",
+   "v": {
+    "video": "stock/rock-red.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "but more like very stiff putty.",
+   "v": {
+    "video": "stock/rock-red.mp4",
+    "start": 11.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Slowly, it creeps.",
+   "v": {
+    "video": "stock/rock-arid.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So every time the drillers pulled the pipe out to change a bit,",
+   "v": {
+    "video": "stock/pipeline.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the walls of the hole started squeezing back in.",
+   "v": {
+    "video": "stock/pipeline.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "They'd lower the new bit and find the hole had partly closed behind them.",
+   "v": {
+    "video": "stock/drill-machine.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The rock was trying to heal the wound.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE ROCK WAS TRYING",
+      "white"
+     ],
+     [
+      "TO HEAL THE WOUND.",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@heal"
+    ],
+    "size": 130
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And the deeper they went,",
+   "v": {
+    "video": "stock/heavy-machinery.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the more often the bits wore out,",
+   "v": {
+    "video": "stock/heavy-machinery.mp4",
+    "start": 9.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the longer each round trip took,",
+   "v": {
+    "video": "stock/heavy-machinery.mp4",
+    "start": 9.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and the more the hole closed while they were gone.",
+   "v": {
+    "video": "stock/heavy-machinery.mp4",
+    "start": 12.0,
+    "zoom": 1.45,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Then, in nineteen eighty four, after fourteen years of work and just past twelve kilometres, a long section of the drill pipe twisted off and was lost in the hole.",
+   "v": {
+    "video": "motion/race.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 3.0,
+     "gain": 0.6
+    },
+    {
+     "name": "rock-collapse",
+     "at": 3.1,
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "They couldn't fish it out.",
+   "v": {
+    "video": "stock/cave-dark.mp4",
+    "start": 5.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "music_fx": "drop",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "They had to go back up and start a new branch from higher up,",
+   "v": {
+    "video": "stock/drill-steel.mp4",
+    "start": 7.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and drill those kilometres all over again.",
+   "v": {
+    "video": "stock/drill-steel.mp4",
+    "start": 10.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "drill",
+     "at": "@drill",
+     "gain": 0.35
+    }
+   ],
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "They did it.",
+   "v": {
+    "video": "stock/snow-sunset.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "In nineteen eighty nine, the new branch reached twelve thousand two hundred and sixty two metres.",
+   "v": {
+    "video": "motion/s_deep.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Still the deepest point any hole has ever reached.",
+   "v": {
+    "video": "motion/s_deep.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And that's where it ended.",
+   "v": {
+    "video": "stock/ruin-building.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Fifteen kilometres was out of reach.",
+   "v": {
+    "video": "motion/race.mp4",
+    "start": 5.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The Soviet Union was running out of money and then,",
+   "v": {
+    "video": "stock/radio-dial.mp4",
+    "start": 5.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "in nineteen ninety one, ran out of existence.",
+   "v": {
+    "video": "stock/radio-dial.mp4",
+    "start": 8.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The drilling stopped the next year,",
+   "v": {
+    "video": "stock/rust-stairs.mp4",
+    "start": 20.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and the cap went on.",
+   "v": {
+    "video": "stock/rust-stairs.mp4",
+    "start": 23.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "metal-plate",
+     "at": "@cap",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So the answer to my question isn't one thing.",
+   "v": {
+    "video": "stock/rock-grey.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It's heat, plus rock that flows, plus a pipe twelve kilometres long that you have to keep pulling out of a hole that keeps closing.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HEAT",
+      "white"
+     ],
+     [
+      "+ ROCK THAT FLOWS",
+      "white"
+     ],
+     [
+      "+ A 12 KM PIPE",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     "@heat",
+     "@rock",
+     "@pipe"
+    ],
+    "size": 120
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "I can't make a video about this hole without mentioning the legend.",
+   "v": {
+    "video": "motion/x_myth.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "amb": {
+    "name": "horror",
+    "gain": 0.18
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember"
+  },
+  {
+   "text": "In the late nineteen eighties,",
+   "v": {
+    "video": "stock/cave-under.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "amb": {
+    "name": "horror",
+    "gain": 0.22
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember"
+  },
+  {
+   "text": "a story spread that a team of Soviet scientists had drilled into a giant cavern,",
+   "v": {
+    "video": "stock/cave-under.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "lowered a microphone, and heard screaming.",
+   "v": {
+    "video": "stock/cave-under.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "Millions of people.",
+   "v": {
+    "video": "stock/lava-particles.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "amb": {
+    "name": "horror",
+    "gain": 0.25
+   },
+   "grade": "ember"
+  },
+  {
+   "text": "The well to hell.",
+   "v": {
+    "video": "stock/lava-night.mp4",
+    "start": 15.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "amb": {
+    "name": "horror",
+    "gain": 0.25
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@hell"
+    }
+   ],
+   "grade": "ember"
+  },
+  {
+   "text": "It went around Christian radio,",
+   "v": {
+    "video": "stock/radio-dial.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_tbn",
+     "at": "@christian"
+    }
+   ],
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "then tabloids, then the early internet.",
+   "v": {
+    "video": "stock/radio-dial.mp4",
+    "start": 11.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "People still share it today.",
+   "v": {
+    "video": "stock/earth-spin.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember"
+  },
+  {
+   "text": "It's completely made up.",
+   "v": {
+    "video": "motion/myth.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "music_fx": "drop",
+   "grade": "ember"
+  },
+  {
+   "text": "The recording that goes around with it turned out to be sound effects, borrowed from an old horror movie.",
+   "v": {
+    "video": "motion/myth.mp4",
+    "start": 2.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "Nobody lowered a microphone into a red hot cavern,",
+   "v": {
+    "video": "stock/cave-light.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "because there was no cavern.",
+   "v": {
+    "video": "stock/cave-light.mp4",
+    "start": 11.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "Just a very narrow,",
+   "v": {
+    "video": "stock/drill-metal.mp4",
+    "start": 18.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember"
+  },
+  {
+   "text": "very hot, very stubborn hole.",
+   "v": {
+    "video": "stock/drill-metal.mp4",
+    "start": 21.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "The real story is better anyway.",
+   "v": {
+    "video": "stock/snow-hills.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "ember"
+  },
+  {
+   "text": "So, twelve kilometres.",
+   "v": {
+    "video": "motion/x_scale.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "It sounds enormous.",
+   "v": {
+    "video": "stock/quarry-aerial.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "It took them nearly twenty years.",
+   "v": {
+    "video": "stock/snow-walk.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Now here's the number that changed how I see it.",
+   "v": {
+    "video": "stock/earth-spin.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The distance from the surface to the centre of the Earth is about six thousand, three hundred and seventy kilometres.",
+   "v": {
+    "video": "motion/s_radius.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Kola went about point two percent of the way.",
+   "v": {
+    "video": "motion/s_radius.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@percent"
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "If the Earth were an apple, the deepest hole we've ever dug wouldn't even get through the skin.",
+   "v": {
+    "video": "motion/e_apple.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Under the continents, the crust is around thirty to fifty kilometres thick.",
+   "v": {
+    "video": "motion/e_kola.mp4",
+    "start": 1.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Kola didn't even get halfway through that.",
+   "v": {
+    "video": "motion/e_kola.mp4",
+    "start": 4.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The mantle is below,",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "hot rock that slowly churns over millions of years.",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Below that, the outer core is liquid iron,",
+   "v": {
+    "video": "stock/liquid-metal.mp4",
+    "start": 5.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "and right at the centre, a solid ball of iron about as hot as the surface of the Sun, squeezed by more than three million times the air pressure we live in.",
+   "v": {
+    "video": "motion/s_centre.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Any pipe, any bit,",
+   "v": {
+    "video": "stock/furnace.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "any machine we know how to build would soften,",
+   "v": {
+    "video": "stock/furnace.mp4",
+    "start": 8.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "melt or be crushed long before it got there.",
+   "v": {
+    "video": "stock/furnace.mp4",
+    "start": 8.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "There's a famous thought experiment about this,",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "and I can't resist it.",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 13.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Say you could dig a tunnel straight through",
+   "v": {
+    "video": "stock/earth-3d.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "the middle of the Earth and jump in.",
+   "v": {
+    "video": "stock/earth-3d.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Ignore the heat, ignore the air.",
+   "v": {
+    "video": "stock/earth-spin.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Gravity would pull you faster and faster towards the centre, you'd shoot through it at about eight kilometres a second, slow down as you climbed the other side,",
+   "v": {
+    "video": "motion/s_tunnel.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "at": "@shoot",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "and pop out on the far side of the planet around forty minutes later.",
+   "v": {
+    "video": "motion/s_tunnel.mp4",
+    "start": 4.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Then you'd fall back.",
+   "v": {
+    "video": "stock/apples-water.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "It's a lovely idea.",
+   "v": {
+    "video": "stock/apple-slice.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "It's also about as far from possible as anything in this video.",
+   "v": {
+    "video": "stock/rock-texture.mp4",
+    "start": 5.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "People haven't given up, though.",
+   "v": {
+    "video": "motion/x_still.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "In the nineteen nineties,",
+   "v": {
+    "video": "stock/snow-pines.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Germany drilled a superdeep hole in Bavaria.",
+   "v": {
+    "video": "stock/snow-pines.mp4",
+    "start": 8.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "It hit two hundred and sixty degrees at about nine kilometres and stopped.",
+   "v": {
+    "video": "motion/s_ktb.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Some oil wells today are longer than Kola,",
+   "v": {
+    "video": "stock/oil-pump.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "but they curve sideways for kilometres.",
+   "v": {
+    "video": "stock/oil-pump.mp4",
+    "start": 15.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "None have gone deeper straight down.",
+   "v": {
+    "video": "motion/e_kola.mp4",
+    "start": 5.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "In twenty twenty five,",
+   "v": {
+    "video": "stock/dunes.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "a Chinese well in the Taklimakan Desert reached ten thousand nine hundred and ten metres.",
+   "v": {
+    "video": "stock/dunes.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_cnpc",
+     "at": "@chinese"
+    }
+   ],
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The well manager said the first ten kilometres took about two hundred and seventy days.",
+   "v": {
+    "video": "motion/s_china.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The last nine hundred metres took more than three hundred.",
+   "v": {
+    "video": "motion/s_china.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@three"
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "That's the pattern every deep hole runs into.",
+   "v": {
+    "video": "stock/arid-flyover.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "The last bit is always the hardest.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "THE LAST BIT IS",
+      "white"
+     ],
+     [
+      "ALWAYS THE HARDEST.",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@always"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "And Japan built a drilling ship called Chikyu,",
+   "v": {
+    "video": "stock/ships-aerial.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_chikyu",
+     "at": "@chikyu"
+    }
+   ],
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "with a long-term dream of drilling through the thin crust under",
+   "v": {
+    "video": "stock/ships-aerial.mp4",
+    "start": 11.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "the ocean and pulling up the first sample of the mantle.",
+   "v": {
+    "video": "stock/ships-aerial.mp4",
+    "start": 14.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Nobody has managed it yet.",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "machinery",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "So why can't anyone dig to the centre of the Earth?",
+   "v": {
+    "video": "motion/x_verdict.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "heat",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-hit",
+     "at": 0.4,
+     "gain": 0.45
+    },
+    {
+     "name": "drill",
+     "at": 0.9,
+     "gain": 0.18
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Because the Earth doesn't let you.",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 18.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Below a few kilometres,",
+   "v": {
+    "video": "stock/rock-red.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "the rock isn't really solid in the way we think of solid.",
+   "v": {
+    "video": "stock/rock-red.mp4",
+    "start": 15.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "It's hot, it's under unimaginable pressure,",
+   "v": {
+    "video": "stock/lava-molten.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and it slowly fills in any space you make.",
+   "v": {
+    "video": "stock/lava-molten.mp4",
+    "start": 9.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Digging deeper isn't like going further,",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "it's like trying to keep a hole open in a very slow ocean.",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 5.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "What I love about Kola is that the Soviets didn't reach their target,",
+   "v": {
+    "video": "stock/snow-sunset.mp4",
+    "start": 18.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and it still counts as one of the most successful experiments ever.",
+   "v": {
+    "video": "stock/snow-sunset.mp4",
+    "start": 21.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "They went down to check a map drawn from echoes,",
+   "v": {
+    "video": "motion/e_layers.mp4",
+    "start": 5.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "heat",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and found water, gas and fossils where the map said there should be solid basalt.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WATER",
+      "white"
+     ],
+     [
+      "GAS",
+      "white"
+     ],
+     [
+      "FOSSILS",
+      [
+       255,
+       178,
+       62
+      ]
+     ]
+    ],
+    "times": [
+     "@water",
+     "@gas",
+     "@fossils"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "I think that's the real lesson.",
+   "v": {
+    "video": "stock/snow-walk.mp4",
+    "start": 16.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "The most remote place you'll ever be near isn't on Mars.",
+   "v": {
+    "video": "stock/earth-3d.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "It's twelve kilometres under your feet,",
+   "v": {
+    "video": "stock/cracked-earth.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "and we've barely scratched it.",
+   "v": {
+    "video": "stock/cracked-earth.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  },
+  {
+   "text": "Would you have kept drilling, or would you have welded the cap on? Tell me in the comments.",
+   "v": {
+    "video": "stock/rust-stairs.mp4",
+    "start": 26.0,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "metal-plate",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "in": "slide",
+   "grade": "ember",
+   "amb": {
+    "name": "breeze",
+    "gain": 0.06
+   }
+  }
+ ]
+}

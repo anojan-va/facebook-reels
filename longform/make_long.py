@@ -11,7 +11,7 @@ video.json (relative paths resolve against its folder):
   "audio": "voice.wav", "speed": 1.0,
   "music_cues": [{"shot": 0, "music": "../../reels/audio/music/echoes.mp3", "start": 162.865}, ...],   # as in reels
   "music_volume": 0.35, "music_duck_db": 7.5, "fade_out": 1.2, "progress": true,
-  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape" | "sonar" | "volt" | "hud" | "slab" | "marker", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
+  "look": {"captions": "box" | "mono" | "pill" | "line" | "serif" | "tape" | "sonar" | "volt" | "hud" | "slab" | "marker" | "ticker", "bars": 0.085, "hud": "SUN: OFF", "hud_pos": "right", "accent": [r,g,b]},
           # optional alternate look (default: classic); grades: none | warm | cold | night | doc | lava | space | ice | archive
   "shots": [{
     "text": "Exact words spoken during this shot.",          # verbatim and consecutive, like reels
@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink" | "strike" | "flare" | "heat" | "page",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink" | "strike" | "flare" | "heat" | "page" | "swipe",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -901,11 +901,38 @@ MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
 
 
 @lru_cache(maxsize=64)
+def caption_ticker_layer(words, active, accent=(80, 255, 140)):
+    """Alternate caption look 'ticker': sports-broadcast lower third. Anton caps in white on a slanted navy bar,
+    the active word inverted onto a neon box; the whole line is sheared like broadcast italics."""
+    f = ImageFont.truetype(ANTON, 56)
+    words = tuple(w.upper() for w in words)
+    sp = f.getlength(" ") * 1.4
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    Wd, Hd = tw + 110, asc + desc + 36
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.polygon([(22, 6), (Wd - 4, 6), (Wd - 22, Hd - 6), (4, Hd - 6)], fill=(10, 16, 40, 220))
+    d.polygon([(8, 6), (20, 6), (6, Hd - 6), (-6, Hd - 6)], fill=(*accent, 255))
+    x = 55
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        on = k == active
+        if on:
+            d.rectangle([x - 8, 12, x + wl + 8, Hd - 12], fill=(*accent, 255))
+        d.text((x, 16), w, font=f, fill=(8, 14, 30, 255) if on else (250, 252, 255, 255))
+        x += wl + sp
+    sh = 0.18
+    im = im.transform((int(Wd + Hd * sh), Hd), Image.AFFINE, (1, sh, -Hd * sh, 0, 1, 0), Image.BICUBIC)
+    return np.asarray(im)
+
+
+@lru_cache(maxsize=64)
 def caption_marker_layer(words, active, accent=(255, 226, 90)):
     """Alternate caption look 'marker': clean white Inter words with a soft shadow; the active word gets a slightly
     uneven yellow highlighter swipe behind it, as if marked in a case file."""
-    f = ImageFont.truetype(INTER, 50)
-    sp = f.getlength(" ")
+    f = ImageFont.truetype(INTER, 54)
+    sp = f.getlength(" ") * 1.6
     ws = [f.getlength(w) for w in words]
     asc, desc = f.getmetrics()
     tw = int(sum(ws) + sp * (len(words) - 1))
@@ -919,7 +946,7 @@ def caption_marker_layer(words, active, accent=(255, 226, 90)):
         if on:
             y0, y1 = 22 + asc * 0.30, 22 + asc + desc * 0.35
             sk = float(rng.uniform(-3, 3))
-            d.polygon([(x - 10, y0 + sk), (x + wl + 12, y0 - sk), (x + wl + 8, y1 - sk), (x - 6, y1 + sk)], fill=(*accent, 225))
+            d.polygon([(x - 7, y0 + sk), (x + wl + 8, y0 - sk), (x + wl + 6, y1 - sk), (x - 5, y1 + sk)], fill=(*accent, 230))
         ds.text((x, 22), w, font=f, fill=(0, 0, 0, 230), stroke_width=6, stroke_fill=(0, 0, 0, 200))
         x += wl + sp
     sh = sh.filter(ImageFilter.GaussianBlur(7))
@@ -1027,7 +1054,7 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "storm": (0.97, 0.96, 1.07, -3, 0.82), "apollo": (1.05, 1.0, 0.93, 3, 0.86), "ember": (1.08, 0.98, 0.88, 2, 0.92), "tungsten": (1.06, 0.99, 0.87, -3, 0.82), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "storm": (0.97, 0.96, 1.07, -3, 0.82), "apollo": (1.05, 1.0, 0.93, 3, 0.86), "ember": (1.08, 0.98, 0.88, 2, 0.92), "tungsten": (1.07, 1.0, 0.89, 6, 0.86), "arena": (1.02, 1.0, 1.03, 2, 1.14), "none": (1, 1, 1, 0)}
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1395,6 +1422,19 @@ def main():
                     cx = 1.15 - 1.3 * p
                     glow = np.exp(-(((xs - cx) * 1.6) ** 2 + ((ys - 0.45) * 1.1) ** 2) / (0.08 + 0.25 * w))[..., None]
                     fr = np.clip(mix * (1 - 0.25 * w) + glow * np.array([255, 170, 80], np.float32) * (1.4 * w), 0, 255).astype(np.uint8)
+                elif kind == "swipe":
+                    # broadcast stinger: a diagonal neon band sweeps across, revealing the next shot behind it
+                    e = ease_io(p)
+                    xs = np.arange(W, dtype=np.float32)[None, :]
+                    ys = np.arange(H, dtype=np.float32)[:, None]
+                    edge = (W + H * 0.5) * (1.2 * e - 0.1) - ys * 0.5
+                    behind = (xs < edge)[..., None]
+                    fr = np.where(behind, B, A).astype(np.float32)
+                    band = (np.abs(xs - edge) < 46)[..., None]
+                    fr = np.where(band, np.array([80, 255, 140], np.float32) * 0.9 + fr * 0.1, fr)
+                    band2 = (np.abs(xs - (edge - 110)) < 14)[..., None]
+                    fr = np.where(band2, np.array([255, 255, 255], np.float32), fr)
+                    fr = np.clip(fr, 0, 255).astype(np.uint8)
                 elif kind == "page":
                     # paper page: the next shot slides in from the right like a sheet laid on a desk, with a soft shadow
                     e = ease_io(p)
@@ -1558,6 +1598,10 @@ def main():
                         k_in = ease_out((T - s) / 0.10)
                         lay = caption_mono_layer(wds, act, tuple(look.get("accent", (46, 196, 182))))
                         blit(fr, lay, 70 - 30 * (1 - k_in), H * 0.86 - bar_h * 0.3, anchor="l", alpha=k_in)
+                    elif look.get("captions") == "ticker":
+                        k_in = ease_out((T - s) / 0.10)
+                        blit(fr, caption_ticker_layer(wds, act, tuple(look.get("accent", (80, 255, 140)))), W / 2 - 60 * (1 - k_in),
+                             H * 0.86 - bar_h * 0.3, alpha=k_in)
                     elif look.get("captions") == "marker":
                         k_in = ease_out((T - s) / 0.10)
                         blit(fr, caption_marker_layer(wds, act, tuple(look.get("accent", (255, 226, 90)))), W / 2,
