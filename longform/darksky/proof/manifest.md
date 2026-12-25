@@ -1,9 +1,9 @@
 # Edit evidence — darksky
 
-Built 2026-12-25 15:41 from `video.json` and the render's timeline.
+Built 2026-12-25 16:03 from `video.json` and the render's timeline.
 
 - Runtime 10.8 min, 191 shots: 0 original AI stills, 158 stock/public-domain clips, 28 custom motion-card shots, 5 kinetic-text shots, 8 shots with animated overlays
-- 85 placed sound effects, 10 music cues, 4 music drops, word-timed captions (`chalk` style)
+- 85 placed sound effects, 10 music cues, 3 music drops, word-timed captions (`chalk` style)
 - Look: `{"captions": "chalk", "accent": [255, 168, 200], "grade": "indigo"}`
 
 ## Original script and voice
