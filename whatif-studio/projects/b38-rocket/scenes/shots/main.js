@@ -91,6 +91,10 @@ reel({
     // fairing split + satellite panels
     const op = eo(pr(t, Wt('splits', 11) - 0.2, Wt('splits', 11) + 1.6)); W.fair.forEach((g, k) => { g.rotation.z = (k ? 1 : -1) * op * 1.1; g.position.x = (k ? -1 : 1) * (R + op * 1.5); g.position.y = 4.4 - op * 0.8; });
     const pn = sm(pr(t, Wt('space', 11) - 0.2, LS[12])); W.panels.forEach((p, i) => { p.scale.x = Math.max(0.05, pn); });
+    // final reveal: a fresh, fully assembled rocket back on the pad
+    if (s.final) { W.rk.position.y = 3.0; W.rk.rotation.z = 0; W.s1.position.y = 0; W.s1.rotation.set(0, 0, 0); W.s1.visible = true; W.s1.children.forEach(c => { c.visible = true; }); W.s2.visible = true; W.inter.visible = true;
+      W.fair.forEach((g, k) => { g.rotation.z = 0; g.position.x = k ? -R : R; g.position.y = 4.4; }); W.panels.forEach(p => { p.scale.x = 0.05; }); W.f1.visible = false; W.f2.visible = false; W.fireL.intensity = 0;
+      W.e1.userData.bellM.emissiveIntensity = 0; W.e2.userData.bellM.emissiveIntensity = 0; W.e2.rotation.set(0, 0, 0); W.trail.visible = false; W.smoke.forEach(p => { p.visible = false; }); W.arms.forEach(a => { a.rotation.y = 0; }); }
     // follow camera
     if (s.follow) { W.rk.updateMatrixWorld(true); const cp = W.camera.position.clone(); cp.y -= 3.0; W.camera.position.copy(W.rk.localToWorld(cp)); v.set(...s.look); v.y -= 3.0; W.camera.lookAt(W.rk.localToWorld(v)); }
   },
@@ -108,7 +112,7 @@ reel({
     sh(L(9), L(10), { follow: true, cam: [-7, 15, 9], cam2: [-6.5, 14, 8.4], look: [0, 13, 0], fov: 52 });
     sh(L(10), L(11), { follow: true, cam: [3.0, 14.8, 3.0], cam2: [2.8, 14.6, 2.7], look: [0, 13.6, 0], fov: 50 });
     sh(L(11), L(12), { follow: true, space: true, cam: [4.8, 22.5, 7.5], cam2: [5.2, 22.0, 8.2], look: [0, 20.0, 0], fov: 50 });
-    sh(L(12), C.DUR + 1, { cam: [8, 2.2, 11], cam2: [9, 2.6, 13], look: [1.5, 6.5, -2], fov: 52, shadow: 14, focus: [2.6, 1, 3.4], robot: { at: [2.6, 0.6, 3.4], ry: -0.4, anim: 'Idle', seq: [[0.3, 'Wave']] } });
+    sh(L(12), C.DUR + 1, { final: true, cam: [17, 4.5, 27], cam2: [14, 5, 23], look: [0, 10.5, 0], fov: 52, shadow: 24, focus: [0, 8, 0], robot: { at: [2.6, 0.6, 3.4], ry: -0.4, anim: 'Idle', seq: [[0.3, 'Wave']] } });
     return sh.list;
   },
   labels: [['gravity', 0, 'GRAVITY PULLS DOWN', 'p'], ['kilometres', 1, '28,000 KM/H', 'n'], ['tube', 2, 'TALL THIN TUBE', 'n'], ['fuel', 2, 'FUEL', 'n'], ['air', 3, 'NO AIR IN SPACE', 'p'], ['oxygen', 3, 'FIRE NEEDS OXYGEN', 'p'], ['liquid', 4, 'LIQUID OXYGEN TANK', 'ok'],
