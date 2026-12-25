@@ -79,9 +79,9 @@ CH1 = [
     ("He looked at me like I'd asked why water is wet.", V("sunset-sea", 1.0, 1.1), {}),
     ("Because the Sun goes down.", HF("k_dad"), {"captions": False, "in": "twinkle"}),
     ("Fair enough. That's the answer everyone gives.", V("sunset-sea", 4.5, 1.12), {}),
-    ("And for a long time, I thought it was the whole story.", V("night-sky", 1.0, 1.1), {}),
+    ("And for a long time, I thought it was the whole story.", V("stars-mountains", 1.0, 1.1), {}),
     ("It isn't.", K("IT ISN'T.", size=170), {"in": "cut", **MUFFLE}),
-    ("Not even close.", V("many-stars", 1.0, 1.15), {"in": "cut"}),
+    ("Not even close.", V("milky-way", 4.0, 1.15), {"in": "cut"}),
     ("Because if you follow that question just a little further, it turns into one of the hardest puzzles in the history of astronomy.", V("observatory-stars", 0.5, 1.06), {}),
     ("Some of the smartest people who ever lived got it wrong.", V("galaxy-travel", 1.0, 1.05), {}),
     ("And the person who finally got it right wasn't an astronomer at all.", V("candle", 2.0, 1.1), {}),
@@ -123,7 +123,7 @@ CH3 = [
     ("Edmond Halley, the comet one, worried about it.", V("star-shower", 2.0, 1.08), {}),
     ("A Swiss astronomer worked through the numbers in the seventeen forties and came to the same uncomfortable conclusion.", V("telescope-dusk", 6.0, 1.12), {}),
     ("The logic was simple, the maths was simple, and the answer was obviously wrong.", K("SIMPLE LOGIC.", "SIMPLE MATHS.", ("WRONG ANSWER.", "accent"), times=["@logic", "@maths", "@obviously"], size=130), {}),
-    ("You just had to go outside to see it.", V("night-sky", 3.0, 1.12), {}),
+    ("You just had to go outside to see it.", V("desert-stars", 6.0, 1.12), {}),
     ("I love puzzles like this, by the way.", V("candles", 6.0, 1.12), {}),
     ("The ones where you can't find the mistake, and you know there has to be one.", V("moon-dark", 1.0, 1.1), {}),
     ("So let's try to find it. I'll give you the best answers people came up with, and you can decide if they work.", HF("q_list"), {"captions": False, "in": "twinkle"}),
@@ -138,7 +138,7 @@ CH4 = [
     ("If starlight has been pouring into that dust forever, the dust would soak up the energy and heat up,", V("candle", 14.0, 1.15), {}),
     ("until it was glowing as brightly as the stars behind it.", HF("k_dust"), {"captions": False, "in": "twinkle"}),
     ("You'd just swap a sky full of burning stars for a sky full of burning dust.", V("galaxy-travel", 6.0, 1.1), {}),
-    ("The light has to go somewhere. Hiding it doesn't make it disappear.", HF("q_x1"), {"captions": False, "in": "twinkle", "sfx": [{"name": "wrong", "at": 2.6, "gain": 0.45}]}),
+    ("The light has to go somewhere. Hiding it doesn't make it disappear.", HF("q_x1", 1.6), {"captions": False, "in": "twinkle", "sfx": [{"name": "wrong", "at": 1.3, "gain": 0.45}]}),
 ]
 
 CH5 = [
@@ -149,7 +149,7 @@ CH5 = [
     ("If the trees were grouped into clumps, with clearings between them, a big enough forest would still fill every line of sight eventually.", HF("f_clump"), {"captions": False, "in": "twinkle"}),
     ("You'd just have to look further.", V("fog-highway", 10.0, 1.08), {}),
     ("Clumping changes where the light comes from. It doesn't stop it from arriving.", V("star-shower", 10.0, 1.1), {}),
-    ("So that's two answers down.", HF("q_x2"), {"captions": False, "in": "twinkle", "sfx": [{"name": "wrong", "at": 3.0, "gain": 0.45}]}),
+    ("So that's two answers down.", HF("q_x2", 2.2), {"captions": False, "in": "twinkle", "sfx": [{"name": "wrong", "at": 1.2, "gain": 0.45}]}),
 ]
 
 CH6 = [
@@ -158,7 +158,7 @@ CH6 = [
     ("Big stars burn out in just a few million.", V("supernova", 1.0, 1.05), {"sfx": [{"name": "boom", "at": "@burn", "gain": 0.45}]}),
     ("So even in a universe full of stars, they can't all be shining at the same time.", V("stars-bg", 18.0, 1.1), {}),
     ("Some are long dead. Some haven't been born yet.", V("nebula", 8.0, 1.1), {}),
-    ("It's not enough on its own.", HF("q_x3"), {"captions": False, "in": "twinkle"}),
+    ("It's not enough on its own.", HF("q_x3", 2.4), {"captions": False, "in": "twinkle"}),
     ("If the universe were truly eternal, new stars would keep forming, and the sky would still fill up.", V("nebula-travel", 8.0, 1.1), {}),
     ("But it's pointing in the right direction, because it raises a question nobody wanted to ask.", V("observatory-stars", 4.5, 1.15), {}),
     ("What if it isn't the stars that have a limited lifetime?", V("many-stars", 8.0, 1.15), {**MUFFLE}),
@@ -180,14 +180,14 @@ CH7 = [
     ("Beyond that, there's a horizon. Not a wall, just a distance past which the light hasn't arrived.", HF("horizon"), {"captions": False, "in": "twinkle"}),
     ("There aren't infinite stars in your sky. There's a limited number, inside a limited bubble, and that's not enough to fill every gap.", HF("horizon", 5.0), {"captions": False, "in": "cut"}),
     ("Poe wasn't doing physics. He was a poet thinking hard about the night.", V("candle", 4.0, 1.12), {}),
-    ("And he got there decades before the scientists did.", HF("t_poe"), {"captions": False, "in": "twinkle"}),
+    ("And he got there decades before the scientists did.", HF("t_poe", 2.0), {"captions": False, "in": "twinkle"}),
 ]
 
 CH8 = [
     ("It took another century for the evidence to arrive.", V("observatory-mtn", 1.0, 1.08), CHAP({"music": "sad"})),
     ("In the nineteen twenties, Edwin Hubble showed that distant galaxies are moving away from us,", V("galaxy-travel", 4.0, 1.05), {"overlays": [RM("c_hubble", "@Edwin")]}),
     ("and the further away they are, the faster they're going.", V("nebula-travel", 3.0, 1.05), {}),
-    ("The universe is expanding.", HF("t_hubble"), {"captions": False, "in": "twinkle"}),
+    ("The universe is expanding.", HF("t_hubble", 2.4), {"captions": False, "in": "twinkle"}),
     ("Run that film backwards, and everything was once packed together.", V("stars-timelapse", 14.0, 1.1), {"sfx": [{"name": "rewind", "at": "@backwards", "gain": 0.5}]}),
     ("Today, our best measurements put the age of the universe at about thirteen point eight billion years.", HF("k_age"), {"captions": False, "in": "twinkle"}),
     ("Light has had that long to travel, and no longer. So the dark sky has an actual size limit. Poe was right.", V("stars-mountains", 4.0, 1.12), {}),

@@ -44,7 +44,7 @@ if [ "${1:-rm}" = rm ] || [ -z "$1" ]; then
           --public-dir="$PWD/public" --browser-executable="$CH" --props="$3" --log=error; echo "$2"; }
   PK='"color":"#ffa8c8"'
   r TitleSlam title "{\"top\":\"WHY IS THE NIGHT\",\"bottom\":\"SKY DARK?\",$PK}"
-  r TitleSlam ending "{\"top\":\"WHEN DID YOU LAST\",\"bottom\":\"SEE A DARK SKY?\",$PK}"
+  r TitleSlam ending "{\"top\":\"SEEN A DARK\",\"bottom\":\"SKY LATELY?\",$PK}"
   r Callout c_olbers "{\"title\":\"HEINRICH OLBERS · BREMEN\",\"sub\":\"DOCTOR BY DAY · ASTRONOMER BY NIGHT\",$PK}"
   r Callout c_kepler "{\"title\":\"JOHANNES KEPLER · 1610\",\"sub\":\"THE DARK SKY MEANS A FINITE UNIVERSE\",$PK}"
   r Callout c_poe "{\"title\":\"EDGAR ALLAN POE\",\"sub\":\"EUREKA · 1848\",$PK}"
