@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"kicker","type":"string","label":"Kicker","default":"CLUE"},{"id":"big","type":"string","label":"Big","default":"13.8 billion years"},{"id":"sub","type":"string","label":"Sub","default":""},{"id":"src","type":"string","label":"Source","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
+<style>
+  #k { position: absolute; left: 0; right: 0; top: 230px; text-align: center; font-size: 60px; letter-spacing: 6px; }
+  #b { position: absolute; left: 80px; right: 80px; top: 330px; text-align: center; font-family: Brush; font-size: 190px; line-height: 1.05; white-space: nowrap; }
+  #u { position: absolute; left: 0; right: 0; top: 560px; height: 40px; }
+  #s { position: absolute; left: 160px; right: 160px; top: 640px; text-align: center; font-size: 62px; line-height: 1.2; }
+  #src { position: absolute; left: 0; right: 0; bottom: 90px; text-align: center; font-size: 34px; color: #b9c2bc; letter-spacing: 2px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <div id="k" class="ch pink"></div>
+  <div id="b" class="yel"></div>
+  <svg id="u" viewBox="0 0 1920 40"><defs><filter id="rough"><feTurbulence baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></defs>
+    <path id="ul" class="c cp" d="M640 20 C 820 8, 1100 32, 1280 16"/></svg>
+  <div id="s" class="ch"></div>
+  <div id="src" class="ch"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("k").textContent = V.kicker || "";
+  document.getElementById("b").textContent = V.big;
+  document.getElementById("s").textContent = V.sub || "";
+  document.getElementById("src").textContent = V.src || "";
+  const b = document.getElementById("b"); let fs = 190; while (b.scrollWidth > b.clientWidth && fs > 70) { fs -= 8; b.style.fontSize = fs + "px"; }
+  const ul = document.getElementById("ul"), L = ul.getTotalLength(); ul.style.strokeDasharray = L;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#k", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.4 }, 0.1)
+    .fromTo("#b", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.9, ease: "power1.inOut" }, 0.3)
+    .fromTo(ul, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.5 }, 1.2)
+    .fromTo("#s", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.9, ease: "none" }, 1.5)
+    .fromTo("#src", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 2.3)
+    .fromTo("#root", { scale: 1 }, { scale: 1.035, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

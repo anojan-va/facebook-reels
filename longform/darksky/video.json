@@ -1,0 +1,3132 @@
+{
+ "out": "../output/darksky-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav",
+  "chapters/take9.wav",
+  "chapters/take10.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "start": 1.6,
+   "volume": 1.15
+  },
+  {
+   "shot": 19,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 46,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 64,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 78,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 89,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 104,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62,
+   "start": 40.0
+  },
+  {
+   "shot": 124,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62
+  },
+  {
+   "shot": 147,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 173,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15
+  }
+ ],
+ "music_volume": 0.34,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "chalk",
+  "accent": [
+   255,
+   168,
+   200
+  ],
+  "grade": "indigo"
+ },
+ "shots": [
+  {
+   "text": "When I was about eight,",
+   "v": {
+    "video": "stock/telescope-dusk.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "I asked my dad why the sky goes dark at night.",
+   "v": {
+    "video": "stock/telescope-dusk.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "He looked at me like I'd asked why water is wet.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Because the Sun goes down.",
+   "v": {
+    "video": "motion/k_dad.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Fair enough. That's the answer everyone gives.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 4.5,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And for a long time,",
+   "v": {
+    "video": "stock/night-sky.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "I thought it was the whole story.",
+   "v": {
+    "video": "stock/night-sky.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It isn't.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT ISN'T.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "music_fx": "muffle",
+   "captions": false,
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Not even close.",
+   "v": {
+    "video": "stock/many-stars.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Because if you follow that question just a little further,",
+   "v": {
+    "video": "stock/observatory-stars.mp4",
+    "start": 0.5,
+    "zoom": 1.06,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "it turns into one of the hardest puzzles in the history of astronomy.",
+   "v": {
+    "video": "stock/observatory-stars.mp4",
+    "start": 3.5,
+    "zoom": 1.21,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Some of the smartest people who ever lived got it wrong.",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 1.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And the person who finally got it right wasn't an astronomer at all.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "He was a poet,",
+   "v": {
+    "video": "stock/candles.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "bass",
+     "at": "@poet",
+     "gain": 0.5
+    }
+   ],
+   "in": "blur",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "better known for writing horror stories.",
+   "v": {
+    "video": "stock/candles.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The answer, when it came,",
+   "v": {
+    "video": "stock/stars-mountains.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "turned out to be hiding in plain sight.",
+   "v": {
+    "video": "stock/stars-mountains.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "You've looked at it every clear night of your life.",
+   "v": {
+    "video": "stock/milky-way.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Let me show you why the darkness is so strange.",
+   "v": {
+    "video": "stock/stars-timelapse.mp4",
+    "start": 2.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.1,
+     "gain": 0.55
+    }
+   ],
+   "in": "blur",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Picture yourself standing in the middle of a forest.",
+   "v": {
+    "video": "stock/forest-trees.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "twinkle",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "A small forest, a few trees. Look in any direction and you'll see gaps between the trunks.",
+   "v": {
+    "video": "motion/f_small.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "You can see the fields beyond.",
+   "v": {
+    "video": "stock/forest-mist.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Now imagine the forest is bigger. Much bigger.",
+   "v": {
+    "video": "stock/forest-path.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Miles of trees in every direction.",
+   "v": {
+    "video": "stock/forest-trees.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Look straight ahead,",
+   "v": {
+    "video": "stock/forest-trees.mp4",
+    "start": 24.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "and your line of sight will hit a trunk.",
+   "v": {
+    "video": "stock/forest-trees.mp4",
+    "start": 27.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Turn a little, another trunk.",
+   "v": {
+    "video": "stock/forest-trees.mp4",
+    "start": 27.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "In a big enough forest, every single direction you look ends on a tree. There are no gaps left.",
+   "v": {
+    "video": "motion/f_big.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Now swap the trees for stars.",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@stars",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "For centuries, many astronomers believed the universe went on forever,",
+   "v": {
+    "video": "stock/milky-way2.mp4",
+    "start": 1.0,
+    "zoom": 1.06,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "and had always existed,",
+   "v": {
+    "video": "stock/milky-way2.mp4",
+    "start": 4.0,
+    "zoom": 1.21,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "with stars scattered more or less evenly through it.",
+   "v": {
+    "video": "stock/many-stars.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "If that's true, then every direction you look,",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "sooner or later,",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 13.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "ends on the surface of a star.",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 16.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "The sky shouldn't be dark at night.",
+   "v": {
+    "video": "stock/night-sky2.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Every single point of it should be blazing",
+   "v": {
+    "video": "stock/sun-clouds.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@blazing",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "as bright as the surface of the Sun.",
+   "v": {
+    "video": "stock/sun-clouds.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "And before you say it,",
+   "v": {
+    "video": "stock/desert-stars.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "distance doesn't save you.",
+   "v": {
+    "video": "stock/desert-stars.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "A far away star looks fainter, yes.",
+   "v": {
+    "video": "stock/night-sky.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "But the further out you look, the more stars there are, and the two effects cancel out exactly.",
+   "v": {
+    "video": "motion/shells.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Each shell of stars, further and further away, adds just as much light as the one before.",
+   "v": {
+    "video": "motion/shells.mp4",
+    "start": 6.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Infinite stars, forever. Infinite light.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "INFINITE STARS.",
+      "white"
+     ],
+     [
+      "INFINITE LIGHT.",
+      [
+       255,
+       168,
+       200
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@infinite+1.0"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "indigo"
+  },
+  {
+   "text": "A night sky like the inside of a furnace.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Instead, we get darkness.",
+   "v": {
+    "video": "stock/night-sky2.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "music_fx": "drop",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "This puzzle has a name. It's called Olbers' paradox,",
+   "v": {
+    "video": "motion/k_olbers.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "twinkle",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "after Heinrich Olbers,",
+   "v": {
+    "video": "stock/observatory-stars.mp4",
+    "start": 2.5,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_olbers",
+     "at": "@Heinrich"
+    }
+   ],
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "a German doctor who did astronomy at night",
+   "v": {
+    "video": "stock/observatory-stars.mp4",
+    "start": 5.5,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "from the top floor of his house in Bremen.",
+   "v": {
+    "video": "stock/observatory-stars.mp4",
+    "start": 8.5,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "He wrote about it in eighteen twenty three.",
+   "v": {
+    "video": "motion/t_olbers.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "But he was far from the first to notice.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "In the sixteen hundreds,",
+   "v": {
+    "video": "stock/stars-timelapse.mp4",
+    "start": 8.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Johannes Kepler used the dark night sky as",
+   "v": {
+    "video": "stock/stars-timelapse.mp4",
+    "start": 11.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_kepler",
+     "at": "@Johannes"
+    }
+   ],
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "an argument that the universe couldn't be infinite.",
+   "v": {
+    "video": "stock/stars-timelapse.mp4",
+    "start": 14.0,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Edmond Halley, the comet one, worried about it.",
+   "v": {
+    "video": "stock/star-shower.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "A Swiss astronomer worked through the numbers in the",
+   "v": {
+    "video": "stock/telescope-dusk.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "seventeen forties and came to the same uncomfortable conclusion.",
+   "v": {
+    "video": "stock/telescope-dusk.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "The logic was simple, the maths was simple, and the answer was obviously wrong.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "SIMPLE LOGIC.",
+      "white"
+     ],
+     [
+      "SIMPLE MATHS.",
+      "white"
+     ],
+     [
+      "WRONG ANSWER.",
+      [
+       255,
+       168,
+       200
+      ]
+     ]
+    ],
+    "times": [
+     "@logic",
+     "@maths",
+     "@obviously"
+    ],
+    "size": 130
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "indigo"
+  },
+  {
+   "text": "You just had to go outside to see it.",
+   "v": {
+    "video": "stock/night-sky.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "I love puzzles like this, by the way.",
+   "v": {
+    "video": "stock/candles.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "The ones where you can't find the mistake,",
+   "v": {
+    "video": "stock/moon-dark.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "and you know there has to be one.",
+   "v": {
+    "video": "stock/moon-dark.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "So let's try to find it. I'll give you the best answers people came up with, and you can decide if they work.",
+   "v": {
+    "video": "motion/q_list.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "The first idea, and it's the one Olbers himself liked.",
+   "v": {
+    "video": "motion/q_list.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "twinkle",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Space isn't empty.",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 1.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "There's dust and gas floating between the stars,",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "and it blocks the light from the distant ones.",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "It sounds sensible.",
+   "v": {
+    "video": "stock/nebula-travel.mp4",
+    "start": 1.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "And dust really does block light.",
+   "v": {
+    "video": "stock/nebula-travel.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "You can see dark lanes of it running through the Milky Way.",
+   "v": {
+    "video": "stock/desert-stars.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "But it doesn't solve the paradox.",
+   "v": {
+    "video": "stock/milky-way2.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "If starlight has been pouring into that dust forever,",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 14.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "the dust would soak up the energy and heat up,",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 17.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "until it was glowing as brightly as the stars behind it.",
+   "v": {
+    "video": "motion/k_dust.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "You'd just swap a sky full of burning",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "stars for a sky full of burning dust.",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 9.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "The light has to go somewhere. Hiding it doesn't make it disappear.",
+   "v": {
+    "video": "motion/q_x1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "wrong",
+     "at": 2.6,
+     "gain": 0.45
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "The second idea. Stars aren't spread evenly.",
+   "v": {
+    "video": "stock/milky-way.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "twinkle",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "They're grouped into galaxies,",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 10.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "with huge empty gaps in between.",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 13.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Maybe we're looking through the gaps.",
+   "v": {
+    "video": "stock/night-sky2.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "It's a good try.",
+   "v": {
+    "video": "stock/forest-mist.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "But think about the forest again.",
+   "v": {
+    "video": "stock/forest-mist.mp4",
+    "start": 9.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "If the trees were grouped into clumps, with clearings between them, a big enough forest would still fill every line of sight eventually.",
+   "v": {
+    "video": "motion/f_clump.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "You'd just have to look further.",
+   "v": {
+    "video": "stock/fog-highway.mp4",
+    "start": 10.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Clumping changes where the light comes from.",
+   "v": {
+    "video": "stock/star-shower.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "It doesn't stop it from arriving.",
+   "v": {
+    "video": "stock/star-shower.mp4",
+    "start": 13.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "So that's two answers down.",
+   "v": {
+    "video": "motion/q_x2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "wrong",
+     "at": 3.0,
+     "gain": 0.45
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "The third idea gets closer. Stars don't shine forever.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "twinkle",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Our Sun has been burning for about four and a half billion years, and it has roughly that long left.",
+   "v": {
+    "video": "motion/k_sun.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Big stars burn out in just a few million.",
+   "v": {
+    "video": "stock/supernova.mp4",
+    "start": 1.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "boom",
+     "at": "@burn",
+     "gain": 0.45
+    }
+   ],
+   "in": "blur",
+   "grade": "indigo"
+  },
+  {
+   "text": "So even in a universe full of stars,",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 18.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "they can't all be shining at the same time.",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 21.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Some are long dead.",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Some haven't been born yet.",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 11.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "It's not enough on its own.",
+   "v": {
+    "video": "motion/q_x3.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "If the universe were truly eternal,",
+   "v": {
+    "video": "stock/nebula-travel.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "new stars would keep forming,",
+   "v": {
+    "video": "stock/nebula-travel.mp4",
+    "start": 11.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "and the sky would still fill up.",
+   "v": {
+    "video": "stock/nebula-travel.mp4",
+    "start": 11.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "But it's pointing in the right direction,",
+   "v": {
+    "video": "stock/observatory-stars.mp4",
+    "start": 4.5,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "because it raises a question nobody wanted to ask.",
+   "v": {
+    "video": "stock/observatory-stars.mp4",
+    "start": 7.5,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "What if it isn't the stars that have a limited lifetime?",
+   "v": {
+    "video": "stock/many-stars.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "What if it's the universe?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "WHAT IF IT'S",
+      "white"
+     ],
+     [
+      "THE UNIVERSE?",
+      [
+       255,
+       168,
+       200
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@universe"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "music_fx": "drop",
+   "captions": false,
+   "grade": "indigo"
+  },
+  {
+   "text": "In eighteen forty eight, a year before he died, Edgar Allan Poe published a long, strange essay called Eureka.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "twinkle",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_poe",
+     "at": "@Edgar"
+    }
+   ],
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Poe, the writer of The Raven.",
+   "v": {
+    "video": "stock/full-moon.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "amb": {
+    "name": "horror",
+    "gain": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "The man who gave us murder mysteries and haunted houses.",
+   "v": {
+    "video": "stock/full-moon.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Eureka was his attempt to explain the entire universe.",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 2.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "A lot of it is wild speculation.",
+   "v": {
+    "video": "stock/candles.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "But buried in it is a single paragraph that,",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 26.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "honestly, gives me goosebumps.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 29.0,
+    "zoom": 1.35,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Poe wrote, more or less, that the only way to understand the dark gaps between the stars is to suppose that the light from the most distant ones simply hasn't reached us yet.",
+   "v": {
+    "video": "motion/q_poe.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "That the universe is so big,",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 22.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "and light so slow by comparison,",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 25.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "that most of it is still on its way.",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 25.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "That's it. That's the key.",
+   "v": {
+    "video": "stock/night-sky.mp4",
+    "start": 7.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/s_solved",
+     "at": "@key"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "@key",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "If the universe hasn't existed forever,",
+   "v": {
+    "video": "stock/milky-way.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "then light has only had a limited time to travel.",
+   "v": {
+    "video": "stock/milky-way.mp4",
+    "start": 13.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "We can only see stars whose light has had time to get here.",
+   "v": {
+    "video": "stock/many-stars.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Beyond that, there's a horizon. Not a wall, just a distance past which the light hasn't arrived.",
+   "v": {
+    "video": "motion/horizon.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "There aren't infinite stars in your sky. There's a limited number, inside a limited bubble, and that's not enough to fill every gap.",
+   "v": {
+    "video": "motion/horizon.mp4",
+    "start": 5.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Poe wasn't doing physics.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "He was a poet thinking hard about the night.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "And he got there decades before the scientists did.",
+   "v": {
+    "video": "motion/t_poe.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "It took another century for the evidence to arrive.",
+   "v": {
+    "video": "stock/observatory-mtn.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "twinkle",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "In the nineteen twenties,",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 4.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Edwin Hubble showed that distant galaxies are moving away from us,",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 7.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_hubble",
+     "at": "@Edwin"
+    }
+   ],
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "and the further away they are,",
+   "v": {
+    "video": "stock/nebula-travel.mp4",
+    "start": 3.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "the faster they're going.",
+   "v": {
+    "video": "stock/nebula-travel.mp4",
+    "start": 6.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "The universe is expanding.",
+   "v": {
+    "video": "motion/t_hubble.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Run that film backwards,",
+   "v": {
+    "video": "stock/stars-timelapse.mp4",
+    "start": 14.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "rewind",
+     "at": "@backwards",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "and everything was once packed together.",
+   "v": {
+    "video": "stock/stars-timelapse.mp4",
+    "start": 17.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Today, our best measurements put the age of the universe at about thirteen point eight billion years.",
+   "v": {
+    "video": "motion/k_age.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Light has had that long to travel, and no longer.",
+   "v": {
+    "video": "stock/stars-mountains.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "So the dark sky has an actual size limit. Poe was right.",
+   "v": {
+    "video": "stock/stars-mountains.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "And expansion adds a second effect.",
+   "v": {
+    "video": "stock/star-shower.mp4",
+    "start": 14.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "As the universe stretches,",
+   "v": {
+    "video": "stock/star-shower.mp4",
+    "start": 17.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "light travelling through it gets stretched too.",
+   "v": {
+    "video": "stock/star-shower.mp4",
+    "start": 17.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Its waves get longer,",
+   "v": {
+    "video": "stock/desert-stars.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "shifting towards the red, and losing energy.",
+   "v": {
+    "video": "stock/desert-stars.mp4",
+    "start": 11.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "The more distant the light,",
+   "v": {
+    "video": "stock/milky-way2.mp4",
+    "start": 9.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "the more it's weakened on the way.",
+   "v": {
+    "video": "stock/milky-way2.mp4",
+    "start": 12.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Put those two together, a universe with a beginning, and light that fades as space stretches, and the paradox is finally solved.",
+   "v": {
+    "video": "motion/q_win.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "The sky is dark because the universe had a beginning.",
+   "v": {
+    "video": "motion/k_answer.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "music_fx": "drop",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "bass",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "I find that genuinely amazing.",
+   "v": {
+    "video": "stock/telescope-dusk.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "You don't need a telescope to see evidence for the Big Bang.",
+   "v": {
+    "video": "stock/observatory-stars.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "You just need to go outside at night and notice that it's dark.",
+   "v": {
+    "video": "stock/night-sky2.mp4",
+    "start": 8.0,
+    "zoom": 1.18,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "But there's one more twist, and it's my favourite part of this whole story.",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "twinkle",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "Remember the forest, and the idea that every line of sight ends on something glowing?",
+   "v": {
+    "video": "motion/f_big.mp4",
+    "start": 4.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "It actually does.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT ACTUALLY",
+      "white"
+     ],
+     [
+      "DOES.",
+      [
+       255,
+       168,
+       200
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@does"
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@does",
+     "gain": 0.5
+    }
+   ],
+   "captions": false,
+   "grade": "indigo"
+  },
+  {
+   "text": "If you look far enough in any direction,",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "you're looking back in time,",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 11.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "towards the early universe.",
+   "v": {
+    "video": "stock/galaxy-travel.mp4",
+    "start": 14.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "About three hundred and eighty thousand years after the Big Bang,",
+   "v": {
+    "video": "motion/k_fog.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "the whole universe was a glowing fog of hot gas,",
+   "v": {
+    "video": "stock/fog-highway.mp4",
+    "start": 30.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "roughly as hot as the surface of a star.",
+   "v": {
+    "video": "stock/fog-highway.mp4",
+    "start": 33.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "So every line of sight really does end",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "on something that was once blazing. Olbers' wall exists.",
+   "v": {
+    "video": "stock/nebula.mp4",
+    "start": 6.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "But in the thirteen billion years that light has been travelling towards us, the universe has stretched it by about a thousand times.",
+   "v": {
+    "video": "motion/stretch.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "What left as bright,",
+   "v": {
+    "video": "stock/radio-telescope2.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "hot light arrives as faint microwaves,",
+   "v": {
+    "video": "stock/radio-telescope2.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "far beyond what your eyes can see.",
+   "v": {
+    "video": "stock/radio-telescope2.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "In nineteen sixty four,",
+   "v": {
+    "video": "stock/radio-telescope.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "two radio engineers in New Jersey,",
+   "v": {
+    "video": "stock/radio-telescope.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Arno Penzias and Robert Wilson,",
+   "v": {
+    "video": "stock/radio-telescope.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_pw",
+     "at": "@Arno"
+    }
+   ],
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "picked up a faint hiss in their antenna that wouldn't go away,",
+   "v": {
+    "video": "stock/radio-telescope.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "amb": {
+    "name": "radio-static",
+    "gain": 0.06
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "whichever way they pointed it.",
+   "v": {
+    "video": "stock/radio-telescope.mp4",
+    "start": 11.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "They even cleaned out pigeon droppings,",
+   "v": {
+    "video": "stock/radio-telescope2.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "in case that was causing it. It wasn't.",
+   "v": {
+    "video": "stock/radio-telescope2.mp4",
+    "start": 13.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "They had found the afterglow of the Big Bang, the cosmic microwave background, and it won them a Nobel Prize.",
+   "v": {
+    "video": "motion/k_hiss.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo"
+  },
+  {
+   "text": "The night sky isn't dark.",
+   "v": {
+    "video": "stock/stars-timelapse.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "music_fx": "drop",
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "It's glowing, everywhere, in every direction.",
+   "v": {
+    "video": "stock/stars-timelapse.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "Just in a colour we can't see.",
+   "v": {
+    "video": "stock/milky-way.mp4",
+    "start": 13.0,
+    "zoom": 1.18,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo"
+  },
+  {
+   "text": "So I owe my dad an update.",
+   "v": {
+    "video": "stock/telescope-dusk.mp4",
+    "start": 14.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "twinkle",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    },
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The sky goes dark because the Sun goes down, yes.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 6.5,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "But it stays dark because the universe had a beginning,",
+   "v": {
+    "video": "stock/stars-mountains.mp4",
+    "start": 7.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and the light from its first moments has",
+   "v": {
+    "video": "stock/stars-mountains.mp4",
+    "start": 10.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "been stretched almost to nothing on the way here.",
+   "v": {
+    "video": "stock/stars-mountains.mp4",
+    "start": 13.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "There's one thing that bothers me, though.",
+   "v": {
+    "video": "stock/city-aerial.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Most people alive today can't properly see the night sky any more.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Light pollution means that around a third of humanity can't see the Milky Way from where they live.",
+   "v": {
+    "video": "motion/k_third.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "twinkle",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The darkest, most meaningful thing you can see with your own eyes,",
+   "v": {
+    "video": "stock/city-aerial.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and we're slowly washing it out.",
+   "v": {
+    "video": "stock/city-aerial.mp4",
+    "start": 11.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So next time you're somewhere properly dark,",
+   "v": {
+    "video": "stock/desert-stars.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "go outside and look up.",
+   "v": {
+    "video": "stock/desert-stars.mp4",
+    "start": 5.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Look at the black between the stars.",
+   "v": {
+    "video": "stock/night-sky.mp4",
+    "start": 8.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "blur",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "That darkness is thirteen point eight billion years old,",
+   "v": {
+    "video": "stock/milky-way2.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and it's telling you how everything began.",
+   "v": {
+    "video": "stock/milky-way2.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Had you ever wondered about this before?",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 26.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.05
+    }
+   ],
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And when was the last time you saw a really dark sky?",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 29.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Tell me in the comments.",
+   "v": {
+    "video": "stock/stars-bg.mp4",
+    "start": 32.0,
+    "zoom": 1.4,
+    "drift": 0.05
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "indigo",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  }
+ ]
+}

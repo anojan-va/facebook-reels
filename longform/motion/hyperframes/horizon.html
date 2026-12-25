@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"label","type":"string","label":"Inside label","default":"light has had time to get here"},{"id":"out","type":"string","label":"Outside label","default":"still on its way"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
+<style>
+  #sv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #in { position: absolute; left: 0; right: 0; top: 760px; text-align: center; font-size: 56px; }
+  #out { position: absolute; right: 120px; top: 120px; font-size: 56px; text-align: right; }
+  .st { fill: #ffe7a0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <svg id="sv" viewBox="0 0 1920 1080"><defs><filter id="rough"><feTurbulence baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></defs><g id="stars"></g><circle id="hz" class="c cb" cx="960" cy="500" r="0" style="stroke-dasharray:18 14"/>
+    <circle cx="960" cy="500" r="14" fill="#ffa8c8"/></svg>
+  <div id="in" class="ch blu"></div>
+  <div id="out" class="ch"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("in").textContent = V.label;
+  document.getElementById("out").textContent = V.out;
+  let s = 11; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg", g = document.getElementById("stars"), inner = [], outer = [];
+  for (let i = 0; i < 360; i++) { const x = 60 + rnd() * 1800, y = 50 + rnd() * 980, c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", 3 + rnd() * 4); c.setAttribute("class", "st"); g.appendChild(c);
+    (Math.hypot(x - 960, y - 500) < 330 ? inner : outer).push(c); }
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(g.children, { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: { amount: 1.0, from: "random" } }, 0.1)
+    .fromTo("#hz", { attr: { r: 0 } }, { attr: { r: 330 }, duration: 2.0, ease: "power2.out" }, 1.4)
+    .to(outer, { opacity: 0.12, duration: 1.0 }, 2.6)
+    .fromTo("#in", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 3.0)
+    .fromTo("#out", { opacity: 0 }, { opacity: 0.85, duration: 0.5 }, 3.6)
+    .fromTo("#root", { scale: 1 }, { scale: 1.04, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

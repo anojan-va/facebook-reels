@@ -15,7 +15,7 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1920" data-height="1080">
   <div class="beams"></div>
   <div id="t" class="abs lab"></div>
   <svg width="1920" height="1080"><g stroke="#9aa6d6" stroke-width="5" fill="none">
@@ -45,7 +45,7 @@
   if (st >= 1) mark("s1", "s2", "f1", "TARDIGRADE", st === 1 ? 1.4 : 0.9);
   if (st >= 2) mark("s3", "s4", "f2", "DEEP MICROBES", st === 2 ? 1.4 : 0.95);
   if (st >= 3) mark("f1", "f2", "ch", "DEEP MICROBES", 1.6);
-  tl.fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 10, ease: "none" }, 0);
+  tl.fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 13, ease: "none" }, 0);
   window.__timelines["main"] = tl;
   tl.seek(0);
 </script>

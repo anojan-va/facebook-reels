@@ -20,7 +20,7 @@ video.json (relative paths resolve against its folder):
        | {"video": "stock/a.mp4", "start": 2.0, "zoom": 1.05, "drift": 0.04, "focus": [x, y], "rate": 1.0}
        | {"mg": "<motion graphic name>", ...params},                                  # full-screen motion graphic
     "in": "cut" | "whip" | "zoom" | "flash" | "glitch" | "dip"                        # transition into this shot
-          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink" | "strike" | "flare" | "heat" | "page" | "swipe",                                        # (alternate look: circle wipe,
+          | "iris" | "slide" | "leak" | "blur" | "push" | "warp" | "wave" | "burn" | "ripple" | "sink" | "strike" | "flare" | "heat" | "page" | "swipe" | "twinkle",                                        # (alternate look: circle wipe,
                                                                                        #  vertical push, light leak, defocus)
     "hud": "T+ 00:08:20",          # sticky top-left clock label (spec "look.hud"), carries to later shots
     "grade": "cold",               # sticky colour grade: none | warm | cold | night (spec "look.grade")
@@ -927,6 +927,42 @@ def caption_ticker_layer(words, active, accent=(80, 255, 140)):
     return np.asarray(im)
 
 
+CHALK = str(HERE / "fonts" / "PatrickHand-Regular.ttf")
+
+
+@lru_cache(maxsize=64)
+def caption_chalk_layer(words, active, accent=(255, 168, 200)):
+    """Alternate caption look 'chalk': handwritten chalk words on a faint smudge of blackboard; the active word turns
+    pastel chalk-pink with a hand-drawn wobbly underline. Grainy chalk texture comes from a noise mask on the strokes."""
+    f = ImageFont.truetype(CHALK, 76)
+    sp = f.getlength(" ") * 1.25
+    ws = [f.getlength(w) for w in words]
+    asc, desc = f.getmetrics()
+    tw = int(sum(ws) + sp * (len(words) - 1))
+    Wd, Hd = tw + 120, asc + desc + 56
+    seed = sum(map(ord, "".join(words))) % 7919
+    rng = np.random.default_rng(seed)
+    bg = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0))
+    ImageDraw.Draw(bg).rounded_rectangle([20, 8, Wd - 20, Hd - 8], radius=30, fill=(22, 30, 34, 165))
+    bg = bg.filter(ImageFilter.GaussianBlur(12))
+    tx = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tx)
+    x = 60
+    for k, (w, wl) in enumerate(zip(words, ws)):
+        on = k == active
+        col = (*accent, 255) if on else (240, 242, 236, 255)
+        d.text((x, 18), w, font=f, fill=col)
+        if on:
+            y = 18 + asc + 4
+            pts = [(x - 4 + wl * t / 8, y + float(rng.uniform(-2.5, 2.5))) for t in range(9)]
+            d.line(pts, fill=col, width=5)
+        x += wl + sp
+    a = np.asarray(tx).copy()
+    grain = np.random.default_rng(seed + 1).uniform(0.7, 1.0, a.shape[:2])
+    a[..., 3] = (a[..., 3] * grain).astype(np.uint8)
+    return np.asarray(Image.alpha_composite(bg, Image.fromarray(a)))
+
+
 @lru_cache(maxsize=64)
 def caption_marker_layer(words, active, accent=(255, 226, 90)):
     """Alternate caption look 'marker': clean white Inter words with a soft shadow; the active word gets a slightly
@@ -1054,7 +1090,25 @@ def hud_layer(text):
     return np.asarray(im)
 
 
-GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "storm": (0.97, 0.96, 1.07, -3, 0.82), "apollo": (1.05, 1.0, 0.93, 3, 0.86), "ember": (1.08, 0.98, 0.88, 2, 0.92), "tungsten": (1.07, 1.0, 0.89, 6, 0.86), "arena": (1.02, 1.0, 1.03, 2, 1.14), "none": (1, 1, 1, 0)}
+GRADES = {"doc": (0.97, 1.0, 1.03, -2, 0.78), "lava": (1.08, 0.98, 0.88, 0, 0.9), "warm": (1.06, 1.0, 0.9, 0), "cold": (0.9, 0.98, 1.1, -2), "night": (0.84, 0.92, 1.08, -5), "space": (1.02, 0.95, 1.07, -3, 1.08), "ice": (0.93, 1.0, 1.08, -2, 0.82), "archive": (1.08, 1.0, 0.84, 4, 0.5), "macro": (1.05, 1.03, 0.93, 2, 1.12), "abyss": (0.93, 1.0, 1.08, -4, 0.9), "storm": (0.97, 0.96, 1.07, -3, 0.82), "apollo": (1.05, 1.0, 0.93, 3, 0.86), "ember": (1.08, 0.98, 0.88, 2, 0.92), "tungsten": (1.07, 1.0, 0.89, 6, 0.86), "arena": (1.02, 1.0, 1.03, 2, 1.14), "indigo": (0.93, 0.96, 1.1, 1, 0.92), "none": (1, 1, 1, 0)}
+
+
+@lru_cache(maxsize=8)
+def twinkle_field(seed):
+    """Soft star field (0..1, H x W) for the 'twinkle' transition: a few hundred glowing points plus cross glints."""
+    rng = np.random.default_rng(seed * 7717 + 3)
+    m = np.zeros((H, W), np.float32)
+    g = np.zeros((H, W), np.float32)
+    n = 420
+    xs, ys = rng.integers(0, W, n), rng.integers(0, H, n)
+    m[ys, xs] = rng.uniform(0.4, 1.0, n)
+    for i in rng.choice(n, 26, replace=False):
+        x0, y0 = int(xs[i]), int(ys[i])
+        cv2.line(g, (x0 - 40, y0), (x0 + 40, y0), 0.5, 1)
+        cv2.line(g, (x0, y0 - 40), (x0, y0 + 40), 0.5, 1)
+        m[y0, x0] = 4.0
+    m = cv2.GaussianBlur(m, (0, 0), 1.3) * 6 + cv2.GaussianBlur(g, (0, 0), 0.8) * 1.2 + cv2.GaussianBlur(m, (0, 0), 8) * 10
+    return np.clip(m, 0, 1)
 
 
 def iris_mask(p, cx=0.5, cy=0.5):
@@ -1422,6 +1476,12 @@ def main():
                     cx = 1.15 - 1.3 * p
                     glow = np.exp(-(((xs - cx) * 1.6) ** 2 + ((ys - 0.45) * 1.1) ** 2) / (0.08 + 0.25 * w))[..., None]
                     fr = np.clip(mix * (1 - 0.25 * w) + glow * np.array([255, 170, 80], np.float32) * (1.4 * w), 0, 255).astype(np.uint8)
+                elif kind == "twinkle":
+                    # starburst: a field of stars swells to brightness over the frame and the shots cross-fade beneath it
+                    w = math.sin(math.pi * p)
+                    q = min(1.0, max(0.0, (p - 0.3) / 0.4))
+                    mix = A.astype(np.float32) * (1 - q) + B.astype(np.float32) * q
+                    fr = np.clip(mix * (1 - 0.3 * w) + twinkle_field(cut)[..., None] * np.array([215, 225, 255], np.float32) * (1.5 * w), 0, 255).astype(np.uint8)
                 elif kind == "swipe":
                     # broadcast stinger: a diagonal neon band sweeps across, revealing the next shot behind it
                     e = ease_io(p)
@@ -1637,6 +1697,10 @@ def main():
                         fq = int(round(20 * min(1.0, max(0.0, (T - s) / max(e - s, 0.05)))))
                         blit(fr, caption_line_layer(wds, act, fq, tuple(look.get("accent", (95, 200, 255)))), W / 2,
                              H * 0.86 - bar_h * 0.3 + 14 * (1 - k_in), alpha=k_in)
+                    elif look.get("captions") == "chalk":
+                        k_in = ease_out((T - s) / 0.14)
+                        blit(fr, caption_chalk_layer(wds, act, tuple(look.get("accent", (255, 168, 200)))), W / 2,
+                             H * 0.86 - bar_h * 0.3 + 6 * (1 - k_in), alpha=k_in)
                     elif look.get("captions") == "pill":
                         k_in = ease_out((T - s) / 0.12)
                         blit(fr, caption_pill_layer(wds, act, tuple(look.get("accent", (180, 108, 255)))), W / 2,

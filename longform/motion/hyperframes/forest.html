@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"mode","type":"string","label":"small | big | clumps","default":"small"},{"id":"label","type":"string","label":"Label","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
+<style>
+  #sv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #lab { position: absolute; left: 0; right: 0; bottom: 70px; text-align: center; font-size: 64px; }
+  .tree { fill: none; stroke: #eef0ea; stroke-width: 4; filter: url(#rough); }
+  .ray { stroke: #ffe7a0; stroke-width: 4; stroke-linecap: round; fill: none; }
+  .hit { fill: #ffa8c8; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <svg id="sv" viewBox="0 0 1920 1080"><defs><filter id="rough"><feTurbulence baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></defs><g id="trees"></g><g id="rays"></g>
+    <circle cx="960" cy="520" r="16" fill="#ffa8c8"/><text x="990" y="505" font-family="Chalk" font-size="40" fill="#ffa8c8">you</text></svg>
+  <div id="lab" class="ch"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("lab").textContent = V.label || "";
+  let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg", cx = 960, cy = 520, T = [];
+  const mode = V.mode || "small";
+  if (mode === "small") { for (let i = 0; i < 26; i++) { const a = rnd() * 6.283, r = 90 + rnd() * 230; T.push([cx + Math.cos(a) * r * 1.5, cy + Math.sin(a) * r, 20]); } }
+  else if (mode === "big") { for (let i = 0; i < 520; i++) { const x = 60 + rnd() * 1800, y = 50 + rnd() * 900; if (Math.hypot(x - cx, y - cy) > 70) T.push([x, y, 15]); } }
+  else { const C = []; for (let i = 0; i < 26; i++) { const x = 80 + rnd() * 1760, y = 60 + rnd() * 880; if (Math.hypot(x - cx, y - cy) > 200) C.push([x, y]); }
+         C.forEach(([x0, y0]) => { for (let k = 0; k < 22; k++) { const a = rnd() * 6.283, r = rnd() * 85; T.push([x0 + Math.cos(a) * r, y0 + Math.sin(a) * r, 12]); } }); }
+  const g = document.getElementById("trees"), rg = document.getElementById("rays");
+  T.forEach(([x, y, r]) => { const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", r); c.setAttribute("class", "tree"); g.appendChild(c); });
+  const rays = [], hits = [], NR = mode === "small" ? 14 : 18;
+  for (let i = 0; i < NR; i++) {
+    const a = i / NR * 6.283 + 0.11, dx = Math.cos(a), dy = Math.sin(a);
+    let best = 1500;
+    T.forEach(([x, y, r]) => { const ox = x - cx, oy = y - cy, t = ox * dx + oy * dy; if (t <= 0) return; const d2 = ox * ox + oy * oy - t * t; if (d2 < r * r) { const th = t - Math.sqrt(r * r - d2); if (th < best) best = th; } });
+    const hit = best < 1500, L = hit ? best : 1500;
+    const ln = document.createElementNS(NS, "line"); ln.setAttribute("x1", cx); ln.setAttribute("y1", cy); ln.setAttribute("x2", cx + dx * L); ln.setAttribute("y2", cy + dy * L); ln.setAttribute("class", "ray");
+    ln.style.strokeDasharray = L; ln.style.strokeDashoffset = L; rg.appendChild(ln); rays.push(ln);
+    if (hit) { const h = document.createElementNS(NS, "circle"); h.setAttribute("cx", cx + dx * L); h.setAttribute("cy", cy + dy * L); h.setAttribute("r", 10); h.setAttribute("class", "hit"); h.style.opacity = 0; rg.appendChild(h); hits.push(h); }
+  }
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#trees circle", { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.25, stagger: { amount: 1.4, from: "random" } }, 0.1)
+    .to(rays, { strokeDashoffset: 0, duration: 0.9, ease: "power1.out", stagger: 0.12 }, 1.7)
+    .to(hits, { opacity: 1, duration: 0.2, stagger: 0.12 }, 2.4)
+    .fromTo("#lab", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 3.0)
+    .fromTo("#root", { scale: 1 }, { scale: 1.04, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

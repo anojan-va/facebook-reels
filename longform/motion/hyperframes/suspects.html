@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"show","type":"number","label":"Items shown","default":3},{"id":"cross","type":"number","label":"Items crossed out","default":0},{"id":"reveal","type":"string","label":"Answer 4 (empty = ?)","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
+<style>
+  #t { position: absolute; left: 260px; top: 120px; font-size: 92px; }
+  .it { position: absolute; left: 300px; font-size: 76px; white-space: nowrap; }
+  .it svg { position: absolute; left: -20px; top: 26px; width: 1000px; height: 60px; overflow: visible; }
+  #ring { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <div id="t" class="br yel">Why is the night dark?</div>
+  <div class="it ch" id="i1" style="top:300px">1.&nbsp; Dust blocks the light<svg viewBox="0 0 1000 60"><defs><filter id="rough"><feTurbulence baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></defs><path class="c cp" d="M0 30 C 300 18, 600 44, 900 26"/></svg></div>
+  <div class="it ch" id="i2" style="top:440px">2.&nbsp; Stars come in clumps<svg viewBox="0 0 1000 60"><path class="c cp" d="M0 32 C 280 44, 640 16, 920 30" style="filter:url(#rough)"/></svg></div>
+  <div class="it ch" id="i3" style="top:580px">3.&nbsp; Stars burn out<svg viewBox="0 0 1000 60"><path class="c cp" d="M0 28 C 220 40, 460 20, 680 32" style="filter:url(#rough)"/></svg></div>
+  <div class="it ch" id="i4" style="top:720px">4.&nbsp; <span id="ans" class="yel"></span></div>
+  <svg id="ring" viewBox="0 0 1920 1080"><path id="rp" class="c cy" style="filter:url(#rough)" d="M 350 765 C 370 690, 1180 680, 1280 745 C 1360 805, 1170 880, 800 872 C 470 864, 310 832, 380 752"/></svg>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  const show = +V.show, cross = +V.cross;
+  document.getElementById("ans").textContent = V.reveal || "?";
+  for (let i = 1; i <= 4; i++) if (i > show) document.getElementById("i" + i).style.display = "none";
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#t", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.7, ease: "none" }, 0.1);
+  for (let i = 1; i <= show; i++) tl.fromTo("#i" + i, { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "none" }, 0.5 + i * 0.35);
+  for (let i = 1; i <= 3; i++) { const p = document.querySelector("#i" + i + " path"); const L = p.getTotalLength(); p.style.strokeDasharray = L;
+    if (i <= cross) tl.fromTo(p, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.45 }, 2.4 + (i - 1) * 0.25 + (i === cross ? 0.6 : 0)); else p.style.strokeDashoffset = L; }
+  const rp = document.getElementById("rp"), RL = rp.getTotalLength(); rp.style.strokeDasharray = RL; rp.style.strokeDashoffset = RL;
+  if (V.reveal) tl.to(rp, { strokeDashoffset: 0, duration: 0.9 }, 3.4);
+  tl.fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

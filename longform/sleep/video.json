@@ -1,0 +1,4138 @@
+{
+ "out": "../output/sleep-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3.wav",
+  "chapters/take4.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7.wav",
+  "chapters/take8.wav",
+  "chapters/take9.wav",
+  "chapters/take10.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "start": 40.0,
+   "volume": 0.62
+  },
+  {
+   "shot": 17,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0,
+   "start": 162.865
+  },
+  {
+   "shot": 44,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 62,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 88,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 108,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 128,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 144,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 169,
+   "music": "../../reels/audio/music/silent-descent.mp3",
+   "volume": 0.62
+  },
+  {
+   "shot": 188,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  }
+ ],
+ "music_volume": 0.34,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "marker",
+  "accent": [
+   255,
+   226,
+   90
+  ],
+  "grade": "tungsten"
+ },
+ "shots": [
+  {
+   "text": "This is the strangest science fair project I've ever read about.",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 0.5,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "punch": true,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "San Diego, the winter of nineteen sixty three.",
+   "v": {
+    "video": "stock/friends-sunset.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Three teenagers from Point Loma High School are",
+   "v": {
+    "video": "stock/campfire.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "trying to think of something that will win.",
+   "v": {
+    "video": "stock/campfire.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "One of them suggests they find out what happens to a person who doesn't sleep.",
+   "v": {
+    "video": "stock/ceiling-stare.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "At all.",
+   "v": {
+    "video": "stock/clock-close.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.1,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "For as long as possible.",
+   "v": {
+    "video": "stock/hourglass.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The record at the time was two hundred and sixty hours, set by a radio presenter in Hawaii.",
+   "v": {
+    "video": "motion/i_record.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "So that's the target.",
+   "v": {
+    "video": "stock/clock-wall.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.2,
+     "gain": 0.4
+    }
+   ],
+   "in": "leak",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The volunteer is a seventeen year old called Randy Gardner.",
+   "v": {
+    "video": "motion/l_file.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "His two classmates, Bruce McAllister and Joe Marciano,",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "will keep him awake and keep a log.",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "That log is basically a case file.",
+   "v": {
+    "video": "stock/doctor-record.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "And I want to go through it with you, entry by entry,",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "because what happened to Randy over those eleven days is still one",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "of the best windows we have into a question that sounds simple.",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 6.76,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "How long can a human being actually survive without sleep?",
+   "v": {
+    "video": "stock/insomnia-portrait.mp4",
+    "start": 3.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "in": "dip",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The experiment starts just after Christmas, during the school break.",
+   "v": {
+    "video": "motion/l_easy.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "The first day is fine.",
+   "v": {
+    "video": "stock/friends-sunset.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Of course it is.",
+   "v": {
+    "video": "stock/campfire.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "You've probably done it yourself,",
+   "v": {
+    "video": "stock/exhausted-night.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "an all-nighter for an exam or a long flight.",
+   "v": {
+    "video": "stock/exhausted-night.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Randy's tired, a little giddy,",
+   "v": {
+    "video": "stock/basketball-dribble.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "but he's a healthy teenager running on adrenaline and the",
+   "v": {
+    "video": "stock/basketball-dribble.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "fun of doing something a bit stupid with his friends.",
+   "v": {
+    "video": "stock/basketball-dribble.mp4",
+    "start": 7.0,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "By the second morning,",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "the log starts to change.",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 7.85,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "He finds it harder to focus his eyes.",
+   "v": {
+    "video": "stock/face-rub.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Things he does without thinking,",
+   "v": {
+    "video": "stock/insomnia-phone.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "like reading or watching television,",
+   "v": {
+    "video": "stock/insomnia-phone.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "start to take effort.",
+   "v": {
+    "video": "stock/insomnia-phone.mp4",
+    "start": 7.0,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "The boys keep him moving.",
+   "v": {
+    "video": "stock/basketball-dribble.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Walks.",
+   "v": {
+    "video": "stock/road-dawn.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Basketball.",
+   "v": {
+    "video": "stock/basketball-ring.mp4",
+    "start": 0.5,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Loud music.",
+   "v": {
+    "video": "stock/arcade-kids.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Every time he sits still,",
+   "v": {
+    "video": "stock/sleepy-window.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "the danger is that his eyes just close.",
+   "v": {
+    "video": "stock/sleepy-window.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "The nights are the worst.",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "The house goes quiet,",
+   "v": {
+    "video": "stock/insomnia-walk.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "his friends are flagging too,",
+   "v": {
+    "video": "stock/insomnia-walk.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "and there's nothing to do but wait for the sun.",
+   "v": {
+    "video": "stock/insomnia-walk.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "If you've ever been awake at four in the morning and felt that strange,",
+   "v": {
+    "video": "stock/clock-wall.mp4",
+    "start": 4.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ],
+   "in": "leak",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "heavy, slightly unreal feeling,",
+   "v": {
+    "video": "stock/clock-wall.mp4",
+    "start": 7.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "imagine choosing to stay there, night after night.",
+   "v": {
+    "video": "stock/full-moon.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Let me step out of nineteen sixty four for a second, because there's something going on in Randy's head that nobody in that house could see.",
+   "v": {
+    "video": "motion/n_press.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "From the moment you wake up,",
+   "v": {
+    "video": "stock/brain-model.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "a chemical called adenosine slowly builds up in your brain.",
+   "v": {
+    "video": "stock/brain-model.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Think of it as a pressure gauge for sleep.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A PRESSURE GAUGE",
+      "white"
+     ],
+     [
+      "FOR SLEEP",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@sleep"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "The longer you're awake, the higher it climbs,",
+   "v": {
+    "video": "stock/hourglass.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "and the sleepier you feel.",
+   "v": {
+    "video": "stock/hourglass.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Sleep is what drains it back down.",
+   "v": {
+    "video": "stock/boy-sleeping.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Coffee works by blocking the receptors that adenosine plugs into.",
+   "v": {
+    "video": "stock/coffee-beans.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "It doesn't remove the pressure.",
+   "v": {
+    "video": "stock/coffee-pour.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "It just covers up the gauge.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT COVERS",
+      "white"
+     ],
+     [
+      "THE GAUGE.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@gauge"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Randy's gauge has been climbing for two days with nowhere to go.",
+   "v": {
+    "video": "stock/exhausted-night.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "And scientists have tried to put a number on what that does to you.",
+   "v": {
+    "video": "stock/lab-tubes.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "After about seventeen to nineteen hours awake, people in driving and reaction tests perform about as badly as someone with a blood alcohol level of point zero five percent.",
+   "v": {
+    "video": "motion/bac.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "That's already over the legal driving limit in a lot of countries.",
+   "v": {
+    "video": "stock/night-drive.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Stay up for a full twenty four hours, and you're close to point one.",
+   "v": {
+    "video": "motion/bac.mp4",
+    "start": 4.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "So by the start of day two,",
+   "v": {
+    "video": "stock/face-rub.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Randy is, functionally, drunk.",
+   "v": {
+    "video": "stock/face-rub.mp4",
+    "start": 13.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@drunk"
+    }
+   ],
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "And he's got nine days to go.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NINE DAYS",
+      "white"
+     ],
+     [
+      "TO GO.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@go"
+    ],
+    "size": 170
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "By day three and four, the log gets darker.",
+   "v": {
+    "video": "motion/l_crack.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Randy is moody and irritable.",
+   "v": {
+    "video": "stock/insomnia-restless.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "He feels sick.",
+   "v": {
+    "video": "stock/face-rub.mp4",
+    "start": 16.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "He can't concentrate.",
+   "v": {
+    "video": "stock/insomnia-bed.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "His short term memory starts slipping,",
+   "v": {
+    "video": "stock/insomnia-walk.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "the kind of thing where you walk into a room and have no idea why you're there,",
+   "v": {
+    "video": "stock/insomnia-walk.mp4",
+    "start": 11.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "except it's happening constantly.",
+   "v": {
+    "video": "stock/insomnia-walk.mp4",
+    "start": 14.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "And then the hallucinations start.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "glitch-hit",
+     "at": "@hallucinations",
+     "gain": 0.35
+    }
+   ],
+   "in": "leak",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The accounts from that time describe him seeing things that aren't there,",
+   "v": {
+    "video": "stock/rain-window.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "amb": {
+    "name": "horror",
+    "gain": 0.12
+   },
+   "in": "cut",
+   "grade": "tungsten"
+  },
+  {
+   "text": "and getting paranoid,",
+   "v": {
+    "video": "stock/rain-window.mp4",
+    "start": 6.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "suspicious of the very people trying to help him.",
+   "v": {
+    "video": "stock/rain-window.mp4",
+    "start": 9.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "In one well-known story, he becomes convinced,",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "for a while,",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 9.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "that he's a famous professional football player.",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 6.6,
+    "zoom": 1.45,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Remember, this is a teenager who was completely normal a few days earlier.",
+   "v": {
+    "video": "stock/friends-sunset.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Nothing has been done to him.",
+   "v": {
+    "video": "stock/yawn-dark.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "No drugs, no injury.",
+   "v": {
+    "video": "stock/patient-bed.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The only thing that's changed is that he hasn't slept.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HE HASN'T",
+      "white"
+     ],
+     [
+      "SLEPT.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@slept"
+    ],
+    "size": 170
+   },
+   "music_fx": "drop",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": "@slept"
+    }
+   ],
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "We now have a good idea why.",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "In two thousand and seven,",
+   "v": {
+    "video": "stock/brain-model.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "researchers scanned the brains of people who had been kept awake for about a day and a half,",
+   "v": {
+    "video": "stock/brain-model.mp4",
+    "start": 8.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "and showed them upsetting pictures.",
+   "v": {
+    "video": "stock/brain-model.mp4",
+    "start": 10.92,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "The brain's alarm centre, the amygdala, reacted about sixty percent more strongly than in people who had slept.",
+   "v": {
+    "video": "motion/i_amyg.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "And the connection to the front of the brain,",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "the part that normally calms that alarm down, had weakened.",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 8.44,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "A tired brain is a brain with the brakes cut.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "A BRAIN WITH",
+      "white"
+     ],
+     [
+      "THE BRAKES CUT.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@brakes"
+    ],
+    "size": 150
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.2
+   }
+  },
+  {
+   "text": "Around this point, something unusual happens.",
+   "v": {
+    "video": "motion/l_sci.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "A newspaper story about the experiment reaches a",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "young sleep researcher at Stanford University called William Dement.",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 4.93,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_dement",
+     "at": "@william"
+    }
+   ],
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "Dement is fascinated.",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "Nobody has ever been able to watch a",
+   "v": {
+    "video": "stock/ceiling-stare.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "human go this long without sleep up close.",
+   "v": {
+    "video": "stock/ceiling-stare.mp4",
+    "start": 13.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "So he drives down to San Diego to see it for himself.",
+   "v": {
+    "video": "stock/road-dawn.mp4",
+    "start": 8.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "He becomes part of the team.",
+   "v": {
+    "video": "stock/doctor-record.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "And so does a doctor from the US Navy,",
+   "v": {
+    "video": "stock/heart-monitor.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "Lieutenant Commander John Ross,",
+   "v": {
+    "video": "stock/heart-monitor.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_ross",
+     "at": "@lieutenant"
+    }
+   ],
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "who keeps an eye on Randy's health.",
+   "v": {
+    "video": "stock/heart-monitor.mp4",
+    "start": 7.0,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "Dement helps keep him awake through the worst stretches of the night,",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "when the boys are running out of energy too.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "They play basketball.",
+   "v": {
+    "video": "stock/basketball-ring.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "They play pinball.",
+   "v": {
+    "video": "stock/arcade-kids.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "And here's the bit that's always stuck with me.",
+   "v": {
+    "video": "stock/clock-approach.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "Even deep into the experiment,",
+   "v": {
+    "video": "stock/arcade-kids.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "Randy keeps beating Dement at pinball.",
+   "v": {
+    "video": "stock/arcade-kids.mp4",
+    "start": 11.7,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "@beating",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "Which is exactly why this case is so confusing.",
+   "v": {
+    "video": "stock/insomnia-portrait.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "Depending on who you ask, Randy is either holding up remarkably well, or falling apart.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "HOLDING UP",
+      "white"
+     ],
+     [
+      "OR FALLING APART?",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@falling"
+    ],
+    "size": 150
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.18
+   }
+  },
+  {
+   "text": "There's a word for what was probably happening, and it explains a lot.",
+   "v": {
+    "video": "motion/n_micro.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Microsleeps.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "MICROSLEEPS.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 180
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": 0.05
+    }
+   ],
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "When the pressure to sleep gets high enough,",
+   "v": {
+    "video": "stock/sleepy-window.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "the brain stops asking permission.",
+   "v": {
+    "video": "stock/sleepy-window.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Small patches of it,",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "or sometimes the whole thing,",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 6.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "switch off for a few seconds at a time.",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 6.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Your eyes can stay open.",
+   "v": {
+    "video": "stock/insomnia-phone.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "You can be standing up.",
+   "v": {
+    "video": "stock/insomnia-walk.mp4",
+    "start": 14.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "You often don't notice it happened.",
+   "v": {
+    "video": "stock/yawn-dark.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "So Randy could rally for a game of pinball,",
+   "v": {
+    "video": "stock/arcade-kids.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "pour all his attention into it for a few minutes, and look fine.",
+   "v": {
+    "video": "stock/arcade-kids.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Then, in the quiet moments,",
+   "v": {
+    "video": "stock/asleep-mouth.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "parts of his brain were likely slipping into sleep,",
+   "v": {
+    "video": "stock/asleep-mouth.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "without anyone, including Randy, realising.",
+   "v": {
+    "video": "stock/asleep-mouth.mp4",
+    "start": 7.0,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "That's one of the reasons this kind of record is so hard to measure.",
+   "v": {
+    "video": "stock/heart-monitor.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Unless someone is watching your brain activity the whole time,",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "you can't really be sure a person has been awake for every single second.",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 8.56,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "It's also why tired driving is so dangerous.",
+   "v": {
+    "video": "stock/wheel-drowsy.mp4",
+    "start": 0.5,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "A four second microsleep at motorway speed means travelling the length of a football pitch with nobody in control.",
+   "v": {
+    "video": "motion/i_micro.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "swoosh-fast",
+     "at": 1.0,
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "By the last days, Ross's notes describe serious changes.",
+   "v": {
+    "video": "motion/l_day11.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Randy struggles to finish sentences.",
+   "v": {
+    "video": "stock/insomnia-restless.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "His speech gets slow and flat.",
+   "v": {
+    "video": "stock/ceiling-stare.mp4",
+    "start": 20.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "His face loses expression.",
+   "v": {
+    "video": "stock/insomnia-portrait.mp4",
+    "start": 18.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "There's one test I keep coming back to.",
+   "v": {
+    "video": "stock/doctor-record.mp4",
+    "start": 14.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "On the eleventh day, Randy is asked to start at one hundred and keep subtracting seven.",
+   "v": {
+    "video": "motion/sevens.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Ninety three, eighty six, seventy nine, and so on.",
+   "v": {
+    "video": "motion/sevens.mp4",
+    "start": 1.2,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "He gets as far as sixty five, and stops.",
+   "v": {
+    "video": "motion/sevens.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "music_fx": "drop",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "When they ask him why, he says he's forgotten what he was doing.",
+   "v": {
+    "video": "motion/sevens.mp4",
+    "start": 4.4,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "And then, early in January nineteen sixty four, after two hundred and sixty four hours and about twenty five minutes awake, it's over.",
+   "v": {
+    "video": "motion/i_final.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/s_record",
+     "at": "@over"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Eleven days.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "ELEVEN DAYS.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 180
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "A new world record.",
+   "v": {
+    "video": "stock/friends-sunset.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "At a press conference,",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Randy actually speaks quite clearly.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 8.3,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "He says he wanted to prove that bad things didn't happen if you went without sleep.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "BAD THINGS",
+      "white"
+     ],
+     [
+      "DIDN'T HAPPEN.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@didn't"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "Then he's taken to a hospital, and he sleeps for fourteen hours and forty six minutes.",
+   "v": {
+    "video": "motion/i_recov.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.22
+   }
+  },
+  {
+   "text": "So if Randy recovered, does that mean sleep isn't that important?",
+   "v": {
+    "video": "motion/n_why.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "No.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NO.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 200
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "And this is where the case file gets bigger than one teenager.",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 6.42,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "In the twenty tens,",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "researchers watching the brains of sleeping mice found that during deep sleep,",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_glymph",
+     "at": "@researchers"
+    }
+   ],
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "fluid flows through the brain much more strongly,",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "washing away waste products that build up during the day.",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 5.53,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Including proteins linked to Alzheimer's disease.",
+   "v": {
+    "video": "stock/brain-model.mp4",
+    "start": 9.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Your brain, it turns out,",
+   "v": {
+    "video": "stock/boy-sleeping.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "does its cleaning at night.",
+   "v": {
+    "video": "stock/boy-sleeping.mp4",
+    "start": 5.46,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "And sleep isn't only about the brain.",
+   "v": {
+    "video": "stock/heart-monitor.mp4",
+    "start": 10.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "In one study, a single short night cut the activity of the immune cells that hunt viruses and tumours by about a quarter.",
+   "v": {
+    "video": "motion/i_immune.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "In the nineteen eighties, experiments with rats that were kept awake found they all died, usually within a few weeks.",
+   "v": {
+    "video": "motion/i_rats.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "For decades, nobody could say exactly what killed them.",
+   "v": {
+    "video": "stock/rat-grey.mp4",
+    "start": 2.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "In twenty twenty,",
+   "v": {
+    "video": "stock/lab-tubes.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "a team at Harvard found a big clue.",
+   "v": {
+    "video": "stock/lab-tubes.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_harvard",
+     "at": "@harvard"
+    }
+   ],
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "In sleep deprived fruit flies and mice,",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "harmful molecules built up in the gut.",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 11.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "When the researchers gave the flies antioxidants to mop those molecules up,",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "they lived much longer, even without sleep.",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 6.35,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Then there's a very rare human disease called fatal familial insomnia.",
+   "v": {
+    "video": "motion/i_ffi.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "A faulty protein slowly damages the part of the brain that controls sleep.",
+   "v": {
+    "video": "stock/brain-scan.mp4",
+    "start": 7.03,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Patients gradually lose the ability to sleep at all.",
+   "v": {
+    "video": "stock/iv-drip.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "It is always fatal,",
+   "v": {
+    "video": "stock/patient-bed.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "usually within a couple of years of the first symptoms.",
+   "v": {
+    "video": "stock/patient-bed.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "room-tone",
+    "gain": 0.15
+   }
+  },
+  {
+   "text": "Here's the honest answer.",
+   "v": {
+    "video": "motion/l_open.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Nobody knows.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NOBODY KNOWS.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 180
+   },
+   "in": "cut",
+   "music_fx": "drop",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Randy's eleven days is the best documented case.",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 5.97,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Other people have claimed longer.",
+   "v": {
+    "video": "stock/clock-close.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "A woman in England was reported to have gone more than eighteen days in a rocking chair marathon in the nineteen seventies.",
+   "v": {
+    "video": "motion/i_weston.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "But as the claims got longer,",
+   "v": {
+    "video": "stock/insomnia-bed.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "so did the worry.",
+   "v": {
+    "video": "stock/insomnia-bed.mp4",
+    "start": 13.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "In nineteen ninety seven, Guinness World Records stopped accepting attempts, because of the risk to the people trying.",
+   "v": {
+    "video": "motion/i_guin.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "page",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "So the record books are basically frozen.",
+   "v": {
+    "video": "stock/hourglass.mp4",
+    "start": 7.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "And it would be completely unethical to run the experiment properly on a person.",
+   "v": {
+    "video": "stock/lab-tubes.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "We know rats die within weeks.",
+   "v": {
+    "video": "stock/rat-grey.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "We know a disease that destroys sleep is always fatal in humans.",
+   "v": {
+    "video": "stock/iv-drip.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Anyone trying to find the human limit would be risking their life to do it.",
+   "v": {
+    "video": "stock/heart-monitor.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "What we can say is this.",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "You will not stay truly awake for very long,",
+   "v": {
+    "video": "stock/yawn-dark.mp4",
+    "start": 9.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "however hard you try.",
+   "v": {
+    "video": "stock/yawn-dark.mp4",
+    "start": 10.32,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Your brain will start stealing seconds of sleep whether you like it or not.",
+   "v": {
+    "video": "stock/sleepy-window.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "And somewhere far beyond Randy's eleven days,",
+   "v": {
+    "video": "stock/full-moon.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "the body starts to fail in ways that we don't fully understand yet.",
+   "v": {
+    "video": "stock/full-moon.mp4",
+    "start": 15.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.04
+   }
+  },
+  {
+   "text": "Randy Gardner lived.",
+   "v": {
+    "video": "motion/l_close.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "page",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    },
+    {
+     "name": "typing",
+     "at": 1.6,
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "He went back to school,",
+   "v": {
+    "video": "stock/friends-sunset.mp4",
+    "start": 9.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "grew up, and had a normal life.",
+   "v": {
+    "video": "stock/friends-sunset.mp4",
+    "start": 12.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "For decades, his record was used as proof that",
+   "v": {
+    "video": "stock/exhausted-night.mp4",
+    "start": 14.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "you could push through sleep loss and be fine.",
+   "v": {
+    "video": "stock/exhausted-night.mp4",
+    "start": 17.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "But the end of the case file is the part that's stayed with me.",
+   "v": {
+    "video": "stock/writing-sheet.mp4",
+    "start": 2.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Decades later, in his sixties,",
+   "v": {
+    "video": "stock/ceiling-stare.mp4",
+    "start": 28.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Randy started having serious trouble sleeping.",
+   "v": {
+    "video": "stock/ceiling-stare.mp4",
+    "start": 31.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Real insomnia, the kind that lasted years.",
+   "v": {
+    "video": "stock/insomnia-phone.mp4",
+    "start": 9.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And he said he believed his teenage experiment was to blame.",
+   "v": {
+    "video": "stock/insomnia-restless.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "We can't prove that it was.",
+   "v": {
+    "video": "stock/clock-wall.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "But he wasn't treating it as a fun story any more.",
+   "v": {
+    "video": "stock/night-window.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "I used to be quite proud of how little sleep I could get away with.",
+   "v": {
+    "video": "stock/desk-asleep.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Making this video changed that.",
+   "v": {
+    "video": "stock/coffee-beans.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The scary part isn't the hallucinations on day four.",
+   "v": {
+    "video": "stock/candle.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "leak",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It's day one.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT'S",
+      "white"
+     ],
+     [
+      "DAY ONE.",
+      [
+       255,
+       226,
+       90
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@day"
+    ],
+    "size": 180
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The point where you're as impaired as a drunk driver,",
+   "v": {
+    "video": "stock/night-drive.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and you feel absolutely fine.",
+   "v": {
+    "video": "stock/night-drive.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So, here's my question for you.",
+   "v": {
+    "video": "stock/milky-way.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "What's the longest you've ever stayed awake, and what's the strangest thing that happened? Tell me in the comments.",
+   "v": {
+    "video": "stock/full-moon.mp4",
+    "start": 20.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.05
+    }
+   ],
+   "in": "dip",
+   "sfx": [
+    {
+     "name": "tunnel",
+     "gain": 0.5
+    }
+   ],
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And then maybe go to bed.",
+   "v": {
+    "video": "stock/boy-sleeping.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "click",
+     "at": "@bed",
+     "gain": 0.4
+    }
+   ],
+   "in": "leak",
+   "grade": "tungsten",
+   "amb": {
+    "name": "crickets",
+    "gain": 0.05
+   }
+  }
+ ]
+}

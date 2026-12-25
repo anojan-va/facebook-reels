@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"cap","type":"string","label":"Caption","default":"RADIATION THAT KILLS A HUMAN"},{"id":"big","type":"string","label":"Big value","default":"≈ 10 GY"},{"id":"sub","type":"string","label":"Sub","default":""},{"id":"note","type":"string","label":"Source","default":""},{"id":"a","type":"string","label":"Row A label:value:num","default":""},{"id":"b","type":"string","label":"Row B label:value:num","default":""},{"id":"c","type":"string","label":"Row C label:value:num","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/arena.css" />
+<style>
+  #board { left: 210px; top: 140px; width: 1500px; height: 800px; background: linear-gradient(170deg, #142050, #070b26); border-top: 10px solid #50ff8c; transform: skewX(-6deg); }
+  #cap { left: 0; width: 1920px; top: 190px; text-align: center; font-size: 34px; }
+  #big { left: 160px; width: 1600px; top: 250px; text-align: center; font-family: Anton; font-size: 220px; white-space: nowrap; }
+  #sub { left: 160px; width: 1600px; top: 520px; text-align: center; font-size: 38px; color: #f6f8ff; }
+  #rows { left: 420px; width: 1080px; top: 600px; }
+  .row { position: relative; height: 78px; margin-bottom: 16px; }
+  .row .L { position: absolute; left: 0; top: 0; font-family: Mont; font-weight: 800; font-size: 26px; letter-spacing: 4px; color: #c7cff0; }
+  .row .bar { position: absolute; left: 0; top: 36px; height: 34px; transform-origin: 0 50%; transform: skewX(-12deg); }
+  .row .v { position: absolute; top: 34px; font-family: JBM; font-size: 32px; color: #fff; }
+  #note { left: 0; width: 1920px; top: 975px; text-align: center; font-family: JBM; font-size: 20px; letter-spacing: 2px; color: #6f7aa8; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1920" data-height="1080">
+  <div class="beams"></div>
+  <div id="board" class="abs"></div>
+  <div id="cap" class="abs lab"></div>
+  <div id="big" class="abs ng"></div>
+  <div id="sub" class="abs mont"></div>
+  <div id="rows" class="abs"></div>
+  <div id="note" class="abs"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  ["cap", "big", "sub", "note"].forEach((k) => document.getElementById(k).textContent = V[k] || "");
+  const b = document.getElementById("big"); let fs = 220; while (b.scrollWidth > b.clientWidth && fs > 80) { fs -= 10; b.style.fontSize = fs + "px"; }
+  const rows = [V.a, V.b, V.c].filter(Boolean).map((s) => s.split(":"));
+  const vals = rows.map((r) => Math.log10(Math.max(1, parseFloat(r[2] || "1")))), mx = Math.max(...vals, 0.0001);
+  const cols = ["#ff3d8b", "#c8ff5a", "#50ff8c"];
+  rows.forEach((r, i) => { const d = document.createElement("div"); d.className = "row"; const w = Math.max(40, 820 * vals[i] / mx);
+    d.innerHTML = '<div class="L"></div><div class="bar" style="width:' + w + 'px;background:' + cols[i % 3] + '"></div><div class="v" style="left:' + (w + 30) + 'px"></div>';
+    d.querySelector(".L").textContent = r[0]; d.querySelector(".v").textContent = r[1]; document.getElementById("rows").appendChild(d); });
+  if (!rows.length) document.getElementById("sub").style.top = "560px";
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#board", { opacity: 0, x: -120 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 0)
+    .fromTo("#cap", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.2)
+    .fromTo("#big", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 0.35)
+    .fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.7)
+    .fromTo(".row .bar", { scaleX: 0 }, { scaleX: 1, duration: 0.7, stagger: 0.35, ease: "power2.out" }, 0.9)
+    .fromTo([".row .L", ".row .v"], { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.18 }, 1.0)
+    .fromTo("#note", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.2)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 13, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

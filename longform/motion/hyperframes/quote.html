@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"q","type":"string","label":"Quote","default":""},{"id":"who","type":"string","label":"Attribution","default":""}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
+<style>
+  #q { position: absolute; left: 220px; right: 220px; top: 220px; font-size: 64px; line-height: 1.32; }
+  #q span { opacity: 0; }
+  #who { position: absolute; right: 240px; bottom: 150px; font-size: 64px; }
+  #mk { position: absolute; left: 120px; top: 120px; font-family: Brush; font-size: 260px; color: #ffa8c8; opacity: .8; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1920" data-height="1080">
+  <div id="mk">“</div>
+  <div id="q" class="ch"></div>
+  <div id="who" class="br yel"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("who").textContent = V.who;
+  document.getElementById("q").innerHTML = V.q.split(" ").map(w => "<span>" + w + "</span>").join(" ");
+  const sp = document.querySelectorAll("#q span");
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#mk", { opacity: 0 }, { opacity: .8, duration: 0.4 }, 0)
+    .to(sp, { opacity: 1, duration: 0.12, stagger: Math.min(0.14, 6 / sp.length) }, 0.4)
+    .fromTo("#who", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 0.6 + Math.min(0.14, 6 / sp.length) * sp.length)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 13, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

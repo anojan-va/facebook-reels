@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"title","type":"string","label":"Title","default":"Why distance doesn\u2019t help"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
+<style>
+  #sv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #t { position: absolute; left: 0; right: 0; top: 70px; text-align: center; font-size: 70px; }
+  .row { position: absolute; left: 1180px; font-size: 58px; }
+  .st { fill: #ffe7a0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1920" data-height="1080">
+  <div id="t" class="ch pink"></div>
+  <svg id="sv" viewBox="0 0 1920 1080"><defs><filter id="rough"><feTurbulence baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></defs>
+    <circle id="r1" class="c" cx="600" cy="580" r="120"/><circle id="r2" class="c" cx="600" cy="580" r="240"/><circle id="r3" class="c" cx="600" cy="580" r="360"/>
+    <g id="s1"></g><g id="s2"></g><g id="s3"></g>
+    <circle cx="600" cy="580" r="14" fill="#ffa8c8"/></svg>
+  <div class="row ch" id="a" style="top:330px">twice as far&nbsp;→ <span class="yel">4× the stars</span></div>
+  <div class="row ch" id="b" style="top:450px">each one&nbsp;→ <span class="blu">¼ as bright</span></div>
+  <div class="row ch" id="c" style="top:600px"><span class="br pink" style="font-size:84px">every shell = the same light</span></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("t").textContent = V.title;
+  const NS = "http://www.w3.org/2000/svg";
+  [[1, 120, 6, 9], [2, 240, 24, 6.5], [3, 360, 54, 4.5]].forEach(([k, r, n, sz]) => { const g = document.getElementById("s" + k);
+    for (let i = 0; i < n; i++) { const a = i / n * 6.283 + k; const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", 600 + Math.cos(a) * r); c.setAttribute("cy", 580 + Math.sin(a) * r); c.setAttribute("r", sz); c.setAttribute("class", "st"); g.appendChild(c); } });
+  const tl = gsap.timeline({ paused: true });
+  ["#r1", "#r2", "#r3"].forEach((id, i) => { const e = document.querySelector(id), L = e.getTotalLength(); e.style.strokeDasharray = L;
+    tl.fromTo(e, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.7 }, 0.3 + i * 1.1)
+      .fromTo("#s" + (i + 1) + " circle", { opacity: 0 }, { opacity: 1, duration: 0.15, stagger: { amount: 0.4 } }, 0.8 + i * 1.1); });
+  tl.fromTo("#t", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0)
+    .fromTo("#a", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.8, ease: "none" }, 3.4)
+    .fromTo("#b", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.8, ease: "none" }, 4.6)
+    .fromTo("#c", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.0, ease: "none" }, 5.8)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 13, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

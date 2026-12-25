@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"left","type":"string","label":"Left label","default":"left: as hot as a star"},{"id":"right","type":"string","label":"Right label","default":"arrives: faint microwaves"},{"id":"mid","type":"string","label":"Middle","default":"stretched about 1,000×"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
+<style>
+  #sv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #l { position: absolute; left: 140px; top: 200px; font-size: 60px; }
+  #r { position: absolute; left: 140px; top: 600px; font-size: 60px; }
+  #m { position: absolute; right: 140px; top: 440px; font-size: 80px; text-align: right; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <svg id="sv" viewBox="0 0 1920 1080"><defs><filter id="rough"><feTurbulence baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></defs><path id="w1" class="c cy"/><path id="w2" class="c cb"/>
+    <path id="ar" class="c cp" d="M1500 330 C 1540 400, 1540 480, 1500 540 M1478 512 L1500 545 L1528 516"/></svg>
+  <div id="l" class="ch yel"></div><div id="r" class="ch blu"></div><div id="m" class="br pink"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("l").textContent = V.left; document.getElementById("r").textContent = V.right; document.getElementById("m").textContent = V.mid;
+  const wave = (y, lam, amp) => { let d = "M140 " + y; for (let x = 140; x <= 1400; x += 6) d += " L" + x + " " + (y + amp * Math.sin((x - 140) / lam * 6.283)).toFixed(1); return d; };
+  document.getElementById("w1").setAttribute("d", wave(330, 34, 46));
+  document.getElementById("w2").setAttribute("d", wave(740, 640, 46));
+  const tl = gsap.timeline({ paused: true });
+  ["#w1", "#w2", "#ar"].forEach((id, i) => { const e = document.querySelector(id), L = e.getTotalLength(); e.style.strokeDasharray = L;
+    tl.fromTo(e, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: i === 2 ? 0.5 : 1.3, ease: "none" }, [0.3, 2.4, 1.8][i]); });
+  tl.fromTo("#l", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.9).fromTo("#m", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 2.0)
+    .fromTo("#r", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 3.3)
+    .fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,3450 @@
+{
+ "out": "../output/animals-full.mp4",
+ "audio": [
+  "chapters/take1.wav",
+  "chapters/take2.wav",
+  "chapters/take3a.wav",
+  "chapters/take3b.wav",
+  "chapters/take4a.wav",
+  "chapters/take4b.wav",
+  "chapters/take5.wav",
+  "chapters/take6.wav",
+  "chapters/take7a.wav",
+  "chapters/take7b.wav",
+  "chapters/take8.wav"
+ ],
+ "take_gap": 0.4,
+ "speed": 1.0,
+ "music_cues": [
+  {
+   "shot": 0,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "start": 162.865,
+   "volume": 1.0
+  },
+  {
+   "shot": 17,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0,
+   "start": 13.63
+  },
+  {
+   "shot": 42,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0,
+   "start": 117.26
+  },
+  {
+   "shot": 73,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 103,
+   "music": "../../reels/audio/music/unforgiven.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 125,
+   "music": "../../reels/audio/music/echoes.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 137,
+   "music": "../../reels/audio/music/out-of-this-world.mp3",
+   "volume": 1.0
+  },
+  {
+   "shot": 174,
+   "music": "../../reels/audio/music/fifth-of-february.mp3",
+   "volume": 1.15,
+   "start": 1.6
+  }
+ ],
+ "music_volume": 0.34,
+ "fade_out": 2.5,
+ "progress": true,
+ "look": {
+  "captions": "ticker",
+  "accent": [
+   80,
+   255,
+   140
+  ],
+  "grade": "arena"
+ },
+ "shots": [
+  {
+   "text": "Every time someone asks which animal would survive the end of the world,",
+   "v": {
+    "video": "stock/meteor-earth.mp4",
+    "start": 0.5,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "punch": true,
+   "grade": "arena"
+  },
+  {
+   "text": "the internet gives the same answer.",
+   "v": {
+    "video": "stock/meteor-earth.mp4",
+    "start": 3.5,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Cockroaches.",
+   "v": {
+    "video": "motion/f_roach.mp4",
+    "start": 0.6,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": 0.05
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "I wanted to know if that's actually true.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "So I've set up a tournament.",
+   "v": {
+    "video": "motion/b_draw.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "Four contenders.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "FOUR",
+      [
+       80,
+       255,
+       140
+      ]
+     ],
+     [
+      "CONTENDERS",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0,
+     0.2
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "arena"
+  },
+  {
+   "text": "Each one famous for being almost impossible to kill.",
+   "v": {
+    "video": "stock/tg-walk.mp4",
+    "start": 0.2,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Two semi-finals and a final,",
+   "v": {
+    "video": "stock/fireball.mp4",
+    "start": 0.5,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "and every round is a different way the world could end.",
+   "v": {
+    "video": "stock/fireball.mp4",
+    "start": 3.5,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Whoever is still alive at the end wins the planet.",
+   "v": {
+    "video": "stock/earth-spin.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "In the first semi-final, the cockroach, the internet's favourite, takes on the tardigrade, a tiny eight-legged animal smaller than a grain of salt.",
+   "v": {
+    "video": "motion/x_semi1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "In the second semi-final, the naked mole-rat, the strangest mammal on Earth, faces a team of microbes that live kilometres down inside solid rock.",
+   "v": {
+    "video": "motion/x_semi2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "The rules are simple.",
+   "v": {
+    "video": "stock/ruins-house.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "Survival alone isn't enough.",
+   "v": {
+    "video": "stock/snow-hills.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "To win a round,",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "your species has to come out the other side and keep going.",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 4.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Let's meet the contenders.",
+   "v": {
+    "video": "stock/meteor-shower.mp4",
+    "start": 1.0,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "captions": false,
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/title",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.1,
+     "gain": 0.6
+    }
+   ],
+   "in": "zoom",
+   "grade": "arena"
+  },
+  {
+   "text": "The cockroach.",
+   "v": {
+    "video": "motion/f_roach.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "swipe",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "Around for more than three hundred million years, older than the dinosaurs.",
+   "v": {
+    "video": "motion/f_roach.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "It can go a month without food,",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "hold its breath for forty minutes,",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "and famously, it can live for a while without its head.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "It only dies because it can't drink.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT DIES OF",
+      "white"
+     ],
+     [
+      "THIRST.",
+      [
+       80,
+       255,
+       140
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@drink"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "arena"
+  },
+  {
+   "text": "The tardigrade, also called the water bear.",
+   "v": {
+    "video": "motion/f_tardi.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "Under a microscope it looks like a chubby little vacuum cleaner bag with claws.",
+   "v": {
+    "video": "stock/tg-orange.mp4",
+    "start": 0.2,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "When things get bad, it dries itself out, curls into a shrivelled ball called a tun, and basically pauses its life.",
+   "v": {
+    "video": "stock/tg-dic.mp4",
+    "start": 0.2,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "In that state, tardigrades have survived being frozen to just above absolute zero, crushed at pressures deeper than the deepest ocean, and twelve days in the vacuum of space.",
+   "v": {
+    "video": "stock/earth-limb.mp4",
+    "start": 0.0,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_space",
+     "at": "@twelve"
+    }
+   ],
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "The naked mole-rat.",
+   "v": {
+    "video": "motion/f_mole.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "Pink, wrinkly, nearly blind, with teeth that stick out through its lips.",
+   "v": {
+    "video": "motion/f_mole.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "It lives in underground colonies in East Africa,",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "it can survive eighteen minutes without any oxygen at all,",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "it almost never gets cancer,",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "and it can live for more than thirty years.",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 7.0,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "For a rodent its size, that's like a human living for several centuries.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "LIKE A HUMAN LIVING",
+      "white"
+     ],
+     [
+      "FOR CENTURIES",
+      [
+       80,
+       255,
+       140
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@centuries"
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "arena"
+  },
+  {
+   "text": "And the deep microbes.",
+   "v": {
+    "video": "motion/f_mic.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "Single cells, living kilometres under our feet,",
+   "v": {
+    "video": "stock/bacteria-1.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "in cracks in the rock,",
+   "v": {
+    "video": "stock/bacteria-1.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "with no sunlight, ever.",
+   "v": {
+    "video": "stock/bacteria-1.mp4",
+    "start": 7.0,
+    "zoom": 1.38,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Some of them get their energy from radiation in the rock itself.",
+   "v": {
+    "video": "stock/bacteria-3.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "I'll be honest.",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Before I researched this, I had my money on one of them.",
+   "v": {
+    "video": "stock/tg-side.mp4",
+    "start": 0.2,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "By the end, I'd changed my mind.",
+   "v": {
+    "video": "motion/b_draw.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "music_fx": "muffle",
+   "grade": "arena"
+  },
+  {
+   "text": "The first ending. Nuclear war.",
+   "v": {
+    "video": "motion/x_semi1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.5
+    },
+    {
+     "name": "boom",
+     "at": 1.2,
+     "gain": 0.5
+    }
+   ],
+   "in": "swipe",
+   "pause_before": 0.35,
+   "captions": false,
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Thousands of warheads.",
+   "v": {
+    "video": "stock/fireball.mp4",
+    "start": 1.5,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Cities burn, and the smoke rises so high that it",
+   "v": {
+    "video": "stock/smoke.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "blocks out a big part of the sunlight for years.",
+   "v": {
+    "video": "stock/smoke.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Scientists call it nuclear winter.",
+   "v": {
+    "video": "stock/snow-pines.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Summers that feel like winter,",
+   "v": {
+    "video": "stock/snow-hills.mp4",
+    "start": 6.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "crops failing all over the world.",
+   "v": {
+    "video": "stock/snow-hills.mp4",
+    "start": 9.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And on top of that, radiation.",
+   "v": {
+    "video": "stock/ruins-room.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "This is supposed to be the cockroach's round.",
+   "v": {
+    "video": "motion/f_roach.mp4",
+    "start": 1.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The legend says they'd crawl out of the ruins unharmed.",
+   "v": {
+    "video": "stock/ruins-house.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And they are tough.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 3.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "For humans, a radiation dose of around ten grays is almost always fatal.",
+   "v": {
+    "video": "motion/s_rads.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Cockroaches can take several times that.",
+   "v": {
+    "video": "motion/s_rads.mp4",
+    "start": 2.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "In one well-known test, some of them were still alive a month after a dose about ten times what kills a person.",
+   "v": {
+    "video": "motion/s_rads.mp4",
+    "start": 3.5,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "But here's what the legend leaves out.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Most of the cockroaches you meet are tropical",
+   "v": {
+    "video": "stock/ruins-room.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "insects that have hitched a ride with humans.",
+   "v": {
+    "video": "stock/ruins-room.mp4",
+    "start": 8.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "They love our warm kitchens and our rubbish.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Take away the heating and the food,",
+   "v": {
+    "video": "stock/snow-pines.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and plunge the planet into years of cold and dark,",
+   "v": {
+    "video": "stock/snow-pines.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and they're in serious trouble.",
+   "v": {
+    "video": "stock/snow-pines.mp4",
+    "start": 12.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ko_roach",
+     "at": "@trouble"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "@trouble",
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Now the tardigrade.",
+   "v": {
+    "video": "motion/f_tardi.mp4",
+    "start": 1.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Tardigrades have been dosed with around five thousand grays of radiation and survived.",
+   "v": {
+    "video": "motion/s_rads.mp4",
+    "start": 5.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "That's about five hundred times what would kill you.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "500×",
+      "white"
+     ],
+     [
+      "WHAT KILLS YOU",
+      [
+       80,
+       255,
+       140
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@kill"
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "They live in moss, in soil, on the sea floor, and in the coldest places on Earth.",
+   "v": {
+    "video": "stock/tg-walk.mp4",
+    "start": 0.2,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "A nuclear winter is just another winter.",
+   "v": {
+    "video": "stock/snow-pines.mp4",
+    "start": 9.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And if it gets truly bad, they curl up into a tun and wait.",
+   "v": {
+    "video": "stock/tg-dic.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "In twenty sixteen, Japanese scientists revived tardigrades from a clump of moss that had been sitting in a freezer for more than thirty years.",
+   "v": {
+    "video": "motion/s_moss.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "One of them went on to lay eggs.",
+   "v": {
+    "video": "stock/tg-orange.mp4",
+    "start": 3.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Sorry, internet.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Winner of semi-final one, by a long way. The tardigrade.",
+   "v": {
+    "video": "motion/b_semi1.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "music_fx": "drop",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "correct",
+     "at": "@tardigrade",
+     "gain": 0.6
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The second ending. A giant asteroid.",
+   "v": {
+    "video": "motion/x_semi2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "swipe",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Sixty six million years ago,",
+   "v": {
+    "video": "stock/meteor-fire.mp4",
+    "start": 0.5,
+    "zoom": 1.05,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "a rock about ten kilometres wide hit what's now Mexico.",
+   "v": {
+    "video": "stock/meteor-fire.mp4",
+    "start": 3.5,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "@hit",
+     "gain": 0.6
+    }
+   ],
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It set off fires,",
+   "v": {
+    "video": "stock/volcano-night.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "tsunamis and years of darkness,",
+   "v": {
+    "video": "stock/volcano-night.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and about three quarters of all species on Earth disappeared, including every dinosaur that couldn't fly.",
+   "v": {
+    "video": "motion/s_chix.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So let's rerun that.",
+   "v": {
+    "video": "stock/meteor-impact.mp4",
+    "start": 0.5,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    },
+    {
+     "name": "rewind",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ],
+   "in": "zoom",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Honestly, the naked mole-rat is built for this.",
+   "v": {
+    "video": "motion/f_mole.mp4",
+    "start": 1.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The animals that came through that last impact best were small,",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "lived in burrows,",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and didn't need much to eat.",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 10.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "That's exactly what a naked mole-rat is.",
+   "v": {
+    "video": "motion/f_mole.mp4",
+    "start": 4.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Its whole colony lives in tunnels under dry ground,",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "safe from the fires.",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It's used to stale air with very little oxygen and lots of carbon dioxide.",
+   "v": {
+    "video": "stock/ants.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And it eats tubers,",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 8.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "swollen roots that can stay alive underground for a long time.",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 11.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "I genuinely think the naked mole-rats would make it.",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 9.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "But the microbes don't even notice.",
+   "v": {
+    "video": "motion/f_mic.mp4",
+    "start": 1.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "In a gold mine in South Africa, nearly three kilometres down, scientists found a single species of bacteria living alone in water trapped in the rock.",
+   "v": {
+    "video": "motion/s_mine.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It doesn't need the Sun at all.",
+   "v": {
+    "video": "stock/bacteria-2.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Radioactive elements in the rock split water molecules apart,",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and the bacteria live off the chemicals that are left.",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "An asteroid could set the whole surface on fire,",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and down there, nothing would change.",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So it comes down to the tiebreak.",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Which species would still be around ten million years later?",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "10 MILLION",
+      "white"
+     ],
+     [
+      "YEARS LATER?",
+      [
+       80,
+       255,
+       140
+      ]
+     ]
+    ],
+    "times": [
+     0.0,
+     "@later"
+    ],
+    "size": 160
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The mole-rats need plants.",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 2.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The microbes need nothing from the surface at all.",
+   "v": {
+    "video": "stock/bacteria-1.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It hurts me to say it, but the winner of semi-final two is the deep microbes.",
+   "v": {
+    "video": "motion/b_semi2.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ko_mole",
+     "at": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Quick word for a few contenders who were unlucky not to get a place.",
+   "v": {
+    "video": "motion/b_semi2.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "swipe",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "There's a bacterium called Deinococcus radiodurans,",
+   "v": {
+    "video": "stock/bacteria-3.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "nicknamed Conan the Bacterium.",
+   "v": {
+    "video": "stock/bacteria-3.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "It can survive thousands of grays of radiation",
+   "v": {
+    "video": "stock/virus-micro.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "by stitching its own shattered DNA back together.",
+   "v": {
+    "video": "stock/virus-micro.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "It was first found in a can of meat",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 12.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "that had been blasted with radiation to sterilise it,",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 15.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "and was still going off.",
+   "v": {
+    "video": "stock/microscope.mp4",
+    "start": 15.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "There's a jellyfish, smaller than your little fingernail,",
+   "v": {
+    "video": "stock/ocean-dark.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "that can turn back into a younger form when it's injured or starving.",
+   "v": {
+    "video": "stock/ocean-dark.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "In theory, it can do that again and again.",
+   "v": {
+    "video": "stock/ocean-dark.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "There are tube worms living on the sea floor next to volcanic vents,",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "in total darkness,",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 7.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "fed by bacteria that live off chemicals pouring out of the Earth.",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 10.0,
+    "zoom": 1.4,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "And then there's us.",
+   "v": {
+    "video": "stock/city-night.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "We're fragile, we need a lot of food,",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "and we can't survive a single night in the vacuum of space.",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "But we're the only contender that can see an ending coming.",
+   "v": {
+    "video": "stock/earth-spin.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "In twenty twenty two, NASA crashed a spacecraft into an asteroid on purpose, just to prove we could knock one off course.",
+   "v": {
+    "video": "stock/dart-launch.mp4",
+    "start": 0.2,
+    "zoom": 1.05,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_dart",
+     "at": "@nasa"
+    }
+   ],
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "No tardigrade has ever done that.",
+   "v": {
+    "video": "stock/dart-rock.mp4",
+    "start": 2.4,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "But we didn't enter this tournament for a reason.",
+   "v": {
+    "video": "stock/earth-limb.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Let's be honest about our chances in the final.",
+   "v": {
+    "video": "motion/x_final.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "music_fx": "muffle",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "Before the final, I have to admit something.",
+   "v": {
+    "video": "motion/f_tardi.mp4",
+    "start": 2.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "swipe",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "The tardigrade is not quite the indestructible superhero the internet says it is.",
+   "v": {
+    "video": "stock/tg-orange.mp4",
+    "start": 0.2,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "Most of those extreme records happened in the tun state, dried out and paused.",
+   "v": {
+    "video": "stock/tg-dic.mp4",
+    "start": 0.2,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "An active tardigrade, walking around in a drop of water, is surprisingly fragile.",
+   "v": {
+    "video": "stock/tg-walk.mp4",
+    "start": 0.2,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "In one study, active tardigrades started dying after a day in water at just thirty seven degrees, about the temperature of your body.",
+   "v": {
+    "video": "motion/s_hot.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "And in the tun state, a tardigrade can't eat, can't grow and can't lay eggs.",
+   "v": {
+    "video": "stock/tg-side.mp4",
+    "start": 0.2,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "It's not living.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT'S NOT LIVING.",
+      "white"
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 150
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "arena"
+  },
+  {
+   "text": "It's waiting.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "IT'S WAITING.",
+      [
+       80,
+       255,
+       140
+      ]
+     ]
+    ],
+    "times": [
+     0.0
+    ],
+    "size": 170
+   },
+   "in": "cut",
+   "sfx": [
+    {
+     "name": "bass",
+     "at": 0.05
+    }
+   ],
+   "captions": false,
+   "grade": "arena"
+  },
+  {
+   "text": "Sooner or later it needs liquid water and something to eat,",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "or it never wakes up.",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 13.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Hold on to that.",
+   "v": {
+    "video": "stock/tg-orange.mp4",
+    "start": 4.0,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "It's about to matter a lot.",
+   "v": {
+    "video": "stock/sun-sdo.mp4",
+    "start": 0.3,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "music_fx": "muffle",
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "The final ending. And this one isn't a maybe. It's going to happen.",
+   "v": {
+    "video": "motion/x_final.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "swipe",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The Sun is slowly getting brighter.",
+   "v": {
+    "video": "stock/sun-sdo.mp4",
+    "start": 0.5,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Very slowly, about one percent every hundred million years.",
+   "v": {
+    "video": "motion/s_sun.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "In roughly a billion years,",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 1.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "it will be bright enough to start boiling the oceans away.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 4.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "The surface of the Earth will turn into",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 2.0,
+    "zoom": 1.08,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "a desert hotter than anything alive today can stand.",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 5.0,
+    "zoom": 1.23,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It won't happen all at once.",
+   "v": {
+    "video": "stock/sun-clouds.mp4",
+    "start": 1.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Long before the oceans go,",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 12.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the extra heat will slowly pull carbon dioxide out of the air,",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 15.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "and plants will start to struggle.",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 15.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Without plants, the animals that eat them go next,",
+   "v": {
+    "video": "stock/ants.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "then the animals that eat those.",
+   "v": {
+    "video": "stock/ants.mp4",
+    "start": 9.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Mole-rats, cockroaches, us, all gone long before the final whistle.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "MOLE-RATS",
+      "white"
+     ],
+     [
+      "COCKROACHES",
+      "white"
+     ],
+     [
+      "US",
+      [
+       80,
+       255,
+       140
+      ]
+     ]
+    ],
+    "times": [
+     "@mole",
+     "@cockroaches",
+     "@us"
+    ],
+    "size": 140
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": "@final",
+     "gain": 0.4
+    }
+   ],
+   "in": "cut",
+   "captions": false,
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "By the end,",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 20.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the only things left on the surface will be",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 23.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "tough little survivors in the last pools of water.",
+   "v": {
+    "video": "stock/geyser.mp4",
+    "start": 26.0,
+    "zoom": 1.42,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Like tardigrades.",
+   "v": {
+    "video": "stock/tg-walk.mp4",
+    "start": 0.5,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "In twenty seventeen,",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "a team at Oxford and Harvard looked at",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 15.0,
+    "zoom": 1.25,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/c_oxford",
+     "at": "@oxford"
+    }
+   ],
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "what it would take to wipe out tardigrades completely.",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 18.0,
+    "zoom": 1.4,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Asteroids, exploding stars, gamma ray bursts.",
+   "v": {
+    "video": "stock/meteor-shower.mp4",
+    "start": 4.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Their conclusion was that almost nothing short of the oceans boiling could do it.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Tardigrades will probably outlive us, by a lot.",
+   "v": {
+    "video": "stock/tg-orange.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "But the oceans boiling is exactly what's coming.",
+   "v": {
+    "video": "stock/sun-sdo.mp4",
+    "start": 1.5,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "music_fx": "drop",
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 0.2,
+     "gain": 0.5
+    }
+   ],
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "As the surface dries out and heats up,",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 6.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the tardigrade's last trick stops working.",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 9.0,
+    "zoom": 1.3,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "It can curl into a tun and survive the heat for a while.",
+   "v": {
+    "video": "stock/tg-dic.mp4",
+    "start": 2.0,
+    "zoom": 1.2,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "But when it needs water to come back to life,",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 11.0,
+    "zoom": 1.2,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "there won't be any.",
+   "v": {
+    "video": "stock/desert.mp4",
+    "start": 14.0,
+    "zoom": 1.35,
+    "drift": 0.05
+   },
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ko_tardi",
+     "at": "@won't"
+    }
+   ],
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Meanwhile, kilometres down, in the hot wet rock,",
+   "v": {
+    "video": "stock/bacteria-2.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "the microbes carry on.",
+   "v": {
+    "video": "stock/bacteria-2.mp4",
+    "start": 7.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Scientists have pulled cells out of sea floor mud that had been buried for a hundred million years, fed them, and watched them wake up.",
+   "v": {
+    "video": "motion/s_revive.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Some deep microbes are thought to divide only once every few thousand years.",
+   "v": {
+    "video": "stock/cells.mp4",
+    "start": 5.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "They are, quite literally, in no rush.",
+   "v": {
+    "video": "stock/bacteria-1.mp4",
+    "start": 10.0,
+    "zoom": 1.15,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "Some studies suggest the very last living things on Earth will be microbes like these, deep underground, hanging on for hundreds of millions of years after every animal is gone.",
+   "v": {
+    "video": "stock/earth-limb.mp4",
+    "start": 0.5,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "And the winner of the end of the world is the deep microbes.",
+   "v": {
+    "video": "motion/b_final.mp4",
+    "start": 0.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/win_mic",
+     "at": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "correct",
+     "at": 1.6,
+     "gain": 0.6
+    }
+   ],
+   "grade": "arena",
+   "amb": {
+    "name": "low-drone",
+    "gain": 0.05
+   }
+  },
+  {
+   "text": "So the cockroach went out in the first round, which I find weirdly satisfying.",
+   "v": {
+    "video": "motion/b_final.mp4",
+    "start": 3.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "in": "swipe",
+   "pause_before": 0.35,
+   "captions": false,
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    },
+    {
+     "name": "impact",
+     "at": 0.55,
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "The tardigrade was the favourite, and it deserves the hype.",
+   "v": {
+    "video": "stock/tg-orange.mp4",
+    "start": 2.0,
+    "zoom": 1.1,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "It got to the final, and it'll almost certainly outlive our species.",
+   "v": {
+    "video": "stock/tg-walk.mp4",
+    "start": 1.0,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "If I'm honest, it's still my favourite animal on the list.",
+   "v": {
+    "video": "stock/tg-side.mp4",
+    "start": 1.0,
+    "zoom": 1.15,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "But the result made me think differently about what toughness actually means.",
+   "v": {
+    "video": "stock/earth-spin.mp4",
+    "start": 12.0,
+    "zoom": 1.1,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "The tardigrade survives by being hard to break.",
+   "v": {
+    "video": "stock/tg-dic.mp4",
+    "start": 0.5,
+    "zoom": 1.12,
+    "drift": 0.05,
+    "nosplit": true
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "The microbes survive by needing nothing at all.",
+   "v": {
+    "video": "stock/bacteria-3.mp4",
+    "start": 8.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "No sunlight, no food from the surface, no hurry.",
+   "v": {
+    "mg": "kinetic",
+    "lines": [
+     [
+      "NO SUNLIGHT",
+      "white"
+     ],
+     [
+      "NO FOOD",
+      "white"
+     ],
+     [
+      "NO HURRY",
+      [
+       80,
+       255,
+       140
+      ]
+     ]
+    ],
+    "times": [
+     "@sunlight",
+     "@food",
+     "@hurry"
+    ],
+    "size": 140
+   },
+   "in": "cut",
+   "captions": false,
+   "grade": "arena"
+  },
+  {
+   "text": "And here's the part I love.",
+   "v": {
+    "video": "stock/sunset-sea.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Those microbes aren't on some other planet.",
+   "v": {
+    "video": "stock/earth-sat.mp4",
+    "start": 18.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "slide",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "They're under your feet right now.",
+   "v": {
+    "video": "stock/roots.mp4",
+    "start": 4.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Life on Earth may have started somewhere a lot like that,",
+   "v": {
+    "video": "stock/volcano-night.mp4",
+    "start": 10.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "zoom",
+   "sfx": [
+    {
+     "name": "sweep",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  },
+  {
+   "text": "in the dark, warm rock.",
+   "v": {
+    "video": "stock/volcano-night.mp4",
+    "start": 13.0,
+    "zoom": 1.27,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "So it's oddly fitting that it might end there too.",
+   "v": {
+    "video": "stock/lava-flow.mp4",
+    "start": 6.0,
+    "zoom": 1.12,
+    "drift": 0.05
+   },
+   "in": "cut",
+   "grade": "arena"
+  },
+  {
+   "text": "Which one were you rooting for? And would you have picked a different winner? Tell me in the comments.",
+   "v": {
+    "video": "motion/b_final.mp4",
+    "start": 6.0,
+    "zoom": 1.0,
+    "drift": 0.0,
+    "grade": false
+   },
+   "captions": false,
+   "in": "swipe",
+   "overlays": [
+    {
+     "mg": "clip",
+     "dir": "motion/ending",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh-fast",
+     "gain": 0.5
+    }
+   ],
+   "grade": "arena"
+  }
+ ]
+}

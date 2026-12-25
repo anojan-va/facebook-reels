@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"upto","type":"number","label":"Entries shown","default":4},{"id":"hi","type":"number","label":"Circled entry (1-based, 0 none)","default":4},{"id":"title","type":"string","label":"Title","default":"Who noticed the dark?"}]'>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/common.css" /><link rel="stylesheet" href="assets/slate.css" />
+<style>
+  #sv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #t { position: absolute; left: 0; right: 0; top: 110px; text-align: center; font-size: 84px; }
+  .yr { position: absolute; width: 300px; margin-left: -150px; text-align: center; font-size: 56px; top: 440px; }
+  .nm { position: absolute; width: 320px; margin-left: -160px; text-align: center; font-size: 46px; line-height: 1.05; top: 640px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+  <div id="t" class="br yel"></div>
+  <svg id="sv" viewBox="0 0 1920 1080"><defs><filter id="rough"><feTurbulence baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></defs><path id="ax" class="c" d="M120 570 C 600 562, 1300 578, 1800 568"/><g id="tk"></g>
+    <ellipse id="ring" class="c cy" rx="150" ry="170" cx="0" cy="620"/></svg>
+  <div id="lab"></div>
+</div>
+<script>
+  const V = window.__hyperframes.getVariables();
+  document.getElementById("t").textContent = V.title;
+  const E = [["1610", "Kepler"], ["1720s", "Halley"], ["1744", "de Chéseaux"], ["1823", "Olbers"], ["1848", "Poe"], ["1929", "Hubble"], ["1964", "Penzias &amp; Wilson"]];
+  const upto = +V.upto, hi = +V.hi, NS = "http://www.w3.org/2000/svg", lab = document.getElementById("lab"), tk = document.getElementById("tk");
+  const tl = gsap.timeline({ paused: true });
+  const ax = document.getElementById("ax"), L = ax.getTotalLength(); ax.style.strokeDasharray = L;
+  tl.fromTo("#t", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0).fromTo(ax, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.8 }, 0.2);
+  E.forEach(([y, n], i) => { const x = 230 + i * 243; if (i >= upto) return;
+    const l = document.createElementNS(NS, "line"); l.setAttribute("x1", x); l.setAttribute("x2", x); l.setAttribute("y1", 545); l.setAttribute("y2", 595); l.setAttribute("class", "c"); tk.appendChild(l);
+    lab.insertAdjacentHTML("beforeend", '<div class="yr ch pink" id="y' + i + '" style="left:' + x + 'px">' + y + '</div><div class="nm ch" id="n' + i + '" style="left:' + x + 'px">' + n + '</div>');
+    const t0 = 0.9 + i * 0.32; tl.fromTo(l, { opacity: 0 }, { opacity: 1, duration: 0.1 }, t0).fromTo(["#y" + i, "#n" + i], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3 }, t0); });
+  const ring = document.getElementById("ring");
+  if (hi > 0) { ring.setAttribute("cx", 230 + (hi - 1) * 243); const RL = ring.getTotalLength(); ring.style.strokeDasharray = RL; tl.fromTo(ring, { strokeDashoffset: RL }, { strokeDashoffset: 0, duration: 0.7 }, 1.2 + upto * 0.32); }
+  else ring.style.display = "none";
+  tl.fromTo("#root", { scale: 1 }, { scale: 1.03, duration: 12, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>
