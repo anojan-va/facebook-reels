@@ -215,7 +215,7 @@ CH9 = [
     ("picked up a faint hiss in their antenna that wouldn't go away, whichever way they pointed it.", V("radio-telescope", 8.0, 1.12), {"sfx": [{"name": "radio-static", "at": "@hiss", "gain": 0.35}]}),
     ("They even cleaned out pigeon droppings, in case that was causing it. It wasn't.", V("radio-telescope2", 10.0, 1.15), {}),
     ("They had found the afterglow of the Big Bang, the cosmic microwave background, and it won them a Nobel Prize.", HF("k_hiss"), {"captions": False, "in": "twinkle"}),
-    ("The night sky isn't dark. It's glowing, everywhere, in every direction.", V("stars-timelapse", 4.0, 1.1), {**DROP}),
+    ("The night sky isn't dark. It's glowing, everywhere, in every direction.", V("stars-timelapse", 4.0, 1.1), {}),
     ("Just in a colour we can't see.", V("milky-way", 13.0, 1.18), {}),
 ]
 

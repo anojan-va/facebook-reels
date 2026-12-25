@@ -11,7 +11,16 @@ When I was eight I asked my dad why the sky goes dark at night. "Because the Sun
 If the universe went on forever and had always existed, every line of sight should end on a star, and the whole night sky should blaze like the surface of the Sun. In this video we work through it like a puzzle: the forest thought experiment, why distance doesn't help, the answers that don't work (dust, clumps of galaxies, stars burning out), the horror writer who got it right in 1848, Hubble's expanding universe, and the final twist: the night sky isn't actually dark at all, it's glowing in a colour we can't see. Plus why most people alive today can't properly see it any more.
 
 ⏱️ Chapters
-{CHAPTERS}
+0:00 What my dad said
+1:05 The forest puzzle
+2:39 Olbers' paradox
+3:33 Answer 1: dust
+4:16 Answer 2: clumps of galaxies
+4:51 Answer 3: stars burn out
+5:41 The horror writer who solved it
+7:11 The evidence: an expanding universe
+8:24 The last twist: the sky is glowing
+9:51 An update for my dad
 
 📚 Sources
 - Heinrich Wilhelm Olbers (1823), on the transparency of space; Kepler (1610, Dissertatio cum Nuncio Sidereo); Halley (1721); Jean-Philippe Loys de Chéseaux (1744)

@@ -227,3 +227,21 @@ Separate channel (YouTube policies, monetization, step-by-step skill guides for 
 10. **Deliver**: the 1080p master (≈ 1.1 MB/s) goes to the user with SendUserFile. GitHub only takes files < 100 MB,
     so commit a 720p copy re-encoded to fit (`deliveries/<slug>-720p.mp4`, two-pass at ~1.1 Mbps video) and the
     video folder without `img/`, stock clips or wavs.
+
+## Notes from videos 17–19 (sleep, animals, dark sky)
+- **Disk**: a full render needs ~1 GB per minute of temp space (raw parts + master). Before starting several
+  renders, `df -h /` and delete intermediates of already-delivered videos (`output/*-full.mp4`, `*-master*.mp4`,
+  `*-patched*.mp4`, old `*_work/`; never the final `*-1080p.mp4` / `*-720p.mp4`). A full disk kills render chunks.
+- **Resume a crashed `--jobs N` render**: the surviving `part*.mp4` files in `<out>_work/` are readable up to where
+  they stopped. Keep them, render only the missing ranges with `--from A --to B --part pX.mp4 --jobs 1`
+  (frame-aligned: A = frame/30), then join in the final two-pass encode with a `trim=end_frame=…` + `concat`
+  filter and `mix.wav` as the audio. Saves the 60 % that already rendered.
+- **Audio-only fixes** (drop count, SFX, ambience gain): `make_long.py video.json --audio-only` swaps a new mix
+  into the existing render in seconds; no re-render needed. Count drops before the final encode (rule: 1–3).
+- `radio-static`, `boom` etc. are **SFX** (`sfx` key); only files in `longform/sfx/amb/` work as `amb` beds.
+- HyperFrames cards with a reveal (cross-outs, rings, timelines) must be started late (`HF(name, start)`) on short
+  shots, or the payoff never shows; check every card shot in the stills sheets.
+- New looks: captions `marker` (sleep), `ticker` (animals), `chalk` (dark sky, PatrickHand font, OFL);
+  transitions `page`, `swipe`, `twinkle` (star burst); grades `tungsten`, `arena`, `indigo`.
+  Blackboard cards: `chalk.html`, `forest.html`, `shells.html`, `suspects.html`, `thinkers.html`, `horizon.html`,
+  `stretch.html`, `quote.html` (`assets/slate.css`). Arena cards: `fighter`, `matchup`, `bracket`, `scoreboard`.
