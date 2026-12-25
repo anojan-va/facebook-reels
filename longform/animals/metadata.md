@@ -11,7 +11,14 @@ Everyone says cockroaches would survive the end of the world. I wanted to know i
 Four contenders famous for being almost impossible to kill: the cockroach, the tardigrade (the microscopic "water bear"), the naked mole-rat and the deep microbes that live kilometres down inside solid rock. Two semi-finals and a final, each one a different way the world could end: nuclear war and nuclear winter, a dinosaur-killing asteroid, and the one ending that is actually going to happen, the Sun slowly boiling the oceans away. Plus the honourable mentions that just missed the draw (Conan the Bacterium, the "immortal" jellyfish, vent tube worms, and us), the tardigrade's surprising weakness, and why the winner changed how I think about toughness.
 
 ⏱️ Chapters
-{CHAPTERS}
+0:00 The draw
+0:53 Meet the contenders
+2:24 Semi-final 1: nuclear war
+4:15 Semi-final 2: a giant asteroid
+6:02 Honourable mentions
+7:11 The tardigrade's weakness
+7:58 The final: the Sun boils the oceans
+10:08 My take
 
 📚 Sources
 - Cockroach endurance: ~1 month without food, ~40 min breath-hold, headless survival (Choe, UC Riverside; Scientific American 2007); radiation tolerance ~6–15× humans (Wharton & Wharton 1959; Discovery MythBusters 2008: some survived 10,000 rads = 100 Gy); human lethal ~5–10 Gy
