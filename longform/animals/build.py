@@ -104,7 +104,7 @@ CH2 = [
     ("Under a microscope it looks like a chubby little vacuum cleaner bag with claws.", V("tg-orange", 0.2, 1.05, nosplit=True), {}),
     ("When things get bad, it dries itself out, curls into a shrivelled ball called a tun, and basically pauses its life.", V("tg-dic", 0.2, 1.05, nosplit=True), {}),
     ("In that state, tardigrades have survived being frozen to just above absolute zero, crushed at pressures deeper than the deepest ocean, and twelve days in the vacuum of space.",
-     V("earth-limb", 0.0, 1.05, nosplit=True), {"overlays": [RM("c_space", "@twelve")]}),
+     V("earth-sat", 8.0, 1.05, nosplit=True), {"overlays": [RM("c_space", "@twelve")]}),
     ("The naked mole-rat.", HF("f_mole"), {"captions": False, "in": "swipe"}),
     ("Pink, wrinkly, nearly blind, with teeth that stick out through its lips.", HF("f_mole", 3.0), {"captions": False, "in": "cut"}),
     ("It lives in underground colonies in East Africa, it can survive eighteen minutes without any oxygen at all, it almost never gets cancer, and it can live for more than thirty years.",
@@ -192,7 +192,7 @@ CH5 = [
     ("In twenty twenty two, NASA crashed a spacecraft into an asteroid on purpose, just to prove we could knock one off course.", V("dart-launch", 0.2, 1.05, nosplit=True),
      {"overlays": [RM("c_dart", "@nasa")]}),
     ("No tardigrade has ever done that.", V("dart-rock", 2.4, 1.1, nosplit=True), {}),
-    ("But we didn't enter this tournament for a reason.", V("earth-limb", 1.0, 1.1), {}),
+    ("But we didn't enter this tournament for a reason.", V("earth-spin", 12.0, 1.1), {}),
     ("Let's be honest about our chances in the final.", HF("x_final"), {"captions": False, "in": "swipe", **MUFFLE}),
 ]
 
@@ -238,7 +238,7 @@ CH7 = [
     ("Some deep microbes are thought to divide only once every few thousand years.", V("cells", 5.0, 1.12), {}),
     ("They are, quite literally, in no rush.", V("bacteria-1", 10.0, 1.15), {}),
     ("Some studies suggest the very last living things on Earth will be microbes like these, deep underground, hanging on for hundreds of millions of years after every animal is gone.",
-     V("earth-limb", 0.5, 1.12, nosplit=True), {}),
+     V("earth-sat", 18.0, 1.12, nosplit=True), {}),
     ("And the winner of the end of the world is the deep microbes.", HF("b_final"), {"captions": False, "in": "swipe", "overlays": [RM("win_mic", 1.6)],
                                                                                  "sfx": [{"name": "correct", "at": 1.6, "gain": 0.6}]}),
 ]
