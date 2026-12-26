@@ -47,7 +47,7 @@ reel({
     W.flame = W.sph(0.5, new THREE.MeshBasicMaterial({ color: 0xff7a1a, transparent: true, opacity: 0.6, depthWrite: false }), 0, 0, -0.45); A.add(W.flame);
     W.gas = [...Array(30)].map(() => { const m = W.sph(0.07, new THREE.MeshBasicMaterial({ color: 0xe8f4ff, transparent: true, opacity: 0.8 }), 0, 0, 0); m.userData = { a: r() * 6.28, e: r() * 1.4, ph: r() }; A.add(m); return m; });
     W.bagL = W.sph(1, new THREE.MeshStandardMaterial({ color: 0xf2f0ea, roughness: 0.85 }), 0, 0, 0); A.add(W.bagL); { const p = W.bagL.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i), x = p.getX(i); p.setXYZ(i, x * (1 + 0.03 * Math.sin(y * 9)), y * (1 + 0.03 * Math.sin(x * 9)), p.getZ(i)); } W.bagL.geometry.computeVertexNormals(); }
-    W.ms = canv(512, 160); W.msP = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 1.1), new THREE.MeshBasicMaterial({ map: W.ms.t, transparent: true })); W.msP.position.set(0, 3.9, 0); A.add(W.msP); W.msLast = '';
+    W.ms = canv(512, 160); W.msP = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 1.1), new THREE.MeshBasicMaterial({ map: W.ms.t, transparent: true })); W.msP.position.set(0, -4.3, 0.6); A.add(W.msP); W.msLast = '';
     W.bars = canv(512, 320); W.barsP = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 2.75), new THREE.MeshBasicMaterial({ map: W.bars.t, transparent: true })); W.barsP.position.set(0, -4.6, 1.5); A.add(W.barsP); W.barsLast = -1;
   },
   update(W, C, t) {

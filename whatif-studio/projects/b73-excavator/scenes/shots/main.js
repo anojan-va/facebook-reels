@@ -109,7 +109,7 @@ reel({
   },
   shots(C) {
     const { L, Wt } = C, sh = shotList(), D = C.DUR;
-    sh(0, L(2), { cam: [-10, 5.5, 14], cam2: [-8, 5, 12], look: [6, 0.6, -2], fov: 56, shadow: 40, focus: [3.5, SY, 2], robot: { at: [3.5, SY, 2], ry: 1.5, anim: 'Idle' } });
+    sh(0, L(2), { cam: [-2, 3.5, 9], cam2: [-1.5, 3.3, 8.2], look: [4.5, 1.5, 0], fov: 56, shadow: 40, focus: [1.8, SY, 4], robot: { at: [1.8, SY, 4], ry: 1.5, anim: 'Idle' } });
     sh(L(2), L(4), { cam: [V1[0] - 0.3, V1[1] + 2.5, V1[2] + 15], cam2: [V1[0] + 0.3, V1[1] + 2.4, V1[2] + 13.5], look: [V1[0], V1[1] + 2, V1[2]], fov: 50, shadow: 14, focus: [V1[0], V1[1] + 2, V1[2]], xray: true, set: 1 });
     sh(L(5), L(6), { cam: [V2[0] + 4, V2[1] + 3.2, V2[2] + 14], cam2: [V2[0] + 4.2, V2[1] + 3, V2[2] + 13], look: [V2[0] + 3.8, V2[1] + 2, V2[2]], fov: 50, shadow: 14, focus: [V2[0] + 3.8, V2[1] + 2, V2[2]], xray: true, set: 2 });
     sh(L(4), L(5), { cam: [V2[0] + 6, V2[1] + 4.5, V2[2] + 9], cam2: [V2[0] + 5.5, V2[1] + 4, V2[2] + 8], look: [V2[0] - 1.2, V2[1] + 1.4, V2[2] - 0.3], fov: 50, shadow: 14, focus: [V2[0], V2[1] + 1.5, V2[2]], xray: true, set: 2 });

@@ -67,8 +67,8 @@ reel({
   },
   shots(C) {
     const { L, Wt } = C, sh = shotList(), D = C.DUR;
-    sh(0, L(1), { cam: [10, 14, 42], cam2: [8, 15, 38], look: [0, 24, -40], fov: 56, shadow: 80, focus: [0, 20, -30] });
-    sh(L(1), L(3), { cam: [6, 3, 14], cam2: [5, 3.5, 12], look: [0, 6, -8], fov: 56, shadow: 30, focus: [2, 0, 4], robot: { at: [2, 0, 4], ry: 3.0, anim: 'Idle' } });
+    sh(0, L(1), { cam: [14, 9, 78], cam2: [10, 10, 70], look: [0, 26, -30], fov: 56, shadow: 80, focus: [0, 20, -30] });
+    sh(L(1), L(3), { cam: [5.5, 1.8, 31], cam2: [4.6, 2.0, 29.5], look: [0, 7, -10], fov: 56, shadow: 30, focus: [4.7, 0, 25], robot: { at: [4.7, 0, 25], ry: 3.0, anim: 'Idle' } });
     sh(L(3), L(5), { cam: [9, 4.5, 10], cam2: [7, 4.2, 8.5], look: [-2, 1.2, -2], fov: 54, shadow: 30, focus: [-2, 1, -2] });
     sh(L(5), L(7), { cam: [32, 22, 34], cam2: [28, 22, 30], look: [-2, 14, -26], fov: 56, shadow: 80, focus: [-2, 14, -26] });
     sh(L(7), L(8), { cam: [44, 40, -40], cam2: [40, 40, -42], look: [20, 32, -66], fov: 56, shadow: 80, focus: [20, 30, -62] });

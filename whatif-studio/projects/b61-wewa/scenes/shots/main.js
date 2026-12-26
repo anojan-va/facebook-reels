@@ -63,8 +63,8 @@ reel({
     const fl = (f, on, sp) => { f.visible = on; f.userData.speed = sp; };
     const xr = !!s.xray; W.terr.visible = !xr; W.lab.visible = xr;
     // bund rising in layers
-    const bk = cl(pr(t, Wt('bund', 2) - 0.6, LS[4] - 0.3)), bq = Math.max(0.02, Math.ceil(bk * 8) / 8 * (bk > 0 ? 1 : 0)); W.bunds[0].visible = t > Wt('bund', 2) - 0.7; W.bunds[0].scale.y = bk >= 1 ? 1 : Math.max(0.02, lerp(bq - 0.125, bq, cl((bk * 8) % 1 * 3)));
-    const k2 = eo(pr(t, Wt('chain', 10) - 0.5, Wt('chain', 10) + 1.5)), k3 = eo(pr(t, Wt('chain', 10) + 0.5, Wt('chain', 10) + 2.5)); W.bunds[1].visible = k2 > 0.01; W.bunds[1].scale.y = Math.max(0.02, k2); W.bunds[2].visible = k3 > 0.01; W.bunds[2].scale.y = Math.max(0.02, k3);
+    const bk = cl(pr(t, LS[2] + 1.2, LS[4] - 0.3)), bq = Math.max(0.02, Math.ceil(bk * 8) / 8 * (bk > 0 ? 1 : 0)); W.bunds[0].visible = t > LS[2] + 1.1; W.bunds[0].scale.y = bk >= 1 ? 1 : Math.max(0.02, lerp(bq - 0.125, bq, cl((bk * 8) % 1 * 3)));
+    const k2 = eo(pr(t, LS[9] + 0.3, LS[9] + 2.3)), k3 = eo(pr(t, Wt('chain', 10) + 0.5, Wt('chain', 10) + 2.5)); W.bunds[1].visible = k2 > 0.01; W.bunds[1].scale.y = Math.max(0.02, k2); W.bunds[2].visible = k3 > 0.01; W.bunds[2].scale.y = Math.max(0.02, k3);
     // lake levels
     const l1 = LV * sm(pr(t, LS[4] - 0.2, LS[5] - 0.3)); W.lakes[0].visible = l1 > 0.05; W.lakes[0].position.y = l1 - 0.0;
     const l2 = 3.4 * sm(pr(t, Wt('next', 9) - 0.3, LS[11])), l3 = 3.4 * sm(pr(t, Wt('chain', 10) + 1.5, LS[12])); W.lakes[1].visible = l2 > 0.05 && k2 > 0.5; W.lakes[1].position.y = -0.02 * BZ[1] + l2; W.lakes[2].visible = l3 > 0.05 && k3 > 0.5; W.lakes[2].position.y = -0.02 * BZ[2] + l3;
@@ -85,13 +85,13 @@ reel({
   shots(C) {
     const { L, Wt } = C, sh = shotList(), D = C.DUR;
     sh(0, L(1), { cam: [62, 26, 70], cam2: [55, 22, 62], look: [0, 2, 10], fov: 54, shadow: 80, focus: [0, 2, 10] });
-    sh(L(1), L(2), { cam: [10, 3.2, 26], cam2: [9, 2.8, 23], look: [0, 1.5, 12], fov: 50, shadow: 20, focus: [3, 0, 19], robot: { at: [3, H(3, 19) + 0.05, 19], ry: 2.6, anim: 'Idle' } });
+    sh(L(1), L(2), { cam: [10, 3.2, 26], cam2: [9, 2.8, 23], look: [3.4, 1.3, 18], fov: 50, shadow: 20, focus: [3, 0, 19], robot: { at: [3, H(3, 19) + 0.05, 19], ry: 2.6, anim: 'Idle' } });
     sh(L(2), L(4), { cam: [26, 12, 34], cam2: [22, 10.5, 30], look: [0, 3, 0], fov: 52, shadow: 50, focus: [0, 3, 0] });
     sh(L(4), L(5), { cam: [40, 18, -50], cam2: [36, 15, -44], look: [0, 3, -10], fov: 54, shadow: 70, focus: [0, 3, -10] });
     sh(L(5), L(7), { cam: [V[0] + 44, 3.2, V[2] - 2], cam2: [V[0] + 40, 3.0, V[2] - 2], look: [V[0], 2.6, V[2] - 2], fov: 50, shadow: 30, focus: [V[0], 2.5, V[2] - 2], xray: true });
     sh(L(7), L(8), { cam: [44, 10, 22], cam2: [42, 9, 19], look: [33, 3, 2], fov: 52, shadow: 30, focus: [33, 3, 2] });
     sh(L(8), L(9), { cam: [18, 12, -4], cam2: [16, 11, -2], look: [-2, 0, 26], fov: 54, shadow: 50, focus: [-2, 0, 26] });
-    sh(L(9), L(11), { cam: [55, 50, -30], cam2: [50, 55, -20], look: [0, -1, 80], fov: 56, shadow: 150, focus: [0, -1, 80] });
+    sh(L(9), L(11), { cam: [24, 42, 28], cam2: [20, 44, 34], look: [-4, -1, 92], fov: 56, shadow: 150, focus: [0, -1, 80] });
     sh(L(11), L(12), { cam: [-95, 45, 50], cam2: [-92, 43, 75], look: [-45, 4, 150], fov: 54, shadow: 150, focus: [-42, 4, 120] });
     sh(L(12), L(13), { cam: [36, 14, 46], cam2: [32, 12, 42], look: [0, 2, 20], fov: 54, shadow: 60, focus: [0, 2, 20] });
     sh(L(13), D + 1, { cam: [12, 9.0, 13], cam2: [14, 10, 15.5], look: [2, 5.6, 0], fov: 52, shadow: 30, focus: [4, 6.3, 0.5], robot: { at: [4, TOP, 0.5], ry: 0.9, anim: 'Idle', seq: [[0.3, 'Wave']] } });
