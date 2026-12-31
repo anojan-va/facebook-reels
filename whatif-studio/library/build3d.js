@@ -30,7 +30,7 @@ function context() {
 function makeWorld(kit, R, def, AS) {
   const W0 = R.domElement.width, H0 = R.domElement.height, env = def.env || {};
   const hd = env.hdri || 'dry_meadow';
-  const st = realStage(R, W0, H0, { hdrs: { sun: AS.H[hd], cloud: AS.H.farmland_overcast }, env: 'sun', skyHdr: AS.H[hd], sky: { height: env.skyHeight ?? 1.7, radius: 150 }, envIntensity: env.envI ?? 0.85,
+  const st = realStage(R, W0, H0, { hdrs: { sun: AS.H[hd], cloud: AS.H.farmland_overcast }, env: 'sun', skyHdr: AS.H[hd], sky: { height: env.skyHeight ?? 1.7, radius: env.skyRadius ?? 150 }, envIntensity: env.envI ?? 0.85,
     sunDir: env.sunDir || SUN[hd], sunIntensity: env.sunI ?? 3.0, exposure: env.exposure ?? 1.0, tone: 'agx', fov: 38, aoRadius: 0.5, aoIntensity: 1.0, bloom: env.bloom ?? 0.2, bloomThreshold: env.bloomThreshold ?? 2.2 });
   const { scene } = st, T = AS.T, M = AS.M;
   const W = { ...st, R, W0, H0, T, M, def, fx: [] };
