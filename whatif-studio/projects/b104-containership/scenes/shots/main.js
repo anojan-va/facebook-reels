@@ -23,7 +23,7 @@ reel({
     const hs = new THREE.Shape(); hs.moveTo(-82, -12); hs.lineTo(62, -12); hs.quadraticCurveTo(84, -10, 92, 0); hs.quadraticCurveTo(84, 10, 62, 12); hs.lineTo(-82, 12); hs.quadraticCurveTo(-86, 0, -82, -12);
     const side = new THREE.Mesh(new THREE.ExtrudeGeometry(hs, { depth: 12, bevelEnabled: false }), hm); side.rotation.x = -Math.PI / 2; side.position.y = -5; W.hull.add(side); W.hullSide = side;
     const bot = new THREE.Mesh(new THREE.ExtrudeGeometry(hs, { depth: 3, bevelEnabled: false }), rm); bot.rotation.x = -Math.PI / 2; bot.position.y = -5.2; bot.scale.set(1.002, 1.002, 1); W.hull.add(bot);
-    W.deck = W.box(150, 0.4, 23.6, W.pbr('rusty_metal_02', { rep: 10, tint: '#5a6a5a' }), -6, DK, 0, 0.02); W.hull.add(W.deck);
+    W.deck = W.box(150, 0.4, 23.6, W.pbr('rusty_metal_02', { rep: 10, tint: '#5a6a5a' }), -6, DK, 0, 0.02); W.hull.add(W.deck); W.holdF = W.box(148, 0.3, 22.8, W.pbr('rusty_metal_02', { rep: 10, tint: '#3a4a4a' }), -6, -3.85, 0, 0.02); W.hull.add(W.holdF);
     W.hull.add(W.box(1, 0.6, 24, W.mat.white, 85, DK + 0.6, 0, 0.01));
     // bridge
     W.bridge = new THREE.Group(); W.hull.add(W.bridge); W.bridge.add(W.box(10, 22, 18, W.mat.white, -54, DK + 11, 0, 0.3)); W.bridge.add(W.box(10.1, 1.6, 18.1, W.mat.black, -54, DK + 19.5, 0, 0.1)); W.bridge.add(W.box(6, 1, 34, W.mat.white, -51, DK + 21, 0, 0.1)); W.bridge.add(W.cyl(2, 2.4, 8, W.mat.red, -62, DK + 6, 0, 16));
@@ -70,8 +70,8 @@ reel({
     W.lab.visible = xr && !s.eng; W.eng.visible = xr && !!s.eng;
     const atSea = t > LS[10] - 0.2; W.port.visible = !atSea;
     W.one.visible = t < LS[2]; W.doors.forEach((p, i) => p.rotation.y = (i ? -1 : 1) * 1.9 * eo(pr(t, 1.2, 3)));
-    const hb = eo(pr(t, LS[2] - 0.2, LS[3] - 0.5)); W.hull.visible = t > LS[2] - 0.2; W.hull.scale.set(1, Math.max(0.01, hb), 1);
-    const cut = !!s.cut; W.hullSide.material.transparent = cut; W.hullSide.material.opacity = cut ? 0.25 : 1; W.hullSide.material.depthWrite = !cut; W.deck.visible = !cut;
+    const hb = eo(pr(t, LS[2] - 0.2, LS[3] - 0.5)); W.hull.visible = t > LS[2] - 0.2; W.hull.scale.set(Math.max(0.01, hb), 1, 1);
+    const cut = !!s.cut; W.hullSide.material.transparent = cut; W.hullSide.material.opacity = cut ? 0.25 : 1; W.hullSide.material.depthWrite = !cut; W.deck.visible = !cut; W.holdF.visible = cut; W.sea.position.y = cut ? -4.2 : 0.2;
     W.cells.visible = t > LS[3] - 0.3 && t < LS[6];
     // number of boxes
     const below = NB * NR * 4, N = NB * NR * NT; let n = 0;
@@ -101,7 +101,7 @@ reel({
     sh(L(3), L(4), { cam: [30, 30, 40], cam2: [26, 28, 36], look: [0, 2, 0], fov: 56, shadow: 120, focus: [0, 2, 0], cut: true });
     sh(L(4), L(5), { cam: [12, 22, 26], cam2: [8, 20, 22], look: [-10, 2, 0], fov: 54, shadow: 80, focus: [-10, 2, 0], cut: true });
     sh(L(5), L(6), { cam: [70, 26, 60], cam2: [62, 26, 54], look: [5, 18, -12], fov: 58, shadow: 200, focus: [5, 12, -10] });
-    sh(L(6), L(7), { cam: [cx(9) + 8, cy(6) + 5, 18], cam2: [cx(9) + 6, cy(6) + 4.5, 15], look: [cx(9) + 2.9, cy(6) + 2.6, 2], fov: 50, shadow: 40, focus: [cx(9) + 2.9, cy(6) + 2.6, 2] });
+    sh(L(6), L(7), { cam: [cx(9) + 9, cy(6) + 13, 27], cam2: [cx(9) + 7, cy(6) + 12, 24], look: [cx(9) + 2.9, cy(6) + 2.6, 2], fov: 50, shadow: 40, focus: [cx(9) + 2.9, cy(6) + 2.6, 2] });
     sh(L(7), L(8), { cam: [100, 26, 40], cam2: [94, 26, 36], look: [10, 12, 0], fov: 56, shadow: 200, focus: [10, 12, 0] });
     sh(L(8), L(9), { cam: [V[0], V[1] + 8, V[2] + 46], cam2: [V[0], V[1] + 8, V[2] + 42], look: [V[0], V[1] + 6, V[2]], fov: 54, shadow: 60, focus: [V[0], 6, V[2]], xray: true });
     const ae = [E[0] - 11, 0, E[2] + 8];

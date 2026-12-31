@@ -10,16 +10,16 @@ const MC = [-50, -4, 0];
 reel({
   env: { hdri: 'hilly_terrain_01', sunI: 3.2, envI: 1.0, skyRadius: 320, skyHeight: 8 }, ground: { tex: 'leafy_grass', rep: 16, radius: 700, tint: '#7a8a58' },
   build(W) {
-    const r = rngf(102), conc = W.pbr('dirty_concrete', { rep: 3, tint: '#d8d4cc' });
-    const g = new THREE.PlaneGeometry(320, 260, 160, 130); g.rotateX(-Math.PI / 2); const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, hgt(p.getX(i), p.getZ(i)) + 0.05); g.computeVertexNormals();
-    W.hillM = W.pbr('leafy_grass', { rep: 20, tint: '#86965e' }); W.hill = new THREE.Mesh(g, W.hillM); W.hill.receiveShadow = true; W.hill.castShadow = true; W.add(W.hill);
+    const r = rngf(102), conc = W.pbr('dirty_concrete', { rep: 8, tint: '#d8d4cc' });
+    const g = new THREE.PlaneGeometry(320, 260, 160, 130); g.rotateX(-Math.PI / 2); const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, hgt(p.getX(i), p.getZ(i)) + 0.5); g.computeVertexNormals();
+    W.hillM = W.pbr('leafy_grass', { rep: 40, tint: '#86965e' }); W.hillM.normalMap = null; W.hillM.roughnessMap = null; W.hillM.aoMap = null; W.hillM.displacementMap = null; W.hillM.roughness = 0.95; W.hillM.needsUpdate = true; W.hill = new THREE.Mesh(g, W.hillM); W.hill.receiveShadow = true; W.hill.castShadow = false; W.add(W.hill);
     const ps = new THREE.Shape(); ps.moveTo(-160, -24); for (let x = -160; x <= 160; x += 2) ps.lineTo(x, hgt(x, 0)); ps.lineTo(160, -24); ps.closePath();
     W.prof = new THREE.Mesh(new THREE.ExtrudeGeometry(ps, { depth: 2, bevelEnabled: false }), new THREE.MeshStandardMaterial({ color: 0x8a7050, roughness: 1 })); W.prof.position.z = -4; W.add(W.prof);
     W.profTop = new THREE.Mesh(new THREE.ExtrudeGeometry((() => { const q = new THREE.Shape(); q.moveTo(-160, hgt(-160, 0)); for (let x = -160; x <= 160; x += 2) q.lineTo(x, hgt(x, 0)); for (let x = 160; x >= -160; x -= 2) q.lineTo(x, hgt(x, 0) - 1.2); q.closePath(); return q; })(), { depth: 2.1, bevelEnabled: false }), new THREE.MeshStandardMaterial({ color: 0x5a8a3a, roughness: 1 })); W.profTop.position.z = -4; W.add(W.profTop);
     for (let i = 0; i < 70; i++) { const x = -150 + r() * 300, z = -120 + r() * 240; if (Math.hypot(x + 100, z) < 36 || Math.hypot(x - 50, z) < 30 || (z > 50 && x > -50 && x < 30)) continue; W.place(i % 2 ? 'shrub_03' : 'shrub_04', x, z, 3 + r() * 3, r() * 6, hgt(x, z)); }
     // lakes
     W.low = new THREE.Mesh(new THREE.CircleGeometry(34, 48), W.waterM('#3a6a78', 0.95, 10)); W.low.rotation.x = -Math.PI / 2; W.low.position.set(-100, 0.2, 0); W.add(W.low);
-    W.dam = new THREE.Mesh(new THREE.LatheGeometry([new THREE.Vector2(15, 0), new THREE.Vector2(19, 6), new THREE.Vector2(22, 6), new THREE.Vector2(28, 0)], 64), conc); W.dam.position.set(50, 39.9, 0); W.dam.castShadow = W.dam.receiveShadow = true; W.add(W.dam);
+    W.dam = new THREE.Mesh(new THREE.LatheGeometry([new THREE.Vector2(15, 0), new THREE.Vector2(19, 6), new THREE.Vector2(22, 6), new THREE.Vector2(28, 0)], 64), new THREE.MeshStandardMaterial({ color: 0xb4b0a6, roughness: 0.92 })); W.dam.position.set(50, 39.9, 0); W.dam.castShadow = W.dam.receiveShadow = true; W.add(W.dam);
     W.up = new THREE.Mesh(new THREE.CircleGeometry(19, 48), W.waterM('#3a6a78', 0.95, 8)); W.up.rotation.x = -Math.PI / 2; W.up.position.set(50, 41, 0); W.add(W.up);
     W.add(W.box(4, 1, 4, conc, 50, 40.2, 0, 0.1));
     // tunnel
@@ -65,9 +65,9 @@ reel({
     const nt = Wt('none', 0);
     sh(0, nt, { cam: [30, 22, 130], cam2: [26, 20, 122], look: [-10, 6, 70], fov: 56, shadow: 120, focus: [-10, 6, 75] });
     sh(nt, L(1), { cam: [26, 20, 122], cam2: [22, 19, 116], look: [-10, 6, 70], fov: 56, shadow: 120, focus: [-10, 6, 75], night: true });
-    const a1 = [-48, hgt(-48, 70) + 0.1, 72], l1 = [50, 30, 0], c1 = rob(a1, l1, 8.5, 3);
+    const a1 = [-48, hgt(-48, 70) + 0.1, 72], l1 = [20, 16, 20], c1 = rob(a1, l1, 8.5, 3);
     sh(L(1), L(2), { cam: c1, cam2: [c1[0] - 0.6, c1[1] + 0.2, c1[2] + 0.4], look: l1, fov: 56, shadow: 60, focus: a1, robot: { at: a1, ry: face(a1, c1), anim: 'Idle' } });
-    sh(L(2), L(3), { cam: [-160, 40, 120], cam2: [-150, 38, 110], look: [-30, 10, 0], fov: 56, shadow: 260, focus: [-40, 10, 0] });
+    sh(L(2), L(3), { cam: [-190, 90, 150], cam2: [-180, 86, 140], look: [-30, 14, 0], fov: 54, shadow: 110, focus: [-50, 10, 30] });
     sh(L(3), L(4), { cam: [90, 70, 70], cam2: [84, 68, 64], look: [50, 40, 0], fov: 56, shadow: 160, focus: [50, 40, 0] });
     sh(L(4), L(5), { cam: [0, 30, 150], cam2: [0, 28, 140], look: [0, 14, 0], fov: 58, shadow: 260, focus: [0, 14, 0], xray: true });
     sh(L(5), L(6), { cam: [MC[0] + 14, MC[1] + 10, 24], cam2: [MC[0] + 12, MC[1] + 9, 21], look: [MC[0], MC[1] + 3, 0], fov: 54, shadow: 60, focus: [MC[0], MC[1] + 3, 0], xray: true });
@@ -77,8 +77,8 @@ reel({
     sh(L(9), L(10), { cam: [-10, 34, 36], cam2: [-14, 32, 32], look: [-90, 6, -40], fov: 56, shadow: 200, focus: [-90, 6, -40], xray: true, night: true });
     sh(L(10), L(11), { cam: [MC[0] + 10, MC[1] + 8, 16], cam2: [MC[0] + 8, MC[1] + 8, 13], look: [MC[0], MC[1] + 4, 0], fov: 50, shadow: 50, focus: [MC[0], MC[1] + 4, 0], xray: true, night: true });
     sh(L(11), L(12), { cam: [0, 50, 160], cam2: [0, 48, 150], look: [0, 14, 0], fov: 58, shadow: 260, focus: [0, 14, 0], xray: true });
-    const aF = [50 - 20.5, 46, 4], cF = rob(aF, [-100, 20, 0], 8, 3);
-    sh(L(12), D + 1, { cam: cF, cam2: [cF[0] + 1.2, cF[1] + 0.6, cF[2] + 1.2], look: [-100, 20, 0], fov: 56, shadow: 120, focus: aF, robot: { at: aF, ry: face(aF, cF), anim: 'Idle', seq: [[0.3, 'Wave']] } });
+    const aF = [50 - 20.5, 46, 4], lF = [-100, 0, 0], cF = rob(aF, lF, 11, 6);
+    sh(L(12), D + 1, { cam: cF, cam2: [cF[0] + 1.2, cF[1] + 0.6, cF[2] + 1.2], look: [-40, 14, 0], fov: 56, shadow: 120, focus: aF, robot: { at: aF, ry: face(aF, cF), anim: 'Idle', seq: [[0.3, 'Wave']] } });
     return sh.list;
   },
   labels: [['noon', 0, 'LOTS OF POWER AT NOON…', 'n'], ['battery', 1, 'A GIANT BATTERY?', 'n'], ['hill', 2, 'A HILL + A LOWER LAKE', 'n'], ['dam', 3, 'AN UPPER LAKE + DAM', 'n'], ['tunnel', 4, 'A TUNNEL THROUGH THE HILL', 'n'],

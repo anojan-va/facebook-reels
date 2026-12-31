@@ -90,7 +90,7 @@ reel({
     sh(L(7), L(8), { cam: [V[0] + 14, V[1] + 6, V[2] + 11], cam2: [V[0] + 13, V[1] + 5.5, V[2] + 10], look: [V[0] + 8, V[1] + 1.5, V[2]], fov: 54, shadow: 30, focus: [V[0] + 8, 1, V[2]], xray: true, lab: true });
     sh(L(8), L(9), { cam: [V[0] + 3, V[1] + 9, V[2] + 20], cam2: [V[0] + 2, V[1] + 9, V[2] + 18], look: [V[0], V[1] + 8, V[2]], fov: 54, shadow: 40, focus: [V[0], 8, V[2]], xray: true, lab: true });
     sh(L(9), L(10), { cam: [V[0] + 2, V[1] + 14, V[2] + 14], cam2: [V[0] + 2, V[1] + 15, V[2] + 12], look: [V[0], V[1] + 12, V[2]], fov: 54, shadow: 30, focus: [V[0], 12, V[2]], xray: true, lab: true });
-    sh(L(10), L(11), { cam: [10, 7.5, 14], cam2: [9, 7.2, 13], look: [1, 5.5, 2], fov: 56, shadow: 40, focus: [2, 5, 2] });
+    sh(L(10), L(11), { cam: [4.2, 6.8, 12.4], cam2: [4.6, 6.6, 11.8], look: [4.3, 5.4, 1.6], fov: 60, shadow: 40, focus: [2, 5, 2] });
     sh(L(11), L(12), { cam: [-4, 24, 15], cam2: [4, 25, 14], look: [0, 8, -10], fov: 58, shadow: 80, focus: [0, 6, 0] });
     const aF = [7, FY, 3], lF = [2, 7, -30], cF = rob(aF, lF, 7.5, 3.2);
     sh(L(12), D + 1, { cam: cF, cam2: [cF[0] + 1.5, cF[1] + 0.5, cF[2]], look: lF, fov: 56, shadow: 60, focus: aF, robot: { at: aF, ry: face(aF, cF), anim: 'Idle', seq: [[0.3, 'Wave']] } });
