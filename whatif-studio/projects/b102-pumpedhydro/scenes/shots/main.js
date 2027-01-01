@@ -50,7 +50,7 @@ reel({
     W.dam.visible = t > LS[3] - 0.2; W.dam.scale.y = Math.max(0.01, eo(pr(t, LS[3] - 0.2, LS[3] + 2)));
     const upOn = t > LS[3] + 1; W.up.visible = upOn;
     let lvl = 41; if (t > LS[7]) lvl = lerp(40.6, 44.5, sm(pr(t, LS[7], LS[8]))); if (t > LS[8]) lvl = lerp(44.5, 41.5, sm(pr(t, LS[8], LS[10])));
-    const alt = t > LS[11]; if (alt) lvl = 43 + 1.5 * Math.sin((t - LS[11]) * 1.4); W.up.position.y = lvl; W.low.position.y = 0.2 - (lvl - 41) * 0.08;
+    const alt = t > LS[11]; if (alt) lvl = 43 + 1.5 * Math.sin((t - LS[11]) * 1.4); W.up.position.y = lvl; W.low.position.y = Math.max(0.14, 0.3 - (lvl - 41) * 0.04);
     const td = pr(t, LS[4], LS[5] - 0.3); W.tun.visible = t > LS[4]; const n = W.tun.geometry.index.count; W.tun.geometry.setDrawRange(0, Math.floor(n * (t > LS[5] ? 1 : td) / 6) * 6);
     W.mach.visible = t > LS[5] - 0.3;
     const pumping = (t > LS[6] && t < LS[8]) || (alt && Math.sin((t - LS[11]) * 1.4) > 0), gen = (t > LS[8] && t < LS[11]) || (alt && !pumping);
